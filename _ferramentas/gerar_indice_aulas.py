@@ -43,8 +43,10 @@ def main():
             qq = re.search(r'<ol class="questions">(.*?)</ol>', corpo, re.S)
             if qq:
                 questoes = [texto(li) for li in re.findall(r'<li[^>]*>(.*?)</li>', qq.group(1), re.S)]
-            resumo_bloco = re.search(r'<h3>Resumo</h3>(.*?)(?:<h3|</div>)', corpo, re.S)
+            # todo o conteúdo da aba Resumo (pode ter subtítulos <h3>)
+            resumo_bloco = re.search(r'id="' + aid + r'-resumo"[^>]*>(.*?)(?=<div class="lesson-section|$)', corpo, re.S)
             resumo = texto(resumo_bloco.group(1)) if resumo_bloco else ''
+            resumo = re.sub(r'^Resumo\s*', '', resumo)
             aulas.append({
                 'turma': turma, 'disciplina': disciplina, 'bimestre': int(bim),
                 'aula': int(aid.split('-')[1]), 'tema': tema,

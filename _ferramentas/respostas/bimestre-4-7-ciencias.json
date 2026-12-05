@@ -1,0 +1,111 @@
+{
+"aula-01": [
+ "Porque saúde envolve bem-estar físico, mental e social e depende das condições em que as pessoas vivem.",
+ "A individual envolve hábitos, condições do organismo e cuidados pessoais. A coletiva depende de vacinação, serviços de saúde, saneamento, educação e políticas públicas. A ambiental está ligada à qualidade da água, do ar, do solo e do ambiente.",
+ "O SUS garante a saúde como direito, com acesso universal a prevenção, vacinação, atendimento e acompanhamento da população.",
+ "Moradias sem ventilação, úmidas ou superlotadas e a falta de água tratada e de esgoto aumentam a exposição a microrganismos e a transmissão de doenças."
+],
+"aula-02": [
+ "Material genético (DNA ou RNA) envolvido por uma camada de proteínas, o capsídeo. Alguns vírus também têm envelope.",
+ "Porque não têm metabolismo próprio e não se reproduzem de forma independente; precisam usar as estruturas e os recursos de uma célula.",
+ "Porque não são formados por células, mas têm material genético e conseguem se replicar dentro de uma célula.",
+ "Os vírus não são células; as bactérias são células procariontes. Os vírus não têm metabolismo próprio nem se reproduzem sozinhos; as bactérias têm e se reproduzem por divisão binária. Além disso, antibióticos não agem contra vírus."
+],
+"aula-03": [
+ "Principalmente pela picada da fêmea do mosquito Aedes aegypti infectada. É prevenida eliminando os criadouros do mosquito.",
+ "A gripe é transmitida principalmente por secreções respiratórias, de pessoa para pessoa; a dengue é transmitida pela picada do mosquito.",
+ "A vacinação é uma importante forma de proteção contra essas doenças.",
+ "HIV é o vírus; Aids é o estágio da infecção em que o sistema imunológico pode estar gravemente comprometido."
+],
+"aula-04": [
+ "Que ela não tem núcleo delimitado por membrana.",
+ "Membrana plasmática, citoplasma, material genético, ribossomos e, em geral, parede celular.",
+ "Cocos (arredondados), bacilos (em bastão) e espiralados.",
+ "Participam da decomposição e dos ciclos de nutrientes. Também fazem parte da microbiota."
+],
+"aula-05": [
+ "Pelo ar, a partir de uma pessoa infectada.",
+ "Porque a infecção acontece quando esporos da bactéria contaminam ferimentos, e não por contato entre pessoas.",
+ "Pela vacinação.",
+ "O uso inadequado favorece a seleção de bactérias resistentes, que deixam de ser combatidas pelos antibióticos."
+],
+"aula-06": [
+ "A ocorrência e a distribuição das doenças nas populações, ajudando a identificar padrões, fatores de risco e medidas de prevenção e controle.",
+ "O surto é um aumento repentino de casos em uma área ou grupo restrito; a epidemia ocorre quando os casos superam o esperado em uma população ou região.",
+ "A doença permanece presente de forma recorrente ou habitual em determinada região.",
+ "Quando a doença se espalha em grande escala, atingindo diferentes países ou continentes com transmissão ampla."
+],
+"aula-07": [
+ "Quanto maior o contato entre pessoas suscetíveis e infectadas, maior a oportunidade de transmissão.",
+ "Porque a intensa circulação de pessoas entre cidades e países leva a doença para novos lugares.",
+ "Higiene das mãos, ventilação, isolamento de pessoas infectadas e vacinação. Também redução de contatos e testagem.",
+ "Número de casos, mortes, pessoas recuperadas, cobertura vacinal e ocupação dos serviços de saúde."
+],
+"aula-08": [
+ "Proteger o organismo contra agentes invasores, como vírus, bactérias e fungos.",
+ "A pele, as mucosas e as secreções.",
+ "A inata é rápida e inespecífica; a adaptativa é específica, envolve linfócitos e pode produzir anticorpos e memória.",
+ "Ela permite respostas mais eficientes em contatos futuros com o mesmo agente."
+],
+"aula-09": [
+ "Antígeno é a substância ou estrutura reconhecida pelo sistema imune como alvo; anticorpo é a proteína que reconhece um antígeno específico e ajuda a neutralizá-lo.",
+ "Originar células produtoras de anticorpos.",
+ "Na ativa, o próprio organismo produz a defesa e pode formar memória, como após a vacinação. Na passiva, a pessoa recebe anticorpos prontos, como os maternos ou o soro.",
+ "Porque prepara o corpo para reagir de forma mais rápida e eficiente em uma exposição futura."
+],
+"aula-10": [
+ "É uma preparação biológica que estimula o sistema imune a desenvolver uma resposta contra um agente infeccioso.",
+ "Porque o próprio organismo produz suas defesas e células de memória.",
+ "Elas permitem uma reação mais rápida e eficiente em uma exposição futura ao agente.",
+ "Porque a vacina apresenta antígenos que estimulam o sistema imune; quem combate o microrganismo é a resposta do próprio organismo."
+],
+"aula-11": [
+ "Para avaliar a qualidade, a segurança e a eficácia antes do uso pela população.",
+ "Garante que a vacina tenha qualidade e seja segura.",
+ "O Instituto Butantan e a Fundação Oswaldo Cruz (Fiocruz).",
+ "Porque a escolha depende das características de cada agente infeccioso, da segurança, do tipo de resposta imune desejada e da possibilidade de produção em grande escala."
+],
+"aula-12": [
+ "É quando uma grande parcela da população está vacinada, o que reduz a circulação do agente infeccioso e protege toda a comunidade.",
+ "Diminuindo a circulação do agente, o que protege inclusive quem não pode ser vacinado.",
+ "Porque campanhas organizadas e alta cobertura vacinal interromperam a circulação do vírus e a doença foi erradicada.",
+ "Organizar as ações de vacinação no Brasil e ampliar o acesso da população às vacinas."
+],
+"aula-13": [
+ "É a proporção da população que recebeu determinada vacina.",
+ "É a demora ou a recusa em se vacinar, influenciada pela desinformação e pelo medo de reações.",
+ "Quando muitas pessoas deixam de se vacinar, formam-se grupos suscetíveis em que doenças controladas, como o sarampo, voltam a circular.",
+ "Campanhas de vacinação, ampliação do acesso e comunicação baseada em evidências."
+],
+"aula-14": [
+ "Abastecimento de água potável, coleta e tratamento de esgoto, manejo de resíduos sólidos e drenagem das águas da chuva.",
+ "Evita que os resíduos sejam lançados diretamente no ambiente, reduzindo a contaminação.",
+ "Controlar o escoamento das águas da chuva e diminuir alagamentos.",
+ "Sem saneamento, aumentam a poluição das águas e o consumo de água contaminada, o que favorece a transmissão de doenças."
+],
+"aula-15": [
+ "Porque o acesso é desigual: áreas rurais, regiões com menos infraestrutura e populações vulneráveis têm mais dificuldade de acesso.",
+ "Crianças que adoecem com frequência por doenças ligadas à água contaminada faltam às aulas e têm o aprendizado prejudicado.",
+ "O tratamento adequado de água, esgoto e resíduos conserva os recursos hídricos e reduz a poluição.",
+ "Investir em infraestrutura de saneamento, como redes de água tratada e de coleta e tratamento de esgoto, por meio de políticas públicas."
+],
+"aula-16": [
+ "São medidas usadas para avaliar, acompanhar e comparar as condições de saúde de uma população.",
+ "Mortalidade infantil, ocorrência de doenças, cobertura vacinal e acesso ao saneamento. Também atendimento de saúde e condições de moradia."
+ ,
+ "Comparando bairros, municípios, estados ou países: taxas elevadas de doenças podem indicar problemas ambientais, sociais ou de acesso aos serviços.",
+ "Para decidir onde investir recursos e avaliar se as ações de saúde estão produzindo resultados."
+],
+"aula-17": [
+ "Os vírus são acelulares e as bactérias são unicelulares procariontes. Os vírus dependem de células hospedeiras para se replicar.",
+ "Ela usa dados para entender a ocorrência das doenças, identificar fatores de transmissão e orientar medidas de controle.",
+ "Universaliza o acesso a ações como vacinação, vigilância e atendimento.",
+ "Exemplo: a dengue é transmitida pela picada do Aedes aegypti e prevenida eliminando os criadouros do mosquito."
+],
+"aula-18": [
+ "A vacina estimula uma resposta adaptativa e pode formar memória imunológica.",
+ "Porque reduz a exposição da população à água contaminada, ao esgoto e a outros fatores que favorecem doenças.",
+ "Dados de mortalidade, doenças, saneamento e vacinação mostram diferenças entre populações e revelam problemas e desigualdades.",
+ "A vacinação protege contra doenças, o saneamento reduz a exposição a fatores ambientais e as políticas públicas garantem acesso e infraestrutura. Juntos, melhoram a saúde coletiva."
+]
+}
