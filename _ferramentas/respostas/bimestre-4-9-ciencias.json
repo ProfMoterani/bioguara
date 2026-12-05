@@ -1,0 +1,122 @@
+{
+"aula-01": [
+ "O movimento natural era o de um corpo indo para seu lugar natural, como a pedra que cai. O violento era o de um corpo afastado à força de seu lugar natural, como um objeto lançado para cima.",
+ "Uma propriedade interna que um corpo lançado receberia e que o manteria em movimento por algum tempo.",
+ "Mostrou que forças de resistência, como o atrito, diminuem o movimento e que, sem elas, um corpo poderia continuar se movendo. Também ajudou a superar a ideia de que corpos mais pesados caem mais rápido.",
+ "Que o conhecimento científico é construído, testado e modificado quando surgem novas evidências e formas de investigação."
+],
+"aula-02": [
+ "É o sistema escolhido para descrever a posição e o movimento de um corpo.",
+ "Porque movimento e repouso dependem do referencial: a posição pode mudar em relação a um observador e não mudar em relação a outro.",
+ "O ponto material tem dimensões desprezíveis no problema; no corpo extenso, o tamanho precisa ser considerado.",
+ "Um corpo tende a permanecer em repouso ou em movimento retilíneo uniforme se a força resultante for nula. Exemplo: quando o ônibus freia, os passageiros são jogados para a frente."
+],
+"aula-03": [
+ "É onde um corpo se encontra em relação a uma origem escolhida em um referencial.",
+ "A distância percorrida considera todo o trajeto; o deslocamento compara só a posição final com a inicial (ΔS = Sf − S0).",
+ "Distância percorrida: 40 m. Deslocamento: 0 m.",
+ "ΔS = 18 − 5 = 13 m."
+],
+"aula-04": [
+ "Como a posição varia com o tempo ao longo de um intervalo: Vm = ΔS / Δt.",
+ "A média representa todo o intervalo; a instantânea é o valor da velocidade em um instante específico.",
+ "Vm = 120 ÷ 2 = 60 km/h.",
+ "Porque mostra o valor da velocidade naquele momento específico."
+],
+"aula-05": [
+ "Porque, quando os tempos ou as distâncias dos trechos são diferentes, é preciso usar o percurso total e o tempo total.",
+ "Vm = 150 ÷ 3 = 50 km/h.",
+ "Converter para unidades compatíveis antes de comparar ou calcular.",
+ "A média resume um intervalo completo; a instantânea é o valor em um momento específico."
+],
+"aula-06": [
+ "É a variação da velocidade ao longo do tempo: am = ΔV / Δt.",
+ "am = (30 − 10) ÷ 5 = 4 m/s².",
+ "Quanto maior a força resultante, maior a aceleração; para a mesma força, quanto maior a massa, menor a aceleração (F = m · a).",
+ "Porque atuam em corpos diferentes."
+],
+"aula-07": [
+ "Sim. Qualquer variação da velocidade, inclusive sua redução ou mudança de direção, envolve aceleração.",
+ "É a combinação de todas as forças que atuam sobre um corpo; ela determina sua aceleração.",
+ "A força resultante é igual à massa vezes a aceleração: F = m · a.",
+ "Ao caminhar, empurramos o chão para trás e o chão nos empurra para a frente."
+],
+"aula-08": [
+ "Vm = 36 ÷ 2 = 18 km/h.",
+ "Porque grandezas em unidades diferentes não podem ser comparadas nem calculadas juntas sem conversão.",
+ "As distâncias de todos os trechos e os tempos de todos os trechos.",
+ "Para conferir se o resultado é coerente com a situação."
+],
+"aula-09": [
+ "É quanto a velocidade varia em um intervalo de tempo.",
+ "am = (25 − 5) ÷ 4 = 5 m/s².",
+ "Porque a aceleração é a variação da velocidade (Vf − Vi) dividida pelo tempo.",
+ "Metro por segundo ao quadrado (m/s²)."
+],
+"aula-10": [
+ "No geocêntrico, a Terra fica no centro; no heliocêntrico, o Sol fica no centro e a Terra gira ao seu redor.",
+ "Propôs o modelo heliocêntrico, com o Sol no centro e a Terra como planeta em movimento.",
+ "Mostrou que as órbitas dos planetas são elípticas, e não círculos perfeitos.",
+ "Porque, com a luneta, ele viu luas orbitando Júpiter, prova de que nem todos os astros giravam em torno da Terra."
+],
+"aula-11": [
+ "A observação de que o Universo está em expansão.",
+ "A gravidade reuniu gás e poeira e contraiu a nebulosa, que formou um disco; no centro surgiu o Sol e o material do disco formou os demais corpos.",
+ "Sol, planetas, satélites naturais e asteroides. Também cometas e planetas anões.",
+ "Na Via Láctea."
+],
+"aula-12": [
+ "Mercúrio, Vênus, Terra e Marte.",
+ "Júpiter, Saturno, Urano e Netuno.",
+ "Os rochosos têm superfície sólida e são menores; os gigantes são maiores e mais distantes do Sol.",
+ "Perto do Sol, as altas temperaturas favoreceram planetas de rochas e metais; longe, substâncias voláteis participaram da formação dos grandes planetas."
+],
+"aula-13": [
+ "Em nebulosas, regiões de gás e poeira.",
+ "É uma fase longa e estável em que a estrela transforma hidrogênio em hélio por fusão nuclear e libera muita energia.",
+ "Tornar-se gigante vermelha e terminar como anã branca.",
+ "Pode virar supergigante e explodir como supernova, deixando uma estrela de nêutrons ou um buraco negro."
+],
+"aula-14": [
+ "Os astros e os fenômenos do Universo.",
+ "Telescópios captam mais luz e observam objetos distantes a partir da Terra ou do espaço; sondas viajam até outros corpos e coletam dados diretamente.",
+ "Porque as estrelas só parecem próximas quando vistas da Terra; no espaço podem estar a distâncias muito diferentes.",
+ "É um padrão reconhecível de estrelas que não precisa ser uma constelação oficial completa."
+],
+"aula-15": [
+ "É o estudo dos conhecimentos e práticas astronômicas de diferentes culturas.",
+ "Plantio e pesca. Também caça, rituais e reconhecimento das épocas de chuva e seca.",
+ "Ema e Homem Velho. Também Veado e Anta.",
+ "Porque cada cultura interpreta o céu de acordo com suas necessidades, práticas e histórias."
+],
+"aula-16": [
+ "Para simular o céu de diferentes locais, datas e horários e estudar astros e constelações.",
+ "Porque a Terra gira em torno de si e ao redor do Sol, e de cada local se vê uma parte diferente do céu.",
+ "O excesso de luz artificial clareia o céu e esconde as estrelas mais fracas.",
+ "Porque mostram diferentes representações culturais das constelações."
+],
+"aula-17": [
+ "É a atração entre corpos que têm massa.",
+ "Quanto maior a massa, maior a atração.",
+ "Quanto maior a distância, menor a força.",
+ "A atração gravitacional da Lua, por estar próxima da Terra, é a principal responsável pelas marés."
+],
+"aula-18": [
+ "Rotação é o giro em torno do próprio eixo, que produz dias e noites; translação é o movimento ao redor do Sol.",
+ "Por causa da translação combinada com a inclinação do eixo terrestre.",
+ "Rotação em torno do próprio eixo e revolução ao redor da Terra.",
+ "Porque as fases dependem de quanto da metade iluminada da Lua vemos; a sombra da Terra só atinge a Lua nos eclipses."
+],
+"aula-19": [
+ "Água líquida, temperatura adequada, fonte de energia, atmosfera compatível, proteção contra radiação e gravidade suficiente.",
+ "É a faixa de distâncias de uma estrela em que pode ser possível manter água líquida na superfície.",
+ "Porque outras condições também são necessárias, como atmosfera, proteção contra radiação e fonte de energia.",
+ "Marte tem evidências de que já teve água líquida; Europa e Encélado podem ter água líquida sob a superfície."
+],
+"aula-20": [
+ "Sputnik 1 (1957), Yuri Gagarin no espaço (1961), Valentina Tereshkova (1963) e Apollo 11 na Lua (1969).",
+ "É um laboratório em órbita para pesquisas sobre microgravidade, tecnologias e efeitos do espaço no corpo humano.",
+ "GPS, comunicação por satélites e novos materiais.",
+ "Distância, radiação, temperatura, disponibilidade de água e energia e efeitos da permanência prolongada no organismo."
+]
+}
