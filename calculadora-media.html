@@ -46,14 +46,15 @@ gtag('config', 'G-2TPTF494FG');
   
 <section class="tool-panel">
   <div class="tool-form">
-    <label>Nome da avaliação</label><input id="gradeName" type="text" placeholder="Ex.: Prova, Trabalho, Participação">
-    <label>Nota</label><input id="gradeValue" type="number" min="0" max="10" step="0.1" placeholder="0 a 10">
-    <label>Peso</label><input id="gradeWeight" type="number" min="1" step="1" value="1">
+    <label for="gradeName">Nome da avaliação</label><input id="gradeName" type="text" placeholder="Ex.: Prova, Trabalho, Participação">
+    <label for="gradeValue">Nota</label><input id="gradeValue" type="number" min="0" max="10" step="0.1" placeholder="0 a 10">
+    <label for="gradeWeight">Peso</label><input id="gradeWeight" type="number" min="1" step="1" value="1">
     <button id="addGrade" class="timer-btn primary">➕ Adicionar nota</button>
   </div>
   <div class="tool-note"><h3>Média ponderada</h3><p>Se todas as notas têm o mesmo valor, deixe peso 1. Se uma prova vale mais, aumente o peso.</p></div>
 </section>
-<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📊</span><h2>Resultado</h2></div><div class="lesson-section"><div id="gradeList" class="grade-list"></div><div class="media-result" id="mediaResult">Média: --</div><div class="page-actions"><button id="clearGrades" class="return-button secondary">🗑️ Limpar notas</button></div></div></section>
+<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📊</span><h2>Resultado</h2></div><div class="lesson-section"><div id="gradeList" class="grade-list"></div><div class="media-result" id="mediaResult">Média: --</div>
+<div class="media-goal"><div class="goal-row"><label for="goalTarget">Média que você quer alcançar<input id="goalTarget" type="number" min="0" max="10" step="0.5" value="5"></label><label for="goalWeight">Peso da próxima avaliação<input id="goalWeight" type="number" min="1" step="1" value="1"></label></div><p id="goalResult" aria-live="polite">Adicione suas notas para ver quanto precisa na próxima avaliação.</p></div><div class="page-actions"><button id="clearGrades" class="return-button secondary">🗑️ Limpar notas</button></div></div></section>
 
 </main>
 <footer class="feature-footer">
@@ -65,22 +66,31 @@ gtag('config', 'G-2TPTF494FG');
 <div class="signature"><img src="assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Professor Lucas Costa Moterani</div><div class="sig-sub">Bioguará - Ciências e Biologia</div></div></div>
 </footer>
 <script src="script.js"></script>
+<script src="bioguara-recursos.js"></script>
 
 <script>
 (function(){
  const key='bioguaraNotas';
  const list=document.getElementById('gradeList'), result=document.getElementById('mediaResult');
- function load(){return JSON.parse(localStorage.getItem(key)||'[]');}
- function save(a){localStorage.setItem(key,JSON.stringify(a));}
+ const goalT=document.getElementById('goalTarget'), goalW=document.getElementById('goalWeight'), goalR=document.getElementById('goalResult');
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function load(){try{return JSON.parse(localStorage.getItem(key)||'[]');}catch(e){return [];}}
+ function save(a){try{localStorage.setItem(key,JSON.stringify(a));}catch(e){}}
  function render(){
   const a=load();
-  if(!a.length){list.innerHTML='<p>Nenhuma nota adicionada.</p>'; result.textContent='Média: --'; return;}
+  const alvo=parseFloat(goalT.value)||5, pesoProx=parseFloat(goalW.value)||1;
+  if(!a.length){list.innerHTML='<p>Nenhuma nota adicionada.</p>'; result.textContent='Média: --'; goalR.textContent='Adicione suas notas para ver quanto precisa na próxima avaliação.'; return;}
   let sw=0, sx=0;
-  list.innerHTML=a.map((g,i)=>{sw+=g.w; sx+=g.v*g.w; return `<div class="grade-item"><span>${g.n}</span><strong>${g.v.toFixed(1)}</strong><em>Peso ${g.w}</em><button data-i="${i}">Excluir</button></div>`;}).join('');
+  list.innerHTML=a.map((g,i)=>{sw+=g.w; sx+=g.v*g.w; return `<div class="grade-item"><span>${esc(g.n)}</span><strong>${g.v.toFixed(1)}</strong><em>Peso ${g.w}</em><button type="button" data-i="${i}">Excluir</button></div>`;}).join('');
   const media=sx/sw;
-  result.textContent = `Média: ${media.toFixed(2)} — ${media>=6?'Situação provável: suficiente':'Atenção: precisa melhorar'}`;
+  result.textContent = `Média: ${media.toFixed(2)} — ${media>=alvo?'você já está na média desejada':'abaixo da média desejada ('+alvo.toFixed(1)+')'}`;
+  const precisa=(alvo*(sw+pesoProx)-sx)/pesoProx;
+  goalR.textContent = precisa<=0 ? 'Você já garantiu a média '+alvo.toFixed(1)+', mesmo tirando 0 na próxima avaliação.'
+    : precisa>10 ? 'Mesmo com 10 na próxima avaliação (peso '+pesoProx+'), a média fica abaixo de '+alvo.toFixed(1)+'. Converse com seu professor sobre recuperação.'
+    : 'Para chegar à média '+alvo.toFixed(1)+', você precisa de pelo menos '+precisa.toFixed(1)+' na próxima avaliação (peso '+pesoProx+').';
   document.querySelectorAll('.grade-item button').forEach(b=>b.addEventListener('click',()=>{const arr=load(); arr.splice(b.dataset.i,1); save(arr); render();}));
  }
+ goalT.addEventListener('input',render); goalW.addEventListener('input',render);
  document.getElementById('addGrade').addEventListener('click',()=>{
    const n=document.getElementById('gradeName').value.trim()||'Nota';
    const v=parseFloat(document.getElementById('gradeValue').value);
@@ -88,7 +98,7 @@ gtag('config', 'G-2TPTF494FG');
    if(isNaN(v)||v<0||v>10){alert('Digite uma nota entre 0 e 10.');return;}
    const a=load(); a.push({n,v,w}); save(a); document.getElementById('gradeValue').value=''; render();
  });
- document.getElementById('clearGrades').addEventListener('click',()=>{if(confirm('Apagar notas salvas neste navegador?')){save([]);render();}});
+ document.getElementById('clearGrades').addEventListener('click',()=>{if(confirm('Apagar todas as notas deste navegador?')){save([]);render();}});
  render();
 })();
 </script>

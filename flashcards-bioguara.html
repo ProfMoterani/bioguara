@@ -46,13 +46,34 @@ gtag('config', 'G-2TPTF494FG');
   
 <section class="tool-panel">
   <div class="tool-form">
-    <label>Pergunta</label><input id="fcFront" type="text" placeholder="Ex.: O que é bioacumulação?">
-    <label>Resposta</label><textarea id="fcBack" rows="4" placeholder="Escreva a resposta com suas palavras."></textarea>
-    <button id="addCard" class="timer-btn primary">➕ Adicionar flashcard</button>
+    <h3 class="tool-subtitle">Criar a partir de uma aula do site</h3>
+    <label for="fcTurma">Turma e disciplina</label><select id="fcTurma"><option value="">Carregando aulas…</option></select>
+    <label for="fcBim">Bimestre</label><select id="fcBim" disabled><option value="">Escolha a turma</option></select>
+    <label for="fcAula">Aula</label><select id="fcAula" disabled><option value="">Escolha o bimestre</option></select>
+    <button id="fcGerar" type="button" class="timer-btn primary" disabled>🃏 Criar flashcards desta aula</button>
+    <p class="tool-hint">Cada questão da aula vira um cartão. No verso aparecem os pontos principais para você conferir.</p>
   </div>
-  <div class="tool-note"><h3>Como estudar?</h3><p>Leia a pergunta, tente responder sem olhar e só depois vire o cartão.</p></div>
+  <div class="tool-form">
+    <h3 class="tool-subtitle">Criar um cartão próprio</h3>
+    <label for="fcFront">Pergunta</label><input id="fcFront" type="text" placeholder="Ex.: O que é bioacumulação?">
+    <label for="fcBack">Resposta</label><textarea id="fcBack" rows="4" placeholder="Escreva a resposta com suas palavras."></textarea>
+    <button id="addCard" type="button" class="timer-btn primary">➕ Adicionar flashcard</button>
+  </div>
 </section>
-<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📝</span><h2>Meus flashcards</h2></div><div class="lesson-section"><div id="flashList" class="flash-grid"></div><div class="page-actions"><button id="clearCards" class="return-button secondary">🗑️ Limpar flashcards</button></div></div></section>
+<section class="lesson-card fc-study" id="fcStudy">
+  <div class="lesson-head"><span class="lesson-badge">🎯</span><h2>Modo estudo</h2></div>
+  <div class="lesson-section">
+    <p class="fc-progress" id="fcProgress"></p>
+    <div class="fc-stage" id="fcStage" tabindex="0" aria-live="polite"></div>
+    <div class="fc-controls" id="fcControls">
+      <button type="button" id="fcFlip" class="return-button secondary">🔄 Virar cartão</button>
+      <button type="button" id="fcWrong" class="fc-wrong">✗ Errei</button>
+      <button type="button" id="fcRight" class="fc-right">✓ Acertei</button>
+    </div>
+    <p class="tool-hint">Ao marcar “Errei”, o cartão volta para o fim da fila e a aula ganha revisões na Revisão Espaçada.</p>
+  </div>
+</section>
+<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📝</span><h2>Meus flashcards</h2></div><div class="lesson-section"><div id="flashList" class="fc-list"></div><div class="page-actions"><button id="clearCards" type="button" class="return-button secondary">🗑️ Limpar flashcards</button></div></div></section>
 
 </main>
 <footer class="feature-footer">
@@ -64,28 +85,9 @@ gtag('config', 'G-2TPTF494FG');
 <div class="signature"><img src="assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Professor Lucas Costa Moterani</div><div class="sig-sub">Bioguará - Ciências e Biologia</div></div></div>
 </footer>
 <script src="script.js"></script>
+<script src="bioguara-recursos.js"></script>
 
-<script>
-(function(){
- const key='bioguaraFlashcards';
- const front=document.getElementById('fcFront'), back=document.getElementById('fcBack'), list=document.getElementById('flashList');
- function load(){return JSON.parse(localStorage.getItem(key)||'[]');}
- function save(a){localStorage.setItem(key,JSON.stringify(a));}
- function render(){
-  const cards=load();
-  if(!cards.length){list.innerHTML='<p>Nenhum flashcard criado ainda.</p>';return;}
-  list.innerHTML=cards.map((c,i)=>`<div class="flash-card" tabindex="0"><div class="flash-front"><strong>Pergunta</strong><p>${c.f}</p><span>Clique para virar</span></div><div class="flash-back"><strong>Resposta</strong><p>${c.b}</p><button data-i="${i}" class="delete-card">Excluir</button></div></div>`).join('');
-  document.querySelectorAll('.flash-card').forEach(card=>card.addEventListener('click',e=>{if(!e.target.classList.contains('delete-card')) card.classList.toggle('flipped')}));
-  document.querySelectorAll('.delete-card').forEach(btn=>btn.addEventListener('click',e=>{e.stopPropagation(); const a=load(); a.splice(btn.dataset.i,1); save(a); render();}));
- }
- document.getElementById('addCard').addEventListener('click',()=>{
-   if(!front.value.trim()||!back.value.trim()){alert('Preencha pergunta e resposta.');return;}
-   const a=load(); a.push({f:front.value.trim(), b:back.value.trim()}); save(a); front.value=''; back.value=''; render();
- });
- document.getElementById('clearCards').addEventListener('click',()=>{if(confirm('Apagar todos os flashcards deste navegador?')){save([]);render();}});
- render();
-})();
-</script>
+<script src="ferramenta-flashcards.js"></script>
 
 </body>
 </html>

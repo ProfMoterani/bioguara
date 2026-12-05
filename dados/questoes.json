@@ -1,226 +1,1175 @@
 {
-  "7ano-ciencias-b1": [
-    {
-      "q": "O efeito estufa natural é importante porque:",
-      "o": [
-        "Elimina toda radiação solar",
-        "Mantém a temperatura adequada à vida",
-        "Impede a fotossíntese",
-        "Resfria totalmente o planeta"
-      ],
-      "a": 1
-    },
-    {
-      "q": "A atmosfera terrestre contribui para a vida porque:",
-      "o": [
-        "Filtra parte da radiação e regula a temperatura",
-        "Impede totalmente a entrada de luz",
-        "É formada apenas por oxigênio",
-        "Não participa dos ciclos naturais"
-      ],
-      "a": 0
-    },
-    {
-      "q": "Tempo e clima são diferentes porque:",
-      "o": [
-        "Tempo é momentâneo e clima é padrão ao longo do tempo",
-        "Clima muda todo minuto e tempo nunca muda",
-        "São exatamente a mesma coisa",
-        "Tempo só existe no inverno"
-      ],
-      "a": 0
-    }
-  ],
-  "7ano-ciencias-b2": [
-    {
-      "q": "Qual atitude reduz melhor a poluição ambiental?",
-      "o": [
-        "Descartar lixo em rios",
-        "Separar resíduos recicláveis",
-        "Queimar lixo doméstico",
-        "Usar mais combustíveis fósseis"
-      ],
-      "a": 1
-    },
-    {
-      "q": "O que é poluição sonora?",
-      "o": [
-        "Excesso de ruídos",
-        "Excesso de luz",
-        "Contaminação da água",
-        "Perda de solo"
-      ],
-      "a": 0
-    },
-    {
-      "q": "O saneamento básico é importante porque:",
-      "o": [
-        "Aumenta a poluição",
-        "Ajuda a proteger a saúde e reduzir a contaminação ambiental",
-        "Impede o tratamento de água",
-        "Substitui a necessidade de higiene"
-      ],
-      "a": 1
-    }
-  ],
-  "7ano-ciencias-b3": [],
-  "7ano-ciencias-b4": [],
-  "9ano-ciencias-b1": [
-    {
-      "q": "Uma onda mecânica precisa:",
-      "o": [
-        "De um meio material para se propagar",
-        "Sempre do vácuo",
-        "Apenas de luz solar",
-        "De ausência total de energia"
-      ],
-      "a": 0
-    },
-    {
-      "q": "A frequência de uma onda indica:",
-      "o": [
-        "A cor do objeto",
-        "O número de oscilações por unidade de tempo",
-        "A massa do meio",
-        "A temperatura do ambiente"
-      ],
-      "a": 1
-    }
-  ],
-  "9ano-ciencias-b2": [
-    {
-      "q": "Na retina, os cones estão relacionados principalmente com:",
-      "o": [
-        "Percepção de cores",
-        "Produção de som",
-        "Equilíbrio corporal",
-        "Filtração do sangue"
-      ],
-      "a": 0
-    },
-    {
-      "q": "A cóclea participa do sentido da:",
-      "o": [
-        "Visão",
-        "Audição",
-        "Olfato",
-        "Gustação"
-      ],
-      "a": 1
-    }
-  ],
-  "9ano-ciencias-b3": [],
-  "9ano-ciencias-b4": [],
-  "1em-biologia-b1": [
-    {
-      "q": "A radiação pode ser perigosa quando:",
-      "o": [
-        "Nunca interage com a matéria",
-        "A dose e o tipo de exposição causam danos biológicos",
-        "É sempre inexistente no ambiente",
-        "Só aparece em plantas"
-      ],
-      "a": 1
-    }
-  ],
-  "1em-biologia-b2": [
-    {
-      "q": "O aumento de CO₂ na atmosfera pode:",
-      "o": [
-        "Intensificar a retenção de calor",
-        "Eliminar o efeito estufa natural",
-        "Resfriar todo o planeta imediatamente",
-        "Impedir a fotossíntese em todas as plantas"
-      ],
-      "a": 0
-    },
-    {
-      "q": "Mudanças climáticas são:",
-      "o": [
-        "Alterações de longo prazo nos padrões climáticos",
-        "Apenas a chuva de um dia",
-        "Somente vento forte",
-        "Fenômenos sem relação com dados científicos"
-      ],
-      "a": 0
-    }
-  ],
-  "1em-biologia-b3": [],
-  "1em-biologia-b4": [],
-  "1em-educacaoFinanceira-b1": [
-    {
-      "q": "Educação financeira ajuda principalmente a:",
-      "o": [
-        "Gastar sem controle",
-        "Planejar o uso do dinheiro e tomar decisões melhores",
-        "Ignorar receitas e despesas",
-        "Comprar tudo parcelado sem avaliar"
-      ],
-      "a": 1
-    }
-  ],
-  "1em-educacaoFinanceira-b2": [],
-  "1em-educacaoFinanceira-b3": [],
-  "1em-educacaoFinanceira-b4": [],
-  "2em-biologia-b1": [
-    {
-      "q": "Bioacumulação é:",
-      "o": [
-        "Perda de habitat",
-        "Acúmulo de substâncias no organismo ao longo do tempo",
-        "Produção de sementes",
-        "Divisão celular"
-      ],
-      "a": 1
-    },
-    {
-      "q": "Polinização é importante porque:",
-      "o": [
-        "Impede a fecundação",
-        "Permite formação de sementes e frutos",
-        "Elimina abelhas",
-        "Aumenta pesticidas"
-      ],
-      "a": 1
-    }
-  ],
-  "2em-biologia-b2": [
-    {
-      "q": "Transgênico é um organismo que:",
-      "o": [
-        "Não possui DNA",
-        "Recebeu gene de outra espécie",
-        "Não se reproduz",
-        "É sempre bactéria"
-      ],
-      "a": 1
-    },
-    {
-      "q": "Um OGM é:",
-      "o": [
-        "Um organismo com material genético alterado por engenharia genética",
-        "Sempre um animal sem células",
-        "Um ser vivo sem DNA",
-        "Apenas uma bactéria patogênica"
-      ],
-      "a": 0
-    }
-  ],
-  "2em-biologia-b3": [],
-  "2em-biologia-b4": [],
-  "2em-liderancaOratoria-b1": [
-    {
-      "q": "Uma boa comunicação em público exige:",
-      "o": [
-        "Clareza, organização e respeito ao público",
-        "Falar sem parar e sem objetivo",
-        "Ignorar a plateia",
-        "Usar apenas frases decoradas"
-      ],
-      "a": 0
-    }
-  ],
-  "2em-liderancaOratoria-b2": [],
-  "2em-liderancaOratoria-b3": [],
-  "2em-liderancaOratoria-b4": []
+ "7ano-ciencias-b1": [
+  {
+   "q": "O efeito estufa natural é importante porque:",
+   "o": [
+    "Elimina toda radiação solar",
+    "Mantém a temperatura adequada à vida",
+    "Impede a fotossíntese",
+    "Resfria totalmente o planeta"
+   ],
+   "a": 1
+  },
+  {
+   "q": "A atmosfera terrestre contribui para a vida porque:",
+   "o": [
+    "Filtra parte da radiação e regula a temperatura",
+    "Impede totalmente a entrada de luz",
+    "É formada apenas por oxigênio",
+    "Não participa dos ciclos naturais"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Tempo e clima são diferentes porque:",
+   "o": [
+    "Tempo é momentâneo e clima é padrão ao longo do tempo",
+    "Clima muda todo minuto e tempo nunca muda",
+    "São exatamente a mesma coisa",
+    "Tempo só existe no inverno"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Terremotos, vulcões e tsunamis estão relacionados principalmente:",
+   "o": [
+    "Às fases da Lua",
+    "Ao movimento das placas tectônicas",
+    "Ao aquecimento do núcleo pelo Sol",
+    "À rotação da Terra"
+   ],
+   "a": 1,
+   "e": "Esses eventos naturais da litosfera ocorrem sobretudo nas bordas das placas tectônicas, onde elas se afastam, colidem ou deslizam entre si.",
+   "aula": "bimestre-1-7-ciencias.html#aula-06"
+  },
+  {
+   "q": "Em dias com muita fumaça e fuligem no ar, aumenta o número de pessoas com:",
+   "o": [
+    "Miopia",
+    "Cáries dentárias",
+    "Doenças respiratórias, como asma e bronquite",
+    "Fraturas ósseas"
+   ],
+   "a": 2,
+   "e": "Gases poluentes e partículas irritam as vias respiratórias e agravam doenças como asma e bronquite.",
+   "aula": "bimestre-1-7-ciencias.html#aula-11"
+  }
+ ],
+ "7ano-ciencias-b2": [
+  {
+   "q": "Qual atitude reduz melhor a poluição ambiental?",
+   "o": [
+    "Descartar lixo em rios",
+    "Separar resíduos recicláveis",
+    "Queimar lixo doméstico",
+    "Usar mais combustíveis fósseis"
+   ],
+   "a": 1
+  },
+  {
+   "q": "O que é poluição sonora?",
+   "o": [
+    "Excesso de ruídos",
+    "Excesso de luz",
+    "Contaminação da água",
+    "Perda de solo"
+   ],
+   "a": 0
+  },
+  {
+   "q": "O saneamento básico é importante porque:",
+   "o": [
+    "Aumenta a poluição",
+    "Ajuda a proteger a saúde e reduzir a contaminação ambiental",
+    "Impede o tratamento de água",
+    "Substitui a necessidade de higiene"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Uma empresa usa embalagem verde e a palavra “natural”, mas não comprova nenhum benefício ambiental. Isso é chamado de:",
+   "o": [
+    "Greenwashing",
+    "Compostagem",
+    "Reciclagem",
+    "Economia circular"
+   ],
+   "a": 0,
+   "e": "Greenwashing é uma falsa aparência de sustentabilidade: cores, símbolos e termos vagos sem comprovação.",
+   "aula": "bimestre-2-7-ciencias.html#aula-07"
+  },
+  {
+   "q": "Os invertebrados são animais que:",
+   "o": [
+    "Não possuem coluna vertebral nem crânio",
+    "São sempre aquáticos",
+    "Possuem coluna vertebral e crânio",
+    "São todos insetos"
+   ],
+   "a": 0,
+   "e": "Invertebrados não têm coluna vertebral nem crânio e formam cerca de 96% das espécies animais conhecidas.",
+   "aula": "bimestre-2-7-ciencias.html#aula-13"
+  }
+ ],
+ "7ano-ciencias-b3": [
+  {
+   "q": "Em um ecossistema aquático, são fatores abióticos:",
+   "o": [
+    "Luz, temperatura e salinidade",
+    "Bactérias decompositoras",
+    "Plâncton",
+    "Peixes e algas"
+   ],
+   "a": 0,
+   "e": "Fatores abióticos são as condições físicas e químicas do ambiente, como luz, temperatura, profundidade e salinidade.",
+   "aula": "bimestre-3-7-ciencias.html#aula-01"
+  },
+  {
+   "q": "Uma espécie endêmica do Cerrado é aquela que:",
+   "o": [
+    "Só existe naturalmente nessa região",
+    "Está extinta",
+    "Foi trazida de outro país",
+    "Vive em todos os biomas"
+   ],
+   "a": 0,
+   "e": "Espécies endêmicas só ocorrem naturalmente em determinada região, o que torna sua perda ainda mais grave.",
+   "aula": "bimestre-3-7-ciencias.html#aula-05"
+  },
+  {
+   "q": "O Pantanal é conhecido como “reino das águas” porque:",
+   "o": [
+    "Fica no litoral",
+    "É uma grande planície de inundação",
+    "É coberto por gelo",
+    "Não tem estação seca"
+   ],
+   "a": 1,
+   "e": "O Pantanal é uma grande planície que alaga na época das cheias, o que define sua paisagem e biodiversidade.",
+   "aula": "bimestre-3-7-ciencias.html#aula-09"
+  },
+  {
+   "q": "Uma campanha de conscientização ambiental bem planejada começa por:",
+   "o": [
+    "Identificar o problema e o público que se quer atingir",
+    "Escolher um slogan engraçado",
+    "Escolher as cores do cartaz",
+    "Comprar materiais"
+   ],
+   "a": 0,
+   "e": "A campanha é uma ação educativa: primeiro define-se o problema ambiental e para quem a mensagem será dirigida.",
+   "aula": "bimestre-3-7-ciencias.html#aula-12"
+  },
+  {
+   "q": "A ideia de Saúde Única afirma que:",
+   "o": [
+    "A saúde humana depende apenas de remédios",
+    "Só os médicos cuidam da saúde",
+    "A saúde humana, animal e ambiental estão interligadas",
+    "Doenças de animais nunca afetam pessoas"
+   ],
+   "a": 2,
+   "e": "Saúde Única reconhece que pessoas, animais e ambiente estão conectados: alterações ambientais podem favorecer doenças.",
+   "aula": "bimestre-3-7-ciencias.html#aula-16"
+  }
+ ],
+ "7ano-ciencias-b4": [
+  {
+   "q": "Segundo o conceito trabalhado nas aulas, saúde é:",
+   "o": [
+    "Ter acesso a hospital particular",
+    "Praticar esportes todos os dias",
+    "Apenas não estar doente",
+    "Bem-estar físico, mental e social"
+   ],
+   "a": 3,
+   "e": "Saúde envolve bem-estar físico, mental e social e depende das condições de vida.",
+   "aula": "bimestre-4-7-ciencias.html#aula-01"
+  },
+  {
+   "q": "Por que antibióticos não devem ser usados contra gripe?",
+   "o": [
+    "Porque antibióticos só servem para adultos",
+    "Porque a gripe é causada por fungos",
+    "Porque a gripe não tem tratamento",
+    "Porque gripe é causada por vírus, e antibióticos atuam contra bactérias"
+   ],
+   "a": 3,
+   "e": "Antibióticos agem contra bactérias, não contra vírus. O uso inadequado ainda favorece a resistência bacteriana.",
+   "aula": "bimestre-4-7-ciencias.html#aula-05"
+  },
+  {
+   "q": "Na resposta imune, os anticorpos são produzidos com a participação dos:",
+   "o": [
+    "Neurônios",
+    "Plaquetas",
+    "Linfócitos B",
+    "Glóbulos vermelhos"
+   ],
+   "a": 2,
+   "e": "Linfócitos B participam da produção de anticorpos; linfócitos T atuam na resposta celular.",
+   "aula": "bimestre-4-7-ciencias.html#aula-09"
+  },
+  {
+   "q": "Qual serviço faz parte do saneamento básico?",
+   "o": [
+    "Transporte por aplicativo",
+    "Internet banda larga",
+    "Coleta e tratamento de esgoto",
+    "Iluminação de estádios"
+   ],
+   "a": 2,
+   "e": "Saneamento básico inclui água potável, esgoto, manejo de resíduos sólidos e drenagem de águas da chuva.",
+   "aula": "bimestre-4-7-ciencias.html#aula-14"
+  },
+  {
+   "q": "Uma vacina protege o organismo porque:",
+   "o": [
+    "Substitui o sistema imune",
+    "Fornece glóbulos vermelhos",
+    "Promove imunização ativa, formando memória imunológica",
+    "Mata todas as bactérias do corpo"
+   ],
+   "a": 2,
+   "e": "A vacina estimula o próprio organismo a responder e formar memória, o que caracteriza a imunização ativa.",
+   "aula": "bimestre-4-7-ciencias.html#aula-18"
+  }
+ ],
+ "9ano-ciencias-b1": [
+  {
+   "q": "Uma onda mecânica precisa:",
+   "o": [
+    "De um meio material para se propagar",
+    "Sempre do vácuo",
+    "Apenas de luz solar",
+    "De ausência total de energia"
+   ],
+   "a": 0
+  },
+  {
+   "q": "A frequência de uma onda indica:",
+   "o": [
+    "A cor do objeto",
+    "O número de oscilações por unidade de tempo",
+    "A massa do meio",
+    "A temperatura do ambiente"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Uma característica do conhecimento científico é que ele:",
+   "o": [
+    "Nunca muda",
+    "Pode ser revisto diante de novas evidências",
+    "Não usa experimentos",
+    "Depende só da opinião do cientista"
+   ],
+   "a": 1,
+   "e": "A Ciência se baseia em evidências; quando surgem novas provas, as explicações podem ser revistas.",
+   "aula": "bimestre-1-9-ciencias.html#aula-01"
+  },
+  {
+   "q": "Na tabela periódica, elementos do mesmo grupo (coluna) apresentam:",
+   "o": [
+    "O mesmo número de nêutrons",
+    "A mesma massa",
+    "O mesmo estado físico sempre",
+    "Propriedades químicas semelhantes"
+   ],
+   "a": 3,
+   "e": "Grupos são colunas; elementos de um mesmo grupo têm propriedades semelhantes.",
+   "aula": "bimestre-1-9-ciencias.html#aula-11"
+  },
+  {
+   "q": "Uma camiseta parece vermelha sob luz branca porque:",
+   "o": [
+    "Reflete principalmente a luz vermelha",
+    "Transforma luz em calor vermelho",
+    "Produz luz vermelha",
+    "Absorve a luz vermelha"
+   ],
+   "a": 0,
+   "e": "A cor percebida depende da luz refletida: o objeto reflete o vermelho e absorve as demais cores.",
+   "aula": "bimestre-1-9-ciencias.html#aula-22"
+  }
+ ],
+ "9ano-ciencias-b2": [
+  {
+   "q": "Na retina, os cones estão relacionados principalmente com:",
+   "o": [
+    "Percepção de cores",
+    "Produção de som",
+    "Equilíbrio corporal",
+    "Filtração do sangue"
+   ],
+   "a": 0
+  },
+  {
+   "q": "A cóclea participa do sentido da:",
+   "o": [
+    "Visão",
+    "Audição",
+    "Olfato",
+    "Gustação"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Uma célula com parede celular, cloroplastos e vacúolo grande é típica de:",
+   "o": [
+    "Vegetais",
+    "Vírus",
+    "Animais",
+    "Bactérias"
+   ],
+   "a": 0,
+   "e": "Parede celular, cloroplastos e vacúolo são estruturas características das células vegetais.",
+   "aula": "bimestre-2-9-ciencias.html#aula-01"
+  },
+  {
+   "q": "O sangue tipo AB é um exemplo de:",
+   "o": [
+    "Mutação",
+    "Dominância incompleta",
+    "Codominância",
+    "Dominância completa"
+   ],
+   "a": 2,
+   "e": "Na codominância, os dois alelos se expressam ao mesmo tempo, como os alelos A e B no tipo AB.",
+   "aula": "bimestre-2-9-ciencias.html#aula-13"
+  },
+  {
+   "q": "Mutações e recombinação genética são importantes para a evolução porque:",
+   "o": [
+    "Eliminam toda variação",
+    "Geram variabilidade genética",
+    "Impedem a seleção natural",
+    "Só ocorrem em plantas"
+   ],
+   "a": 1,
+   "e": "Mutações e recombinação criam variabilidade, sobre a qual atuam a seleção natural e a deriva genética.",
+   "aula": "bimestre-2-9-ciencias.html#aula-25"
+  }
+ ],
+ "9ano-ciencias-b3": [
+  {
+   "q": "Uma adaptação evolutiva é uma característica:",
+   "o": [
+    "Adquirida durante a vida e não herdada",
+    "Que todos os indivíduos de todas as espécies têm",
+    "Que surge porque o organismo deseja",
+    "Hereditária que aumenta a sobrevivência ou a reprodução em um ambiente"
+   ],
+   "a": 3,
+   "e": "Adaptação é hereditária e aumenta o sucesso de sobrevivência ou reprodução em determinado ambiente.",
+   "aula": "bimestre-3-9-ciencias.html#aula-01"
+  },
+  {
+   "q": "Em uma Unidade de Conservação de Proteção Integral, é permitido:",
+   "o": [
+    "Extração de madeira",
+    "Caça esportiva",
+    "Mineração controlada",
+    "Uso indireto, como pesquisa e educação ambiental"
+   ],
+   "a": 3,
+   "e": "Proteção Integral prioriza a preservação e só permite uso indireto, como pesquisa, contemplação e educação ambiental.",
+   "aula": "bimestre-3-9-ciencias.html#aula-06"
+  },
+  {
+   "q": "A ETA (Estação de Tratamento de Água) serve para:",
+   "o": [
+    "Tornar a água captada adequada ao consumo",
+    "Armazenar água da chuva",
+    "Produzir energia elétrica",
+    "Tratar o esgoto antes de devolvê-lo ao rio"
+   ],
+   "a": 0,
+   "e": "A ETA trata a água bruta antes da distribuição; a ETE é que trata o esgoto.",
+   "aula": "bimestre-3-9-ciencias.html#aula-11"
+  },
+  {
+   "q": "Uma região tem déficit ecológico quando:",
+   "o": [
+    "Não há consumo de recursos",
+    "Toda a área é floresta",
+    "A biocapacidade é maior que a pegada ecológica",
+    "A pegada ecológica é maior que a biocapacidade"
+   ],
+   "a": 3,
+   "e": "Déficit ecológico ocorre quando a demanda por recursos (pegada) supera a capacidade de regeneração (biocapacidade).",
+   "aula": "bimestre-3-9-ciencias.html#aula-15"
+  },
+  {
+   "q": "Em um plano de ação, a meta é:",
+   "o": [
+    "O nome do projeto",
+    "Uma ideia geral sem prazo",
+    "Um resultado concreto, verificável e com prazo",
+    "A lista de participantes"
+   ],
+   "a": 2,
+   "e": "Metas são resultados concretos e verificáveis associados a um prazo, diferente do objetivo geral, que é amplo.",
+   "aula": "bimestre-3-9-ciencias.html#aula-20"
+  }
+ ],
+ "9ano-ciencias-b4": [
+  {
+   "q": "Ao estudar o movimento, Galileu:",
+   "o": [
+    "Questionou explicações aristotélicas usando observações e experimentos",
+    "Descobriu a gravidade da Lua",
+    "Confirmou todas as ideias de Aristóteles",
+    "Criou o modelo geocêntrico"
+   ],
+   "a": 0,
+   "e": "Galileu questionou as explicações de Aristóteles, mostrando que o conhecimento científico pode ser revisto.",
+   "aula": "bimestre-4-9-ciencias.html#aula-01"
+  },
+  {
+   "q": "Um carro passa de 0 a 20 m/s em 4 s. Sua aceleração média é:",
+   "o": [
+    "0,2 m/s²",
+    "16 m/s²",
+    "5 m/s²",
+    "80 m/s²"
+   ],
+   "a": 2,
+   "e": "Aceleração média = ΔV / Δt = 20 ÷ 4 = 5 m/s².",
+   "aula": "bimestre-4-9-ciencias.html#aula-06"
+  },
+  {
+   "q": "O Sistema Solar se formou a partir de:",
+   "o": [
+    "Uma nuvem de gás e poeira reunida pela gravidade",
+    "Restos de outra galáxia",
+    "Uma explosão do Sol atual",
+    "Fragmentos da Lua"
+   ],
+   "a": 0,
+   "e": "O Sistema Solar surgiu de gás e poeira; a gravidade reuniu a matéria e formou o Sol e os planetas.",
+   "aula": "bimestre-4-9-ciencias.html#aula-11"
+  },
+  {
+   "q": "Para muitos povos indígenas, as constelações, como a Ema, servem para:",
+   "o": [
+    "Substituir o calendário escolar",
+    "Indicar períodos do ano e organizar atividades",
+    "Prever o resultado de jogos",
+    "Medir a distância até o Sol"
+   ],
+   "a": 1,
+   "e": "A etnoastronomia mostra que constelações indígenas indicam épocas do ano e orientam plantio, caça e pesca.",
+   "aula": "bimestre-4-9-ciencias.html#aula-15"
+  },
+  {
+   "q": "O primeiro ser humano a ir ao espaço foi:",
+   "o": [
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Valentina Tereshkova",
+    "Marcos Pontes"
+   ],
+   "a": 1,
+   "e": "Gagarin foi o primeiro ser humano no espaço; Tereshkova foi a primeira mulher; Armstrong pisou na Lua com a Apollo 11.",
+   "aula": "bimestre-4-9-ciencias.html#aula-20"
+  }
+ ],
+ "1em-biologia-b1": [
+  {
+   "q": "A radiação pode ser perigosa quando:",
+   "o": [
+    "Nunca interage com a matéria",
+    "A dose e o tipo de exposição causam danos biológicos",
+    "É sempre inexistente no ambiente",
+    "Só aparece em plantas"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Em uma teia alimentar, a energia entra no ecossistema por meio:",
+   "o": [
+    "Dos consumidores de topo",
+    "Dos decompositores",
+    "Da respiração dos animais",
+    "Da fotossíntese realizada pelos produtores"
+   ],
+   "a": 3,
+   "e": "A energia solar entra pela fotossíntese dos produtores e depois flui pelos níveis tróficos.",
+   "aula": "bimestre-1-1-biologia.html#aula-01"
+  },
+  {
+   "q": "Na fotossíntese, a fase clara ocorre:",
+   "o": [
+    "Nas mitocôndrias",
+    "Nos ribossomos",
+    "No núcleo",
+    "Nos tilacoides do cloroplasto"
+   ],
+   "a": 3,
+   "e": "A fase clara depende da luz e ocorre nos tilacoides; o Ciclo de Calvin usa CO₂ para formar glicose.",
+   "aula": "bimestre-1-1-biologia.html#aula-05"
+  },
+  {
+   "q": "Desmatamento, queimadas e mineração são exemplos de:",
+   "o": [
+    "Fatores abióticos naturais",
+    "Ações antrópicas que podem degradar ecossistemas",
+    "Sucessão ecológica primária",
+    "Relações de mutualismo"
+   ],
+   "a": 1,
+   "e": "Ações antrópicas são causadas pelo ser humano e podem reduzir a qualidade dos recursos naturais.",
+   "aula": "bimestre-1-1-biologia.html#aula-10"
+  },
+  {
+   "q": "O número máximo de quatis que um parque consegue sustentar é chamado de:",
+   "o": [
+    "Capacidade de suporte",
+    "Cadeia alimentar",
+    "Nicho ecológico",
+    "Hábitat"
+   ],
+   "a": 0,
+   "e": "Capacidade de suporte é o limite de indivíduos que o ambiente sustenta com seus recursos.",
+   "aula": "bimestre-1-1-biologia.html#aula-14"
+  }
+ ],
+ "1em-biologia-b2": [
+  {
+   "q": "O aumento de CO₂ na atmosfera pode:",
+   "o": [
+    "Intensificar a retenção de calor",
+    "Eliminar o efeito estufa natural",
+    "Resfriar todo o planeta imediatamente",
+    "Impedir a fotossíntese em todas as plantas"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Mudanças climáticas são:",
+   "o": [
+    "Alterações de longo prazo nos padrões climáticos",
+    "Apenas a chuva de um dia",
+    "Somente vento forte",
+    "Fenômenos sem relação com dados científicos"
+   ],
+   "a": 0
+  },
+  {
+   "q": "O efeito estufa natural é:",
+   "o": [
+    "Essencial para manter a temperatura adequada à vida",
+    "Causado só por indústrias",
+    "Sempre prejudicial à vida",
+    "O mesmo que buraco na camada de ozônio"
+   ],
+   "a": 0,
+   "e": "O efeito estufa natural mantém a Terra aquecida; o problema é sua intensificação por ação humana.",
+   "aula": "bimestre-2-1-biologia.html#aula-01"
+  },
+  {
+   "q": "Uma fonte confiável sobre mudanças climáticas é aquela que:",
+   "o": [
+    "Baseia-se em evidências, pesquisas e revisão por pares",
+    "Usa títulos chamativos",
+    "Apresenta só a opinião de um influenciador",
+    "Tem muitas curtidas"
+   ],
+   "a": 0,
+   "e": "A ciência constrói conhecimento com dados e revisão por pares; o IPCC reúne essas evidências.",
+   "aula": "bimestre-2-1-biologia.html#aula-07"
+  },
+  {
+   "q": "Para ser usado em uma prótese, um biomaterial precisa ser:",
+   "o": [
+    "Radioativo",
+    "Biocompatível",
+    "Solúvel em água",
+    "Sempre metálico"
+   ],
+   "a": 1,
+   "e": "Biomateriais interagem com o organismo e precisam ser biocompatíveis para não causar rejeição.",
+   "aula": "bimestre-2-1-biologia.html#aula-14"
+  }
+ ],
+ "1em-biologia-b3": [
+  {
+   "q": "No ciclo do carbono, a fotossíntese:",
+   "o": [
+    "Libera CO₂ para a atmosfera",
+    "Não participa do ciclo",
+    "Retira CO₂ da atmosfera e produz matéria orgânica",
+    "Transforma carbono em nitrogênio"
+   ],
+   "a": 2,
+   "e": "A fotossíntese retira CO₂ e produz matéria orgânica e O₂; a respiração faz o inverso.",
+   "aula": "bimestre-3-1-biologia.html#aula-01"
+  },
+  {
+   "q": "Na eutrofização, a morte de peixes ocorre principalmente porque:",
+   "o": [
+    "A decomposição das algas consome o oxigênio da água",
+    "A água fica salgada",
+    "A temperatura cai muito",
+    "Os nutrientes são venenosos"
+   ],
+   "a": 0,
+   "e": "Excesso de nitrogênio e fósforo faz as algas proliferarem; sua decomposição consome O₂ e os peixes morrem.",
+   "aula": "bimestre-3-1-biologia.html#aula-04"
+  },
+  {
+   "q": "A teoria da biogênese afirma que:",
+   "o": [
+    "Coacervados são seres vivos",
+    "Seres vivos surgem de outros seres vivos",
+    "A vida veio de outro planeta",
+    "Seres vivos surgem da matéria sem vida"
+   ],
+   "a": 1,
+   "e": "Experimentos refutaram a geração espontânea (abiogênese) e sustentaram a biogênese.",
+   "aula": "bimestre-3-1-biologia.html#aula-07"
+  },
+  {
+   "q": "O experimento de Miller e Urey mostrou que:",
+   "o": [
+    "O oxigênio era abundante na Terra primitiva",
+    "Moléculas orgânicas podem se formar em condições semelhantes às da Terra primitiva",
+    "A vida surgiu pronta nos oceanos",
+    "Bactérias surgem de caldo de carne"
+   ],
+   "a": 1,
+   "e": "Miller e Urey simularam a Terra primitiva e obtiveram aminoácidos, apoiando a evolução química.",
+   "aula": "bimestre-3-1-biologia.html#aula-09"
+  },
+  {
+   "q": "Uma evidência da teoria endossimbiótica é que mitocôndrias e cloroplastos:",
+   "o": [
+    "São formados no núcleo",
+    "Possuem DNA circular próprio e dupla membrana",
+    "Não têm membrana",
+    "Existem apenas em bactérias"
+   ],
+   "a": 1,
+   "e": "DNA circular, divisão por fissão e dupla membrana aproximam essas organelas das bactérias.",
+   "aula": "bimestre-3-1-biologia.html#aula-12"
+  }
+ ],
+ "1em-biologia-b4": [
+  {
+   "q": "Diferente das células eucariontes, as procariontes:",
+   "o": [
+    "Não têm material genético",
+    "Não possuem núcleo delimitado por membrana",
+    "Não têm ribossomos",
+    "Possuem núcleo com carioteca"
+   ],
+   "a": 1,
+   "e": "Procariontes não têm núcleo delimitado nem organelas membranosas; bactérias são o principal exemplo.",
+   "aula": "bimestre-4-1-biologia.html#aula-01"
+  },
+  {
+   "q": "A parede celular dos fungos é formada principalmente por:",
+   "o": [
+    "Amido",
+    "Celulose",
+    "Queratina",
+    "Quitina"
+   ],
+   "a": 3,
+   "e": "Fungos são eucariontes heterotróficos com parede de quitina e corpo formado por hifas.",
+   "aula": "bimestre-4-1-biologia.html#aula-04"
+  },
+  {
+   "q": "A circulação humana é classificada como:",
+   "o": [
+    "Fechada, dupla e completa",
+    "Aberta e simples",
+    "Aberta e dupla",
+    "Fechada e simples"
+   ],
+   "a": 0,
+   "e": "Nos humanos, o sangue circula em vasos (fechada), passa duas vezes pelo coração (dupla) sem misturar (completa).",
+   "aula": "bimestre-4-1-biologia.html#aula-07"
+  },
+  {
+   "q": "A partenogênese é um tipo de reprodução em que:",
+   "o": [
+    "Dois indivíduos trocam esporos",
+    "Há fecundação externa",
+    "A fecundação é sempre interna",
+    "O embrião se desenvolve sem fecundação"
+   ],
+   "a": 3,
+   "e": "Na partenogênese, o óvulo se desenvolve sem ser fecundado.",
+   "aula": "bimestre-4-1-biologia.html#aula-09"
+  },
+  {
+   "q": "No sistema ABO, os alelos Iᴬ e Iᴮ são:",
+   "o": [
+    "Ligados ao sexo",
+    "Codominantes",
+    "Letais",
+    "Recessivos"
+   ],
+   "a": 1,
+   "e": "Iᴬ e Iᴮ se expressam juntos (codominância) e são dominantes sobre i; o sistema é um caso de polialelia.",
+   "aula": "bimestre-4-1-biologia.html#aula-12"
+  }
+ ],
+ "1em-educacaoFinanceira-b1": [
+  {
+   "q": "Educação financeira ajuda principalmente a:",
+   "o": [
+    "Gastar sem controle",
+    "Planejar o uso do dinheiro e tomar decisões melhores",
+    "Ignorar receitas e despesas",
+    "Comprar tudo parcelado sem avaliar"
+   ],
+   "a": 1
+  }
+ ],
+ "1em-educacaoFinanceira-b2": [
+  {
+   "q": "Juros podem ser entendidos como:",
+   "o": [
+    "Um desconto dado pelo banco",
+    "O valor pago pelo uso do dinheiro ao longo do tempo",
+    "O lucro de uma loja",
+    "Um imposto sobre salários"
+   ],
+   "a": 1,
+   "e": "Juros são a remuneração pelo uso do dinheiro: quem pega emprestado paga, quem investe recebe.",
+   "aula": "bimestre-2-1-educacao-financeira.html#aula-01"
+  },
+  {
+   "q": "A principal função de um fundo de emergência é:",
+   "o": [
+    "Pagar a viagem de férias",
+    "Comprar itens em promoção",
+    "Investir em ações",
+    "Cobrir imprevistos sem precisar fazer dívidas"
+   ],
+   "a": 3,
+   "e": "Uma reserva para imprevistos evita recorrer a empréstimos caros quando algo inesperado acontece.",
+   "aula": "bimestre-2-1-educacao-financeira.html#aula-07"
+  },
+  {
+   "q": "Antes de tomar uma decisão financeira, é importante:",
+   "o": [
+    "Seguir o que os amigos fazem",
+    "Avaliar riscos, custos e alternativas",
+    "Decidir rápido para não perder a chance",
+    "Considerar só o valor da parcela"
+   ],
+   "a": 1,
+   "e": "Comparar riscos, custos totais e alternativas leva a decisões mais conscientes.",
+   "aula": "bimestre-2-1-educacao-financeira.html#aula-14"
+  }
+ ],
+ "1em-educacaoFinanceira-b3": [
+  {
+   "q": "Um orçamento familiar serve para:",
+   "o": [
+    "Organizar receitas e despesas e planejar os gastos",
+    "Esconder dívidas",
+    "Gastar todo o salário no início do mês",
+    "Aumentar o salário automaticamente"
+   ],
+   "a": 0,
+   "e": "O orçamento mostra quanto entra e quanto sai, ajudando a planejar e evitar dívidas.",
+   "aula": "bimestre-3-1-educacao-financeira.html#aula-01"
+  },
+  {
+   "q": "Ao financiar um bem em muitas parcelas, o comprador geralmente:",
+   "o": [
+    "Recebe o bem de graça",
+    "Paga mais que o preço à vista, por causa dos juros",
+    "Não paga juros",
+    "Paga menos que o preço à vista"
+   ],
+   "a": 1,
+   "e": "No financiamento, os juros fazem o valor total ficar maior que o preço à vista; quanto mais parcelas, maior o custo.",
+   "aula": "bimestre-3-1-educacao-financeira.html#aula-07"
+  },
+  {
+   "q": "Ao comparar duas ofertas de financiamento, o melhor critério é:",
+   "o": [
+    "O valor da parcela",
+    "O número de parcelas",
+    "O custo total e a taxa de juros",
+    "A cor do anúncio"
+   ],
+   "a": 2,
+   "e": "A parcela pequena pode esconder um custo total alto; compare a taxa e o valor final pago.",
+   "aula": "bimestre-3-1-educacao-financeira.html#aula-07"
+  }
+ ],
+ "1em-educacaoFinanceira-b4": [
+  {
+   "q": "Pensar no longo prazo nas finanças significa:",
+   "o": [
+    "Planejar hoje para alcançar objetivos futuros",
+    "Gastar tudo hoje",
+    "Nunca usar dinheiro",
+    "Depender só da sorte"
+   ],
+   "a": 0,
+   "e": "Planejar o longo prazo permite poupar e investir para objetivos como estudos, moradia ou aposentadoria.",
+   "aula": "bimestre-4-1-educacao-financeira.html#aula-01"
+  },
+  {
+   "q": "Em investimentos de longo prazo, os juros compostos fazem o dinheiro:",
+   "o": [
+    "Ficar sempre igual",
+    "Crescer mais rápido, porque os juros rendem sobre juros",
+    "Render apenas no primeiro mês",
+    "Diminuir com o tempo"
+   ],
+   "a": 1,
+   "e": "Nos juros compostos, os rendimentos se somam ao capital e também passam a render.",
+   "aula": "bimestre-4-1-educacao-financeira.html#aula-07"
+  },
+  {
+   "q": "Quem começa a investir mais cedo tende a:",
+   "o": [
+    "Acumular mais, pelo efeito do tempo sobre os juros compostos",
+    "Não ter diferença",
+    "Acumular menos",
+    "Perder todo o dinheiro"
+   ],
+   "a": 0,
+   "e": "O tempo é um aliado dos juros compostos: começar cedo, mesmo com pouco, faz diferença.",
+   "aula": "bimestre-4-1-educacao-financeira.html#aula-07"
+  }
+ ],
+ "2em-biologia-b1": [
+  {
+   "q": "Bioacumulação é:",
+   "o": [
+    "Perda de habitat",
+    "Acúmulo de substâncias no organismo ao longo do tempo",
+    "Produção de sementes",
+    "Divisão celular"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Polinização é importante porque:",
+   "o": [
+    "Impede a fecundação",
+    "Permite formação de sementes e frutos",
+    "Elimina abelhas",
+    "Aumenta pesticidas"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Por que um exame de raios X deve ser pedido só quando necessário?",
+   "o": [
+    "Porque envolve radiação ionizante, e o benefício deve justificar a exposição",
+    "Porque não mostra os ossos",
+    "Porque é muito barato",
+    "Porque usa ondas sonoras"
+   ],
+   "a": 0,
+   "e": "Raios X são radiação ionizante; o exame é indicado quando o benefício diagnóstico supera o risco.",
+   "aula": "bimestre-1-2-biologia.html#aula-01"
+  },
+  {
+   "q": "Uma prática que torna a monocultura mais sustentável é:",
+   "o": [
+    "Eliminar todas as espécies nativas",
+    "Ampliar a área desmatada",
+    "Rotação de culturas e proteção da vegetação nativa",
+    "Usar sempre o mesmo agrotóxico"
+   ],
+   "a": 2,
+   "e": "Rotação, consórcio, manejo integrado de pragas e vegetação nativa reduzem os impactos da monocultura.",
+   "aula": "bimestre-1-2-biologia.html#aula-07"
+  },
+  {
+   "q": "O primeiro passo para revitalizar uma área verde urbana degradada é:",
+   "o": [
+    "Fazer um diagnóstico da área e de seus problemas",
+    "Cercar o local",
+    "Pintar os bancos",
+    "Plantar qualquer espécie"
+   ],
+   "a": 0,
+   "e": "O diagnóstico identifica erosão, lixo, espécies e usos pela comunidade, orientando o plano de recuperação.",
+   "aula": "bimestre-1-2-biologia.html#aula-14"
+  }
+ ],
+ "2em-biologia-b2": [
+  {
+   "q": "Transgênico é um organismo que:",
+   "o": [
+    "Não possui DNA",
+    "Recebeu gene de outra espécie",
+    "Não se reproduz",
+    "É sempre bactéria"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Um OGM é:",
+   "o": [
+    "Um organismo com material genético alterado por engenharia genética",
+    "Sempre um animal sem células",
+    "Um ser vivo sem DNA",
+    "Apenas uma bactéria patogênica"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Corredores ecológicos são importantes porque:",
+   "o": [
+    "Impedem a passagem de animais",
+    "Conectam fragmentos e permitem o fluxo genético entre populações",
+    "Substituem as unidades de conservação",
+    "Aumentam o efeito de borda"
+   ],
+   "a": 1,
+   "e": "Ligando fragmentos, os corredores reduzem o isolamento das populações causado pela fragmentação.",
+   "aula": "bimestre-2-2-biologia.html#aula-01"
+  },
+  {
+   "q": "O caso do vírus Machupo mostra que:",
+   "o": [
+    "Alterações ambientais podem aproximar pessoas de animais reservatórios de vírus",
+    "Vacinas causam doenças emergentes",
+    "Roedores não transmitem doenças",
+    "Doenças nunca têm relação com o ambiente"
+   ],
+   "a": 0,
+   "e": "Mudanças no uso do solo favoreceram roedores reservatórios e o contato com humanos.",
+   "aula": "bimestre-2-2-biologia.html#aula-07"
+  },
+  {
+   "q": "Um jeito de evitar cair em greenwashing é:",
+   "o": [
+    "Confiar em embalagens verdes",
+    "Preferir termos como “eco” e “natural”",
+    "Escolher produtos com folhas desenhadas",
+    "Procurar selos oficiais e informações comprovadas"
+   ],
+   "a": 3,
+   "e": "Selos oficiais e informações verificáveis ajudam a distinguir apelos ambientais reais do marketing enganoso.",
+   "aula": "bimestre-2-2-biologia.html#aula-14"
+  }
+ ],
+ "2em-biologia-b3": [
+  {
+   "q": "O caso das células HeLa levanta uma questão bioética sobre:",
+   "o": [
+    "Preço de medicamentos",
+    "Velocidade dos computadores",
+    "Clonagem de plantas",
+    "Consentimento e confidencialidade dos participantes de pesquisa"
+   ],
+   "a": 3,
+   "e": "As células de Henrietta Lacks foram usadas sem seu consentimento, tema central da bioética em pesquisa.",
+   "aula": "bimestre-3-2-biologia.html#aula-01"
+  },
+  {
+   "q": "Na tradução, um códon é:",
+   "o": [
+    "Um gene completo",
+    "Uma proteína inteira",
+    "Um tipo de ribossomo",
+    "Uma sequência de três bases do mRNA"
+   ],
+   "a": 3,
+   "e": "Cada códon do mRNA tem três bases e corresponde a um aminoácido ou a um sinal de início ou parada.",
+   "aula": "bimestre-3-2-biologia.html#aula-04"
+  },
+  {
+   "q": "A terapia CAR-T utiliza:",
+   "o": [
+    "Antibióticos de amplo espectro",
+    "Vacinas contra gripe",
+    "Células de defesa modificadas para reconhecer células tumorais",
+    "Radiação ultravioleta"
+   ],
+   "a": 2,
+   "e": "Na CAR-T, linfócitos do paciente são modificados geneticamente para atacar o tumor.",
+   "aula": "bimestre-3-2-biologia.html#aula-07"
+  },
+  {
+   "q": "A vacinação protege porque:",
+   "o": [
+    "Fornece imunidade inata",
+    "Estimula a imunidade adaptativa e forma memória imunológica",
+    "Elimina todos os microrganismos do corpo",
+    "Substitui a alimentação saudável"
+   ],
+   "a": 1,
+   "e": "Vacinas estimulam uma resposta específica e memória; em grupo, também protegem quem não pode se vacinar.",
+   "aula": "bimestre-3-2-biologia.html#aula-09"
+  },
+  {
+   "q": "O daltonismo é mais frequente em pessoas XY porque:",
+   "o": [
+    "Basta um alelo recessivo no único cromossomo X",
+    "Está no cromossomo Y",
+    "É causado por vírus",
+    "É herança dominante"
+   ],
+   "a": 0,
+   "e": "Como o daltonismo é recessivo ligado ao X, pessoas XY manifestam a característica com apenas um alelo.",
+   "aula": "bimestre-3-2-biologia.html#aula-12"
+  }
+ ],
+ "2em-biologia-b4": [
+  {
+   "q": "Sobre as IST, é correto afirmar que:",
+   "o": [
+    "Não têm tratamento",
+    "Só são transmitidas por objetos",
+    "Podem ocorrer sem sintomas, por isso o diagnóstico é importante",
+    "Sempre causam sintomas"
+   ],
+   "a": 2,
+   "e": "Muitas IST não dão sintomas; diagnóstico e tratamento reduzem complicações e transmissão.",
+   "aula": "bimestre-4-2-biologia.html#aula-01"
+  },
+  {
+   "q": "Qual método contraceptivo também ajuda a prevenir IST?",
+   "o": [
+    "Tabelinha",
+    "Pílula anticoncepcional",
+    "DIU hormonal",
+    "Preservativo"
+   ],
+   "a": 3,
+   "e": "Métodos de barreira, como o preservativo, dificultam o encontro dos gametas e também previnem IST.",
+   "aula": "bimestre-4-2-biologia.html#aula-04"
+  },
+  {
+   "q": "Sobre o cigarro eletrônico (vape), é correto dizer que:",
+   "o": [
+    "Também expõe à nicotina e pode causar dependência",
+    "Não contém substâncias químicas",
+    "Ajuda o pulmão a se recuperar",
+    "É livre de riscos"
+   ],
+   "a": 0,
+   "e": "A nicotina atua no sistema de recompensa e causa dependência; vape não é produto livre de riscos.",
+   "aula": "bimestre-4-2-biologia.html#aula-07"
+  },
+  {
+   "q": "Obesidade e desnutrição podem ocorrer na mesma pessoa porque:",
+   "o": [
+    "A desnutrição só ocorre em crianças",
+    "Ultraprocessados são ricos em vitaminas",
+    "Obesidade é falta de comida",
+    "Comer muito não garante receber todos os nutrientes"
+   ],
+   "a": 3,
+   "e": "Uma dieta rica em calorias e pobre em nutrientes pode levar à obesidade com deficiência nutricional.",
+   "aula": "bimestre-4-2-biologia.html#aula-09"
+  },
+  {
+   "q": "A principal forma de prevenir a giardíase e a amebíase é:",
+   "o": [
+    "Beber água potável e manter higiene das mãos e dos alimentos",
+    "Evitar contato com animais",
+    "Usar antibiótico preventivo",
+    "Tomar vacina"
+   ],
+   "a": 0,
+   "e": "Essas protozooses têm transmissão fecal-oral por cistos na água e nos alimentos contaminados.",
+   "aula": "bimestre-4-2-biologia.html#aula-12"
+  }
+ ],
+ "2em-liderancaOratoria-b1": [
+  {
+   "q": "Uma boa comunicação em público exige:",
+   "o": [
+    "Clareza, organização e respeito ao público",
+    "Falar sem parar e sem objetivo",
+    "Ignorar a plateia",
+    "Usar apenas frases decoradas"
+   ],
+   "a": 0
+  }
+ ],
+ "2em-liderancaOratoria-b2": [],
+ "2em-liderancaOratoria-b3": [
+  {
+   "q": "Em uma negociação, escutar o outro lado é importante porque:",
+   "o": [
+    "Atrasa a decisão",
+    "Não muda nada",
+    "Mostra fraqueza",
+    "Ajuda a entender interesses e buscar acordos"
+   ],
+   "a": 3,
+   "e": "Negociação envolve interesses diferentes; escutar é tão importante quanto falar.",
+   "aula": "bimestre-3-2-lideranca-oratoria.html#aula-01"
+  },
+  {
+   "q": "Ser assertivo em uma negociação significa:",
+   "o": [
+    "Aceitar tudo para evitar conflito",
+    "Gritar para impor sua posição",
+    "Não falar nada",
+    "Defender sua posição com clareza e respeito"
+   ],
+   "a": 3,
+   "e": "Assertividade é diferente de agressividade: é expor ideias com firmeza e respeito.",
+   "aula": "bimestre-3-2-lideranca-oratoria.html#aula-07"
+  },
+  {
+   "q": "A mediação favorece:",
+   "o": [
+    "A imposição de regras",
+    "A vitória de um lado só",
+    "Soluções colaborativas entre as partes",
+    "O fim do diálogo"
+   ],
+   "a": 2,
+   "e": "Na mediação, uma terceira pessoa ajuda as partes a construírem juntas uma solução.",
+   "aula": "bimestre-3-2-lideranca-oratoria.html#aula-12"
+  }
+ ],
+ "2em-liderancaOratoria-b4": [
+  {
+   "q": "Uma fala pública eficaz começa por:",
+   "o": [
+    "Falar o mais rápido possível",
+    "Ler tudo no papel sem olhar para ninguém",
+    "Saber o objetivo da fala e quem é o público",
+    "Decorar palavras difíceis"
+   ],
+   "a": 2,
+   "e": "Definir objetivo e público orienta o conteúdo, a linguagem e o tom da fala.",
+   "aula": "bimestre-4-2-lideranca-oratoria.html#aula-01"
+  },
+  {
+   "q": "Um pitch é:",
+   "o": [
+    "Uma apresentação curta e objetiva de uma ideia ou projeto",
+    "Uma redação escolar",
+    "Um debate entre dois grupos",
+    "Um discurso longo e detalhado"
+   ],
+   "a": 0,
+   "e": "O pitch apresenta problema, solução e proposta de valor em pouco tempo.",
+   "aula": "bimestre-4-2-lideranca-oratoria.html#aula-07"
+  },
+  {
+   "q": "Durante uma apresentação, ajuda a manter a atenção do público:",
+   "o": [
+    "Contato visual e exemplos concretos",
+    "Falar sempre no mesmo tom",
+    "Ler o slide palavra por palavra",
+    "Ficar de costas para a plateia"
+   ],
+   "a": 0,
+   "e": "Contato visual, variação de voz e exemplos concretos aproximam o público da mensagem.",
+   "aula": "bimestre-4-2-lideranca-oratoria.html#aula-07"
+  }
+ ]
 }

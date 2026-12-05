@@ -89,8 +89,17 @@
         return;
       }
 
-      list.innerHTML = items.map(function(it, i){
-        return '<div class="review-item '+(it.done?'done':'')+'"><div><strong>'+escapeHTML(it.topic)+'</strong><span>'+escapeHTML(it.label)+' • '+fmt(it.date)+'</span></div><button type="button" data-i="'+i+'" class="mark-review">'+(it.done?'Concluída':'Marcar concluída')+'</button></div>';
+      var hojeISO = (window.Bioguara ? window.Bioguara.hoje() : new Date().toISOString().slice(0,10));
+      var pend = items.filter(function(it){ return !it.done; });
+      var nHoje = pend.filter(function(it){ return it.date === hojeISO; }).length;
+      var nAtraso = pend.filter(function(it){ return it.date < hojeISO; }).length;
+      var resumo = '<p class="review-summary">' + (nHoje || nAtraso
+        ? 'Para hoje: ' + nHoje + (nAtraso ? ' · Atrasadas: ' + nAtraso : '')
+        : 'Nenhuma revisão para hoje. ' + (pend.length ? 'Próxima em ' + fmt(pend[0].date) + '.' : '')) + '</p>';
+      list.innerHTML = resumo + items.map(function(it, i){
+        var cls = it.done ? 'done' : (it.date < hojeISO ? 'late' : (it.date === hojeISO ? 'due' : ''));
+        var tag = it.done ? '' : (it.date < hojeISO ? '<span class="review-tag">Atrasada</span>' : (it.date === hojeISO ? '<span class="review-tag">Hoje</span>' : ''));
+        return '<div class="review-item '+cls+'"><div><strong>'+escapeHTML(it.topic)+tag+'</strong><span>'+escapeHTML(it.label)+' • '+fmt(it.date)+'</span></div><button type="button" data-i="'+i+'" class="mark-review">'+(it.done?'Concluída':'Marcar concluída')+'</button></div>';
       }).join('');
 
       document.querySelectorAll('.mark-review').forEach(function(btn){
@@ -242,7 +251,7 @@
       }
 
       list.innerHTML = arr.map(function(it, i){
-        return '<div class="org-item"><h3>'+escapeHTML(it.lesson)+'</h3><p>'+escapeHTML(it.subject)+'</p><label><input type="checkbox" data-i="'+i+'" data-k="leu" '+(it.leu?'checked':'')+'> Leu</label><label><input type="checkbox" data-i="'+i+'" data-k="copiou" '+(it.copiou?'checked':'')+'> Copiou</label><label><input type="checkbox" data-i="'+i+'" data-k="questoes" '+(it.questoes?'checked':'')+'> Questões</label><label><input type="checkbox" data-i="'+i+'" data-k="revisou" '+(it.revisou?'checked':'')+'> Revisou</label><button type="button" data-i="'+i+'" class="delete-org">Excluir</button></div>';
+        return '<div class="org-item"><h3>'+escapeHTML(it.lesson)+'</h3><p>'+escapeHTML(it.subject)+(it.url ? ' · <a href="'+escapeHTML(it.url)+'">Abrir aula</a>' : '')+'</p><label><input type="checkbox" data-i="'+i+'" data-k="leu" '+(it.leu?'checked':'')+'> Leu</label><label><input type="checkbox" data-i="'+i+'" data-k="copiou" '+(it.copiou?'checked':'')+'> Copiou</label><label><input type="checkbox" data-i="'+i+'" data-k="questoes" '+(it.questoes?'checked':'')+'> Questões</label><label><input type="checkbox" data-i="'+i+'" data-k="revisou" '+(it.revisou?'checked':'')+'> Revisou</label><button type="button" data-i="'+i+'" class="delete-org">Excluir</button></div>';
       }).join('');
 
       document.querySelectorAll('.org-item input').forEach(function(ch){
@@ -266,6 +275,7 @@
       });
     }
 
+    window.bgRenderOrganizador = render;
     add.setAttribute('type','button');
     add.addEventListener('click', function(e){
       e.preventDefault();

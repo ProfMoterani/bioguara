@@ -200,6 +200,7 @@ gtag('config', 'G-2TPTF494FG');
 <div class="signature"><img src="assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Professor Lucas Costa Moterani</div><div class="sig-sub">Bioguará - Ciências e Biologia</div></div></div>
 </footer>
 <script src="script.js"></script>
+<script src="bioguara-recursos.js"></script>
 
 <script>
 (function(){
@@ -368,7 +369,7 @@ gtag('config', 'G-2TPTF494FG');
     box.innerHTML = selected.map(function(it, i) {
       return '<div class="quiz-item"><h3>' + (i + 1) + '. ' + escapeHTML(it.q) + '</h3>' +
         it.o.map(function(op, j) {
-          return '<label><input type="radio" name="q' + i + '" value="' + j + '"> ' + escapeHTML(op) + '</label>';
+          return '<label><input type="radio" name="q' + i + '" value="' + j + '"> ' + String.fromCharCode(65 + j) + ') ' + escapeHTML(op) + '</label>';
         }).join('') +
       '</div>';
     }).join('') + '<button type="submit" class="timer-btn primary">Corrigir</button>';
@@ -382,13 +383,29 @@ gtag('config', 'G-2TPTF494FG');
     const result = $('quizResult');
     const questions = JSON.parse(box.dataset.currentQuestions || '[]');
     let score = 0;
+    const items = box.querySelectorAll('.quiz-item');
 
     questions.forEach(function(it, i) {
       const checked = box.querySelector('input[name="q' + i + '"]:checked');
-      if (checked && parseInt(checked.value, 10) === it.a) score++;
+      const ok = checked && parseInt(checked.value, 10) === it.a;
+      if (ok) score++;
+      const item = items[i];
+      if (!item) return;
+      item.classList.remove('quiz-ok', 'quiz-wrong');
+      item.classList.add(ok ? 'quiz-ok' : 'quiz-wrong');
+      item.querySelectorAll('label').forEach(function(lb, j) {
+        lb.classList.toggle('quiz-correct-option', j === it.a);
+      });
+      let fb = item.querySelector('.quiz-feedback');
+      if (!fb) { fb = document.createElement('div'); fb.className = 'quiz-feedback'; item.appendChild(fb); }
+      fb.innerHTML = '<strong>' + (ok ? '✓ Correto.' : (checked ? '✗ Incorreto.' : '— Sem resposta.')) + '</strong> ' +
+        'Resposta certa: ' + String.fromCharCode(65 + it.a) + ') ' + escapeHTML(it.o[it.a]) + '.' +
+        (it.e ? '<p>' + escapeHTML(it.e) + '</p>' : '') +
+        (it.aula ? '<a href="' + escapeHTML(it.aula) + '">📖 Revisar a aula</a>' : '');
     });
 
     result.textContent = 'Resultado: ' + score + ' de ' + questions.length + ' acertos.';
+    result.scrollIntoView({ block: 'nearest' });
   }
 
   async function sha256(text) {
