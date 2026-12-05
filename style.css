@@ -2187,3 +2187,26 @@ img,iframe,video{max-width:100%}
 .lesson-badge,.timer-btn.primary,.media-result,#fpStart,.return-button,
 .mainnav a.active,.top-link.active,.fp-toggle{
   background:linear-gradient(135deg,#c9460b,#9a3412) !important;color:#fff !important}
+
+/* Abas das aulas: o script esconde as partes não selecionadas */
+.lesson-section.tab-hidden{display:none !important}
+.lesson-tabs .tab{cursor:pointer}
+@media(max-width:650px){
+  .lesson-tabs{gap:6px;flex-wrap:nowrap;border-bottom:0}
+  .lesson-tabs .tab{flex:1;text-align:center;font-size:11.5px;padding:10px 4px;border:1px solid #f0bd8a;border-radius:10px;background:#fff7ed}
+  .lesson-tabs .tab.active{background:#c2410c;color:#fff;border-color:#c2410c}
+  .questions{padding-left:22px}
+}
+/* Seletor "Ir para a aula" (criado pelo script.js, só no celular e tablet) */
+.lesson-jump{display:none}
+@media(max-width:1100px){
+  .lesson-layout{grid-template-columns:minmax(0,1fr)}
+  .lesson-jump{display:block;margin:0 0 18px;min-width:0}
+  .lesson-jump label{display:block;font-weight:800;margin-bottom:6px;color:#3c1608}
+  .lesson-jump select{width:100%;max-width:100%;min-width:0;padding:12px;border:1px solid #f0bd8a;border-radius:12px;background:#fffdf8;font:600 15px Poppins,Arial,sans-serif;color:#3c1608}
+  .lesson-layout aside{display:none}
+}
+@media print{.lesson-section.tab-hidden{display:block !important}.lesson-tabs,.menu-toggle{display:none !important}}
+/* Lista lateral de aulas com o tema */
+.sidebox a b{color:#c2410c;font-weight:900}
+.brand-title{font-weight:700}

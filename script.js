@@ -237,3 +237,75 @@ if (searchInput) {
     initWidget();
   }
 })();
+
+/* =========================================================
+   ABAS DAS AULAS (Resumo / Prova Paulista / Questões)
+   Mostra uma parte por vez. Sem JavaScript, ou na impressão,
+   todas as partes aparecem.
+   ========================================================= */
+(function(){
+  function initTabs(){
+    document.querySelectorAll('.lesson-card').forEach(function(card){
+      var tabs = Array.prototype.slice.call(card.querySelectorAll('.lesson-tabs .tab'));
+      var pairs = tabs.map(function(t){
+        var id = (t.getAttribute('href') || '').replace('#','');
+        return { tab: t, panel: id ? document.getElementById(id) : null };
+      }).filter(function(p){ return p.panel && card.contains(p.panel); });
+      if (pairs.length < 2) return;
+      var list = card.querySelector('.lesson-tabs');
+      list.setAttribute('role','tablist');
+      function show(i, focus){
+        pairs.forEach(function(p, j){
+          var on = i === j;
+          p.tab.classList.toggle('active', on);
+          p.tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          p.tab.setAttribute('tabindex', on ? '0' : '-1');
+          p.panel.classList.toggle('tab-hidden', !on);
+        });
+        if (focus) pairs[i].tab.focus();
+      }
+      pairs.forEach(function(p, i){
+        p.tab.setAttribute('role','tab');
+        p.tab.setAttribute('aria-controls', p.panel.id);
+        p.tab.id = p.tab.id || p.panel.id + '-aba';
+        p.panel.setAttribute('role','tabpanel');
+        p.panel.setAttribute('aria-labelledby', p.tab.id);
+        p.tab.addEventListener('click', function(e){ e.preventDefault(); show(i, false); });
+        p.tab.addEventListener('keydown', function(e){
+          if (e.key === 'ArrowRight') { e.preventDefault(); show((i + 1) % pairs.length, true); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); show((i - 1 + pairs.length) % pairs.length, true); }
+        });
+      });
+      var start = 0;
+      pairs.forEach(function(p, i){ if (location.hash === '#' + p.panel.id) start = i; });
+      show(start, false);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initTabs); else initTabs();
+})();
+
+/* =========================================================
+   "IR PARA A AULA" NO CELULAR
+   Usa a lista lateral de aulas, que no celular fica escondida.
+   ========================================================= */
+(function(){
+  function initJump(){
+    var links = document.querySelectorAll('.lesson-layout aside .sidebox a[href^="#aula-"]');
+    var first = document.querySelector('.lesson-card');
+    if (!links.length || !first || document.querySelector('.lesson-jump')) return;
+    var box = document.createElement('div'); box.className = 'lesson-jump';
+    var label = document.createElement('label'); label.setAttribute('for','lessonJump'); label.textContent = 'Ir para a aula';
+    var sel = document.createElement('select'); sel.id = 'lessonJump';
+    var opt0 = document.createElement('option'); opt0.value = ''; opt0.textContent = 'Escolha a aula…'; sel.appendChild(opt0);
+    links.forEach(function(a){
+      var o = document.createElement('option'); o.value = a.getAttribute('href'); o.textContent = 'Aula ' + a.textContent.trim(); sel.appendChild(o);
+    });
+    sel.addEventListener('change', function(){
+      var t = sel.value && document.querySelector(sel.value);
+      if (t) { t.scrollIntoView({block:'start'}); history.replaceState(null,'',sel.value); }
+    });
+    box.appendChild(label); box.appendChild(sel);
+    first.parentNode.insertBefore(box, first);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initJump); else initJump();
+})();
