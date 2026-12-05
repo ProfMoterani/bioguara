@@ -1419,5 +1419,253 @@
    "e": "Ser permitido por lei não torna uma droga segura: álcool e tabaco causam dependência e problemas graves de saúde.",
    "aula": "bimestre-4-6-ciencias.html#aula-15"
   }
+ ],
+ "8ano-ciencias-b1": [
+  {
+   "q": "A puberdade é:",
+   "o": [
+    "O mesmo que adolescência",
+    "Uma doença hormonal",
+    "Uma fase que acontece na mesma idade para todos",
+    "O conjunto de mudanças biológicas da adolescência"
+   ],
+   "a": 3,
+   "e": "A puberdade é a parte biológica da adolescência, comandada por hormônios; seu início varia de pessoa para pessoa.",
+   "aula": "bimestre-1-8-ciencias.html#aula-02"
+  },
+  {
+   "q": "Na reprodução assexuada, os descendentes são:",
+   "o": [
+    "Formados por meiose",
+    "Sempre diferentes entre si",
+    "Geneticamente iguais ao genitor",
+    "Formados pela união de gametas"
+   ],
+   "a": 2,
+   "e": "Sem união de gametas, os descendentes são cópias genéticas do genitor, o que gera pouca variabilidade.",
+   "aula": "bimestre-1-8-ciencias.html#aula-04"
+  },
+  {
+   "q": "Em uma flor, a estrutura que se transforma em fruto após a fecundação é o:",
+   "o": [
+    "Óvulo",
+    "Ovário",
+    "Pólen",
+    "Estame"
+   ],
+   "a": 1,
+   "e": "Após a fecundação, o óvulo vira semente e o ovário se desenvolve em fruto.",
+   "aula": "bimestre-1-8-ciencias.html#aula-08"
+  },
+  {
+   "q": "O único método que protege ao mesmo tempo contra IST e gravidez é:",
+   "o": [
+    "DIU",
+    "Pílula anticoncepcional",
+    "Tabelinha",
+    "Camisinha"
+   ],
+   "a": 3,
+   "e": "A camisinha é um método de barreira que impede o contato com secreções e o encontro dos gametas.",
+   "aula": "bimestre-1-8-ciencias.html#aula-16"
+  },
+  {
+   "q": "O álcool é classificado como uma droga:",
+   "o": [
+    "Estimulante",
+    "Alucinógena",
+    "Depressora do sistema nervoso",
+    "Inofensiva por ser lícita"
+   ],
+   "a": 2,
+   "e": "O álcool diminui a atividade do sistema nervoso. Ser lícito não o torna seguro.",
+   "aula": "bimestre-1-8-ciencias.html#aula-23"
+  }
+ ],
+ "8ano-ciencias-b2": [
+  {
+   "q": "Os nutrientes cuja principal função é fornecer energia são os:",
+   "o": [
+    "Vitaminas",
+    "Carboidratos",
+    "Sais minerais",
+    "Fibras"
+   ],
+   "a": 1,
+   "e": "Carboidratos como o amido e a glicose são a principal fonte de energia do corpo.",
+   "aula": "bimestre-2-8-ciencias.html#aula-01"
+  },
+  {
+   "q": "Segundo o Guia Alimentar, devem ser evitados os alimentos:",
+   "o": [
+    "Ultraprocessados",
+    "Minimamente processados",
+    "In natura",
+    "Regionais"
+   ],
+   "a": 0,
+   "e": "Ultraprocessados, como refrigerantes e salgadinhos, têm muitos aditivos e devem ser evitados.",
+   "aula": "bimestre-2-8-ciencias.html#aula-03"
+  },
+  {
+   "q": "A absorção da maior parte dos nutrientes ocorre no:",
+   "o": [
+    "Intestino grosso",
+    "Esôfago",
+    "Estômago",
+    "Intestino delgado"
+   ],
+   "a": 3,
+   "e": "As vilosidades do intestino delgado absorvem os nutrientes; o intestino grosso absorve principalmente água.",
+   "aula": "bimestre-2-8-ciencias.html#aula-07"
+  },
+  {
+   "q": "Na inspiração, o diafragma:",
+   "o": [
+    "Relaxa e sobe",
+    "Não se move",
+    "Contrai e desce",
+    "Empurra o ar para fora"
+   ],
+   "a": 2,
+   "e": "O diafragma se contrai e desce, o tórax aumenta de volume e o ar entra nos pulmões.",
+   "aula": "bimestre-2-8-ciencias.html#aula-10"
+  },
+  {
+   "q": "A vacina protege o organismo porque:",
+   "o": [
+    "Substitui o sistema imune",
+    "Estimula a produção de anticorpos e células de memória",
+    "Mata todas as bactérias",
+    "Fornece anticorpos prontos"
+   ],
+   "a": 1,
+   "e": "A vacina promove imunização ativa. Anticorpos prontos são fornecidos pelo soro (imunização passiva).",
+   "aula": "bimestre-2-8-ciencias.html#aula-19"
+  }
+ ],
+ "8ano-ciencias-b3": [
+  {
+   "q": "As estações do ano acontecem por causa:",
+   "o": [
+    "Da rotação da Lua",
+    "Da inclinação do eixo da Terra e da translação",
+    "Das correntes oceânicas",
+    "Da distância entre a Terra e o Sol"
+   ],
+   "a": 1,
+   "e": "A inclinação do eixo faz cada hemisfério receber mais luz em épocas diferentes da translação.",
+   "aula": "bimestre-3-8-ciencias.html#aula-03"
+  },
+  {
+   "q": "No eclipse solar, o astro que fica entre os outros dois é:",
+   "o": [
+    "O Sol",
+    "A Lua",
+    "A Terra",
+    "Vênus"
+   ],
+   "a": 1,
+   "e": "No eclipse solar, a Lua fica entre o Sol e a Terra e projeta sua sombra sobre o planeta. Ocorre na lua nova.",
+   "aula": "bimestre-3-8-ciencias.html#aula-07"
+  },
+  {
+   "q": "A frase \"Hoje vai chover em São Paulo\" se refere a:",
+   "o": [
+    "Tempo",
+    "Latitude",
+    "Clima",
+    "Estação do ano"
+   ],
+   "a": 0,
+   "e": "Tempo é o estado da atmosfera em um momento; clima é o padrão ao longo de muitos anos.",
+   "aula": "bimestre-3-8-ciencias.html#aula-09"
+  },
+  {
+   "q": "O instrumento que mede a quantidade de chuva é o:",
+   "o": [
+    "Anemômetro",
+    "Barômetro",
+    "Pluviômetro",
+    "Termômetro"
+   ],
+   "a": 2,
+   "e": "O pluviômetro mede a precipitação em milímetros; o barômetro mede a pressão e o anemômetro, a velocidade do vento.",
+   "aula": "bimestre-3-8-ciencias.html#aula-11"
+  },
+  {
+   "q": "No Brasil, o fenômeno El Niño costuma causar:",
+   "o": [
+    "Nenhuma alteração",
+    "Chuvas no Nordeste e seca no Sul",
+    "Neve no Sudeste",
+    "Seca no Norte e Nordeste e chuvas no Sul"
+   ],
+   "a": 3,
+   "e": "O El Niño aquece as águas do Pacífico e altera a circulação atmosférica, trazendo seca ao Norte e Nordeste e chuvas ao Sul.",
+   "aula": "bimestre-3-8-ciencias.html#aula-17"
+  }
+ ],
+ "8ano-ciencias-b4": [
+  {
+   "q": "Em uma usina hidrelétrica, a sequência de transformações de energia é:",
+   "o": [
+    "Química → térmica → elétrica",
+    "Luminosa → elétrica → cinética",
+    "Potencial → cinética → elétrica",
+    "Elétrica → cinética → potencial"
+   ],
+   "a": 2,
+   "e": "A água represada tem energia potencial, que vira cinética ao descer e gira as turbinas; o gerador produz energia elétrica.",
+   "aula": "bimestre-4-8-ciencias.html#aula-03"
+  },
+  {
+   "q": "Um corpo fica eletrizado positivamente quando:",
+   "o": [
+    "Ganha prótons",
+    "Perde nêutrons",
+    "Ganha elétrons",
+    "Perde elétrons"
+   ],
+   "a": 3,
+   "e": "Só os elétrons se transferem entre corpos. Quem perde elétrons fica com mais prótons do que elétrons.",
+   "aula": "bimestre-4-8-ciencias.html#aula-06"
+  },
+  {
+   "q": "Qual destes materiais é isolante elétrico?",
+   "o": [
+    "Cobre",
+    "Borracha",
+    "Alumínio",
+    "Água do mar"
+   ],
+   "a": 1,
+   "e": "A borracha tem elétrons presos aos átomos e dificulta a passagem da corrente.",
+   "aula": "bimestre-4-8-ciencias.html#aula-10"
+  },
+  {
+   "q": "Em um circuito em série, quando uma lâmpada queima:",
+   "o": [
+    "As outras continuam iguais",
+    "Todas as lâmpadas apagam",
+    "As outras brilham mais",
+    "A corrente aumenta"
+   ],
+   "a": 1,
+   "e": "Em série há um único caminho; se uma lâmpada queima, o circuito se abre e a corrente para.",
+   "aula": "bimestre-4-8-ciencias.html#aula-13"
+  },
+  {
+   "q": "Um chuveiro de 5.000 W ligado por 1 hora consome:",
+   "o": [
+    "0,5 kWh",
+    "50 kWh",
+    "500 kWh",
+    "5 kWh"
+   ],
+   "a": 3,
+   "e": "Energia = potência × tempo = 5 kW × 1 h = 5 kWh.",
+   "aula": "bimestre-4-8-ciencias.html#aula-18"
+  }
  ]
 }

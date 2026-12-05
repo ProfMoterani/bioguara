@@ -1,0 +1,555 @@
+{
+ "serie": "8",
+ "turma": "8º Ano",
+ "disciplina": "Ciências",
+ "slug": "ciencias",
+ "bimestre": 4,
+ "aulas": [
+  {
+   "tema": "Energia no cotidiano",
+   "resumo": [
+    "**Energia** é a capacidade de realizar trabalho, ou seja, de fazer processos acontecerem. Ela está presente quando acendemos uma lâmpada, cozinhamos, tomamos banho ou simplesmente nos movimentamos.",
+    "Existem várias formas de energia. A **energia elétrica** vem do movimento de cargas elétricas. A **térmica** está ligada à agitação das partículas e ao calor. A **luminosa** é a energia da luz. A **química** fica armazenada nas ligações entre átomos, como nos alimentos, combustíveis e pilhas.",
+    "A **energia cinética** é a do movimento. A **potencial** é a energia armazenada por causa da posição, como a da água no alto de uma represa (potencial gravitacional) ou de uma mola esticada (potencial elástica). A **sonora** é transportada pelas vibrações do som e a **nuclear** vem do núcleo dos átomos.",
+    "No Sistema Internacional, a energia é medida em **joules (J)**. Nas contas de luz, usa-se o **quilowatt-hora (kWh)**; nos alimentos, a **quilocaloria (kcal)**."
+   ],
+   "pontos": [
+    "Energia é a capacidade de realizar trabalho.",
+    "Formas: elétrica, térmica, luminosa, química, sonora e nuclear.",
+    "Cinética é a energia do movimento.",
+    "Potencial é a energia armazenada pela posição.",
+    "Unidades: joule, quilowatt-hora e quilocaloria."
+   ],
+   "prova": [
+    "Você precisa **identificar os diferentes tipos de energia** em situações do cotidiano.",
+    "Em cada situação, pergunte de onde vem a energia: comida e pilha = **química**; água no alto da represa = **potencial**; carro andando = **cinética**."
+   ],
+   "questoes": [
+    "O que é energia?",
+    "Cite quatro formas de energia e um exemplo de cada.",
+    "Qual é a diferença entre energia cinética e energia potencial?",
+    "Em quais unidades a energia é medida na conta de luz e nos alimentos?"
+   ]
+  },
+  {
+   "tema": "Fontes de energia",
+   "resumo": [
+    "**Fontes de energia** são os recursos da natureza dos quais obtemos energia. Elas podem ser **renováveis**, quando se recompõem naturalmente em pouco tempo, ou **não renováveis**, quando levam milhões de anos para se formar e podem se esgotar.",
+    "As fontes **não renováveis** incluem os **combustíveis fósseis**, petróleo, carvão mineral e gás natural, formados a partir de restos de seres vivos ao longo de milhões de anos, e o **urânio**, usado nas usinas nucleares. A queima dos combustíveis fósseis libera gases de efeito estufa.",
+    "As fontes **renováveis** incluem a energia **hidráulica** (da água dos rios), **solar**, **eólica** (dos ventos), da **biomassa** (como o bagaço da cana e a lenha) e **geotérmica** (do calor interno da Terra).",
+    "A **matriz energética** é o conjunto de todas as fontes usadas em um país, inclusive nos transportes e na indústria. A **matriz elétrica** inclui só as fontes usadas para gerar eletricidade. O Brasil tem uma das matrizes mais **renováveis** do mundo."
+   ],
+   "pontos": [
+    "Fontes renováveis se recompõem; não renováveis podem se esgotar.",
+    "Combustíveis fósseis e urânio são não renováveis.",
+    "Hidráulica, solar, eólica e biomassa são renováveis.",
+    "Matriz energética inclui todas as fontes; matriz elétrica, só as de eletricidade.",
+    "A matriz brasileira é uma das mais renováveis do mundo."
+   ],
+   "prova": [
+    "Você precisa **reconhecer fontes renováveis e não renováveis** e **relacionar a matriz energética brasileira** às diferentes fontes.",
+    "Diferencie **matriz energética** (tudo, inclusive combustível dos carros) de **matriz elétrica** (só eletricidade). A elétrica brasileira é muito mais renovável que a energética."
+   ],
+   "questoes": [
+    "Qual é a diferença entre fontes renováveis e não renováveis?",
+    "Cite três fontes renováveis e três não renováveis.",
+    "Como se formaram os combustíveis fósseis?",
+    "Qual é a diferença entre matriz energética e matriz elétrica?"
+   ]
+  },
+  {
+   "tema": "Transformação de energia",
+   "resumo": [
+    "A energia **não pode ser criada nem destruída**, apenas **transformada** de uma forma em outra. Esse é o **princípio da conservação da energia**.",
+    "Há transformações em toda parte. Uma **lâmpada** transforma energia elétrica em luminosa e térmica. Um **ventilador**, elétrica em cinética. Uma **pilha**, química em elétrica. Na **fotossíntese**, as plantas transformam energia luminosa em química. No nosso corpo, a energia química dos alimentos vira cinética e térmica.",
+    "Em uma **usina hidrelétrica**, a energia **potencial** da água represada se transforma em **cinética** quando a água desce, gira as turbinas, e o **gerador** transforma esse movimento em energia **elétrica**.",
+    "Em toda transformação, parte da energia é \"perdida\" para o ambiente, geralmente como **calor**. Aparelhos mais **eficientes** aproveitam melhor a energia: uma lâmpada de LED transforma mais energia em luz e menos em calor que uma incandescente."
+   ],
+   "pontos": [
+    "A energia não é criada nem destruída, apenas transformada.",
+    "Lâmpada: elétrica → luminosa e térmica.",
+    "Hidrelétrica: potencial → cinética → elétrica.",
+    "Parte da energia se dissipa como calor.",
+    "Aparelhos eficientes aproveitam melhor a energia."
+   ],
+   "prova": [
+    "Você precisa **reconhecer o processo de transformação de energia** em equipamentos e situações do cotidiano.",
+    "Monte a cadeia de transformações: na hidrelétrica, **potencial → cinética → elétrica**. Lembre que a energia **não some**: parte vira calor."
+   ],
+   "questoes": [
+    "O que diz o princípio da conservação da energia?",
+    "Que transformações de energia ocorrem em uma lâmpada e em um ventilador?",
+    "Descreva as transformações de energia em uma usina hidrelétrica.",
+    "Por que a lâmpada de LED é mais eficiente que a incandescente?"
+   ]
+  },
+  {
+   "tema": "Energias renováveis",
+   "resumo": [
+    "As **energias renováveis** vêm de fontes que se renovam naturalmente e, em geral, emitem pouco gás de efeito estufa durante a geração. Cada uma tem **vantagens** e **desvantagens**.",
+    "A **energia hidrelétrica** é a principal fonte de eletricidade do Brasil, mas as barragens alagam grandes áreas, afetam rios, peixes e comunidades, e a geração cai em períodos de seca. A **eólica**, gerada pelos aerogeradores, cresce muito no Nordeste, mas depende dos ventos e causa impacto visual e sonoro.",
+    "A **solar** usa **painéis fotovoltaicos**, que transformam a luz em eletricidade, e pode ser instalada em telhados, mas não gera à noite e precisa de baterias ou da rede. A **biomassa**, como o bagaço da cana-de-açúcar, aproveita resíduos, mas sua queima também libera gases.",
+    "Diversificar as fontes torna o sistema mais seguro: quando chove pouco e as hidrelétricas geram menos, a eólica e a solar ajudam a abastecer o país."
+   ],
+   "pontos": [
+    "Energias renováveis emitem poucos gases na geração.",
+    "Hidrelétrica é a principal fonte de eletricidade do Brasil.",
+    "Eólica cresce no Nordeste e depende dos ventos.",
+    "Solar usa painéis fotovoltaicos e não gera à noite.",
+    "Diversificar as fontes torna o sistema mais seguro."
+   ],
+   "prova": [
+    "Você precisa **analisar os desafios e as vantagens das fontes renováveis**.",
+    "Pegadinha: renovável **não significa sem impacto**. Hidrelétricas alagam áreas e afetam comunidades; parques eólicos alteram a paisagem."
+   ],
+   "questoes": [
+    "Por que as energias renováveis são importantes para o combate às mudanças climáticas?",
+    "Cite uma vantagem e uma desvantagem da energia hidrelétrica.",
+    "Como funciona a energia solar fotovoltaica?",
+    "Por que é importante diversificar as fontes de energia?"
+   ]
+  },
+  {
+   "tema": "Magnetismo",
+   "resumo": [
+    "Os **ímãs** atraem materiais como o ferro, o níquel e o cobalto. Todo ímã tem dois **polos**: **norte** e **sul**. Polos **iguais se repelem** e polos **diferentes se atraem**.",
+    "Se cortarmos um ímã ao meio, cada parte se torna um novo ímã, com os dois polos. Não existe um polo isolado.",
+    "Ao redor de um ímã existe um **campo magnético**, região onde ele exerce sua força. A própria **Terra** funciona como um grande ímã, com um campo magnético que nos protege de partículas vindas do Sol. A **bússola** tem uma agulha imantada que se alinha com esse campo e aponta para o norte geográfico.",
+    "Eletricidade e magnetismo estão ligados: uma **corrente elétrica** cria um campo magnético, princípio do **eletroímã**, e um ímã em movimento perto de um fio gera corrente, princípio dos **geradores** das usinas. Ímãs estão em motores, alto-falantes, cartões e geladeiras."
+   ],
+   "pontos": [
+    "Ímãs têm polo norte e polo sul.",
+    "Polos iguais se repelem; diferentes se atraem.",
+    "A Terra tem um campo magnético.",
+    "A bússola se alinha ao campo magnético da Terra.",
+    "Corrente elétrica cria campo magnético; ímã em movimento gera corrente."
+   ],
+   "prova": [
+    "Você precisa **relacionar magnetismo e eletricidade** e reconhecer seus usos.",
+    "Lembre que o **gerador** das usinas funciona movimentando ímãs e fios para produzir corrente elétrica. Polos iguais **repelem**."
+   ],
+   "questoes": [
+    "O que acontece quando aproximamos polos iguais de dois ímãs? E polos diferentes?",
+    "O que acontece se cortarmos um ímã ao meio?",
+    "Como funciona uma bússola?",
+    "Qual é a relação entre magnetismo e a geração de energia elétrica?"
+   ]
+  },
+  {
+   "tema": "Cargas elétricas e eletrização – Parte 1",
+   "resumo": [
+    "Toda matéria é formada por **átomos**, que têm **prótons** (carga positiva) e **nêutrons** (sem carga) no núcleo, e **elétrons** (carga negativa) ao redor. Normalmente, um corpo tem o mesmo número de prótons e elétrons e é **neutro**.",
+    "Um corpo fica **eletrizado** quando **ganha ou perde elétrons**. Se perde elétrons, fica **positivo**; se ganha, fica **negativo**. Os prótons não se deslocam entre os corpos.",
+    "Cargas de **mesmo sinal se repelem** e cargas de **sinais diferentes se atraem**.",
+    "Na **eletrização por atrito**, dois materiais diferentes são esfregados e um transfere elétrons para o outro. É o que acontece ao esfregar um balão no cabelo: o balão fica carregado e atrai os fios, ou pequenos pedaços de papel."
+   ],
+   "pontos": [
+    "Átomos têm prótons (+), nêutrons e elétrons (−).",
+    "Corpo neutro tem o mesmo número de prótons e elétrons.",
+    "Perder elétrons deixa o corpo positivo; ganhar, negativo.",
+    "Cargas iguais se repelem; diferentes se atraem.",
+    "Na eletrização por atrito, há troca de elétrons."
+   ],
+   "prova": [
+    "Você precisa **diferenciar os processos de eletrização**.",
+    "Pegadinha: um corpo fica positivo por **perder elétrons**, e não por ganhar prótons. Só os **elétrons** se transferem."
+   ],
+   "questoes": [
+    "Quais são as partículas do átomo e suas cargas?",
+    "O que significa um corpo estar eletrizado?",
+    "Um corpo perdeu elétrons. Com que carga ele ficou?",
+    "Explique por que um balão esfregado no cabelo atrai os fios."
+   ]
+  },
+  {
+   "tema": "Cargas elétricas e eletrização – Parte 2",
+   "resumo": [
+    "Além do atrito, há outros processos de **eletrização**. Na **eletrização por contato**, um corpo carregado toca um corpo neutro e parte das cargas passa para ele: os dois ficam com carga de **mesmo sinal**.",
+    "Na **eletrização por indução**, um corpo carregado é apenas **aproximado** de um condutor neutro, sem tocar. As cargas do condutor se reorganizam: as de sinal oposto se aproximam e as de mesmo sinal se afastam. Se o condutor for ligado à terra, ele fica com carga de **sinal oposto** ao do indutor.",
+    "Os **raios** são grandes descargas elétricas entre nuvens carregadas e o solo. O **para-raios** oferece um caminho seguro para essa descarga chegar à terra.",
+    "Os pequenos choques ao tocar maçanetas em dias secos e a eletricidade estática das roupas também são efeitos da eletrização. Em dias úmidos, o vapor d'água ajuda a descarregar os corpos."
+   ],
+   "pontos": [
+    "Por contato, os corpos ficam com carga de mesmo sinal.",
+    "Por indução, não há contato; as cargas se reorganizam.",
+    "Indução com aterramento gera carga de sinal oposto.",
+    "Raios são grandes descargas elétricas.",
+    "O para-raios conduz a descarga com segurança para a terra."
+   ],
+   "prova": [
+    "Você precisa **diferenciar os processos de eletrização** por atrito, contato e indução.",
+    "Guarde: **contato** = mesmo sinal; **indução** = sinal oposto (com aterramento); **atrito** = sinais opostos entre os dois corpos esfregados."
+   ],
+   "questoes": [
+    "Como ocorre a eletrização por contato?",
+    "Qual é a diferença entre eletrização por contato e por indução?",
+    "O que são os raios?",
+    "Qual é a função do para-raios?"
+   ]
+  },
+  {
+   "tema": "Corrente elétrica",
+   "resumo": [
+    "**Corrente elétrica** é o **movimento ordenado de cargas elétricas**, geralmente elétrons, através de um material **condutor**, como um fio de cobre.",
+    "Para haver corrente, é preciso uma **fonte** que crie uma **diferença de potencial**, ou **tensão elétrica**, como uma pilha, uma bateria ou a tomada. A tensão é medida em **volts (V)**. No Brasil, as tomadas têm 127 V ou 220 V, dependendo da região.",
+    "A **intensidade da corrente** indica a quantidade de carga que passa por um ponto em um intervalo de tempo e é medida em **amperes (A)**. A **resistência elétrica** é a dificuldade que um material oferece à passagem da corrente e é medida em **ohms (Ω)**.",
+    "Ao passar por um resistor, a corrente produz calor: é o **efeito Joule**, usado em chuveiros, ferros de passar e torradeiras. A corrente também pode produzir luz, movimento e campos magnéticos."
+   ],
+   "pontos": [
+    "Corrente elétrica é o movimento ordenado de cargas.",
+    "Tensão elétrica é medida em volts (V).",
+    "Intensidade da corrente é medida em amperes (A).",
+    "Resistência elétrica é medida em ohms (Ω).",
+    "Efeito Joule: a corrente aquece o resistor."
+   ],
+   "prova": [
+    "Você precisa **relacionar corrente elétrica, tensão e resistência**.",
+    "Associe grandeza e unidade: **tensão = volt**; **corrente = ampere**; **resistência = ohm**. Chuveiro elétrico usa o **efeito Joule**."
+   ],
+   "questoes": [
+    "O que é corrente elétrica?",
+    "O que é tensão elétrica e qual é sua unidade?",
+    "O que é resistência elétrica?",
+    "Explique o efeito Joule e dê dois exemplos de aparelhos que o utilizam."
+   ]
+  },
+  {
+   "tema": "Corrente alternada e corrente contínua",
+   "resumo": [
+    "Na **corrente contínua (CC)**, as cargas se movem sempre no **mesmo sentido**. É a corrente fornecida por **pilhas** e **baterias**, que transformam energia **química** em elétrica. Celulares, controles remotos e lanternas funcionam com corrente contínua.",
+    "Na **corrente alternada (CA)**, o sentido do movimento das cargas **muda** muitas vezes por segundo. No Brasil, a frequência é de **60 hertz**, ou seja, 60 ciclos por segundo. É a corrente que chega às tomadas das casas.",
+    "A corrente alternada é produzida pelos **geradores** das usinas, em que ímãs e bobinas giram e induzem corrente. Ela é usada na distribuição porque sua tensão pode ser facilmente aumentada ou diminuída por **transformadores**, o que reduz as perdas no transporte por longas distâncias.",
+    "O **carregador** de celular transforma a corrente alternada da tomada em corrente contínua, com tensão menor, adequada à bateria."
+   ],
+   "pontos": [
+    "Corrente contínua tem sentido constante (pilhas e baterias).",
+    "Corrente alternada muda de sentido (tomadas).",
+    "No Brasil, a frequência da rede é 60 Hz.",
+    "Geradores produzem corrente alternada.",
+    "Carregadores transformam corrente alternada em contínua."
+   ],
+   "prova": [
+    "Você precisa **reconhecer os conceitos de corrente contínua e alternada** e suas aplicações.",
+    "Associe: **pilha e bateria = contínua**; **tomada = alternada**. A CA é usada na distribuição por causa dos **transformadores**."
+   ],
+   "questoes": [
+    "Qual é a diferença entre corrente contínua e alternada?",
+    "Qual tipo de corrente as pilhas fornecem? E as tomadas?",
+    "Por que a corrente alternada é usada na distribuição de energia?",
+    "Qual é a função do carregador de celular?"
+   ]
+  },
+  {
+   "tema": "Condutores e isolantes",
+   "resumo": [
+    "Os materiais se comportam de formas diferentes em relação à eletricidade. Os **condutores** permitem a passagem da corrente elétrica com facilidade, porque têm **elétrons livres** que se movimentam.",
+    "Os **metais**, como cobre, alumínio, ouro e prata, são bons condutores. Por isso os fios elétricos são feitos de **cobre**. A água com sais dissolvidos, como a da torneira e a do mar, e o corpo humano também conduzem eletricidade.",
+    "Os **isolantes** dificultam a passagem da corrente, porque seus elétrons estão presos aos átomos. Exemplos: **borracha**, **plástico**, vidro, madeira seca e cerâmica. Por isso os fios são revestidos de plástico e as ferramentas de eletricistas têm cabos de borracha.",
+    "Nenhum isolante é perfeito: com tensões muito altas, até o ar conduz, como nos raios. Saber quais materiais conduzem é essencial para usar a eletricidade com segurança."
+   ],
+   "pontos": [
+    "Condutores permitem a passagem da corrente.",
+    "Metais são bons condutores; fios são de cobre.",
+    "Água com sais e o corpo humano conduzem eletricidade.",
+    "Isolantes dificultam a passagem da corrente.",
+    "Borracha, plástico e vidro são isolantes."
+   ],
+   "prova": [
+    "Você precisa **analisar o comportamento de materiais condutores e isolantes**.",
+    "Em situações de segurança, lembre que **água conduz**: mexer em aparelhos com mãos molhadas é perigoso. O revestimento plástico dos fios é **isolante**."
+   ],
+   "questoes": [
+    "Qual é a diferença entre materiais condutores e isolantes?",
+    "Por que os fios elétricos são feitos de cobre e revestidos de plástico?",
+    "Por que é perigoso mexer em aparelhos elétricos com as mãos molhadas?",
+    "Cite três materiais isolantes e um uso de cada."
+   ]
+  },
+  {
+   "tema": "Distribuição de energia",
+   "resumo": [
+    "A energia elétrica é **gerada** nas usinas, **transmitida** por longas distâncias e **distribuída** até as casas. No Brasil, cerca de **88%** da eletricidade vem de fontes **renováveis**, com destaque para as **hidrelétricas**, seguidas da eólica, da biomassa e da solar.",
+    "Os principais tipos de usina são: **hidrelétricas**, que usam a força da água, como Itaipu e as usinas do rio Paraná em São Paulo; **termelétricas**, que queimam combustíveis ou bagaço de cana; **eólicas**; **solares**; e **nucleares**, como Angra 1 e 2, no Rio de Janeiro.",
+    "Na saída da usina, **transformadores** elevam a tensão para centenas de milhares de volts, o que reduz as perdas nas **linhas de transmissão**. Perto das cidades, as **subestações** reduzem a tensão, e os transformadores nos postes a reduzem novamente para 127 V ou 220 V.",
+    "O Brasil tem um **Sistema Interligado Nacional**, que conecta usinas e regiões e permite enviar energia de onde há sobra para onde há falta."
+   ],
+   "pontos": [
+    "A energia é gerada, transmitida e distribuída.",
+    "Cerca de 88% da eletricidade brasileira é renovável.",
+    "Hidrelétricas são a principal fonte de eletricidade do Brasil.",
+    "Transformadores elevam a tensão na transmissão e a reduzem na distribuição.",
+    "O Sistema Interligado Nacional conecta as regiões."
+   ],
+   "prova": [
+    "Você precisa **relacionar a matriz elétrica brasileira** e o processo de distribuição de energia.",
+    "Explique por que a tensão é **elevada** na transmissão: para **reduzir as perdas** nos fios. Nas casas, ela é reduzida por segurança."
+   ],
+   "questoes": [
+    "Quais são as etapas do caminho da energia elétrica da usina até as casas?",
+    "Qual é a principal fonte de eletricidade do Brasil?",
+    "Por que a tensão é elevada nas linhas de transmissão?",
+    "O que é o Sistema Interligado Nacional e qual é sua vantagem?"
+   ]
+  },
+  {
+   "tema": "Circuitos elétricos",
+   "resumo": [
+    "Um **circuito elétrico** é um caminho **fechado** por onde a corrente elétrica circula. Ele é formado por componentes com funções diferentes.",
+    "A **fonte**, como uma pilha ou bateria, fornece a tensão. Os **fios condutores** ligam os componentes. Os **receptores** ou **resistores**, como lâmpadas e motores, transformam a energia elétrica em outras formas. O **interruptor** abre e fecha o circuito.",
+    "Com o circuito **fechado**, a corrente passa e a lâmpada acende. Com o circuito **aberto**, a corrente é interrompida e a lâmpada apaga. É o que fazemos ao apertar o interruptor da parede.",
+    "Os circuitos são representados por **esquemas** com símbolos padronizados. Instrumentos como o **amperímetro**, que mede a corrente, e o **voltímetro**, que mede a tensão, ajudam a analisar seu funcionamento. Fusíveis e disjuntores protegem o circuito contra sobrecargas."
+   ],
+   "pontos": [
+    "Circuito elétrico é um caminho fechado para a corrente.",
+    "Componentes: fonte, fios, receptores e interruptor.",
+    "Circuito fechado: há corrente; circuito aberto: não há.",
+    "Amperímetro mede corrente; voltímetro mede tensão.",
+    "Fusíveis e disjuntores protegem contra sobrecargas."
+   ],
+   "prova": [
+    "Você precisa **identificar os principais componentes de um circuito elétrico** e seu funcionamento.",
+    "Em desenhos de circuitos, verifique se o caminho está **fechado**: qualquer interrupção impede a passagem da corrente."
+   ],
+   "questoes": [
+    "O que é um circuito elétrico?",
+    "Quais são os componentes de um circuito e a função de cada um?",
+    "Qual é a diferença entre circuito aberto e fechado?",
+    "Para que servem os disjuntores?"
+   ]
+  },
+  {
+   "tema": "Circuito em série e circuito em paralelo",
+   "resumo": [
+    "Os componentes de um circuito podem ser ligados de duas formas principais: **em série** ou **em paralelo**.",
+    "No **circuito em série**, os componentes ficam um depois do outro, em um **único caminho**. A mesma corrente passa por todos. Se uma lâmpada **queima**, o circuito se abre e **todas apagam**, como em alguns pisca-piscas antigos de Natal.",
+    "No **circuito em paralelo**, cada componente fica em um **caminho separado**, todos ligados à mesma fonte. Cada um recebe a mesma tensão. Se uma lâmpada queima, **as outras continuam acesas**.",
+    "As **instalações elétricas das casas** são feitas em **paralelo**: assim cada aparelho recebe a tensão correta da rede e pode ser ligado ou desligado de forma independente."
+   ],
+   "pontos": [
+    "Em série, há um único caminho para a corrente.",
+    "Em série, se um componente falha, todos param.",
+    "Em paralelo, cada componente tem seu próprio caminho.",
+    "Em paralelo, os componentes funcionam de forma independente.",
+    "As instalações das casas são em paralelo."
+   ],
+   "prova": [
+    "Você precisa **diferenciar circuitos em série e em paralelo** com base em suas características.",
+    "Se a questão disser que, ao queimar uma lâmpada, **todas apagam**, o circuito é em **série**. Nas casas, a ligação é em **paralelo**."
+   ],
+   "questoes": [
+    "Qual é a diferença entre circuito em série e em paralelo?",
+    "O que acontece com as outras lâmpadas quando uma queima em um circuito em série? E em paralelo?",
+    "Por que as instalações elétricas das casas são em paralelo?",
+    "Desenhe um circuito com duas lâmpadas em paralelo e uma pilha."
+   ]
+  },
+  {
+   "tema": "Cuidados em relação à eletricidade",
+   "resumo": [
+    "O **choque elétrico** acontece quando a corrente passa pelo corpo. Ele pode causar queimaduras, contrações musculares, parada respiratória e cardíaca. A gravidade depende da intensidade da corrente, do caminho que ela percorre e do tempo de contato.",
+    "Para evitar acidentes: não mexer em aparelhos com as **mãos molhadas** ou os pés descalços em piso molhado, não colocar objetos nas tomadas, não usar fios **desencapados**, não sobrecarregar tomadas com benjamins e desligar o disjuntor antes de qualquer reparo.",
+    "Na rua, **nunca soltar pipa perto da rede elétrica**, porque a linha pode encostar nos fios e conduzir a corrente até a pessoa, nem usar linha com cerol, não subir em postes e manter distância de fios caídos, avisando a companhia de energia.",
+    "Em caso de choque, **não toque** na vítima enquanto ela estiver em contato com a corrente: desligue a energia ou afaste a fonte com um material **isolante**, como um cabo de vassoura de madeira seca, e chame o **SAMU (192)** ou os **Bombeiros (193)**. Durante tempestades, evite áreas abertas e não se abrigue sob árvores."
+   ],
+   "pontos": [
+    "Choque elétrico pode causar queimaduras e parada cardíaca.",
+    "Mãos molhadas e fios desencapados aumentam o risco.",
+    "Nunca solte pipa perto da rede elétrica.",
+    "Em caso de choque, desligue a energia antes de tocar na vítima.",
+    "Chame o SAMU (192) ou os Bombeiros (193)."
+   ],
+   "prova": [
+    "Você precisa **identificar situações de risco e medidas de segurança** relacionadas à eletricidade.",
+    "Em situações de socorro, a primeira ação é **interromper a corrente**. Tocar a vítima sem isolamento transforma o socorrista em outra vítima."
+   ],
+   "questoes": [
+    "O que é choque elétrico e quais são suas consequências?",
+    "Cite quatro atitudes que evitam acidentes com eletricidade em casa.",
+    "Por que é perigoso soltar pipa perto da rede elétrica?",
+    "O que fazer ao presenciar uma pessoa levando um choque?"
+   ]
+  },
+  {
+   "tema": "Simulador de um circuito elétrico – Parte 1",
+   "resumo": [
+    "Nesta aula, a turma usa o simulador **PhET \"Kit de Construção de Circuito\"** para montar circuitos virtuais com segurança.",
+    "No simulador há **bateria** (fornece tensão), **resistor** (limita a corrente), **fios** (conectam os componentes), **interruptor** (controla a passagem da corrente), **lâmpadas**, **amperímetro** (mede a corrente) e **voltímetro** (mede a tensão).",
+    "Primeiro, os grupos montam um **circuito simples** com bateria, fios, interruptor e uma lâmpada, e observam o que acontece ao abrir e fechar o interruptor. O simulador mostra os elétrons se movendo pelos fios.",
+    "Depois, testam o que acontece ao trocar a bateria por outra de maior tensão ou ao acrescentar resistores: mais tensão faz a lâmpada brilhar mais; mais resistência diminui a corrente e o brilho."
+   ],
+   "pontos": [
+    "O simulador permite montar circuitos com segurança.",
+    "Bateria fornece tensão; resistor limita a corrente.",
+    "O interruptor abre e fecha o circuito.",
+    "Mais tensão aumenta a corrente e o brilho da lâmpada.",
+    "Mais resistência diminui a corrente."
+   ],
+   "prova": [
+    "Você precisa **relacionar corrente, tensão e resistência** em circuitos simples.",
+    "Guarde a relação: com a mesma resistência, **mais tensão → mais corrente**; com a mesma tensão, **mais resistência → menos corrente**."
+   ],
+   "questoes": [
+    "Quais componentes você usou para montar o circuito simples?",
+    "O que aconteceu com a lâmpada quando o interruptor foi aberto? Por quê?",
+    "O que aconteceu com o brilho da lâmpada ao aumentar a tensão da bateria?",
+    "Qual é o efeito de acrescentar um resistor no circuito?"
+   ]
+  },
+  {
+   "tema": "Simulador de um circuito elétrico – Parte 2",
+   "resumo": [
+    "Nesta aula, a turma continua no simulador e compara circuitos **em série** e **em paralelo** com duas ou três lâmpadas.",
+    "No circuito **em série**, as lâmpadas brilham **menos** que uma lâmpada sozinha, porque a tensão da bateria é dividida entre elas. Ao retirar uma lâmpada, **todas apagam**.",
+    "No circuito **em paralelo**, cada lâmpada brilha como se estivesse sozinha, pois recebe a tensão total da bateria. Ao retirar uma lâmpada, **as outras continuam acesas**. Em compensação, a bateria fornece mais corrente e se descarrega mais rápido.",
+    "Com o **amperímetro** e o **voltímetro**, os grupos medem a corrente e a tensão em cada parte do circuito e registram os dados em tabelas para tirar conclusões."
+   ],
+   "pontos": [
+    "Em série, as lâmpadas dividem a tensão e brilham menos.",
+    "Em série, retirar uma lâmpada apaga todas.",
+    "Em paralelo, cada lâmpada recebe a tensão total.",
+    "Em paralelo, as lâmpadas funcionam de forma independente.",
+    "Amperímetro e voltímetro permitem medir o circuito."
+   ],
+   "prova": [
+    "Você precisa **analisar o comportamento de circuitos em série e em paralelo**.",
+    "Em comparações de brilho, lembre: **série** divide a tensão (menos brilho); **paralelo** mantém a tensão em cada lâmpada (mesmo brilho)."
+   ],
+   "questoes": [
+    "Por que as lâmpadas em série brilham menos que uma lâmpada sozinha?",
+    "O que acontece quando retiramos uma lâmpada de um circuito em paralelo?",
+    "Por que a bateria se descarrega mais rápido no circuito em paralelo?",
+    "Que dados você registrou com o amperímetro e o voltímetro?"
+   ]
+  },
+  {
+   "tema": "Classificação dos aparelhos eletrônicos",
+   "resumo": [
+    "Os aparelhos elétricos podem ser classificados pela **transformação de energia** que realizam. Os **resistivos** transformam energia elétrica principalmente em **calor**, como chuveiro, ferro de passar e forno elétrico. Os **motores** transformam em **movimento**, como ventilador, liquidificador e máquina de lavar. Outros produzem **luz** e **som**, como lâmpadas, TVs e celulares.",
+    "A **potência elétrica** indica quanta energia o aparelho consome por segundo e é medida em **watts (W)**. Ela aparece na etiqueta ou na placa do aparelho. Um chuveiro tem cerca de 5.500 W; uma lâmpada de LED, cerca de 9 W.",
+    "Os aparelhos que **aquecem**, como chuveiro e aquecedor, costumam ter **potências altas** e consomem muita energia.",
+    "O **circuito elétrico doméstico** é projetado para suportar determinada potência. Ligar muitos aparelhos potentes na mesma tomada pode causar **sobrecarga**, superaquecimento dos fios e até incêndios."
+   ],
+   "pontos": [
+    "Aparelhos resistivos transformam eletricidade em calor.",
+    "Motores transformam eletricidade em movimento.",
+    "Potência elétrica é medida em watts (W).",
+    "Aparelhos que aquecem costumam ter potência alta.",
+    "Muitos aparelhos na mesma tomada causam sobrecarga."
+   ],
+   "prova": [
+    "Você precisa **relacionar a potência dos aparelhos ao consumo de energia**.",
+    "Em listas de aparelhos, os que **aquecem** (chuveiro, ferro, forno) costumam ter as maiores potências."
+   ],
+   "questoes": [
+    "Como os aparelhos elétricos podem ser classificados quanto à transformação de energia?",
+    "O que é potência elétrica e qual é sua unidade?",
+    "Por que o chuveiro elétrico tem uma potência tão alta?",
+    "Por que não se deve ligar muitos aparelhos na mesma tomada?"
+   ]
+  },
+  {
+   "tema": "Consumo dos aparelhos eletrônicos",
+   "resumo": [
+    "O **consumo de energia** de um aparelho depende da sua **potência** e do **tempo** em que ele fica ligado: **energia = potência × tempo**. Na conta de luz, o consumo é medido em **quilowatt-hora (kWh)**.",
+    "Exemplo: um chuveiro de 5.500 W (5,5 kW) ligado por meia hora consome 5,5 × 0,5 = **2,75 kWh**. Uma lâmpada de LED de 10 W ligada por 5 horas consome 0,01 × 5 = **0,05 kWh**.",
+    "O **selo Procel** e a **Etiqueta Nacional de Conservação de Energia** (do Inmetro) classificam os aparelhos de **A** (mais eficiente) a **E** (menos eficiente) e informam o consumo mensal estimado.",
+    "A **conta de luz** mostra o consumo do mês, o valor do kWh e a **bandeira tarifária**: verde, amarela ou vermelha. Quando chove pouco e é preciso usar termelétricas, mais caras, a bandeira muda e a conta fica mais cara."
+   ],
+   "pontos": [
+    "Consumo = potência × tempo.",
+    "Na conta de luz, o consumo é medido em kWh.",
+    "O selo Procel e a etiqueta do Inmetro indicam a eficiência.",
+    "A classe A é a mais eficiente.",
+    "Bandeiras tarifárias mudam o valor da conta."
+   ],
+   "prova": [
+    "Você precisa **analisar o gasto mensal de energia** com base na potência e no tempo de uso e **interpretar o selo Procel**.",
+    "Para calcular, converta a potência para **kW** (divida por 1.000) e o tempo para **horas**. Lembre que um aparelho de baixa potência ligado por muito tempo também consome bastante."
+   ],
+   "questoes": [
+    "De que fatores depende o consumo de energia de um aparelho?",
+    "Calcule o consumo de um ventilador de 100 W ligado por 8 horas.",
+    "O que indica a etiqueta de eficiência energética de um aparelho?",
+    "O que são as bandeiras tarifárias e por que elas mudam?"
+   ]
+  },
+  {
+   "tema": "Ações de economia de eletricidade",
+   "resumo": [
+    "Economizar eletricidade reduz o valor da conta e também os **impactos ambientais** da geração de energia, como a construção de novas usinas e o uso de termelétricas.",
+    "No **banho**, reduzir o tempo e usar a chave na posição \"verão\" quando estiver calor fazem grande diferença, já que o chuveiro é um dos aparelhos que mais consomem. Trocar lâmpadas incandescentes e fluorescentes por **LED** também economiza.",
+    "Outras atitudes: apagar as luzes ao sair de um cômodo, aproveitar a **luz natural**, não deixar a geladeira aberta, juntar roupas para passar de uma só vez, usar a máquina de lavar com carga completa e desligar aparelhos em **modo de espera** (stand-by), que continuam consumindo.",
+    "Na hora de comprar, escolher aparelhos com **selo Procel A**. Em casas e escolas, a instalação de **painéis solares** pode gerar parte da energia consumida."
+   ],
+   "pontos": [
+    "Economizar energia reduz a conta e os impactos ambientais.",
+    "Banhos mais curtos e chuveiro na posição verão economizam muito.",
+    "Lâmpadas de LED consomem menos.",
+    "Aparelhos em stand-by continuam consumindo energia.",
+    "Prefira aparelhos com selo Procel A."
+   ],
+   "prova": [
+    "Você precisa **relacionar o consumo cotidiano a ações de economia de energia**.",
+    "Ao escolher a ação mais eficaz, priorize os aparelhos de **maior potência** e **maior tempo de uso**, como o chuveiro."
+   ],
+   "questoes": [
+    "Por que economizar energia elétrica é importante para o ambiente?",
+    "Qual aparelho costuma ser um dos maiores consumidores de energia em uma casa? Como economizar com ele?",
+    "O que é o modo stand-by e por que ele consome energia?",
+    "Escolha três ações de economia para sua casa e justifique."
+   ]
+  },
+  {
+   "tema": "Simulador: ações de economia de eletricidade",
+   "resumo": [
+    "Nesta aula, a turma usa um **simulador de consumo de energia** para escolher cômodos, selecionar aparelhos e ajustar o tempo de uso de cada um.",
+    "O simulador calcula o **consumo mensal** em kWh e o **valor aproximado** da conta. Assim é possível perceber quais aparelhos pesam mais no consumo de uma residência.",
+    "Os grupos testam diferentes **cenários**: reduzir o tempo de banho, trocar lâmpadas por LED, desligar aparelhos em stand-by. Depois comparam o consumo antes e depois das mudanças.",
+    "Em São Paulo, no fim da estação seca, entre setembro e outubro, a **bandeira tarifária** costuma ficar mais cara. A atividade mostra como pequenas mudanças de hábito, somadas, geram grande economia."
+   ],
+   "pontos": [
+    "O simulador calcula consumo e valor da conta.",
+    "É possível ver quais aparelhos consomem mais.",
+    "Comparar cenários mostra o efeito das mudanças de hábito.",
+    "No fim da estação seca, a bandeira tarifária costuma subir.",
+    "Pequenas mudanças somadas geram grande economia."
+   ],
+   "prova": [
+    "Você precisa **analisar informações sobre consumo** e propor ações de economia.",
+    "Em tabelas de consumo, calcule a diferença entre os cenários e identifique a ação com **maior impacto**."
+   ],
+   "questoes": [
+    "Quais aparelhos tiveram o maior consumo na simulação?",
+    "Que mudança gerou a maior economia? Por quê?",
+    "Qual foi a diferença de consumo entre o cenário inicial e o final?",
+    "Por que a conta de luz costuma ficar mais cara no fim da estação seca?"
+   ]
+  },
+  {
+   "tema": "Consumo e desenvolvimento",
+   "resumo": [
+    "O acesso à energia elétrica é fundamental para a **qualidade de vida**: permite conservar alimentos, estudar à noite, ter água bombeada, atendimento de saúde e comunicação. No Brasil, porém, ainda há comunidades sem acesso, principalmente em **áreas remotas** da Amazônia, por falta de infraestrutura e pelo alto custo.",
+    "O **desenvolvimento sustentável** integra três pilares: **ambiental**, conservar os recursos e reduzir impactos; **social**, garantir justiça, equidade e inclusão; e **econômico**, crescer sem sobrecarregar o planeta.",
+    "O **consumo sustentável** significa usar os recursos de forma consciente: escolher produtos eficientes, evitar desperdícios e considerar o impacto das nossas escolhas. Ele está ligado aos **Objetivos de Desenvolvimento Sustentável** da ONU, como o ODS 7, energia limpa e acessível para todos.",
+    "Soluções como **painéis solares** em comunidades isoladas mostram que é possível ampliar o acesso à energia e, ao mesmo tempo, reduzir os impactos ambientais. As **ações coletivas** são essenciais para esse desenvolvimento."
+   ],
+   "pontos": [
+    "O acesso à energia é essencial para a qualidade de vida.",
+    "Ainda há comunidades sem eletricidade no Brasil.",
+    "Desenvolvimento sustentável tem pilares ambiental, social e econômico.",
+    "Consumo sustentável evita desperdícios e escolhe produtos eficientes.",
+    "O ODS 7 busca energia limpa e acessível para todos."
+   ],
+   "prova": [
+    "Você precisa **relacionar consumo de energia, desenvolvimento e sustentabilidade**.",
+    "Em questões sobre desigualdade no acesso à energia, considere os **três pilares** do desenvolvimento sustentável, e não só o econômico."
+   ],
+   "questoes": [
+    "Como a falta de energia elétrica afeta a qualidade de vida de uma comunidade?",
+    "Quais são os três pilares do desenvolvimento sustentável?",
+    "O que é consumo sustentável?",
+    "Como a energia solar pode ajudar comunidades isoladas?"
+   ]
+  }
+ ]
+}

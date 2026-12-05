@@ -1,0 +1,128 @@
+{
+ "aula-01": [
+  "É a capacidade de realizar trabalho, ou seja, de fazer processos acontecerem.",
+  "Elétrica: lâmpada acesa. Térmica: calor do fogão. Luminosa: luz do Sol. Química: alimentos e pilhas.",
+  "A cinética é a energia do movimento; a potencial é a energia armazenada por causa da posição, como a água no alto de uma represa.",
+  "Na conta de luz, em quilowatt-hora (kWh); nos alimentos, em quilocaloria (kcal)."
+ ],
+ "aula-02": [
+  "As renováveis se recompõem naturalmente em pouco tempo; as não renováveis levam milhões de anos para se formar e podem se esgotar.",
+  "Renováveis: hidráulica, solar e eólica. Não renováveis: petróleo, carvão mineral e gás natural.",
+  "A partir de restos de seres vivos, ao longo de milhões de anos.",
+  "A matriz energética inclui todas as fontes usadas em um país, inclusive nos transportes e na indústria; a matriz elétrica inclui só as fontes usadas para gerar eletricidade."
+ ],
+ "aula-03": [
+  "Que a energia não pode ser criada nem destruída, apenas transformada de uma forma em outra.",
+  "Lâmpada: elétrica em luminosa e térmica. Ventilador: elétrica em cinética.",
+  "A energia potencial da água represada vira cinética quando ela desce e gira as turbinas, e o gerador transforma esse movimento em energia elétrica.",
+  "Porque transforma mais energia em luz e menos em calor."
+ ],
+ "aula-04": [
+  "Porque, em geral, emitem pouco gás de efeito estufa durante a geração.",
+  "Vantagem: é renovável e é a principal fonte de eletricidade do Brasil. Desvantagem: as barragens alagam grandes áreas e afetam rios, peixes e comunidades.",
+  "Painéis fotovoltaicos transformam a luz em eletricidade.",
+  "Porque torna o sistema mais seguro: quando chove pouco e as hidrelétricas geram menos, a eólica e a solar ajudam a abastecer."
+ ],
+ "aula-05": [
+  "Polos iguais se repelem e polos diferentes se atraem.",
+  "Cada parte se torna um novo ímã, com os dois polos.",
+  "Sua agulha imantada se alinha com o campo magnético da Terra e aponta para o norte geográfico.",
+  "Um ímã em movimento perto de um fio gera corrente elétrica, princípio dos geradores das usinas."
+ ],
+ "aula-06": [
+  "Prótons, com carga positiva; nêutrons, sem carga; e elétrons, com carga negativa.",
+  "Que ele ganhou ou perdeu elétrons.",
+  "Positiva.",
+  "Ao esfregar, há transferência de elétrons e o balão fica eletrizado; cargas de sinais diferentes se atraem, e ele atrai os fios."
+ ],
+ "aula-07": [
+  "Um corpo carregado toca um corpo neutro e parte das cargas passa para ele; os dois ficam com carga de mesmo sinal.",
+  "No contato os corpos se tocam e ficam com cargas de mesmo sinal; na indução o corpo carregado só é aproximado e, com ligação à terra, o condutor fica com carga de sinal oposto.",
+  "São grandes descargas elétricas entre nuvens carregadas e o solo.",
+  "Oferecer um caminho seguro para a descarga do raio chegar à terra."
+ ],
+ "aula-08": [
+  "É o movimento ordenado de cargas elétricas através de um material condutor.",
+  "É a diferença de potencial criada por uma fonte, como pilha ou tomada. É medida em volts (V).",
+  "É a dificuldade que um material oferece à passagem da corrente. É medida em ohms (Ω).",
+  "É o calor produzido quando a corrente passa por um resistor. Exemplos: chuveiro e ferro de passar. Também a torradeira."
+ ],
+ "aula-09": [
+  "Na contínua as cargas se movem sempre no mesmo sentido; na alternada o sentido muda muitas vezes por segundo.",
+  "As pilhas fornecem corrente contínua; as tomadas, corrente alternada.",
+  "Porque sua tensão pode ser facilmente aumentada ou diminuída por transformadores, o que reduz as perdas no transporte.",
+  "Transformar a corrente alternada da tomada em corrente contínua com tensão menor, adequada à bateria."
+ ],
+ "aula-10": [
+  "Os condutores permitem a passagem da corrente com facilidade, porque têm elétrons livres; os isolantes dificultam a passagem, porque seus elétrons estão presos aos átomos.",
+  "O cobre é um bom condutor, e o plástico é isolante e protege contra choques.",
+  "Porque a água com sais dissolvidos conduz eletricidade, e o corpo humano também.",
+  "Borracha: cabos de ferramentas de eletricistas. Plástico: revestimento de fios. Vidro ou cerâmica: isolamento de peças elétricas."
+ ],
+ "aula-11": [
+  "Geração nas usinas, transmissão por longas distâncias e distribuição até as casas.",
+  "As hidrelétricas.",
+  "Para reduzir as perdas nas linhas de transmissão.",
+  "É a rede que conecta usinas e regiões e permite enviar energia de onde há sobra para onde há falta."
+ ],
+ "aula-12": [
+  "É um caminho fechado por onde a corrente elétrica circula.",
+  "Fonte: fornece a tensão. Fios: ligam os componentes. Receptores: transformam a energia elétrica em outras formas. Interruptor: abre e fecha o circuito.",
+  "No fechado a corrente passa e a lâmpada acende; no aberto a corrente é interrompida.",
+  "Para proteger o circuito contra sobrecargas."
+ ],
+ "aula-13": [
+  "Em série os componentes ficam em um único caminho; em paralelo cada componente fica em um caminho separado ligado à mesma fonte.",
+  "Em série, todas apagam; em paralelo, as outras continuam acesas.",
+  "Para que cada aparelho receba a tensão correta da rede e possa ser ligado ou desligado de forma independente.",
+  "Resposta pessoal (desenho). A pilha deve se ligar a dois caminhos separados, cada um com uma lâmpada."
+ ],
+ "aula-14": [
+  "É a passagem de corrente pelo corpo. Pode causar queimaduras, contrações musculares e parada respiratória e cardíaca.",
+  "Não mexer em aparelhos com as mãos molhadas, não colocar objetos nas tomadas, não usar fios desencapados e desligar o disjuntor antes de reparos. Também não sobrecarregar tomadas.",
+  "Porque a linha pode encostar nos fios e conduzir a corrente até a pessoa.",
+  "Não tocar na vítima; desligar a energia ou afastar a fonte com material isolante seco e chamar o SAMU (192) ou os Bombeiros (193)."
+ ],
+ "aula-15": [
+  "Bateria, fios, interruptor e uma lâmpada.",
+  "A lâmpada apagou, porque o circuito ficou aberto e a corrente foi interrompida.",
+  "A lâmpada brilhou mais.",
+  "Diminui a corrente e o brilho da lâmpada."
+ ],
+ "aula-16": [
+  "Porque a tensão da bateria é dividida entre as lâmpadas.",
+  "As outras continuam acesas.",
+  "Porque cada lâmpada recebe a tensão total, e a bateria precisa fornecer mais corrente.",
+  "Resposta pessoal. Registre os valores de corrente e tensão medidos em cada parte do circuito."
+ ],
+ "aula-17": [
+  "Resistivos transformam em calor, motores em movimento, e outros aparelhos produzem luz e som.",
+  "É a quantidade de energia que o aparelho consome por segundo. É medida em watts (W).",
+  "Porque aquece a água, e os aparelhos que aquecem têm potências altas.",
+  "Porque pode causar sobrecarga, superaquecimento dos fios e até incêndios."
+ ],
+ "aula-18": [
+  "Da potência do aparelho e do tempo em que ele fica ligado.",
+  "0,1 kW × 8 h = 0,8 kWh.",
+  "A eficiência do aparelho, de A (mais eficiente) a E (menos eficiente), e o consumo mensal estimado.",
+  "Elas indicam o custo da energia: verde, amarela ou vermelha. Mudam quando chove pouco e é preciso usar termelétricas, que são mais caras."
+ ],
+ "aula-19": [
+  "Porque reduz os impactos da geração de energia, como a construção de novas usinas e o uso de termelétricas.",
+  "O chuveiro elétrico. Dá para economizar reduzindo o tempo do banho e usando a chave na posição \"verão\" quando estiver calor.",
+  "É quando o aparelho fica em espera, sem estar desligado de verdade, e por isso continua consumindo energia.",
+  "Resposta pessoal. Exemplos: trocar lâmpadas por LED, apagar as luzes ao sair do cômodo e desligar aparelhos em stand-by, porque todos reduzem o consumo."
+ ],
+ "aula-20": [
+  "Resposta pessoal. Em geral, o chuveiro e outros aparelhos que aquecem.",
+  "Resposta pessoal. Em geral, reduzir o tempo de banho, porque o chuveiro tem potência muito alta.",
+  "Resposta pessoal. Compare o consumo em kWh antes e depois das mudanças.",
+  "Porque a bandeira tarifária costuma ficar mais cara quando chove pouco e é preciso usar termelétricas."
+ ],
+ "aula-21": [
+  "Sem energia fica difícil conservar alimentos, estudar à noite, bombear água, ter atendimento de saúde e se comunicar.",
+  "Ambiental, social e econômico.",
+  "É usar os recursos de forma consciente: escolher produtos eficientes, evitar desperdícios e considerar o impacto das nossas escolhas.",
+  "Painéis solares podem levar energia a áreas remotas sem rede elétrica e com baixo impacto ambiental."
+ ]
+}

@@ -2125,3 +2125,18 @@ img,iframe,video{max-width:100%}
 
 /* Palavras longas com barras (ex.: "Neurônio/sinapse/…") quebram a linha no celular */
 main p,main li,main td{overflow-wrap:anywhere}
+
+/* Aviso com botão para abrir a ferramenta */
+.bg-toast{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
+.bg-toast-link{background:#c2410c;color:#fff;padding:7px 12px;border-radius:999px;font-weight:800;text-decoration:none;white-space:nowrap}
+.bg-toast-link:hover{background:#9a3412}
+
+/* Barra "Minhas ferramentas" nas páginas de aulas */
+.bg-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px;padding:10px 12px;border:1px solid #f0bd8a;border-radius:14px;background:#fffdf8;position:sticky;top:8px;z-index:20;box-shadow:0 6px 16px rgba(89,34,6,.08)}
+.bg-toolbar strong{font-size:14px;color:#3c1608;margin-right:4px}
+.bg-toolbar a{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:#fff7ed;border:1px solid #f0bd8a;color:#3c1608;font:700 13px Poppins,Arial,sans-serif;text-decoration:none}
+.bg-toolbar a:hover{background:#ffe0bd}
+.bg-toolbar a span{background:#3c1608;color:#fff;border-radius:999px;padding:1px 7px;font-size:11.5px}
+.bg-toolbar a span.due{background:#c2410c}
+@media(max-width:650px){.bg-toolbar{top:4px;padding:8px}.bg-toolbar strong{width:100%}.bg-toolbar a{font-size:12px;padding:6px 10px}}
+@media print{.bg-toolbar{display:none}}

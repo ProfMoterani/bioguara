@@ -1,0 +1,633 @@
+{
+ "serie": "8",
+ "turma": "8º Ano",
+ "disciplina": "Ciências",
+ "slug": "ciencias",
+ "bimestre": 2,
+ "aulas": [
+  {
+   "tema": "Macronutrientes",
+   "resumo": [
+    "Os alimentos fornecem **nutrientes**, substâncias que o corpo usa para obter energia, construir e reparar tecidos e regular seu funcionamento. Os **macronutrientes** são aqueles de que precisamos em maior quantidade: **carboidratos**, **lipídios** e **proteínas**.",
+    "Os **carboidratos** são a principal fonte de **energia** do corpo. Estão em arroz, pão, massas, batata, mandioca, frutas e açúcar. A glicose é o carboidrato mais usado pelas células.",
+    "Os **lipídios** (gorduras e óleos) também fornecem energia, formam reservas, ajudam a manter a temperatura do corpo e participam da formação das membranas celulares. Estão em óleos, castanhas, abacate, manteiga e carnes. O excesso, principalmente de gorduras saturadas e trans, faz mal ao coração.",
+    "As **proteínas** têm função principalmente **construtora**: formam músculos, pele, cabelos, enzimas e anticorpos. Estão em carnes, ovos, leite, feijão, lentilha e grão-de-bico. O arroz com feijão, tão comum no Brasil, é uma ótima combinação de proteínas vegetais."
+   ],
+   "pontos": [
+    "Macronutrientes: carboidratos, lipídios e proteínas.",
+    "Carboidratos são a principal fonte de energia.",
+    "Lipídios fornecem energia, formam reservas e isolam o corpo.",
+    "Proteínas têm função construtora.",
+    "Arroz com feijão combina bem as proteínas vegetais."
+   ],
+   "prova": [
+    "Você precisa **reconhecer a função dos nutrientes no organismo** e identificar suas fontes.",
+    "Associe função e nutriente: **energia** = carboidrato; **construção** = proteína; **reserva e isolamento** = lipídio. Em questões com alimentos, identifique o nutriente predominante."
+   ],
+   "questoes": [
+    "O que são macronutrientes?",
+    "Qual é a principal função dos carboidratos? Cite três alimentos ricos nesse nutriente.",
+    "Qual é a função das proteínas no organismo?",
+    "Por que o excesso de gorduras saturadas e trans faz mal à saúde?"
+   ]
+  },
+  {
+   "tema": "Micronutrientes",
+   "resumo": [
+    "Os **micronutrientes** são necessários em **pequenas quantidades**, mas são essenciais para o funcionamento do corpo. São as **vitaminas** e os **sais minerais**. Eles não fornecem energia, mas **regulam** várias funções.",
+    "As **vitaminas** participam de muitos processos. A vitamina **A** é importante para a visão; a **C**, para a imunidade e a cicatrização; a **D**, para a absorção de cálcio, e é produzida na pele com a luz do Sol; as do **complexo B**, para o sistema nervoso e a produção de energia.",
+    "Os **sais minerais** também são essenciais: o **cálcio** forma ossos e dentes; o **ferro** faz parte da hemoglobina, que transporta oxigênio no sangue; o **iodo** é necessário à glândula tireoide; o sódio e o potássio atuam nos nervos e músculos.",
+    "A falta de micronutrientes causa doenças, como a **anemia** por falta de ferro, o **escorbuto** por falta de vitamina C e o bócio por falta de iodo. Uma alimentação **variada**, com frutas, verduras e legumes coloridos, fornece os micronutrientes necessários. A **água** e as **fibras** também são essenciais."
+   ],
+   "pontos": [
+    "Micronutrientes são vitaminas e sais minerais.",
+    "São necessários em pequenas quantidades e regulam funções.",
+    "Cálcio forma ossos; ferro transporta oxigênio no sangue.",
+    "Falta de ferro causa anemia; de vitamina C, escorbuto.",
+    "Alimentação variada fornece os micronutrientes."
+   ],
+   "prova": [
+    "Você precisa **reconhecer a função dos nutrientes** e relacionar sua falta a doenças.",
+    "Pegadinha: micronutrientes **não fornecem energia**. Relacione deficiências: **ferro → anemia**, **vitamina C → escorbuto**, **iodo → bócio**."
+   ],
+   "questoes": [
+    "O que são micronutrientes? Eles fornecem energia?",
+    "Qual é a importância do ferro e do cálcio para o organismo?",
+    "Como a vitamina D é produzida no corpo?",
+    "Cite duas doenças causadas pela falta de micronutrientes."
+   ]
+  },
+  {
+   "tema": "Guia Alimentar para a População Brasileira",
+   "resumo": [
+    "O **Guia Alimentar para a População Brasileira**, do Ministério da Saúde, orienta escolhas alimentares saudáveis. Ele classifica os alimentos pelo **grau de processamento**.",
+    "Os **alimentos in natura** são obtidos direto da natureza, como frutas, verduras, ovos e leite. Os **minimamente processados** passaram por processos simples, como arroz, feijão, farinha e carne embalada. Eles devem ser a **base** da alimentação.",
+    "Os **processados** recebem sal, açúcar ou óleo, como conservas, queijos e pães feitos com poucos ingredientes; devem ser consumidos em pequenas quantidades. Os **ultraprocessados** são formulações industriais com muitos aditivos, como refrigerantes, salgadinhos de pacote, biscoitos recheados e macarrão instantâneo; devem ser **evitados**.",
+    "A regra de ouro do Guia é: prefira sempre alimentos in natura ou minimamente processados e preparações culinárias a ultraprocessados. Ele também recomenda comer com regularidade, com atenção e, sempre que possível, em companhia."
+   ],
+   "pontos": [
+    "O Guia classifica os alimentos pelo grau de processamento.",
+    "In natura e minimamente processados devem ser a base.",
+    "Processados devem ser consumidos em pequenas quantidades.",
+    "Ultraprocessados devem ser evitados.",
+    "Comer com regularidade, atenção e em companhia."
+   ],
+   "prova": [
+    "Você precisa **analisar hábitos alimentares** com base nas recomendações do Guia Alimentar.",
+    "Classifique os alimentos: maçã é **in natura**; arroz é **minimamente processado**; sardinha em lata é **processado**; refrigerante é **ultraprocessado**."
+   ],
+   "questoes": [
+    "Como o Guia Alimentar classifica os alimentos?",
+    "Qual é a diferença entre alimento processado e ultraprocessado? Dê exemplos.",
+    "Qual é a regra de ouro do Guia Alimentar?",
+    "Analise seu café da manhã: em quais categorias se encaixam os alimentos que você come?"
+   ]
+  },
+  {
+   "tema": "Segurança alimentar e vulnerabilidade",
+   "resumo": [
+    "A **segurança alimentar e nutricional** é o direito de todos ao **acesso regular e permanente** a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades essenciais. Ela está definida na **Lei nº 11.346/2006**.",
+    "Quando esse direito não é garantido, ocorre a **insegurança alimentar**. Ela pode ser **leve** (preocupação com a falta de comida e queda na qualidade), **moderada** (redução da quantidade) ou **grave**, quando a pessoa passa um dia inteiro ou mais sem comer: é a **fome**.",
+    "A insegurança alimentar está ligada à **vulnerabilidade social**: pobreza, desemprego, alta nos preços dos alimentos e desigualdade. Ela prejudica o crescimento das crianças, a imunidade, o aprendizado e a saúde em geral.",
+    "Políticas públicas como a **alimentação escolar**, programas de transferência de renda e o apoio à agricultura familiar ajudam a combater a fome. O Brasil já saiu e voltou ao **Mapa da Fome** da ONU, o que mostra a importância dessas políticas."
+   ],
+   "pontos": [
+    "Segurança alimentar é o acesso regular a alimentos de qualidade.",
+    "A insegurança alimentar pode ser leve, moderada ou grave.",
+    "A insegurança grave corresponde à fome.",
+    "Pobreza e desigualdade aumentam a insegurança alimentar.",
+    "Alimentação escolar e programas sociais combatem a fome."
+   ],
+   "prova": [
+    "Você precisa **relacionar alimentação, vulnerabilidade social e saúde**.",
+    "Lembre que segurança alimentar não é só ter comida: é ter **acesso regular** a alimentos **de qualidade** e em **quantidade suficiente**."
+   ],
+   "questoes": [
+    "O que é segurança alimentar e nutricional?",
+    "Quais são os níveis de insegurança alimentar?",
+    "Como a vulnerabilidade social se relaciona com a fome?",
+    "Que medidas podem ajudar a combater a insegurança alimentar no Brasil?"
+   ]
+  },
+  {
+   "tema": "Leitura de rótulos",
+   "resumo": [
+    "Os **rótulos** dos alimentos trazem informações que ajudam a fazer escolhas mais saudáveis: lista de **ingredientes**, **tabela nutricional**, validade e alertas sobre alergênicos e glúten.",
+    "Na **lista de ingredientes**, eles aparecem em **ordem decrescente** de quantidade: o primeiro é o que existe em maior quantidade. Muitos ingredientes com nomes difíceis indicam um alimento ultraprocessado.",
+    "A **tabela nutricional** informa a energia (em **quilocalorias**, kcal) e a quantidade de carboidratos, açúcares, proteínas, gorduras totais, saturadas e trans, fibras e **sódio** em uma porção. O **%VD** (valor diário) mostra quanto aquela porção representa das necessidades diárias.",
+    "Desde 2022, os produtos com excesso de **açúcar adicionado**, **gordura saturada** ou **sódio** trazem na frente da embalagem uma **lupa** de alerta. Comparar rótulos de produtos parecidos ajuda a escolher o mais saudável."
+   ],
+   "pontos": [
+    "Rótulos têm ingredientes, tabela nutricional e validade.",
+    "Ingredientes aparecem em ordem decrescente de quantidade.",
+    "A tabela mostra energia, nutrientes e sódio por porção.",
+    "%VD indica quanto a porção representa do valor diário.",
+    "A lupa frontal alerta para excesso de açúcar, gordura saturada ou sódio."
+   ],
+   "prova": [
+    "Você precisa **analisar informações de rótulos** para avaliar a qualidade dos alimentos.",
+    "Se o primeiro ingrediente for açúcar, ele é o componente **principal** do produto. A lupa indica **excesso** de açúcar, gordura saturada ou sódio."
+   ],
+   "questoes": [
+    "Que informações encontramos no rótulo de um alimento?",
+    "O que significa um ingrediente aparecer em primeiro lugar na lista?",
+    "O que é o %VD?",
+    "O que indica a lupa na frente de algumas embalagens?"
+   ]
+  },
+  {
+   "tema": "O sistema digestório",
+   "resumo": [
+    "O **sistema digestório** transforma os alimentos em partículas pequenas que o corpo consegue absorver. Ele é formado pelo **tubo digestório** e pelos **órgãos anexos**.",
+    "O tubo digestório inclui **boca**, **faringe**, **esôfago**, **estômago**, **intestino delgado**, **intestino grosso** e **ânus**. Os órgãos anexos são as **glândulas salivares**, o **fígado** e o **pâncreas**, que produzem substâncias que ajudam na digestão.",
+    "O **fígado** produz a **bile**, que fica armazenada na **vesícula biliar** e ajuda a digerir as gorduras. O **pâncreas** produz o suco pancreático, com enzimas que digerem vários nutrientes.",
+    "O alimento é empurrado ao longo do tubo por contrações dos músculos lisos chamadas **movimentos peristálticos**. Por isso conseguimos engolir até de cabeça para baixo."
+   ],
+   "pontos": [
+    "O sistema digestório transforma os alimentos em partículas absorvíveis.",
+    "Tubo digestório: boca, faringe, esôfago, estômago, intestinos e ânus.",
+    "Órgãos anexos: glândulas salivares, fígado e pâncreas.",
+    "O fígado produz a bile, que ajuda a digerir gorduras.",
+    "Movimentos peristálticos empurram o alimento."
+   ],
+   "prova": [
+    "Você precisa **identificar os órgãos do sistema digestório** e suas funções.",
+    "Pegadinha: fígado e pâncreas **não fazem parte do tubo** por onde o alimento passa; são **órgãos anexos** que liberam substâncias digestivas."
+   ],
+   "questoes": [
+    "Quais órgãos formam o tubo digestório?",
+    "Quais são os órgãos anexos e qual é a função deles?",
+    "Qual é a função da bile?",
+    "O que são movimentos peristálticos?"
+   ]
+  },
+  {
+   "tema": "O processo de digestão",
+   "resumo": [
+    "A **digestão** tem uma parte **mecânica**, que tritura e mistura o alimento, e uma parte **química**, em que **enzimas** quebram as moléculas grandes em moléculas menores.",
+    "Na **boca**, os dentes trituram o alimento e a **saliva**, com a enzima amilase, começa a digestão do **amido**. O alimento forma o **bolo alimentar**, que é engolido e desce pelo esôfago.",
+    "No **estômago**, o **suco gástrico**, muito ácido, começa a digestão das **proteínas** e mata muitos microrganismos. O alimento vira uma pasta chamada **quimo**. No **intestino delgado**, a bile e os sucos pancreático e intestinal completam a digestão de carboidratos, proteínas e gorduras.",
+    "Ainda no intestino delgado, os nutrientes são **absorvidos** pelas **vilosidades** e passam para o sangue. No **intestino grosso**, há absorção de **água** e sais, e os restos formam as **fezes**, eliminadas pelo ânus. As **fibras** e a água facilitam esse processo."
+   ],
+   "pontos": [
+    "A digestão tem parte mecânica e parte química.",
+    "Na boca começa a digestão do amido.",
+    "No estômago começa a digestão das proteínas.",
+    "No intestino delgado a digestão termina e os nutrientes são absorvidos.",
+    "No intestino grosso a água é absorvida e as fezes se formam."
+   ],
+   "prova": [
+    "Você precisa **relacionar os órgãos do sistema digestório às etapas da digestão**.",
+    "Guarde: **absorção dos nutrientes** = intestino delgado; **absorção de água** = intestino grosso. A digestão química depende de **enzimas**."
+   ],
+   "questoes": [
+    "Qual é a diferença entre digestão mecânica e química?",
+    "O que acontece com o alimento na boca e no estômago?",
+    "Onde ocorre a absorção da maior parte dos nutrientes?",
+    "Qual é a função do intestino grosso?"
+   ]
+  },
+  {
+   "tema": "Montagem de cardápio",
+   "resumo": [
+    "As refeições ao longo do dia, café da manhã, almoço, lanches e jantar, formam um **cardápio**. Montá-lo bem exige considerar os nutrientes, a cultura e os hábitos de cada lugar.",
+    "Estudos mostram que uma **alimentação saudável na escola** está ligada a melhor desempenho escolar e mais concentração. As refeições escolares são uma parte importante do cardápio semanal de crianças e jovens.",
+    "Um cardápio equilibrado tem **variedade** de alimentos, cores e grupos, prioriza alimentos **in natura e minimamente processados**, inclui frutas, verduras e legumes e evita ultraprocessados, frituras e excesso de açúcar e sal.",
+    "Também é importante adequar o cardápio às **necessidades** de cada pessoa, como idade, atividade física, alergias, e ao orçamento da família, aproveitando alimentos da época e regionais."
+   ],
+   "pontos": [
+    "As refeições do dia formam o cardápio.",
+    "Alimentação saudável na escola melhora o desempenho.",
+    "Cardápio equilibrado tem variedade e prioriza alimentos in natura.",
+    "Frutas, verduras e legumes devem estar presentes.",
+    "O cardápio deve respeitar necessidades, cultura e orçamento."
+   ],
+   "prova": [
+    "Você precisa **analisar hábitos e estratégias alimentares** e propor uma alimentação equilibrada.",
+    "Ao avaliar um cardápio, verifique **variedade**, presença de **alimentos in natura** e a quantidade de **ultraprocessados**."
+   ],
+   "questoes": [
+    "O que é um cardápio equilibrado?",
+    "Por que a alimentação escolar é importante?",
+    "Monte um almoço saudável e explique por que ele é equilibrado.",
+    "Como adequar um cardápio ao orçamento de uma família?"
+   ]
+  },
+  {
+   "tema": "O sistema respiratório",
+   "resumo": [
+    "O **sistema respiratório** realiza as **trocas gasosas**: leva o **oxigênio** do ar para o sangue e elimina o **gás carbônico** produzido pelas células.",
+    "O ar entra pelas **fossas nasais**, onde é filtrado pelos pelos e pelo muco, aquecido e umedecido. Depois passa pela **faringe**, pela **laringe**, onde ficam as pregas vocais, pela **traqueia** e pelos **brônquios**, que entram nos **pulmões**.",
+    "Dentro dos pulmões, os brônquios se ramificam em **bronquíolos**, que terminam nos **alvéolos pulmonares**. Os alvéolos são pequenas bolsas rodeadas por capilares sanguíneos, onde acontecem as trocas gasosas.",
+    "O oxigênio passa dos alvéolos para o sangue e é levado às células, que o usam na **respiração celular** para obter energia dos nutrientes. O gás carbônico faz o caminho inverso e é eliminado na expiração."
+   ],
+   "pontos": [
+    "O sistema respiratório realiza as trocas gasosas.",
+    "As fossas nasais filtram, aquecem e umedecem o ar.",
+    "Caminho do ar: nariz, faringe, laringe, traqueia, brônquios e pulmões.",
+    "As trocas gasosas ocorrem nos alvéolos.",
+    "As células usam oxigênio na respiração celular."
+   ],
+   "prova": [
+    "Você precisa **reconhecer os órgãos do sistema respiratório** e onde ocorrem as trocas gasosas.",
+    "Saiba a sequência do caminho do ar e lembre que as trocas acontecem nos **alvéolos**, por meio dos capilares sanguíneos."
+   ],
+   "questoes": [
+    "Qual é a principal função do sistema respiratório?",
+    "Por que é melhor respirar pelo nariz do que pela boca?",
+    "Descreva o caminho do ar desde o nariz até os alvéolos.",
+    "O que acontece nos alvéolos pulmonares?"
+   ]
+  },
+  {
+   "tema": "Expiração e inspiração",
+   "resumo": [
+    "A **ventilação pulmonar** é a entrada e a saída de ar dos pulmões. Ela acontece em dois movimentos: a **inspiração** e a **expiração**.",
+    "Na **inspiração**, o **diafragma**, músculo abaixo dos pulmões, se **contrai** e desce, e os músculos entre as costelas elevam a caixa torácica. O volume do tórax **aumenta**, a pressão interna diminui e o ar **entra** nos pulmões.",
+    "Na **expiração**, o diafragma **relaxa** e sobe, e as costelas descem. O volume do tórax **diminui**, a pressão aumenta e o ar **sai** dos pulmões.",
+    "A respiração é controlada automaticamente pelo **tronco encefálico**, que aumenta a frequência respiratória quando há mais gás carbônico no sangue, como durante exercícios. Mas também podemos controlá-la de forma consciente, como ao prender a respiração ou falar."
+   ],
+   "pontos": [
+    "Ventilação pulmonar é a entrada e a saída de ar.",
+    "Na inspiração, o diafragma contrai e o tórax aumenta.",
+    "Na expiração, o diafragma relaxa e o tórax diminui.",
+    "O tronco encefálico controla a respiração automaticamente.",
+    "A respiração também pode ser controlada conscientemente."
+   ],
+   "prova": [
+    "Você precisa **relacionar os movimentos respiratórios às mudanças de volume e pressão** no tórax.",
+    "Guarde: **inspiração = diafragma contrai e desce**; **expiração = diafragma relaxa e sobe**. O ar vai de onde a pressão é maior para onde é menor."
+   ],
+   "questoes": [
+    "O que é ventilação pulmonar?",
+    "O que acontece com o diafragma na inspiração e na expiração?",
+    "Por que o ar entra nos pulmões quando o tórax aumenta de volume?",
+    "Por que a respiração fica mais rápida durante um exercício físico?"
+   ]
+  },
+  {
+   "tema": "Poluição atmosférica",
+   "resumo": [
+    "A **poluição atmosférica** é a presença no ar de substâncias que fazem mal à saúde e ao ambiente. As principais fontes são a queima de **combustíveis fósseis** por veículos e indústrias, as **queimadas** e algumas atividades agrícolas.",
+    "Entre os poluentes estão o **material particulado** (fuligem e poeira fina), o **monóxido de carbono**, que reduz o transporte de oxigênio pelo sangue, os óxidos de nitrogênio e de enxofre e o **ozônio** próximo ao solo. As partículas finas penetram profundamente nos pulmões.",
+    "A poluição causa ou agrava **asma**, **bronquite**, **rinite**, infecções respiratórias e doenças cardíacas. Crianças, idosos e pessoas com doenças respiratórias são os mais afetados.",
+    "Em cidades grandes, como São Paulo, a **inversão térmica** no inverno dificulta a dispersão dos poluentes. Transporte público, uso de energias limpas, combate às queimadas e áreas verdes ajudam a melhorar a qualidade do ar."
+   ],
+   "pontos": [
+    "Queima de combustíveis fósseis e queimadas poluem o ar.",
+    "Material particulado e monóxido de carbono são poluentes importantes.",
+    "A poluição causa e agrava doenças respiratórias.",
+    "Crianças e idosos são os mais afetados.",
+    "Transporte público, energia limpa e áreas verdes melhoram o ar."
+   ],
+   "prova": [
+    "Você precisa **associar os efeitos da poluição atmosférica à saúde do sistema respiratório**.",
+    "Em dados de internações, relacione **mais poluição** com **mais doenças respiratórias**, principalmente no inverno, quando os poluentes se dispersam menos."
+   ],
+   "questoes": [
+    "Quais são as principais fontes de poluição do ar?",
+    "Cite dois poluentes atmosféricos e seus efeitos.",
+    "Por que a poluição piora no inverno em cidades como São Paulo?",
+    "Proponha duas medidas para melhorar a qualidade do ar na sua cidade."
+   ]
+  },
+  {
+   "tema": "Saúde do sistema respiratório",
+   "resumo": [
+    "Várias doenças podem afetar o sistema respiratório. Algumas são **infecciosas**, causadas por vírus ou bactérias, como **gripe**, **resfriado**, **covid-19**, **pneumonia** e **tuberculose**. São transmitidas por gotículas e aerossóis liberados ao tossir, espirrar e falar.",
+    "Outras são **crônicas**, como a **asma**, que estreita as vias aéreas e causa falta de ar, e a **bronquite crônica** e o **enfisema**, muito ligados ao tabagismo e à poluição.",
+    "O **cigarro** é o principal inimigo do sistema respiratório: destrói os cílios que limpam as vias aéreas, danifica os alvéolos e causa câncer de pulmão.",
+    "Para proteger a saúde respiratória: manter a **vacinação** em dia (gripe, covid-19, tuberculose com a BCG), lavar as mãos, cobrir a boca ao tossir, manter ambientes **ventilados**, não fumar e praticar atividade física."
+   ],
+   "pontos": [
+    "Gripe, covid-19, pneumonia e tuberculose são infecciosas.",
+    "Asma, bronquite crônica e enfisema são crônicas.",
+    "O cigarro danifica cílios e alvéolos e causa câncer.",
+    "Vacinas protegem contra várias doenças respiratórias.",
+    "Ambientes ventilados e higiene reduzem a transmissão."
+   ],
+   "prova": [
+    "Você precisa **relacionar doenças do sistema respiratório às suas causas e formas de prevenção**.",
+    "Separe as doenças **transmissíveis** (por microrganismos) das **não transmissíveis** (como asma). Para cada uma, pense em uma forma de prevenção."
+   ],
+   "questoes": [
+    "Cite duas doenças respiratórias infecciosas e como são transmitidas.",
+    "O que acontece com as vias aéreas de uma pessoa com asma?",
+    "Como o cigarro prejudica o sistema respiratório?",
+    "Cite três atitudes que protegem a saúde respiratória."
+   ]
+  },
+  {
+   "tema": "Construção de um modelo de sistema respiratório – Parte 1",
+   "resumo": [
+    "A respiração acontece automaticamente, mas também pode ser controlada. Nesta aula, a turma constrói um **modelo** para entender a **mecânica da respiração**.",
+    "O modelo usa uma **garrafa PET** cortada, que representa a **caixa torácica**; **balões** dentro dela, que representam os **pulmões**; canudos, que representam a **traqueia** e os **brônquios**; e uma membrana de balão esticada no fundo, que representa o **diafragma**.",
+    "Antes de testar, os grupos levantam **hipóteses**: o que vai acontecer com os balões internos quando a membrana do fundo for puxada para baixo? E quando for empurrada para cima?",
+    "Montar o modelo exige cuidado com a vedação: se entrar ar pelas laterais, o modelo não funciona, assim como o tórax precisa ser fechado para a respiração acontecer."
+   ],
+   "pontos": [
+    "Modelos ajudam a entender a mecânica da respiração.",
+    "Garrafa = caixa torácica; balões = pulmões.",
+    "Canudos = traqueia e brônquios; membrana = diafragma.",
+    "As hipóteses são registradas antes do teste.",
+    "O modelo precisa estar bem vedado para funcionar."
+   ],
+   "prova": [
+    "Você precisa **relacionar as estruturas de um modelo às estruturas do sistema respiratório**.",
+    "Em questões com o modelo da garrafa, identifique a peça que representa o **diafragma**: é ela que, ao se mover, faz os \"pulmões\" encherem ou esvaziarem."
+   ],
+   "questoes": [
+    "O que cada parte do modelo representa no corpo humano?",
+    "Qual é a sua hipótese sobre o que acontece quando a membrana é puxada para baixo?",
+    "Por que é importante que o modelo esteja bem vedado?",
+    "Quais são as limitações desse modelo em relação ao corpo real?"
+   ]
+  },
+  {
+   "tema": "Construção de um modelo de sistema respiratório – Parte 2",
+   "resumo": [
+    "Com o modelo pronto, a turma testa as hipóteses. Ao **puxar a membrana para baixo**, o volume dentro da garrafa aumenta, a pressão diminui e os **balões enchem**: isso representa a **inspiração**.",
+    "Ao **soltar ou empurrar a membrana para cima**, o volume diminui, a pressão aumenta e os **balões esvaziam**: isso representa a **expiração**.",
+    "O modelo mostra que os pulmões **não se enchem sozinhos**: eles acompanham as mudanças de volume do tórax, causadas principalmente pelo **diafragma** e pelos músculos entre as costelas.",
+    "Todo modelo tem **limitações**. Os balões não fazem trocas gasosas, a garrafa não se move como as costelas e não há alvéolos. Mesmo assim, o modelo ajuda a entender a ventilação pulmonar."
+   ],
+   "pontos": [
+    "Puxar a membrana para baixo enche os balões (inspiração).",
+    "Soltar a membrana esvazia os balões (expiração).",
+    "Os pulmões acompanham as mudanças de volume do tórax.",
+    "O diafragma é o principal músculo da respiração.",
+    "O modelo não representa as trocas gasosas."
+   ],
+   "prova": [
+    "Você precisa **explicar a ventilação pulmonar** a partir de modelos e esquemas.",
+    "Relacione sempre: **mais volume → menos pressão → ar entra**; **menos volume → mais pressão → ar sai**."
+   ],
+   "questoes": [
+    "O que aconteceu com os balões quando a membrana foi puxada para baixo? Por quê?",
+    "Que movimento respiratório isso representa?",
+    "Por que os pulmões não conseguem se encher sozinhos?",
+    "Cite duas limitações do modelo."
+   ]
+  },
+  {
+   "tema": "O sistema cardiovascular: coração",
+   "resumo": [
+    "O **sistema cardiovascular** transporta oxigênio, nutrientes, hormônios e resíduos pelo corpo. Ele é formado pelo **coração**, pelo **sangue** e pelos **vasos sanguíneos**.",
+    "O **coração** é um órgão muscular, do tamanho aproximado de uma mão fechada, formado pelo **músculo cardíaco**. Ele funciona como uma **bomba** e tem quatro cavidades: dois **átrios**, que recebem o sangue, e dois **ventrículos**, que bombeiam o sangue para fora. **Válvulas** impedem que o sangue volte.",
+    "O lado **direito** do coração recebe o sangue pobre em oxigênio do corpo e o envia aos **pulmões**: é a **pequena circulação** (pulmonar). O lado **esquerdo** recebe o sangue oxigenado dos pulmões e o bombeia para **todo o corpo**: é a **grande circulação** (sistêmica).",
+    "Cada contração (**sístole**) e relaxamento (**diástole**) do coração forma um batimento. Em repouso, um adulto tem cerca de 60 a 100 batimentos por minuto."
+   ],
+   "pontos": [
+    "O sistema cardiovascular é formado por coração, sangue e vasos.",
+    "O coração tem dois átrios e dois ventrículos.",
+    "Válvulas impedem o retorno do sangue.",
+    "Pequena circulação: coração–pulmões–coração.",
+    "Grande circulação: coração–corpo–coração."
+   ],
+   "prova": [
+    "Você precisa **reconhecer os órgãos do sistema cardiovascular** e analisar o funcionamento do coração.",
+    "Guarde: **átrios recebem**, **ventrículos bombeiam**. O lado direito leva sangue aos **pulmões**; o esquerdo, ao **corpo**."
+   ],
+   "questoes": [
+    "Quais são as partes do sistema cardiovascular?",
+    "Qual é a função dos átrios e dos ventrículos?",
+    "Qual é a diferença entre a pequena e a grande circulação?",
+    "O que são sístole e diástole?"
+   ]
+  },
+  {
+   "tema": "O sistema cardiovascular: sangue",
+   "resumo": [
+    "O **sangue** é um tecido líquido que circula pelo corpo. Ele é formado pelo **plasma**, a parte líquida, e pelos **elementos figurados**: hemácias, leucócitos e plaquetas.",
+    "O **plasma** é composto principalmente de água e transporta nutrientes, hormônios, sais e resíduos, como a ureia e o gás carbônico.",
+    "As **hemácias** (glóbulos vermelhos) contêm **hemoglobina**, uma proteína com ferro que transporta o **oxigênio**. Os **leucócitos** (glóbulos brancos) fazem a **defesa** do organismo contra microrganismos. As **plaquetas** participam da **coagulação**, formando o coágulo que interrompe sangramentos.",
+    "As células do sangue são produzidas na **medula óssea vermelha**, no interior de alguns ossos. **Doar sangue** é um ato solidário que salva vidas; no Brasil, podem doar pessoas a partir de 16 anos, com autorização dos responsáveis até os 18."
+   ],
+   "pontos": [
+    "Sangue é formado por plasma e elementos figurados.",
+    "Hemácias transportam oxigênio pela hemoglobina.",
+    "Leucócitos fazem a defesa do organismo.",
+    "Plaquetas participam da coagulação.",
+    "As células do sangue são produzidas na medula óssea."
+   ],
+   "prova": [
+    "Você precisa **analisar a composição do sangue** e a função de cada componente.",
+    "Associe: **oxigênio** = hemácia; **defesa** = leucócito; **coagulação** = plaqueta. Falta de ferro reduz a hemoglobina e causa **anemia**."
+   ],
+   "questoes": [
+    "Do que o sangue é formado?",
+    "Qual é a função das hemácias e qual substância permite essa função?",
+    "Qual é a função dos leucócitos e das plaquetas?",
+    "Onde as células do sangue são produzidas?"
+   ]
+  },
+  {
+   "tema": "O sistema cardiovascular: vasos",
+   "resumo": [
+    "Os **vasos sanguíneos** formam uma rede de tubos por onde o sangue circula. São de três tipos: **artérias**, **veias** e **capilares**.",
+    "As **artérias** levam o sangue **do coração para o corpo**. Têm paredes grossas e elásticas, que suportam a alta pressão do bombeamento. A **aorta** é a maior artéria do corpo. É nas artérias que sentimos o **pulso**.",
+    "As **veias** levam o sangue **do corpo de volta ao coração**. Têm paredes mais finas e, nas pernas, possuem **válvulas** que impedem o sangue de voltar. As veias cavas chegam ao coração.",
+    "Os **capilares** são vasos finíssimos que ligam artérias e veias. Suas paredes têm apenas uma camada de células e é por eles que acontecem as **trocas** de gases, nutrientes e resíduos entre o sangue e as células."
+   ],
+   "pontos": [
+    "Vasos sanguíneos: artérias, veias e capilares.",
+    "Artérias levam sangue do coração para o corpo.",
+    "Veias levam sangue do corpo para o coração.",
+    "Veias das pernas têm válvulas.",
+    "Nos capilares ocorrem as trocas com as células."
+   ],
+   "prova": [
+    "Você precisa **analisar o funcionamento dos vasos sanguíneos** na circulação.",
+    "Pegadinha: artéria **nem sempre** leva sangue oxigenado. A artéria pulmonar leva sangue pobre em oxigênio aos pulmões. O critério é o **sentido**: artéria sai do coração; veia chega ao coração."
+   ],
+   "questoes": [
+    "Quais são os tipos de vasos sanguíneos?",
+    "Qual é a diferença entre artérias e veias quanto ao sentido do sangue e às paredes?",
+    "Por que as veias das pernas têm válvulas?",
+    "Qual é a importância dos capilares?"
+   ]
+  },
+  {
+   "tema": "O sistema imune",
+   "resumo": [
+    "O **sistema imune** (imunitário) defende o organismo contra **agentes invasores**, como vírus, bactérias, fungos e parasitas, e também contra células alteradas.",
+    "A **primeira linha de defesa** são as **barreiras** do corpo: a pele, as mucosas, o muco e os cílios das vias respiratórias, as lágrimas, a saliva e o ácido do estômago.",
+    "Se um invasor passa pelas barreiras, entram em ação os **leucócitos**. Alguns, como os **fagócitos**, englobam e destroem os invasores. A **inflamação**, com vermelhidão, calor, inchaço e dor, e a **febre** fazem parte dessa resposta.",
+    "Os **linfócitos** são leucócitos especializados que reconhecem invasores específicos. O sistema imune também inclui órgãos como a **medula óssea**, o **timo**, o **baço** e os **linfonodos**. Durante uma infecção, os linfócitos se multiplicam nos linfonodos para combater o invasor, e por isso eles incham (as ínguas)."
+   ],
+   "pontos": [
+    "O sistema imune defende o corpo contra invasores.",
+    "Pele e mucosas são a primeira barreira.",
+    "Fagócitos englobam e destroem invasores.",
+    "Inflamação e febre fazem parte da defesa.",
+    "Medula óssea, timo, baço e linfonodos fazem parte do sistema imune."
+   ],
+   "prova": [
+    "Você precisa **analisar o funcionamento do sistema imune**.",
+    "Lembre que a pele e as mucosas são **barreiras** de defesa, e que a febre e a inflamação são **respostas** do corpo, não a doença em si."
+   ],
+   "questoes": [
+    "Qual é a função do sistema imune?",
+    "Quais são as barreiras que formam a primeira linha de defesa do corpo?",
+    "O que fazem os fagócitos?",
+    "Por que os linfonodos incham durante uma infecção?"
+   ]
+  },
+  {
+   "tema": "Funcionamento do sistema imunológico",
+   "resumo": [
+    "A defesa do corpo tem duas formas. A **imunidade inata** é rápida e age da mesma maneira contra qualquer invasor. A **imunidade adaptativa** é mais lenta na primeira vez, mas é **específica** e cria **memória**.",
+    "Na imunidade adaptativa, os **linfócitos** reconhecem **antígenos**, moléculas presentes nos invasores. Os **linfócitos B** produzem **anticorpos**, proteínas que se ligam a um antígeno específico e ajudam a neutralizá-lo. Os **linfócitos T** coordenam a defesa e destroem células infectadas.",
+    "Depois de uma infecção, ficam **células de memória**. Se o mesmo invasor aparecer de novo, a resposta é muito mais rápida e forte, e muitas vezes a pessoa nem adoece.",
+    "As **vacinas** usam esse mecanismo: apresentam ao corpo antígenos ou partes inofensivas do microrganismo, provocando a formação de memória sem a doença. É a **imunização ativa**. O **soro** já traz anticorpos prontos, com efeito rápido, mas passageiro: é a **imunização passiva**."
+   ],
+   "pontos": [
+    "Imunidade inata é rápida e inespecífica.",
+    "Imunidade adaptativa é específica e cria memória.",
+    "Linfócitos B produzem anticorpos contra antígenos.",
+    "Vacinas promovem imunização ativa.",
+    "Soros fornecem anticorpos prontos (imunização passiva)."
+   ],
+   "prova": [
+    "Você precisa **analisar o funcionamento do sistema imunológico** e diferenciar vacina e soro.",
+    "Pegadinha clássica: **vacina previne** e cria memória (ativa); **soro trata** com anticorpos prontos (passiva). Picada de cobra se trata com **soro**."
+   ],
+   "questoes": [
+    "Qual é a diferença entre imunidade inata e adaptativa?",
+    "O que são antígenos e anticorpos?",
+    "Como as vacinas protegem o organismo?",
+    "Qual é a diferença entre vacina e soro? Quando cada um é usado?"
+   ]
+  },
+  {
+   "tema": "Saúde do sistema cardiovascular",
+   "resumo": [
+    "As **doenças cardiovasculares**, como o **infarto** e o **AVC** (acidente vascular cerebral), estão entre as principais causas de morte no Brasil e no mundo.",
+    "Muitas delas estão ligadas à **aterosclerose**: o acúmulo de placas de gordura nas paredes das artérias, que estreita os vasos e dificulta a passagem do sangue. Se uma artéria do coração entope, ocorre o infarto; se uma artéria do cérebro entope ou se rompe, ocorre o AVC.",
+    "Os principais **fatores de risco** são sedentarismo, alimentação rica em gorduras, açúcar e sal, tabagismo, consumo de álcool, obesidade, estresse, pressão alta, diabetes e colesterol elevado. A herança familiar também influencia.",
+    "A **prevenção** inclui atividade física regular, alimentação baseada em alimentos in natura, não fumar, dormir bem e fazer consultas periódicas. Os sinais de infarto e AVC exigem **atendimento imediato**: ligue **192** (SAMU)."
+   ],
+   "pontos": [
+    "Infarto e AVC estão entre as principais causas de morte.",
+    "Aterosclerose é o acúmulo de gordura nas artérias.",
+    "Sedentarismo, má alimentação e tabagismo são fatores de risco.",
+    "Atividade física e boa alimentação previnem doenças cardiovasculares.",
+    "Em caso de infarto ou AVC, ligue 192."
+   ],
+   "prova": [
+    "Você precisa **relacionar hábitos de vida à saúde do sistema cardiovascular**.",
+    "Em situações-problema, identifique os **fatores de risco** presentes e proponha **mudanças de hábito**. Diferencie: infarto atinge o **coração**; AVC atinge o **cérebro**."
+   ],
+   "questoes": [
+    "O que é aterosclerose?",
+    "Qual é a diferença entre infarto e AVC?",
+    "Cite quatro fatores de risco para doenças cardiovasculares.",
+    "Que mudanças de hábito podem prevenir essas doenças?"
+   ]
+  },
+  {
+   "tema": "Doenças crônicas não transmissíveis (DCNTs)",
+   "resumo": [
+    "As **doenças crônicas não transmissíveis (DCNTs)** não passam de uma pessoa para outra e se desenvolvem ao longo de muito tempo. As principais são as **doenças cardiovasculares**, o **diabetes**, o **câncer** e as **doenças respiratórias crônicas**.",
+    "Elas são responsáveis pela maior parte das mortes no Brasil. Muitas estão ligadas a **fatores de risco modificáveis**: tabagismo, consumo de álcool, alimentação inadequada, sedentarismo e obesidade.",
+    "O **diabetes tipo 2** ocorre quando o corpo não usa bem a **insulina**, hormônio que controla o açúcar no sangue, e está muito ligado à obesidade e ao sedentarismo. O **tipo 1** ocorre quando o pâncreas não produz insulina e costuma surgir na infância ou adolescência.",
+    "Embora apareçam mais em adultos, as DCNTs começam a se formar com os **hábitos da juventude**. Pesquisas mostram que jovens têm muitos comportamentos de risco. Por isso a prevenção deve começar cedo."
+   ],
+   "pontos": [
+    "DCNTs não são transmitidas entre pessoas.",
+    "Principais: cardiovasculares, diabetes, câncer e respiratórias crônicas.",
+    "São a principal causa de morte no Brasil.",
+    "Tabagismo, álcool, má alimentação e sedentarismo são fatores de risco.",
+    "Os hábitos da juventude influenciam o risco futuro."
+   ],
+   "prova": [
+    "Você precisa **relacionar as DCNTs a fatores de risco e hábitos de vida**.",
+    "Diferencie: doença **transmissível** é causada por microrganismo que passa entre pessoas; **DCNT** está ligada a hábitos, genética e ambiente."
+   ],
+   "questoes": [
+    "O que são doenças crônicas não transmissíveis? Dê exemplos.",
+    "Quais são os principais fatores de risco para as DCNTs?",
+    "Qual é a diferença entre diabetes tipo 1 e tipo 2?",
+    "Por que a prevenção das DCNTs deve começar na juventude?"
+   ]
+  },
+  {
+   "tema": "Pressão arterial",
+   "resumo": [
+    "A **pressão arterial** é a força que o sangue exerce sobre as paredes das artérias. Ela é medida em **milímetros de mercúrio (mmHg)** com dois valores: a **sistólica** (máxima), quando o coração se contrai, e a **diastólica** (mínima), quando relaxa.",
+    "Uma pressão considerada normal para adultos fica em torno de **120 por 80 mmHg**, conhecida popularmente como \"12 por 8\".",
+    "A **hipertensão** (pressão alta) ocorre quando a pressão fica elevada de forma constante, em geral a partir de 140 por 90 mmHg. Ela costuma **não dar sintomas**, por isso é chamada de \"inimiga silenciosa\", mas sobrecarrega o coração e aumenta o risco de infarto, AVC e problemas nos rins.",
+    "O consumo excessivo de **sal** (sódio), o sedentarismo, a obesidade, o álcool, o estresse e a herança familiar aumentam o risco. Medir a pressão regularmente, reduzir o sal e fazer atividade física ajudam a prevenir e controlar a hipertensão."
+   ],
+   "pontos": [
+    "Pressão arterial é a força do sangue nas artérias.",
+    "É medida em mmHg: sistólica e diastólica.",
+    "O valor normal fica em torno de 120 por 80 mmHg.",
+    "A hipertensão costuma não dar sintomas.",
+    "Excesso de sal aumenta o risco de pressão alta."
+   ],
+   "prova": [
+    "Você precisa **relacionar a pressão arterial a hábitos de vida** e à saúde cardiovascular.",
+    "Em questões com valores, lembre que **sistólica** é o número maior e **diastólica** o menor. A hipertensão é perigosa justamente por **não ter sintomas**."
+   ],
+   "questoes": [
+    "O que é pressão arterial?",
+    "O que significam os valores sistólico e diastólico?",
+    "Por que a hipertensão é chamada de \"inimiga silenciosa\"?",
+    "Cite três hábitos que ajudam a prevenir a pressão alta."
+   ]
+  },
+  {
+   "tema": "Campanha sobre doenças crônicas não transmissíveis – Parte 1",
+   "resumo": [
+    "Pesquisas indicam que jovens adultos apresentam muitos **comportamentos de risco** para as DCNTs, como sedentarismo, alimentação com ultraprocessados, tabagismo e consumo de álcool. Por isso campanhas de conscientização voltadas aos jovens são importantes.",
+    "Uma ferramenta comum em campanhas é a **cartilha**: um material com textos curtos e imagens, em linguagem acessível, que pode ser impresso ou digital.",
+    "Nesta aula, os grupos começam a planejar uma cartilha sobre a prevenção de uma DCNT. É preciso definir o **tema**, o **público-alvo**, as **informações principais** e as **fontes confiáveis** que serão usadas, como o Ministério da Saúde.",
+    "Uma boa campanha explica o problema, mostra os fatores de risco, sugere atitudes de prevenção possíveis no dia a dia e usa uma linguagem que o público entende."
+   ],
+   "pontos": [
+    "Jovens têm muitos comportamentos de risco para DCNTs.",
+    "Cartilhas usam textos curtos, imagens e linguagem acessível.",
+    "É preciso definir tema, público e fontes confiáveis.",
+    "A campanha deve sugerir atitudes possíveis no dia a dia.",
+    "Fontes oficiais garantem informações corretas."
+   ],
+   "prova": [
+    "Você precisa **relacionar as DCNTs a fatores de risco** e reconhecer estratégias de prevenção.",
+    "Em questões sobre campanhas, prefira mensagens com **informação confiável** e **ações práticas**."
+   ],
+   "questoes": [
+    "Por que campanhas sobre DCNTs voltadas aos jovens são importantes?",
+    "O que é uma cartilha e quais são suas características?",
+    "Qual DCNT seu grupo escolheu e qual é o público-alvo da campanha?",
+    "Que fontes confiáveis vocês vão usar? Por quê?"
+   ]
+  },
+  {
+   "tema": "Campanha sobre doenças crônicas não transmissíveis – Parte 2",
+   "resumo": [
+    "Nesta aula, os grupos finalizam e **apresentam** suas cartilhas sobre a prevenção das DCNTs.",
+    "Uma cartilha eficaz tem um **título** atraente, explica de forma simples o que é a doença, apresenta os principais **fatores de risco**, lista **atitudes de prevenção** e indica onde buscar ajuda, como as Unidades Básicas de Saúde.",
+    "O uso de **imagens**, ícones e exemplos do cotidiano facilita a compreensão. Dados e números devem vir de fontes confiáveis e ser citados.",
+    "Após as apresentações, a turma reflete sobre como divulgar as cartilhas na escola e na comunidade e sobre quais hábitos cada um pode mudar para reduzir o próprio risco."
+   ],
+   "pontos": [
+    "Uma cartilha eficaz tem título, explicação, riscos e prevenção.",
+    "Deve indicar onde buscar ajuda.",
+    "Imagens e exemplos facilitam a compreensão.",
+    "Dados devem vir de fontes confiáveis.",
+    "A divulgação amplia o alcance da campanha."
+   ],
+   "prova": [
+    "Você precisa **relacionar hábitos de vida à prevenção das DCNTs**.",
+    "Ao avaliar uma campanha, observe se ela é **clara**, **baseada em evidências** e se propõe **ações concretas**."
+   ],
+   "questoes": [
+    "Quais elementos uma cartilha de saúde deve conter?",
+    "Por que é importante citar as fontes das informações?",
+    "Como a cartilha do seu grupo pode ser divulgada na comunidade?",
+    "Que hábito você pretende mudar depois desta campanha?"
+   ]
+  }
+ ]
+}

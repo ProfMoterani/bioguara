@@ -41,15 +41,18 @@
     selAula.disabled = !selBim.value; btnGerar.disabled = true;
   });
   selAula.addEventListener('change', function(){ btnGerar.disabled = !selAula.value; });
+  B.carregarRespostas();
   btnGerar.addEventListener('click', function(){
     var lista = selAula.value === 'todas'
       ? filtradas().filter(function(a){ return String(a.bimestre) === selBim.value; })
       : aulas.filter(function(a){ return a.url === selAula.value; });
-    var cards = [];
-    lista.forEach(function(a){ cards = cards.concat(B.cardsDaAula(a)); });
-    var n = B.adicionarFlashcards(cards);
-    B.toast(n ? n + ' flashcards criados.' : 'Esses flashcards já existiam.');
-    reiniciarEstudo(); render();
+    B.carregarRespostas().then(function(resp){
+      var cards = [];
+      lista.forEach(function(a){ cards = cards.concat(B.cardsDaAula(a, resp)); });
+      var n = B.adicionarFlashcards(cards);
+      B.toast(n ? n + ' flashcards criados.' : 'Esses flashcards já existiam.');
+      reiniciarEstudo(); render();
+    });
   });
 
   /* ---------- cartão próprio ---------- */
@@ -118,6 +121,22 @@
   });
   $('clearCards').addEventListener('click', function(){
     if (confirm('Apagar todos os flashcards deste navegador?')){ save([]); reiniciarEstudo(); render(); }
+  });
+
+
+  /* Atualiza cartões antigos (criados antes das respostas) com a resposta específica */
+  B.carregarRespostas().then(function(resp){
+    var cards = load(), mudou = false;
+    B.carregarIndice().then(function(aulas){
+      cards.forEach(function(c){
+        if (!c.url || !resp[c.url] || !/^Confira /.test(c.b || '')) return;
+        var a = aulas.filter(function(x){ return x.url === c.url; })[0];
+        if (!a) return;
+        var i = (a.questoes || []).indexOf(c.f);
+        if (i > -1 && resp[c.url][i]) { c.b = resp[c.url][i]; mudou = true; }
+      });
+      if (mudou) { save(cards); reiniciarEstudo(); render(); }
+    });
   });
 
   reiniciarEstudo(); render();

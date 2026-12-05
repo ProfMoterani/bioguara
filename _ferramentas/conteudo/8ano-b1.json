@@ -1,0 +1,633 @@
+{
+ "serie": "8",
+ "turma": "8º Ano",
+ "disciplina": "Ciências",
+ "slug": "ciencias",
+ "bimestre": 1,
+ "aulas": [
+  {
+   "tema": "Adolescência",
+   "resumo": [
+    "A **adolescência** é a fase de transição entre a infância e a vida adulta. Do ponto de vista biológico, ela é marcada pelo desenvolvimento **físico, mental, emocional, sexual e social**.",
+    "As mudanças no corpo que aparecem nessa fase são causadas pela **puberdade**. Mas a adolescência é mais ampla: envolve também novas formas de pensar, de se relacionar e de enxergar o próprio futuro.",
+    "Não existe uma definição única do que é ser adolescente. O que se espera de um jovem muda de acordo com a **cultura**, a **época** e as **condições de vida**. Em algumas sociedades, os jovens assumem responsabilidades adultas muito cedo; em outras, estudam por mais tempo antes de trabalhar.",
+    "É comum sentir insegurança diante de tantas mudanças. Refletir sobre os próprios desejos, talentos e o que ainda é preciso aprender ajuda a atravessar essa fase com mais confiança."
+   ],
+   "pontos": [
+    "Adolescência é a transição entre a infância e a vida adulta.",
+    "Envolve mudanças físicas, mentais, emocionais, sexuais e sociais.",
+    "As mudanças corporais são causadas pela puberdade.",
+    "O significado de ser adolescente varia entre culturas e épocas.",
+    "Refletir sobre desejos e talentos ajuda a lidar com a fase."
+   ],
+   "prova": [
+    "Você precisa **reconhecer as características biopsicossociais da adolescência**.",
+    "Atenção: adolescência **não é o mesmo** que puberdade. A puberdade é a parte biológica; a adolescência inclui também os aspectos psicológicos e sociais."
+   ],
+   "questoes": [
+    "O que é a adolescência do ponto de vista biológico?",
+    "Por que não existe uma única definição de adolescência?",
+    "Qual é a relação entre adolescência e puberdade?",
+    "Cite dois talentos que você tem e uma coisa que gostaria de aprender nos próximos anos."
+   ]
+  },
+  {
+   "tema": "Puberdade",
+   "resumo": [
+    "A **puberdade** é o conjunto de **mudanças biológicas** que preparam o corpo para a vida adulta e para a reprodução. Ela costuma acontecer no início da adolescência, mas a idade varia de pessoa para pessoa.",
+    "Essas mudanças são comandadas por **hormônios**. Nas pessoas com sistema genital feminino, ocorrem o crescimento das mamas, o alargamento dos quadris, o aparecimento de pelos e a **primeira menstruação** (menarca).",
+    "Nas pessoas com sistema genital masculino, ocorrem o crescimento dos testículos e do pênis, o engrossamento da voz, o aumento da massa muscular, o aparecimento de pelos e as primeiras **ejaculações**.",
+    "Em todos, há o **estirão de crescimento**, aumento da produção de suor e de oleosidade da pele, o que pode causar acne. Sentir-se diferente ou desconfortável com a nova aparência é comum. Cada corpo tem seu próprio ritmo, e comparar-se com os outros não ajuda."
+   ],
+   "pontos": [
+    "Puberdade é o conjunto de mudanças biológicas da adolescência.",
+    "As mudanças são comandadas por hormônios.",
+    "A menarca é a primeira menstruação.",
+    "O estirão de crescimento e o aumento da oleosidade da pele são comuns.",
+    "Cada corpo tem seu próprio ritmo."
+   ],
+   "prova": [
+    "Você precisa **reconhecer as transformações do corpo na puberdade** e sua relação com os hormônios.",
+    "Se a questão disser que a puberdade acontece na mesma idade para todos, desconfie: o início **varia** de pessoa para pessoa."
+   ],
+   "questoes": [
+    "O que é puberdade?",
+    "O que comanda as mudanças do corpo na puberdade?",
+    "Cite duas mudanças que acontecem em todos os adolescentes.",
+    "Por que não faz sentido comparar o próprio corpo com o de colegas da mesma idade?"
+   ]
+  },
+  {
+   "tema": "Desenvolvimento dos sistemas nervoso e endócrino",
+   "resumo": [
+    "O corpo funciona de forma coordenada. Os principais responsáveis por esse controle são o **sistema nervoso** e o **sistema endócrino**, que atuam juntos.",
+    "O sistema nervoso tem uma parte **central** (encéfalo e medula espinal) e uma **periférica** (nervos e gânglios). Ele transmite informações por **impulsos nervosos**, de forma muito rápida.",
+    "O **sistema endócrino** é formado por **glândulas** que liberam **hormônios** no sangue. Os hormônios chegam a diferentes órgãos e regulam funções como crescimento, metabolismo e reprodução. Sua ação é mais lenta e duradoura que a dos impulsos nervosos.",
+    "Na puberdade, a **hipófise**, comandada pelo encéfalo, estimula as **gônadas**: os **ovários** passam a produzir estrogênio e progesterona, e os **testículos**, testosterona. Esses hormônios causam as características sexuais secundárias. O encéfalo também continua amadurecendo durante toda a adolescência."
+   ],
+   "pontos": [
+    "Os sistemas nervoso e endócrino controlam o corpo juntos.",
+    "O sistema nervoso usa impulsos nervosos, de ação rápida.",
+    "O sistema endócrino usa hormônios, de ação mais lenta e duradoura.",
+    "A hipófise estimula ovários e testículos na puberdade.",
+    "Estrogênio, progesterona e testosterona causam as mudanças da puberdade."
+   ],
+   "prova": [
+    "Você precisa **relacionar os sistemas nervoso e endócrino às transformações da puberdade**.",
+    "Diferencie: impulso nervoso é **rápido** e vai por nervos; hormônio é **mais lento** e vai pelo sangue. Associe ovários a estrogênio e progesterona e testículos a testosterona."
+   ],
+   "questoes": [
+    "Quais sistemas são os principais responsáveis pelo controle do corpo?",
+    "O que são hormônios e como chegam aos órgãos?",
+    "Compare a forma de atuação do sistema nervoso e do sistema endócrino.",
+    "Quais hormônios são produzidos pelos ovários e pelos testículos?"
+   ]
+  },
+  {
+   "tema": "Reprodução assexuada",
+   "resumo": [
+    "Todo processo de reprodução depende da **divisão celular**. As células guardam o material genético (**DNA**) e se dividem para formar novas células. A divisão pode ser por **mitose** ou por **meiose**.",
+    "Na **mitose**, uma célula origina duas células **idênticas** à original. É assim que o corpo cresce e repara tecidos, e é a base da **reprodução assexuada**.",
+    "Na reprodução assexuada, um único indivíduo gera descendentes **geneticamente iguais** a ele, sem a união de gametas. Exemplos: a **divisão binária** das bactérias, o **brotamento** das leveduras e das hidras, a **fragmentação** das planárias e a reprodução de plantas por **estacas** e mudas.",
+    "A vantagem é a rapidez: muitos descendentes em pouco tempo e sem precisar de parceiro. A desvantagem é a **pouca variabilidade genética**: se o ambiente mudar, todos os indivíduos podem ser afetados da mesma forma. Bactérias que se multiplicam rápido podem até ser usadas para degradar plástico."
+   ],
+   "pontos": [
+    "A reprodução depende da divisão celular.",
+    "Na mitose, uma célula forma duas células idênticas.",
+    "Reprodução assexuada não envolve gametas.",
+    "Exemplos: divisão binária, brotamento, fragmentação e estaquia.",
+    "Vantagem: rapidez; desvantagem: pouca variabilidade genética."
+   ],
+   "prova": [
+    "Você precisa **comparar os tipos de reprodução** e reconhecer a influência da reprodução assexuada na variabilidade genética.",
+    "Se a questão falar em descendentes **idênticos** ao genitor e sem gametas, é reprodução **assexuada**. Lembre que pouca variação genética deixa a população mais vulnerável a mudanças no ambiente."
+   ],
+   "questoes": [
+    "Qual é a diferença entre mitose e meiose quanto às células formadas?",
+    "O que caracteriza a reprodução assexuada?",
+    "Cite três exemplos de reprodução assexuada.",
+    "Qual é a principal desvantagem da reprodução assexuada? Explique."
+   ]
+  },
+  {
+   "tema": "Reprodução sexuada",
+   "resumo": [
+    "A maioria das nossas características é determinada pelo **material genético** herdado dos pais. Mas não somos cópias idênticas deles. A explicação está na **reprodução sexuada**.",
+    "Na reprodução sexuada, o novo indivíduo surge da combinação do material genético de **dois genitores**. Cada um produz **gametas**, células reprodutivas formadas por **meiose**, que têm metade do material genético das outras células do corpo.",
+    "Na **fecundação**, um gameta masculino se une a um gameta feminino e forma o **zigoto** (célula-ovo), que tem material genético completo: metade de cada genitor. Por mitoses sucessivas, o zigoto origina um organismo com trilhões de células.",
+    "A meiose embaralha o material genético e a fecundação combina genitores diferentes. Isso gera **variabilidade genética**: irmãos são diferentes entre si e a espécie tem mais chances de se adaptar a mudanças no ambiente."
+   ],
+   "pontos": [
+    "A reprodução sexuada combina o material genético de dois genitores.",
+    "Gametas são formados por meiose e têm metade do material genético.",
+    "A fecundação une dois gametas e forma o zigoto.",
+    "O zigoto se desenvolve por mitoses.",
+    "A reprodução sexuada gera variabilidade genética."
+   ],
+   "prova": [
+    "Você precisa **comparar a reprodução sexuada e a assexuada** e relacioná-las à variabilidade genética.",
+    "Pegadinha: gameta tem **metade** do material genético; zigoto tem o material **completo**. A variabilidade é a grande vantagem da reprodução sexuada."
+   ],
+   "questoes": [
+    "Por que os filhos são parecidos, mas não idênticos aos pais?",
+    "O que são gametas e como são formados?",
+    "O que é a fecundação e o que ela origina?",
+    "Por que a reprodução sexuada aumenta as chances de sobrevivência de uma espécie?"
+   ]
+  },
+  {
+   "tema": "Cuidado parental e sucesso reprodutivo",
+   "resumo": [
+    "Produzir gametas e descendentes exige muita **energia**. As espécies seguem estratégias diferentes para garantir que seus filhotes sobrevivam.",
+    "Algumas espécies produzem **muitos descendentes** e não cuidam deles, como muitos peixes e anfíbios que liberam milhares de ovos na água. A maioria morre, mas alguns sobrevivem pela grande quantidade.",
+    "Outras produzem **poucos descendentes** e investem tempo e energia neles: é o **cuidado parental**. Ele inclui proteger, alimentar, aquecer e ensinar os filhotes. O peixe-palhaço protege seus ovos; aves chocam e alimentam os filhotes; mamíferos amamentam.",
+    "O cuidado parental é uma **vantagem evolutiva** porque aumenta a sobrevivência da prole. Em geral, quanto mais dependentes os filhotes são ao nascer, como os seres humanos, mais longo e complexo é o cuidado."
+   ],
+   "pontos": [
+    "Reproduzir exige muita energia.",
+    "Algumas espécies têm muitos filhotes e não cuidam deles.",
+    "Outras têm poucos filhotes e investem em cuidado parental.",
+    "Cuidado parental aumenta a sobrevivência da prole.",
+    "Filhotes mais dependentes recebem cuidados mais longos."
+   ],
+   "prova": [
+    "Você precisa **relacionar as estratégias reprodutivas ao sucesso reprodutivo** das espécies.",
+    "Em comparações, associe: **muitos filhotes + pouco cuidado** ou **poucos filhotes + muito cuidado**. As duas estratégias podem dar certo."
+   ],
+   "questoes": [
+    "O que é cuidado parental? Dê exemplos.",
+    "Por que algumas espécies produzem milhares de ovos?",
+    "Por que o cuidado parental é considerado uma vantagem evolutiva?",
+    "Compare a estratégia reprodutiva de um peixe que libera milhares de ovos com a de um mamífero."
+   ]
+  },
+  {
+   "tema": "Estratégias de reprodução das plantas",
+   "resumo": [
+    "As plantas podem ser classificadas pela presença de **vasos condutores** de seiva, **sementes**, **flores** e **frutos**. A maioria tem raiz, caule e folhas.",
+    "As **briófitas**, como os musgos, são pequenas, **não têm vasos condutores** e vivem em locais úmidos. As **pteridófitas**, como as samambaias, **têm vasos condutores**, mas não têm sementes nem flores.",
+    "Briófitas e pteridófitas se reproduzem por **esporos** e dependem de **água** para que o gameta masculino chegue ao feminino. Nas samambaias, os esporos ficam em pontinhos sob as folhas, os soros.",
+    "As **gimnospermas** têm sementes, mas não têm flores nem frutos. As **angiospermas** têm sementes, flores e frutos e são o grupo mais diverso. A semente foi uma grande novidade, pois protege e alimenta o embrião e permite que as plantas vivam longe da água."
+   ],
+   "pontos": [
+    "Briófitas: sem vasos condutores (musgos).",
+    "Pteridófitas: com vasos, sem sementes (samambaias).",
+    "Briófitas e pteridófitas se reproduzem por esporos e dependem de água.",
+    "Gimnospermas: sementes sem frutos.",
+    "Angiospermas: sementes, flores e frutos."
+   ],
+   "prova": [
+    "Você precisa **comparar as estratégias de reprodução dos grupos de plantas**.",
+    "Monte a sequência de novidades: **vasos** (pteridófitas), **sementes** (gimnospermas), **flores e frutos** (angiospermas). Musgo não tem vaso; samambaia não tem semente."
+   ],
+   "questoes": [
+    "Quais critérios são usados para classificar as plantas?",
+    "Por que os musgos são pequenos e vivem em locais úmidos?",
+    "Como as samambaias se reproduzem?",
+    "Por que a semente foi importante para as plantas ocuparem ambientes secos?"
+   ]
+  },
+  {
+   "tema": "Reprodução das gimnospermas e angiospermas",
+   "resumo": [
+    "Gimnospermas e angiospermas se reproduzem por **sementes** e **não dependem de água** para a fecundação, pois o gameta masculino é levado pelo **grão de pólen**. Por isso conseguem viver até em ambientes secos, como a Caatinga.",
+    "As **gimnospermas** têm sementes \"nuas\", sem fruto (do grego gymnós, nu, e spérma, semente). As estruturas reprodutivas ficam em **estróbilos**, as pinhas. O pólen é levado pelo vento. Exemplos: **araucária**, pinheiro, sequoia e ginkgo. O pinhão é a semente da araucária.",
+    "As **angiospermas** têm **flores**. A parte masculina é o **estame**, que produz o pólen; a parte feminina é o **pistilo** (ou carpelo), que contém o ovário com os óvulos. Depois da **polinização** e da fecundação, o óvulo vira **semente** e o ovário se desenvolve em **fruto**.",
+    "O fruto protege a semente e ajuda na sua **dispersão**: muitos são comidos por animais, que espalham as sementes em suas fezes. Outros são levados pelo vento ou pela água."
+   ],
+   "pontos": [
+    "Gimnospermas e angiospermas não dependem de água para a fecundação.",
+    "Gimnospermas têm sementes nuas em estróbilos (pinhas).",
+    "Na flor, o estame produz pólen e o pistilo contém os óvulos.",
+    "Após a fecundação, o óvulo vira semente e o ovário vira fruto.",
+    "O fruto protege e ajuda a dispersar a semente."
+   ],
+   "prova": [
+    "Você precisa **comparar os processos reprodutivos das plantas com sementes**.",
+    "Pegadinha: o pinhão **não é fruto**, é semente de gimnosperma. Na flor, lembre: **ovário vira fruto**, **óvulo vira semente**."
+   ],
+   "questoes": [
+    "Por que gimnospermas e angiospermas conseguem viver em ambientes secos?",
+    "O que significa dizer que as gimnospermas têm sementes nuas?",
+    "Quais são as partes masculina e feminina de uma flor?",
+    "Como se forma um fruto e qual é a sua importância para a planta?"
+   ]
+  },
+  {
+   "tema": "O papel dos polinizadores",
+   "resumo": [
+    "**Polinização** é o transporte do **grão de pólen** da parte masculina para a parte feminina de uma flor. Sem ela, a maioria das plantas com flores não forma sementes nem frutos.",
+    "Os **agentes polinizadores** podem ser **abióticos**, como o vento e a água, ou **bióticos**, como abelhas, borboletas, besouros, beija-flores e morcegos. Ao visitar flores em busca de néctar ou pólen, esses animais carregam pólen grudado no corpo para outras flores.",
+    "Muitas flores têm características que atraem seus polinizadores: cores vivas, perfume e néctar atraem insetos e aves; flores que abrem à noite atraem morcegos e mariposas. Planta e polinizador se beneficiam.",
+    "Nas regiões tropicais, cerca de **94%** das plantas são polinizadas por animais. A polinização mantém a **biodiversidade** e a **produção de alimentos**, como frutas, café e muitas hortaliças. O desmatamento e o uso de agrotóxicos ameaçam as abelhas e outros polinizadores."
+   ],
+   "pontos": [
+    "Polinização é o transporte do pólen até a parte feminina da flor.",
+    "Polinizadores podem ser abióticos (vento, água) ou bióticos (animais).",
+    "Cores, cheiros e néctar atraem polinizadores.",
+    "Cerca de 94% das plantas tropicais dependem de animais.",
+    "Agrotóxicos e desmatamento ameaçam os polinizadores."
+   ],
+   "prova": [
+    "Você precisa **reconhecer a importância dos polinizadores** para a reprodução das plantas e para a produção de alimentos.",
+    "Em questões sobre o desaparecimento das abelhas, relacione com a **queda na produção de frutos e sementes** e com a perda de biodiversidade."
+   ],
+   "questoes": [
+    "O que é polinização?",
+    "Diferencie polinizadores abióticos e bióticos, com exemplos.",
+    "Como algumas flores atraem seus polinizadores?",
+    "Quais seriam as consequências do desaparecimento das abelhas?"
+   ]
+  },
+  {
+   "tema": "Saúde reprodutiva: sistema genital",
+   "resumo": [
+    "O **sistema genital** (ou reprodutor) realiza a reprodução humana. Ele é diferente nos corpos feminino e masculino e tem órgãos internos e externos.",
+    "No **sistema genital feminino**, os **ovários** produzem os óvulos e os hormônios estrogênio e progesterona. As **tubas uterinas** ligam os ovários ao **útero** e é nelas que normalmente ocorre a fecundação. O útero abriga o embrião durante a gestação. A **vagina** liga o útero ao exterior, e a parte externa é chamada de **vulva**.",
+    "No **sistema genital masculino**, os **testículos**, protegidos pelo escroto, produzem os **espermatozoides** e a testosterona. Os espermatozoides passam pelo **epidídimo** e pelos **ductos deferentes** e se misturam a secreções das **glândulas** (vesículas seminais e próstata), formando o **sêmen**, que sai pela **uretra**, no **pênis**.",
+    "A cada ciclo, geralmente um óvulo é liberado. Se não houver fecundação, a camada interna do útero se descama e ocorre a **menstruação**. Conhecer o próprio corpo e fazer consultas de saúde faz parte do autocuidado."
+   ],
+   "pontos": [
+    "Ovários produzem óvulos e hormônios femininos.",
+    "A fecundação ocorre normalmente na tuba uterina.",
+    "O útero abriga o embrião durante a gestação.",
+    "Testículos produzem espermatozoides e testosterona.",
+    "Sem fecundação, ocorre a menstruação."
+   ],
+   "prova": [
+    "Você precisa **identificar as principais estruturas e funções do sistema genital** humano.",
+    "Associe órgão e função: **ovário** produz óvulo; **tuba** é local da fecundação; **útero** abriga o embrião; **testículo** produz espermatozoide."
+   ],
+   "questoes": [
+    "Qual é a função dos ovários e dos testículos?",
+    "Onde normalmente ocorre a fecundação?",
+    "Descreva o caminho dos espermatozoides desde os testículos até a saída do corpo.",
+    "Por que ocorre a menstruação?"
+   ]
+  },
+  {
+   "tema": "Prevenção e autocuidado",
+   "resumo": [
+    "**Comportamento de risco** é qualquer atitude que possa trazer danos à saúde ou à vida. Uma relação sexual **desprotegida** expõe as pessoas a **infecções sexualmente transmissíveis (IST)** e a uma **gravidez não planejada**, que podem mudar o projeto de vida.",
+    "O termo **IST** substituiu \"DST\" porque uma pessoa pode ter e transmitir uma infecção **mesmo sem sintomas**. As IST são causadas por vírus, bactérias ou outros microrganismos e transmitidas principalmente pelo contato sexual sem proteção.",
+    "O **autocuidado** envolve conhecer o próprio corpo, buscar informação em fontes confiáveis, conversar com adultos de confiança e profissionais de saúde e tomar decisões no **seu tempo**, sem pressão de ninguém.",
+    "A **camisinha** (preservativo) é o único método que protege ao mesmo tempo contra IST e gravidez. As **vacinas** contra HPV e hepatite B, oferecidas pelo SUS, também previnem infecções. As Unidades Básicas de Saúde atendem adolescentes com sigilo."
+   ],
+   "pontos": [
+    "Relação desprotegida expõe a IST e à gravidez não planejada.",
+    "IST pode existir sem sintomas.",
+    "Autocuidado inclui informação, diálogo e decisões sem pressão.",
+    "A camisinha protege contra IST e gravidez.",
+    "Vacinas contra HPV e hepatite B estão disponíveis no SUS."
+   ],
+   "prova": [
+    "Você precisa **diferenciar métodos de prevenção** e relacioná-los à proteção contra IST e gravidez.",
+    "Lembre: a camisinha é o método que protege contra **as duas coisas**. A pílula evita gravidez, mas **não** protege contra IST."
+   ],
+   "questoes": [
+    "O que é um comportamento de risco?",
+    "Por que se usa o termo IST em vez de DST?",
+    "Cite três atitudes de autocuidado na adolescência.",
+    "Qual método previne ao mesmo tempo IST e gravidez?"
+   ]
+  },
+  {
+   "tema": "Infecções sexualmente transmissíveis (IST)",
+   "resumo": [
+    "As **IST** são causadas por **vírus**, **bactérias**, fungos ou outros parasitas que entram no organismo durante a relação sexual ou pelo contato com secreções e sangue contaminados. Algumas também passam da mãe para o bebê na gestação ou no parto.",
+    "Alguns sinais são coceira, corrimento, verrugas, bolhas, feridas, ínguas e ardência ao urinar. Mas muitas IST **não dão sintomas** por um longo tempo, por isso os testes são importantes.",
+    "Exemplos: causadas por **vírus**, HIV, HPV, herpes genital e hepatite B; causadas por **bactérias**, sífilis, gonorreia e clamídia; causada por **protozoário**, tricomoníase. As bacterianas têm tratamento com antibióticos; as virais podem ser controladas, e algumas prevenidas por vacina.",
+    "Conhecer as IST serve para **prevenir e buscar tratamento**, nunca para discriminar alguém. A prevenção inclui camisinha, vacinação e testagem, oferecidas gratuitamente pelo SUS."
+   ],
+   "pontos": [
+    "IST são causadas por vírus, bactérias e outros microrganismos.",
+    "Muitas IST não apresentam sintomas.",
+    "HIV, HPV e hepatite B são virais; sífilis e gonorreia são bacterianas.",
+    "Algumas IST passam da mãe para o bebê.",
+    "Camisinha, vacinas e testes previnem e controlam as IST."
+   ],
+   "prova": [
+    "Você precisa **associar as principais IST aos seus agentes causadores** e às formas de prevenção.",
+    "Separe por agente: antibiótico só funciona contra IST **bacteriana**. A ausência de sintomas não significa ausência de infecção."
+   ],
+   "questoes": [
+    "Como as IST podem ser transmitidas?",
+    "Por que é importante fazer testes mesmo sem sintomas?",
+    "Classifique como virais ou bacterianas: HIV, sífilis, HPV, gonorreia.",
+    "Quais são as principais formas de prevenção das IST?"
+   ]
+  },
+  {
+   "tema": "HPV",
+   "resumo": [
+    "O **HPV** (papilomavírus humano) é um vírus muito comum, transmitido principalmente pelo contato sexual, inclusive o contato de pele com pele na região genital. Existem muitos tipos de HPV.",
+    "Na maioria das pessoas, o organismo elimina o vírus sozinho, sem sintomas. Alguns tipos causam **verrugas genitais**. Outros, quando a infecção persiste por anos, podem causar **câncer**, principalmente o **câncer do colo do útero**, e também de pênis, ânus e garganta.",
+    "A principal forma de prevenção é a **vacina contra o HPV**, oferecida gratuitamente pelo SUS para meninas e meninos de **9 a 14 anos**. A vacina funciona melhor quando aplicada antes do início da vida sexual.",
+    "A camisinha reduz o risco de transmissão, mas não protege totalmente, porque o vírus pode estar em áreas não cobertas. O exame **preventivo** (Papanicolau) detecta alterações no colo do útero antes que virem câncer."
+   ],
+   "pontos": [
+    "HPV é um vírus transmitido principalmente pelo contato sexual.",
+    "Muitas infecções desaparecem sem sintomas.",
+    "Alguns tipos causam verrugas; outros podem causar câncer.",
+    "A vacina é gratuita no SUS para jovens de 9 a 14 anos.",
+    "O exame preventivo detecta alterações no colo do útero."
+   ],
+   "prova": [
+    "Você precisa **associar o HPV à sua prevenção**, em especial a vacinação.",
+    "Destaque: a vacina contra o HPV previne **câncer**. Ela é indicada para **meninas e meninos**, de preferência antes do início da vida sexual."
+   ],
+   "questoes": [
+    "O que é o HPV e como é transmitido?",
+    "Qual doença grave pode estar associada à infecção persistente pelo HPV?",
+    "Quem pode tomar a vacina contra o HPV no SUS?",
+    "Por que a vacina é recomendada antes do início da vida sexual?"
+   ]
+  },
+  {
+   "tema": "Sífilis",
+   "resumo": [
+    "A **sífilis** é uma IST causada pela **bactéria** *Treponema pallidum*. É transmitida pela relação sexual sem camisinha e também da gestante para o bebê, a **sífilis congênita**.",
+    "A doença tem fases. Na **sífilis primária**, surge uma ferida indolor, geralmente na região genital, que desaparece sozinha. Na **secundária**, aparecem manchas pelo corpo, inclusive nas palmas das mãos e plantas dos pés. Depois, a sífilis pode ficar anos sem sintomas e, se não tratada, atingir coração, ossos e sistema nervoso.",
+    "Como os sintomas somem, muitas pessoas acham que estão curadas. Por isso o **teste rápido**, disponível no SUS, é tão importante.",
+    "A sífilis tem **cura** com **antibiótico** (penicilina), e os parceiros também devem ser tratados. No pré-natal, toda gestante deve fazer o teste, pois o tratamento evita a sífilis congênita. O Brasil registrou aumento de casos nos últimos anos."
+   ],
+   "pontos": [
+    "A sífilis é causada por uma bactéria.",
+    "É transmitida por relação sexual e da gestante para o bebê.",
+    "A ferida inicial desaparece, mas a infecção continua.",
+    "O teste rápido é gratuito no SUS.",
+    "Tem cura com antibiótico; os parceiros também devem ser tratados."
+   ],
+   "prova": [
+    "Você precisa **associar a sífilis ao seu agente causador, às formas de transmissão e ao tratamento**.",
+    "Pegadinha: o desaparecimento da ferida **não significa cura**. Por ser bacteriana, a sífilis é tratada com **antibiótico**."
+   ],
+   "questoes": [
+    "Qual é o agente causador da sífilis?",
+    "O que é sífilis congênita e como pode ser evitada?",
+    "Por que muitas pessoas não percebem que estão com sífilis?",
+    "Como a sífilis é tratada?"
+   ]
+  },
+  {
+   "tema": "HIV/Aids",
+   "resumo": [
+    "O **HIV** (vírus da imunodeficiência humana) ataca células de defesa do corpo, os **linfócitos T CD4**. Sem tratamento, o sistema imune enfraquece e a pessoa pode desenvolver a **aids**, quando surgem doenças oportunistas.",
+    "Ter HIV **não é o mesmo** que ter aids. Com tratamento, a pessoa vive com o vírus por muitos anos sem desenvolver a doença.",
+    "O HIV é transmitido pelo **sangue**, pelo **sêmen**, pelas **secreções vaginais** e pelo **leite materno**: relação sexual sem camisinha, compartilhamento de seringas e da mãe para o bebê. **Não** se transmite por abraço, beijo no rosto, aperto de mão, talheres, piscina ou picada de inseto.",
+    "Não há cura, mas o **tratamento antirretroviral**, gratuito no SUS, controla o vírus. Quando a carga viral fica indetectável, a pessoa **não transmite** o HIV pela relação sexual. A prevenção inclui camisinha, testagem e PrEP e PEP. O preconceito contra pessoas com HIV é uma violação de direitos."
+   ],
+   "pontos": [
+    "O HIV ataca células de defesa do corpo.",
+    "Ter HIV não é o mesmo que ter aids.",
+    "Transmissão: sangue, sêmen, secreções vaginais e leite materno.",
+    "Abraço, talheres e picada de inseto não transmitem o HIV.",
+    "O tratamento gratuito controla o vírus; carga indetectável não transmite."
+   ],
+   "prova": [
+    "Você precisa **associar o HIV às formas de transmissão e prevenção** e combater informações falsas.",
+    "Muito cobrado: identificar o que **não transmite** o HIV. E lembrar que a aids é a fase avançada da infecção sem tratamento."
+   ],
+   "questoes": [
+    "O que o HIV faz no organismo?",
+    "Qual é a diferença entre ter HIV e ter aids?",
+    "Cite formas de transmissão e situações que não transmitem o HIV.",
+    "Como o tratamento antirretroviral mudou a vida das pessoas com HIV?"
+   ]
+  },
+  {
+   "tema": "Métodos contraceptivos",
+   "resumo": [
+    "**Métodos contraceptivos** são usados para evitar uma gravidez não planejada. A escolha deve ser feita com orientação de profissionais de saúde e é uma **responsabilidade compartilhada**.",
+    "Os **métodos de barreira** impedem o encontro dos espermatozoides com o óvulo. A **camisinha masculina** e a **feminina** são os únicos que também protegem contra **IST**. Os **métodos hormonais**, como pílula, injeção e implante, impedem principalmente a ovulação.",
+    "O **DIU** é um pequeno dispositivo colocado no útero por um profissional de saúde. Também há métodos definitivos, como laqueadura e vasectomia, indicados para adultos. A **pílula do dia seguinte** é de emergência e não deve ser usada como método de rotina: tem uma dose alta de hormônios e é menos eficaz que os métodos regulares.",
+    "Métodos \"comportamentais\", como a tabelinha e o coito interrompido, **falham muito**. A **dupla proteção**, camisinha mais outro método, é a forma mais segura. O SUS oferece camisinhas e métodos contraceptivos gratuitamente."
+   ],
+   "pontos": [
+    "Métodos contraceptivos evitam gravidez não planejada.",
+    "Camisinha é o único método que também protege contra IST.",
+    "Métodos hormonais impedem principalmente a ovulação.",
+    "Pílula do dia seguinte é só para emergências.",
+    "Dupla proteção: camisinha mais outro método."
+   ],
+   "prova": [
+    "Você precisa **diferenciar os métodos contraceptivos** quanto ao funcionamento e à proteção contra IST.",
+    "Classifique: **barreira** impede o encontro dos gametas; **hormonal** impede a ovulação. Só a camisinha protege contra IST."
+   ],
+   "questoes": [
+    "Para que servem os métodos contraceptivos?",
+    "Qual é a diferença entre métodos de barreira e hormonais?",
+    "Por que a pílula do dia seguinte não deve ser usada como método de rotina?",
+    "O que é dupla proteção e por que ela é recomendada?"
+   ]
+  },
+  {
+   "tema": "Projeto de vida – Parte 1",
+   "resumo": [
+    "\"O que você quer ser quando crescer?\" Imaginar o futuro é o ponto de partida do **projeto de vida**: uma forma de planejar e tornar possível o que está por vir.",
+    "Um projeto de vida reúne **sonhos**, **metas** e **objetivos** e as **estratégias** para alcançá-los. Ele inclui estudos e trabalho, mas também relações, saúde, lazer e o tipo de pessoa que queremos ser.",
+    "Antes de pensar no amanhã, é preciso conhecer **quem somos hoje**: nossos interesses, talentos, valores e dificuldades.",
+    "Um bom planejamento define metas com **prazos** (curto, médio e longo prazo) e passos concretos. O projeto não é fixo: pode e deve ser revisto à medida que crescemos e as circunstâncias mudam."
+   ],
+   "pontos": [
+    "Projeto de vida é o planejamento do futuro.",
+    "Reúne sonhos, metas, objetivos e estratégias.",
+    "Começa pelo autoconhecimento.",
+    "Metas precisam de prazos e passos concretos.",
+    "O projeto pode ser revisto ao longo da vida."
+   ],
+   "prova": [
+    "Você precisa **relacionar decisões sobre saúde e comportamento ao projeto de vida**.",
+    "Em questões de interpretação, identifique como uma escolha, como cuidar da saúde ou continuar os estudos, **aproxima ou afasta** uma pessoa das suas metas."
+   ],
+   "questoes": [
+    "O que é um projeto de vida?",
+    "Por que o autoconhecimento é importante para construir um projeto de vida?",
+    "Qual é a diferença entre metas de curto, médio e longo prazo?",
+    "Liste três planos para o seu futuro e um passo que você pode dar agora para cada um."
+   ]
+  },
+  {
+   "tema": "Projeto de vida – Parte 2",
+   "resumo": [
+    "Algumas situações podem mudar muito um projeto de vida, como uma **gravidez na adolescência**. Ela pode interromper os estudos, exigir trabalho precoce e trazer riscos à saúde da jovem e do bebê.",
+    "O **planejamento familiar** é o conjunto de ações que garante às pessoas o direito de decidir **quantos filhos** ter e **quando**, com acesso a métodos contraceptivos, pré-natal, assistência ao parto e prevenção de IST. É um direito garantido pela **Lei nº 9.263/1996** e oferecido pelo **SUS**.",
+    "A contracepção é responsabilidade **de todos os envolvidos**, não só da mulher. Conhecer os métodos e conversar sobre eles faz parte de decisões responsáveis.",
+    "Retomar o projeto de vida da aula anterior ajuda a perceber como as escolhas de hoje, inclusive sobre saúde sexual e reprodutiva, influenciam o futuro."
+   ],
+   "pontos": [
+    "Uma gravidez na adolescência pode alterar o projeto de vida.",
+    "Planejamento familiar é decidir quantos filhos ter e quando.",
+    "O planejamento familiar é um direito garantido por lei e pelo SUS.",
+    "A contracepção é uma responsabilidade compartilhada.",
+    "Escolhas de hoje influenciam o futuro."
+   ],
+   "prova": [
+    "Você precisa **relacionar a saúde reprodutiva e o planejamento familiar ao projeto de vida**.",
+    "Lembre que o planejamento familiar inclui mais que contracepção: **pré-natal, parto e prevenção de IST**. E que a responsabilidade é **compartilhada**."
+   ],
+   "questoes": [
+    "Como uma gravidez na adolescência pode afetar o projeto de vida?",
+    "O que é planejamento familiar?",
+    "Quais serviços de planejamento familiar o SUS oferece?",
+    "Por que a contracepção deve ser uma responsabilidade compartilhada?"
+   ]
+  },
+  {
+   "tema": "Vulnerabilidade",
+   "resumo": [
+    "**Vulnerabilidade** é o estado de quem está **exposto a riscos** sem proteção suficiente. No campo da saúde, ela depende dos fatores que deixam uma pessoa ou grupo mais exposto e dos **recursos** que têm para se proteger.",
+    "Uma pessoa pode ser mais vulnerável por suas **características pessoais**, pelas **condições socioeconômicas**, pelo **contexto** em que vive ou pelo **atendimento** que recebe ou deixa de receber.",
+    "Segundo o Unicef, cerca de **6 em cada 10** crianças e adolescentes no Brasil vivem em situação de pobreza, considerando a falta de acesso a renda, educação, saneamento, moradia e outros direitos.",
+    "A **vulnerabilidade socioambiental** aparece quando populações ocupam áreas de risco, como encostas e margens de rios, sujeitas a deslizamentos e enchentes. Reduzir a vulnerabilidade exige **políticas públicas** e redes de apoio, como escola, família, serviços de saúde e assistência social."
+   ],
+   "pontos": [
+    "Vulnerabilidade é estar exposto a riscos sem proteção.",
+    "Depende de fatores pessoais, sociais, do contexto e do atendimento.",
+    "Muitas crianças e adolescentes brasileiros vivem em pobreza.",
+    "Vulnerabilidade socioambiental envolve áreas de risco.",
+    "Políticas públicas e redes de apoio reduzem a vulnerabilidade."
+   ],
+   "prova": [
+    "Você precisa **relacionar fatores sociais e econômicos à exposição a riscos à saúde**.",
+    "Em situações-problema, identifique **o risco** e **a falta de proteção**. Vulnerabilidade não é culpa da pessoa: depende muito do acesso a direitos."
+   ],
+   "questoes": [
+    "O que é vulnerabilidade?",
+    "Cite quatro fatores que podem tornar uma pessoa mais vulnerável.",
+    "O que é vulnerabilidade socioambiental? Dê um exemplo.",
+    "Como escola, família e serviços públicos podem reduzir a vulnerabilidade dos jovens?"
+   ]
+  },
+  {
+   "tema": "Diferentes manifestações da sexualidade humana",
+   "resumo": [
+    "A **sexualidade** não se resume aos órgãos genitais ou às relações sexuais. Ela envolve sentimentos, afeto, relações, valores, cultura, saúde e a forma como cada pessoa se percebe. Acompanha cada pessoa por **toda a vida**.",
+    "A sexualidade tem várias **dimensões**. A **biológica** inclui o corpo e seu funcionamento. A **sociocultural** envolve os costumes e as normas de cada sociedade. A **afetiva** está ligada aos sentimentos e vínculos. A **ética** envolve respeito, consentimento e responsabilidade nas relações.",
+    "As pessoas vivem e expressam a sexualidade de **maneiras diversas**. Reconhecer essa diversidade é importante para a convivência e para a saúde emocional de todos.",
+    "A escola é um espaço de diálogo para **combater o preconceito**, a discriminação e a violência. Relações saudáveis são baseadas em **respeito**, **consentimento** e liberdade: ninguém deve ser pressionado a fazer algo que não deseja."
+   ],
+   "pontos": [
+    "Sexualidade envolve corpo, sentimentos, cultura e valores.",
+    "Tem dimensões biológica, sociocultural, afetiva e ética.",
+    "As pessoas expressam a sexualidade de formas diversas.",
+    "Respeito e consentimento são a base de relações saudáveis.",
+    "Combater o preconceito protege a saúde de todos."
+   ],
+   "prova": [
+    "Você precisa **reconhecer as dimensões da sexualidade humana** e a importância do respeito à diversidade.",
+    "Se a questão reduzir a sexualidade apenas ao aspecto biológico, ela está incompleta. Lembre do **consentimento** como princípio das relações."
+   ],
+   "questoes": [
+    "Por que a sexualidade não se resume às relações sexuais?",
+    "Quais são as dimensões da sexualidade? Explique uma delas.",
+    "Por que o respeito à diversidade é importante na escola?",
+    "O que significa consentimento em uma relação?"
+   ]
+  },
+  {
+   "tema": "O que são drogas?",
+   "resumo": [
+    "**Drogas** são substâncias que, ao entrar no organismo, alteram o funcionamento do corpo ou da mente. As **psicoativas** (ou psicotrópicas) atuam no **sistema nervoso central** e modificam a percepção, as emoções e o comportamento.",
+    "As drogas podem ser **lícitas**, permitidas por lei, como o álcool, o tabaco e alguns medicamentos, ou **ilícitas**, proibidas, como a maconha, a cocaína e o crack. Ser lícita **não significa ser segura**.",
+    "Também podem ser classificadas pelo efeito: **estimulantes** aceleram o sistema nervoso (nicotina, cocaína, anfetaminas); **depressoras** diminuem sua atividade (álcool, solventes, calmantes); **perturbadoras** ou alucinógenas alteram a percepção da realidade (LSD, alguns cogumelos).",
+    "Medicamentos também são drogas e só devem ser usados com orientação médica. A **automedicação** pode causar intoxicações e dependência."
+   ],
+   "pontos": [
+    "Drogas alteram o funcionamento do corpo ou da mente.",
+    "Psicoativas atuam no sistema nervoso central.",
+    "Lícitas são permitidas por lei; ilícitas são proibidas.",
+    "Estimulantes, depressoras e perturbadoras têm efeitos diferentes.",
+    "Medicamentos só devem ser usados com orientação médica."
+   ],
+   "prova": [
+    "Você precisa **analisar os efeitos das substâncias psicoativas** e classificá-las.",
+    "Pegadinha: o álcool é uma droga **depressora**, mesmo que a pessoa pareça animada no início. E lícito não é sinônimo de seguro."
+   ],
+   "questoes": [
+    "O que são drogas psicoativas?",
+    "Qual é a diferença entre drogas lícitas e ilícitas? Dê exemplos.",
+    "Classifique como estimulante ou depressora: álcool, nicotina, cocaína, solventes.",
+    "Por que a automedicação é perigosa?"
+   ]
+  },
+  {
+   "tema": "Efeitos das drogas no organismo",
+   "resumo": [
+    "As drogas psicoativas agem nas **sinapses**, alterando a liberação ou a ação dos **neurotransmissores**. Muitas estimulam o **sistema de recompensa** do cérebro, que produz sensação de prazer, e por isso a pessoa tende a repetir o uso.",
+    "Com o uso frequente, surge a **tolerância**: é preciso uma quantidade maior para obter o mesmo efeito. Também pode surgir a **dependência**, física ou psicológica, em que a pessoa sente necessidade da droga e tem sintomas de **abstinência** quando para.",
+    "Os efeitos imediatos incluem alteração da atenção, da memória, da coordenação e do julgamento, o que aumenta o risco de **acidentes**, violência e comportamentos de risco. A longo prazo, as drogas podem danificar o fígado, o coração, os pulmões e o próprio cérebro.",
+    "Na adolescência, o cérebro ainda está em **desenvolvimento**, principalmente as áreas ligadas ao planejamento e ao controle dos impulsos. Por isso os jovens são mais vulneráveis aos efeitos e à dependência."
+   ],
+   "pontos": [
+    "Drogas alteram os neurotransmissores nas sinapses.",
+    "Muitas ativam o sistema de recompensa do cérebro.",
+    "Tolerância: precisar de mais droga para o mesmo efeito.",
+    "Dependência e abstinência são consequências do uso frequente.",
+    "O cérebro adolescente é mais vulnerável."
+   ],
+   "prova": [
+    "Você precisa **analisar os efeitos das drogas no sistema nervoso** e na saúde.",
+    "Diferencie: **tolerância** é precisar de doses maiores; **dependência** é não conseguir ficar sem; **abstinência** são os sintomas ao parar."
+   ],
+   "questoes": [
+    "Como as drogas psicoativas atuam no sistema nervoso?",
+    "O que é o sistema de recompensa e qual é sua relação com as drogas?",
+    "Explique a diferença entre tolerância, dependência e abstinência.",
+    "Por que os adolescentes são mais vulneráveis aos efeitos das drogas?"
+   ]
+  },
+  {
+   "tema": "Tabagismo e alcoolismo",
+   "resumo": [
+    "O **tabaco** contém **nicotina**, uma droga estimulante que causa dependência rapidamente. A fumaça do cigarro tem milhares de substâncias tóxicas, dezenas delas cancerígenas, além do monóxido de carbono.",
+    "O **tabagismo** causa câncer de pulmão, boca e garganta, enfisema, bronquite crônica, infarto e AVC. O **fumante passivo**, que respira a fumaça dos outros, também corre riscos. O **cigarro eletrônico** (vape) também contém nicotina e substâncias tóxicas e não é seguro; sua venda é proibida no Brasil.",
+    "O **álcool** é uma droga **depressora** do sistema nervoso. Em pequenas doses, pode causar euforia; em doses maiores, perda de coordenação, sonolência e até coma alcoólico. O consumo frequente pode levar ao **alcoolismo**, uma doença, e causar cirrose no fígado, problemas no coração e no cérebro.",
+    "No Brasil, a venda de álcool e cigarro para menores de **18 anos** é **proibida**. Álcool e direção não combinam: o álcool está ligado a muitos acidentes de trânsito e episódios de violência."
+   ],
+   "pontos": [
+    "A nicotina é estimulante e causa dependência rapidamente.",
+    "O tabagismo causa câncer, doenças respiratórias e cardíacas.",
+    "Fumante passivo e usuário de vape também correm riscos.",
+    "O álcool é depressor e pode causar alcoolismo e cirrose.",
+    "A venda de álcool e cigarro a menores de 18 anos é proibida."
+   ],
+   "prova": [
+    "Você precisa **analisar os efeitos do tabaco e do álcool na saúde**.",
+    "Lembre: nicotina é **estimulante**; álcool é **depressor**. Cigarro eletrônico **não é** alternativa segura."
+   ],
+   "questoes": [
+    "Por que o cigarro causa dependência?",
+    "Cite três doenças relacionadas ao tabagismo.",
+    "O que é o fumante passivo?",
+    "Quais são os efeitos do álcool no organismo a curto e a longo prazo?"
+   ]
+  },
+  {
+   "tema": "Prevenção ao uso de drogas",
+   "resumo": [
+    "A **prevenção** ao uso de drogas é um trabalho **coletivo**: envolve família, escola, comunidade, serviços de saúde e governo.",
+    "Alguns **fatores de risco** aumentam a chance de uso: curiosidade, pressão do grupo, problemas familiares, falta de informação e facilidade de acesso. **Fatores de proteção** diminuem essa chance: vínculos familiares fortes, boas amizades, participação em esportes e atividades culturais, projeto de vida e informação confiável.",
+    "Saber dizer **não** à pressão do grupo é uma habilidade importante. Quem tem metas claras e se sente acolhido tem mais facilidade para fazer escolhas saudáveis.",
+    "Quem já usa drogas precisa de **acolhimento**, e não de preconceito. O SUS oferece tratamento nos **CAPS AD** (Centros de Atenção Psicossocial Álcool e Drogas), e grupos de apoio ajudam na recuperação."
+   ],
+   "pontos": [
+    "Prevenção é responsabilidade coletiva.",
+    "Pressão do grupo e falta de informação são fatores de risco.",
+    "Vínculos, atividades e projeto de vida são fatores de proteção.",
+    "Saber dizer não à pressão do grupo é uma habilidade importante.",
+    "O SUS oferece tratamento nos CAPS AD."
+   ],
+   "prova": [
+    "Você precisa **relacionar o uso de drogas a fatores de risco e de proteção** e reconhecer formas de prevenção.",
+    "Em questões sobre prevenção, prefira ações que **acolhem e informam**, em vez de apenas punir ou assustar."
+   ],
+   "questoes": [
+    "Por que a prevenção ao uso de drogas deve ser coletiva?",
+    "Cite dois fatores de risco e dois fatores de proteção.",
+    "Como você poderia responder a uma pressão do grupo para usar drogas?",
+    "Onde uma pessoa que usa drogas pode buscar ajuda pelo SUS?"
+   ]
+  }
+ ]
+}

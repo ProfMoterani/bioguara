@@ -1,0 +1,504 @@
+{
+"serie": "8", "turma": "8º Ano", "disciplina": "Ciências", "slug": "ciencias", "bimestre": 3,
+"aulas": [
+{"tema": "Astronomia",
+ "resumo": [
+  "Antes dos relógios e mapas, a observação do céu servia para **marcar o tempo**, **orientar viagens** e organizar atividades como o plantio e a pesca. O movimento do Sol indicava as horas e as direções; as fases da Lua marcavam os meses.",
+  "A **Astronomia** é a ciência que estuda o Universo: os **corpos celestes** (estrelas, planetas, luas, cometas e asteroides), as **galáxias** e os **fenômenos** que acontecem no espaço, como eclipses e explosões de estrelas.",
+  "As **estrelas** têm luz própria, como o Sol. Os **planetas** e as **luas** são iluminados. **Cometas** são corpos de gelo e poeira que formam uma cauda ao se aproximar do Sol; **asteroides** são corpos rochosos menores. O Sistema Solar faz parte da galáxia **Via Láctea**.",
+  "A observação do céu impulsionou o desenvolvimento da Ciência e de tecnologias, como telescópios, satélites e o GPS. Diferentes povos, inclusive os indígenas brasileiros, construíram seus próprios conhecimentos astronômicos."
+ ],
+ "pontos": [
+  "A observação do céu ajudava a marcar o tempo e orientar viagens.",
+  "Astronomia é a ciência que estuda o Universo.",
+  "Estrelas têm luz própria; planetas e luas são iluminados.",
+  "O Sistema Solar faz parte da Via Láctea.",
+  "A astronomia impulsionou tecnologias como satélites e GPS."
+ ],
+ "prova": [
+  "Você precisa **reconhecer as características dos corpos celestes** e a importância da astronomia.",
+  "Diferencie cometa (gelo e poeira, com cauda) de asteroide (rochoso). Lembre que muitos povos usavam o céu como **calendário**."
+ ],
+ "questoes": [
+  "Como a observação do céu ajudava os povos antigos?",
+  "O que a Astronomia estuda?",
+  "Qual é a diferença entre estrelas e planetas quanto à luz?",
+  "Cite uma tecnologia desenvolvida a partir dos estudos astronômicos."
+ ]},
+
+{"tema": "Movimentos da Terra",
+ "resumo": [
+  "A Terra realiza dois movimentos principais. Na **rotação**, ela gira em torno do próprio eixo, de **oeste para leste**, em cerca de **24 horas**. Esse movimento causa a **sucessão dos dias e das noites** e o movimento aparente do Sol no céu.",
+  "Na **translação**, a Terra gira ao redor do Sol em uma órbita **elíptica**, levando cerca de **365 dias e 6 horas**. As horas acumuladas formam o dia 29 de fevereiro dos **anos bissextos**.",
+  "O **eixo da Terra** é inclinado cerca de **23,5 graus** em relação ao plano da órbita e mantém essa inclinação durante a translação.",
+  "A combinação da inclinação do eixo com a translação faz com que a luz do Sol atinja os hemisférios de forma diferente ao longo do ano, dando origem às **estações**. A rotação também explica os **fusos horários**: lugares diferentes da Terra estão em horas diferentes."
+ ],
+ "pontos": [
+  "Rotação: giro da Terra em torno do próprio eixo, em cerca de 24 h.",
+  "A rotação causa os dias, as noites e os fusos horários.",
+  "Translação: volta ao redor do Sol, em cerca de 365 dias e 6 h.",
+  "O eixo da Terra é inclinado cerca de 23,5 graus.",
+  "Inclinação e translação causam as estações."
+ ],
+ "prova": [
+  "Você precisa **diferenciar os movimentos de rotação e translação** e suas consequências.",
+  "Associe: **dia e noite** = rotação; **ano e estações** = translação com eixo inclinado. Fusos horários também vêm da rotação."
+ ],
+ "questoes": [
+  "Quais são os dois principais movimentos da Terra? Quanto dura cada um?",
+  "Qual movimento explica o dia e a noite?",
+  "Por que existe o ano bissexto?",
+  "Por que, quando é dia no Brasil, é noite no Japão?"
+ ]},
+
+{"tema": "Estações do ano",
+ "resumo": [
+  "As **estações do ano** acontecem por causa da **inclinação do eixo** da Terra combinada com o movimento de **translação**, e **não** pela distância entre a Terra e o Sol.",
+  "Por causa da inclinação, em uma parte do ano o **Hemisfério Sul** recebe os raios solares de forma mais direta e por mais horas: é **verão** no Sul e inverno no Norte. Seis meses depois, a situação se inverte.",
+  "Os **solstícios** marcam o início do verão e do inverno. No solstício de verão ocorre o **dia mais longo** do ano; no de inverno, o mais curto. No Hemisfério Sul, o solstício de verão é por volta de **21 de dezembro** e o de inverno, por volta de **21 de junho**.",
+  "Os **equinócios** marcam o início da primavera e do outono, por volta de **20 de março** e **22 de setembro**. Nesses dias, os dois hemisférios recebem iluminação parecida e o dia e a noite têm durações quase iguais. Perto do Equador, as estações são pouco marcadas; perto dos polos, são muito marcadas."
+ ],
+ "pontos": [
+  "As estações resultam da inclinação do eixo e da translação.",
+  "As estações são opostas nos dois hemisférios.",
+  "Solstícios iniciam o verão e o inverno.",
+  "Equinócios iniciam a primavera e o outono.",
+  "Perto do Equador, as estações são pouco marcadas."
+ ],
+ "prova": [
+  "Você precisa **analisar o papel da inclinação do eixo e da translação na ocorrência das estações do ano**.",
+  "Pegadinha mais comum: dizer que o verão ocorre porque a Terra está **mais perto do Sol**. Se fosse assim, seria verão nos dois hemisférios ao mesmo tempo."
+ ],
+ "questoes": [
+  "Por que existem as estações do ano?",
+  "Por que as estações são opostas nos hemisférios Norte e Sul?",
+  "O que acontece nos solstícios e nos equinócios?",
+  "Por que as estações são pouco percebidas na região do Equador?"
+ ]},
+
+{"tema": "Observação da Lua",
+ "resumo": [
+  "A **Lua** é o único satélite natural da Terra. Ela **não tem luz própria**: a parte que vemos iluminada é a que reflete a luz do Sol.",
+  "Observando a Lua por várias noites seguidas, percebemos que sua **aparência muda**: a parte iluminada cresce, fica completa, diminui e some. Também muda o horário em que ela nasce e se põe, cerca de 50 minutos mais tarde a cada dia.",
+  "A Lua pode ser vista também **durante o dia**, principalmente nas fases de quarto crescente e quarto minguante.",
+  "Registrar as observações, com data, horário, posição no céu e desenho da forma, é uma prática científica que permite encontrar **padrões**. Povos antigos usavam esses padrões para criar **calendários lunares**."
+ ],
+ "pontos": [
+  "A Lua é o satélite natural da Terra.",
+  "A Lua reflete a luz do Sol.",
+  "A aparência da Lua muda ao longo dos dias.",
+  "A Lua também pode ser vista de dia.",
+  "Registros sistemáticos revelam padrões."
+ ],
+ "prova": [
+  "Você precisa **analisar as fases da Lua a partir das posições relativas** de Sol, Terra e Lua.",
+  "Lembre que ver a Lua de dia é normal e que ela **não tem luz própria**."
+ ],
+ "questoes": [
+  "Por que vemos parte da Lua iluminada?",
+  "O que muda na Lua quando a observamos por vários dias seguidos?",
+  "É possível ver a Lua durante o dia? Explique.",
+  "Por que é importante registrar data e horário nas observações da Lua?"
+ ]},
+
+{"tema": "Movimentos da Lua",
+ "resumo": [
+  "A Lua realiza movimentos no **sistema Sol-Terra-Lua**. Na **rotação**, ela gira em torno do próprio eixo. Na **revolução**, ela gira ao redor da Terra. Além disso, acompanha a Terra em sua **translação** ao redor do Sol.",
+  "A rotação e a revolução da Lua duram o mesmo tempo, cerca de **27 dias**. Por isso a Lua mostra sempre **a mesma face** para a Terra. A face que não vemos não é escura: ela também é iluminada pelo Sol em parte do mês.",
+  "Como a Terra também se move ao redor do Sol, a Lua leva cerca de **29,5 dias** para voltar à mesma fase. Esse período é a base do **mês lunar**.",
+  "A gravidade da Lua também influencia a Terra: é a principal responsável pelas **marés**, a subida e a descida do nível do mar ao longo do dia."
+ ],
+ "pontos": [
+  "A Lua faz rotação, revolução e acompanha a translação da Terra.",
+  "Rotação e revolução duram cerca de 27 dias.",
+  "Por isso a Lua mostra sempre a mesma face.",
+  "O ciclo das fases dura cerca de 29,5 dias.",
+  "A gravidade da Lua causa as marés."
+ ],
+ "prova": [
+  "Você precisa **relacionar os movimentos da Lua aos fenômenos observados da Terra**.",
+  "Explique a mesma face pela **igualdade** entre rotação e revolução. Lembre que as marés são causadas principalmente pela **gravidade da Lua**."
+ ],
+ "questoes": [
+  "Quais são os movimentos da Lua?",
+  "Por que vemos sempre a mesma face da Lua?",
+  "Quanto tempo dura o ciclo das fases da Lua?",
+  "Qual é a relação entre a Lua e as marés?"
+ ]},
+
+{"tema": "Fases da Lua",
+ "resumo": [
+  "O Sol ilumina sempre **metade da Lua**. As **fases** são as diferentes partes dessa metade iluminada que conseguimos ver da Terra, de acordo com a posição da Lua em sua volta ao redor da Terra.",
+  "Na **lua nova**, a Lua está entre a Terra e o Sol e sua face iluminada está voltada para o Sol: não a vemos. No **quarto crescente**, vemos metade da face iluminada, e a parte clara aumenta a cada noite.",
+  "Na **lua cheia**, a Terra está entre o Sol e a Lua, e vemos toda a face iluminada. No **quarto minguante**, vemos novamente metade, e a parte clara diminui a cada noite.",
+  "O ciclo completo dura cerca de **29,5 dias**. As fases **não** são causadas pela sombra da Terra: isso só acontece nos eclipses."
+ ],
+ "pontos": [
+  "O Sol ilumina sempre metade da Lua.",
+  "As fases dependem da posição da Lua em relação à Terra e ao Sol.",
+  "Lua nova: face iluminada voltada para o Sol, não a vemos.",
+  "Lua cheia: vemos toda a face iluminada.",
+  "As fases não são causadas pela sombra da Terra."
+ ],
+ "prova": [
+  "Você precisa **analisar as fases da Lua a partir das posições relativas** de Sol, Terra e Lua.",
+  "Em esquemas, identifique: Lua **entre** Terra e Sol = nova; Terra **entre** Sol e Lua = cheia. Pegadinha: fase não é sombra da Terra."
+ ],
+ "questoes": [
+  "Por que a Lua apresenta fases?",
+  "Qual é a posição da Lua na fase nova? E na cheia?",
+  "Qual é a diferença entre quarto crescente e quarto minguante?",
+  "Uma pessoa diz que as fases acontecem por causa da sombra da Terra. Ela está certa? Explique."
+ ]},
+
+{"tema": "Eclipse lunar e solar",
+ "resumo": [
+  "Os **eclipses** acontecem quando Sol, Terra e Lua ficam **alinhados** e um astro bloqueia a luz que chegaria ao outro. Formam-se a **umbra**, sombra total, e a **penumbra**, sombra parcial.",
+  "No **eclipse solar**, a **Lua fica entre o Sol e a Terra** e projeta sua sombra sobre uma região do planeta. Só ocorre na **lua nova**. Quem está na umbra vê um eclipse total; na penumbra, um eclipse parcial. **Nunca** se deve olhar diretamente para o Sol.",
+  "No **eclipse lunar**, a **Terra fica entre o Sol e a Lua** e projeta sua sombra sobre ela. Só ocorre na **lua cheia** e pode ser visto de todo o lado noturno da Terra. No eclipse total, a Lua costuma ficar avermelhada.",
+  "Os eclipses **não acontecem todo mês** porque a órbita da Lua é um pouco inclinada em relação à órbita da Terra. Na maioria dos meses, a Lua passa um pouco acima ou abaixo da linha Sol-Terra."
+ ],
+ "pontos": [
+  "Eclipses ocorrem com o alinhamento Sol-Terra-Lua.",
+  "Eclipse solar: Lua entre o Sol e a Terra, na lua nova.",
+  "Eclipse lunar: Terra entre o Sol e a Lua, na lua cheia.",
+  "Umbra é sombra total; penumbra, sombra parcial.",
+  "Eclipses não ocorrem todo mês por causa da inclinação da órbita lunar."
+ ],
+ "prova": [
+  "Você precisa **diferenciar os eclipses solar e lunar** a partir das posições dos astros.",
+  "Se perguntarem por que não há eclipse todo mês, a resposta é a **inclinação da órbita da Lua**. Guarde quem fica no meio em cada eclipse."
+ ],
+ "questoes": [
+  "Qual é a posição de Sol, Terra e Lua em um eclipse solar? E em um lunar?",
+  "Em quais fases da Lua ocorrem os eclipses solar e lunar?",
+  "Qual é a diferença entre umbra e penumbra?",
+  "Por que não ocorrem eclipses todos os meses?"
+ ]},
+
+{"tema": "Caixa lunar",
+ "resumo": [
+  "Nesta aula, a turma constrói uma **caixa lunar**, um modelo que permite observar as **fases da Lua**. É uma caixa fechada com uma bolinha no centro representando a Lua e uma fonte de luz representando o Sol.",
+  "Pequenos **furos** nas laterais da caixa permitem olhar a bolinha de **ângulos diferentes**. Cada furo corresponde a uma posição da Lua em relação ao Sol e ao observador na Terra.",
+  "Olhando por cada furo, vemos uma parte diferente da metade iluminada da bolinha: toda escura (lua nova), metade iluminada (quartos crescente e minguante) ou toda iluminada (lua cheia).",
+  "O modelo mostra que as fases dependem do **ângulo** entre o Sol, a Lua e o observador. Assim como outros modelos, ele simplifica a realidade: não está em escala e a luz não vem de tão longe quanto a do Sol."
+ ],
+ "pontos": [
+  "A caixa lunar é um modelo das fases da Lua.",
+  "A bolinha representa a Lua; a luz, o Sol.",
+  "Cada furo mostra a Lua de um ângulo diferente.",
+  "As fases dependem do ângulo Sol–Lua–observador.",
+  "O modelo simplifica a realidade e não está em escala."
+ ],
+ "prova": [
+  "Você precisa **analisar as fases da Lua a partir das posições relativas** dos astros.",
+  "Use o modelo como raciocínio: o que muda entre as fases não é a Lua, e sim **o ângulo de onde a vemos**."
+ ],
+ "questoes": [
+  "O que representa cada parte da caixa lunar?",
+  "Por que a caixa precisa ter furos em posições diferentes?",
+  "O que você viu ao olhar pelo furo do lado da fonte de luz? Que fase isso representa?",
+  "Quais são as limitações desse modelo?"
+ ]},
+
+{"tema": "Clima e tempo",
+ "resumo": [
+  "**Tempo** e **clima** são conceitos diferentes. O **tempo** é o estado da atmosfera em um **momento** e lugar específicos: \"hoje está chovendo\", \"amanhã fará frio\". Ele muda de um dia para outro, e até ao longo do mesmo dia.",
+  "O **clima** é o **padrão** das condições do tempo em uma região, observado ao longo de muitos anos, geralmente **30 anos** ou mais. Exemplo: \"o clima de Manaus é quente e úmido o ano todo\".",
+  "Tempo e clima são descritos por **variáveis meteorológicas**: temperatura, umidade do ar, pressão atmosférica, precipitação (chuva), direção e velocidade do vento e nebulosidade.",
+  "O clima de um lugar depende de fatores como **latitude**, **altitude**, proximidade do mar, correntes oceânicas, relevo e vegetação. A **meteorologia** estuda o tempo; a **climatologia** estuda o clima."
+ ],
+ "pontos": [
+  "Tempo é o estado da atmosfera em um momento.",
+  "Clima é o padrão do tempo ao longo de muitos anos.",
+  "Temperatura, umidade, pressão, chuva e vento são variáveis meteorológicas.",
+  "Latitude, altitude e proximidade do mar influenciam o clima.",
+  "Meteorologia estuda o tempo; climatologia, o clima."
+ ],
+ "prova": [
+  "Você precisa **diferenciar os conceitos de tempo e clima**.",
+  "Frases com \"hoje\", \"amanhã\" ou \"neste fim de semana\" falam de **tempo**; frases com \"geralmente\", \"todo ano\" ou \"a região é\" falam de **clima**."
+ ],
+ "questoes": [
+  "Qual é a diferença entre tempo e clima?",
+  "Classifique como tempo ou clima: \"Hoje está nublado\" e \"O Nordeste tem verões quentes\".",
+  "Cite três variáveis meteorológicas.",
+  "Quais fatores influenciam o clima de um lugar?"
+ ]},
+
+{"tema": "Previsão do tempo",
+ "resumo": [
+  "A **previsão do tempo** informa como deverão estar as condições da atmosfera nas próximas horas ou dias. Ela ajuda a planejar o dia a dia, a agricultura, a navegação, os voos e a **Defesa Civil**, que emite alertas de tempestades.",
+  "A previsão é feita a partir da coleta de dados por **estações meteorológicas**, **balões**, **radares** e **satélites**, que medem temperatura, umidade, pressão, chuva e vento.",
+  "Esses dados alimentam **modelos matemáticos** processados em supercomputadores, que simulam como a atmosfera vai se comportar. Os **meteorologistas** interpretam os resultados.",
+  "Previsões para os próximos 1 a 3 dias costumam ser bastante precisas; quanto mais distante no tempo, maior a **incerteza**. Por isso a previsão é expressa em probabilidades, como \"70% de chance de chuva\"."
+ ],
+ "pontos": [
+  "A previsão do tempo ajuda a planejar atividades e emitir alertas.",
+  "Dados vêm de estações, radares, balões e satélites.",
+  "Modelos matemáticos simulam o comportamento da atmosfera.",
+  "Previsões de curto prazo são mais precisas.",
+  "A previsão usa probabilidades."
+ ],
+ "prova": [
+  "Você precisa **identificar variáveis meteorológicas** e entender como a previsão é produzida.",
+  "Interprete probabilidades: 70% de chance de chuva **não garante** que vai chover, mas indica que é **provável**."
+ ],
+ "questoes": [
+  "Para que serve a previsão do tempo?",
+  "De onde vêm os dados usados na previsão do tempo?",
+  "Por que a previsão para daqui a 10 dias é menos precisa que a de amanhã?",
+  "O que significa \"60% de chance de chuva\"?"
+ ]},
+
+{"tema": "Estação meteorológica",
+ "resumo": [
+  "Uma **estação meteorológica** é um conjunto de instrumentos que medem as variáveis atmosféricas necessárias para estudar o tempo e o clima.",
+  "Os principais instrumentos são o **termômetro**, que mede a temperatura do ar; o **barômetro**, que mede a pressão atmosférica; o **higrômetro**, que mede a umidade; o **pluviômetro**, que mede a quantidade de chuva; o **anemômetro**, que mede a velocidade do vento; e a **biruta** ou cata-vento, que indica a direção do vento.",
+  "Os dados são registrados continuamente e enviados para centros de meteorologia, onde alimentam modelos de previsão. No Brasil, o **Inmet** coordena uma rede com mais de **750 estações**.",
+  "A estação do Instituto de Astronomia e Geofísica da **USP**, em São Paulo, coleta dados desde **1932**. Séries longas de dados como essa permitem estudar o clima e identificar **mudanças climáticas**."
+ ],
+ "pontos": [
+  "Estações meteorológicas medem variáveis da atmosfera.",
+  "Termômetro: temperatura; barômetro: pressão; pluviômetro: chuva.",
+  "Anemômetro: velocidade do vento; biruta: direção do vento.",
+  "O Inmet coordena mais de 750 estações no Brasil.",
+  "Séries longas de dados revelam mudanças climáticas."
+ ],
+ "prova": [
+  "Você precisa **identificar os instrumentos meteorológicos e as variáveis que medem**.",
+  "Associe instrumento e variável. Pegadinha: **anemômetro** mede a velocidade; **biruta** indica a direção do vento."
+ ],
+ "questoes": [
+  "O que é uma estação meteorológica?",
+  "Qual instrumento mede a pressão atmosférica? E a quantidade de chuva?",
+  "Qual é a diferença entre anemômetro e biruta?",
+  "Por que séries longas de dados meteorológicos são importantes?"
+ ]},
+
+{"tema": "Simulando uma previsão do tempo",
+ "resumo": [
+  "Nesta aula, a turma constrói uma **estação meteorológica simples**, com cada grupo responsável por um instrumento: termômetro, barômetro, pluviômetro, anemômetro e biruta.",
+  "O **pluviômetro** pode ser feito com uma garrafa PET cortada e uma régua: a altura da água acumulada indica a chuva em milímetros (1 mm equivale a 1 litro por metro quadrado). A **biruta** pode ser feita com tecido leve preso a um suporte e indica de onde vem o vento.",
+  "O **anemômetro** caseiro, com copinhos que giram, permite comparar a força do vento contando as voltas. O **barômetro** de pote com balão mostra se a pressão está subindo ou descendo.",
+  "Com os dados coletados por alguns dias, os grupos tentam **prever** o tempo: pressão caindo e aumento da umidade, por exemplo, costumam indicar chegada de chuva."
+ ],
+ "pontos": [
+  "Cada grupo constrói um instrumento meteorológico.",
+  "No pluviômetro, 1 mm de chuva equivale a 1 L por m².",
+  "A biruta indica de onde vem o vento.",
+  "O barômetro caseiro mostra se a pressão sobe ou desce.",
+  "Pressão caindo e mais umidade costumam indicar chuva."
+ ],
+ "prova": [
+  "Você precisa **identificar variáveis meteorológicas e relacionar padrões de dados à previsão do tempo**.",
+  "Em tabelas de dados, observe as **tendências**: queda de pressão e aumento de umidade sugerem **chuva**; pressão alta costuma indicar **tempo estável**."
+ ],
+ "questoes": [
+  "Que instrumento seu grupo construiu e o que ele mede?",
+  "Como funciona um pluviômetro caseiro?",
+  "O que indica uma queda na pressão atmosférica?",
+  "Com base nos dados coletados, qual é a sua previsão para amanhã? Justifique."
+ ]},
+
+{"tema": "Divulgação da previsão do tempo",
+ "resumo": [
+  "A previsão do tempo é divulgada todos os dias por telejornais, rádios, sites e aplicativos. Ela usa **símbolos** e **termos científicos** que seguem um padrão mundial.",
+  "A **temperatura** indica quão quente ou frio está o ar e, no Brasil, é dada em **graus Celsius (°C)**. A previsão informa as temperaturas **mínima** e **máxima** do dia. A **sensação térmica** é a temperatura que sentimos, que pode ser diferente da real por causa do vento e da umidade.",
+  "A **umidade relativa do ar** indica a quantidade de vapor d'água no ar, em porcentagem. Valores **abaixo de 30%** são considerados de alerta para a saúde, comuns no inverno do Centro-Oeste e do Sudeste.",
+  "Outros termos comuns são **frente fria** (massa de ar frio que avança e traz chuva e queda de temperatura), **massa de ar seco**, **precipitação** e **nebulosidade**. Os símbolos representam sol, nuvens, chuva, tempestade e vento."
+ ],
+ "pontos": [
+  "A previsão usa símbolos e termos padronizados.",
+  "Temperaturas mínima e máxima são dadas em °C.",
+  "Sensação térmica pode ser diferente da temperatura real.",
+  "Umidade abaixo de 30% é alerta para a saúde.",
+  "Frente fria traz chuva e queda de temperatura."
+ ],
+ "prova": [
+  "Você precisa **identificar termos e símbolos usados na previsão do tempo**.",
+  "Ao interpretar uma previsão, identifique mínima, máxima, chance de chuva e umidade. Lembre que **frente fria** traz chuva e esfriamento."
+ ],
+ "questoes": [
+  "O que significam as temperaturas mínima e máxima de uma previsão?",
+  "O que é sensação térmica?",
+  "Por que a umidade do ar muito baixa é prejudicial à saúde?",
+  "O que acontece com o tempo quando chega uma frente fria?"
+ ]},
+
+{"tema": "Circulação atmosférica",
+ "resumo": [
+  "A Terra recebe a energia do Sol de forma **desigual**: a região do **Equador** recebe mais energia e fica mais quente; os **polos** recebem menos e são mais frios.",
+  "O ar quente é menos denso e **sobe**, formando áreas de **baixa pressão**. O ar frio é mais denso e **desce**, formando áreas de **alta pressão**. O **vento** é o deslocamento do ar das regiões de alta para as de baixa pressão.",
+  "Esse movimento forma grandes **células de circulação** na atmosfera, que redistribuem o calor do Equador para os polos. A rotação da Terra desvia os ventos, formando os ventos **alísios** e outros sistemas de ventos globais.",
+  "As **massas de ar** são grandes porções de ar com temperatura e umidade semelhantes. No Brasil, a massa **Equatorial Continental** traz umidade da Amazônia e a **Polar Atlântica** traz frio no inverno. Os **rios voadores**, correntes de umidade vindas da Amazônia, levam chuva ao Centro-Oeste e ao Sudeste."
+ ],
+ "pontos": [
+  "O Equador recebe mais energia solar que os polos.",
+  "Ar quente sobe (baixa pressão); ar frio desce (alta pressão).",
+  "O vento vai das áreas de alta para as de baixa pressão.",
+  "A circulação atmosférica redistribui o calor pelo planeta.",
+  "Massas de ar e rios voadores influenciam o clima do Brasil."
+ ],
+ "prova": [
+  "Você precisa **relacionar a circulação atmosférica ao clima** e aos padrões de chuva.",
+  "Guarde: o vento sai da **alta** pressão para a **baixa**. Em questões sobre a Amazônia, lembre dos **rios voadores** e do impacto do desmatamento nas chuvas do Sudeste."
+ ],
+ "questoes": [
+  "Por que o Equador é mais quente que os polos?",
+  "Por que o ar quente sobe e forma uma área de baixa pressão?",
+  "O que é o vento?",
+  "O que são os rios voadores e qual é a sua importância para o Brasil?"
+ ]},
+
+{"tema": "Circulação oceânica",
+ "resumo": [
+  "Os oceanos também transportam calor pelo planeta por meio das **correntes oceânicas**, grandes fluxos de água que se deslocam pelos mares.",
+  "As **correntes superficiais** são movidas principalmente pelos **ventos**. As **correntes profundas** são movidas pelas diferenças de **temperatura** e **salinidade**: a água fria e salgada é mais densa e afunda perto dos polos, criando uma grande circulação chamada **esteira transportadora**.",
+  "As **correntes quentes** levam calor dos trópicos para regiões mais frias e tornam o clima costeiro mais ameno. A **corrente do Golfo**, por exemplo, deixa o oeste da Europa menos frio. As **correntes frias** tornam o clima costeiro mais frio e seco, como a corrente de Humboldt, no litoral do Peru e do Chile.",
+  "No Brasil, a **corrente do Brasil** (quente) percorre o litoral e a das **Malvinas** (fria) chega ao Sul. As correntes também transportam nutrientes, influenciando a pesca, e qualquer alteração nelas afeta o clima global."
+ ],
+ "pontos": [
+  "Correntes oceânicas transportam calor pelo planeta.",
+  "Correntes superficiais são movidas pelos ventos.",
+  "Correntes profundas dependem de temperatura e salinidade.",
+  "Correntes quentes amenizam o clima; correntes frias o tornam mais frio e seco.",
+  "As correntes transportam nutrientes e influenciam a pesca."
+ ],
+ "prova": [
+  "Você precisa **relacionar a circulação oceânica aos padrões de clima**.",
+  "Em mapas de correntes, associe **corrente quente** a clima mais ameno e úmido no litoral e **corrente fria** a clima mais seco, como no deserto do Atacama."
+ ],
+ "questoes": [
+  "O que são correntes oceânicas?",
+  "Qual é a diferença entre correntes superficiais e profundas quanto ao que as movimenta?",
+  "Como as correntes quentes e frias influenciam o clima das regiões costeiras?",
+  "Qual corrente percorre o litoral brasileiro? Ela é quente ou fria?"
+ ]},
+
+{"tema": "Climas do planeta",
+ "resumo": [
+  "Os **climas** variam pelo planeta de acordo com a **latitude**, a **altitude**, a proximidade do mar, as correntes oceânicas, as massas de ar e o relevo.",
+  "Nas baixas latitudes, perto do Equador, predominam climas **quentes**: o **equatorial**, quente e chuvoso o ano todo, como na Amazônia, e o **tropical**, com verão chuvoso e inverno seco, como em grande parte do Brasil.",
+  "Nas latitudes médias estão os climas **temperados**, com as quatro estações bem definidas, e o **subtropical**, como no Sul do Brasil, com invernos frios. Nas altas latitudes, perto dos polos, está o clima **polar**, muito frio.",
+  "Também há climas **desérticos** (ou áridos), com pouquíssima chuva, e o **semiárido**, como no sertão nordestino, com chuvas escassas e irregulares. A **altitude** também esfria o clima: cidades em serras são mais frias que as do litoral na mesma latitude."
+ ],
+ "pontos": [
+  "Latitude, altitude e proximidade do mar influenciam o clima.",
+  "Equatorial: quente e chuvoso o ano todo.",
+  "Tropical: verão chuvoso e inverno seco.",
+  "Temperado e subtropical têm estações bem definidas.",
+  "O semiárido nordestino tem chuvas escassas e irregulares."
+ ],
+ "prova": [
+  "Você precisa **relacionar padrões de clima** a fatores geográficos.",
+  "Em climogramas, observe temperatura e chuva ao longo do ano: chuva **todo mês** e calor = equatorial; chuva concentrada **no verão** = tropical."
+ ],
+ "questoes": [
+  "Quais fatores determinam o clima de uma região?",
+  "Qual é a diferença entre o clima equatorial e o tropical?",
+  "Que clima predomina no Sul do Brasil e quais são suas características?",
+  "Por que uma cidade na serra é mais fria que uma cidade no litoral na mesma latitude?"
+ ]},
+
+{"tema": "El Niño e La Niña",
+ "resumo": [
+  "**El Niño** e **La Niña** são fenômenos naturais que alteram a temperatura das águas do **Oceano Pacífico Equatorial** e, com isso, mudam o clima em várias partes do mundo.",
+  "No **El Niño**, ocorre um **aquecimento** anormal das águas do Pacífico. No Brasil, costuma causar **secas** no Norte e no Nordeste e **chuvas intensas** no Sul, além de aumentar as temperaturas no Sudeste.",
+  "Na **La Niña**, ocorre um **resfriamento** anormal das águas do Pacífico. No Brasil, costuma provocar mais **chuvas** no Norte e no Nordeste e **secas** no Sul.",
+  "Esses fenômenos se repetem de forma irregular, a cada 2 a 7 anos, e duram vários meses. Eles afetam a agricultura, o abastecimento de água, a geração de energia hidrelétrica e aumentam o risco de desastres. Por isso são monitorados por satélites e boias."
+ ],
+ "pontos": [
+  "El Niño e La Niña alteram a temperatura do Pacífico Equatorial.",
+  "El Niño: aquecimento das águas.",
+  "La Niña: resfriamento das águas.",
+  "No Brasil, El Niño traz seca no Norte e Nordeste e chuva no Sul.",
+  "Esses fenômenos afetam agricultura, água e energia."
+ ],
+ "prova": [
+  "Você precisa **relacionar padrões de circulação oceânica e atmosférica** a fenômenos climáticos.",
+  "Guarde a regra para o Brasil: **El Niño** = seca no Norte/Nordeste e chuva no Sul; **La Niña** = o contrário."
+ ],
+ "questoes": [
+  "O que são El Niño e La Niña?",
+  "Quais são os efeitos do El Niño no Brasil?",
+  "Quais são os efeitos da La Niña no Brasil?",
+  "Por que é importante monitorar esses fenômenos?"
+ ]},
+
+{"tema": "Mudanças climáticas",
+ "resumo": [
+  "**Mudanças climáticas** são alterações nos padrões do clima que se mantêm por décadas ou mais. O clima da Terra sempre variou naturalmente, mas as mudanças atuais estão acontecendo muito **rapidamente** e são causadas principalmente por **ações humanas**.",
+  "A queima de **combustíveis fósseis** (petróleo, carvão e gás natural), o **desmatamento**, as **queimadas** e algumas atividades agropecuárias liberam **gases de efeito estufa**, como o gás carbônico e o metano.",
+  "As consequências já são observadas: aumento da temperatura média, **ondas de calor** mais frequentes, secas e chuvas extremas, derretimento de geleiras, **elevação do nível do mar** e perda de biodiversidade.",
+  "O **IPCC**, painel de cientistas da ONU, reúne as evidências e indica que é preciso reduzir rapidamente as emissões. Os países firmaram compromissos como o **Acordo de Paris**, que busca limitar o aquecimento a 1,5 °C."
+ ],
+ "pontos": [
+  "Mudanças climáticas são alterações duradouras nos padrões do clima.",
+  "As mudanças atuais são causadas principalmente por ações humanas.",
+  "Combustíveis fósseis e desmatamento liberam gases de efeito estufa.",
+  "Consequências: calor extremo, secas, chuvas intensas e mar subindo.",
+  "O Acordo de Paris busca limitar o aquecimento a 1,5 °C."
+ ],
+ "prova": [
+  "Você precisa **analisar as relações entre as ações humanas e as mudanças climáticas**.",
+  "Diferencie variação natural do clima de **mudança acelerada** causada pelo ser humano. Relacione cada atividade humana ao gás que libera."
+ ],
+ "questoes": [
+  "O que são mudanças climáticas?",
+  "Quais atividades humanas contribuem para as mudanças climáticas?",
+  "Cite três consequências das mudanças climáticas.",
+  "O que é o Acordo de Paris?"
+ ]},
+
+{"tema": "Aquecimento global",
+ "resumo": [
+  "O **efeito estufa** é um fenômeno **natural** e essencial: gases como o gás carbônico, o metano e o vapor d'água retêm parte do calor que a Terra emite, mantendo a temperatura média do planeta em torno de 15 °C. Sem ele, a Terra seria congelada.",
+  "O **aquecimento global** é o aumento da temperatura média do planeta causado pela **intensificação** do efeito estufa. Desde a Revolução Industrial, a concentração de gás carbônico no ar aumentou muito e a temperatura média já subiu cerca de **1,2 °C**.",
+  "O aquecimento global é a principal causa das mudanças climáticas atuais. Ele derrete geleiras, aquece e acidifica os oceanos, prejudicando os recifes de coral, e aumenta a frequência de eventos extremos.",
+  "Para reduzi-lo, é preciso diminuir as **emissões**: trocar combustíveis fósseis por **energias renováveis**, acabar com o desmatamento, recuperar florestas, que retiram gás carbônico do ar, melhorar o transporte público e reduzir o desperdício."
+ ],
+ "pontos": [
+  "O efeito estufa natural é essencial à vida.",
+  "O aquecimento global é a intensificação do efeito estufa.",
+  "A temperatura média já subiu cerca de 1,2 °C.",
+  "O aquecimento derrete geleiras e aumenta eventos extremos.",
+  "Energias renováveis e florestas ajudam a reduzir o aquecimento."
+ ],
+ "prova": [
+  "Você precisa **analisar os efeitos do aquecimento global** e identificar formas de mitigação.",
+  "Pegadinha: o efeito estufa **não é** um problema em si; o problema é a sua **intensificação**. Também não confunda com o buraco na camada de ozônio."
+ ],
+ "questoes": [
+  "Por que o efeito estufa natural é importante para a vida?",
+  "O que é o aquecimento global?",
+  "Quais são as consequências do aquecimento global para os oceanos?",
+  "Cite três ações que ajudam a reduzir o aquecimento global."
+ ]},
+
+{"tema": "Equilíbrio ambiental",
+ "resumo": [
+  "Enfrentar as mudanças climáticas **não depende só de ações individuais**. Exige decisões articuladas entre **cidadãos**, **comunidades**, **governos**, **empresas** e a **sociedade civil**.",
+  "As ações de **mitigação** reduzem as emissões de gases de efeito estufa: energias renováveis, eficiência energética, transporte público, fim do desmatamento e reflorestamento. As de **adaptação** preparam a sociedade para os impactos que já acontecem, como sistemas de alerta, obras contra enchentes e cidades mais arborizadas.",
+  "Nesta aula, a turma faz uma **minissimulação** de uma conferência climática da ONU. Cada grupo representa um país e negocia metas de **desenvolvimento sustentável** para a próxima década, considerando interesses econômicos, sociais e ambientais diferentes.",
+  "A atividade mostra que acordos internacionais exigem diálogo, concessões e responsabilidade compartilhada, já que os países que mais emitiram historicamente nem sempre são os mais afetados."
+ ],
+ "pontos": [
+  "Enfrentar a crise climática exige ação coletiva.",
+  "Mitigação reduz as emissões de gases de efeito estufa.",
+  "Adaptação prepara a sociedade para os impactos.",
+  "Conferências da ONU negociam metas entre países.",
+  "A responsabilidade pelas emissões é desigual entre os países."
+ ],
+ "prova": [
+  "Você precisa **identificar ações que ajudem a mitigar as mudanças climáticas** e analisar seus efeitos.",
+  "Diferencie **mitigação** (reduzir as causas) de **adaptação** (lidar com os efeitos). Plantar árvores é mitigação; construir piscinões contra enchentes é adaptação."
+ ],
+ "questoes": [
+  "Por que o combate às mudanças climáticas não depende apenas de ações individuais?",
+  "Qual é a diferença entre mitigação e adaptação? Dê um exemplo de cada.",
+  "Que meta seu grupo defendeu na simulação? Por quê?",
+  "Por que as negociações climáticas entre países são difíceis?"
+ ]}
+]
+}

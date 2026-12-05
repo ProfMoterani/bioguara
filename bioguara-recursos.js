@@ -55,12 +55,19 @@
       String(a.aula).padStart(2,'0') + ' – ' + a.tema;
   }
 
-  function toast(msg){
+  function toast(msg, link){
     var t = document.createElement('div');
-    t.className = 'bg-toast'; t.setAttribute('role','status'); t.textContent = msg;
+    t.className = 'bg-toast'; t.setAttribute('role','status');
+    var span = document.createElement('span'); span.textContent = msg; t.appendChild(span);
+    if (link){
+      var a = document.createElement('a');
+      a.href = link.href; a.className = 'bg-toast-link'; a.textContent = link.label;
+      t.appendChild(a);
+    }
     document.body.appendChild(t);
     setTimeout(function(){ t.classList.add('show'); }, 10);
-    setTimeout(function(){ t.classList.remove('show'); setTimeout(function(){ t.remove(); }, 300); }, 3200);
+    var tempo = link ? 6500 : 3200;
+    setTimeout(function(){ t.classList.remove('show'); setTimeout(function(){ t.remove(); }, 300); }, tempo);
   }
 
   /* ---------- ações compartilhadas ---------- */
@@ -81,11 +88,25 @@
     save(KEYS.organizador, arr);
     return true;
   }
-  function cardsDaAula(a){
-    var verso = a.pontos && a.pontos.length
-      ? 'Confira com os pontos principais:\n• ' + a.pontos.join('\n• ')
-      : 'Confira a resposta no resumo da aula.';
-    return (a.questoes || []).map(function(q){
+  /* Respostas das questões: ficam em dados/respostas.json (não aparecem nas páginas).
+     Formato: {"bimestre-1-6-ciencias.html#aula-01": ["resposta 1", "resposta 2", ...]} */
+  var respostas = null, carregandoResp = null;
+  function carregarRespostas(){
+    if (respostas) return Promise.resolve(respostas);
+    if (carregandoResp) return carregandoResp;
+    carregandoResp = fetch('dados/respostas.json', {cache: 'no-cache'})
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(d){ respostas = d; return d; })
+      .catch(function(){ carregandoResp = null; return {}; });
+    return carregandoResp;
+  }
+  function cardsDaAula(a, resp){
+    var lista = (resp || respostas || {})[a.url] || [];
+    return (a.questoes || []).map(function(q, i){
+      var r = lista[i];
+      var verso = r ? r : (a.pontos && a.pontos.length
+        ? 'Confira com os pontos principais:\n• ' + a.pontos.join('\n• ')
+        : 'Confira a resposta no resumo da aula.');
       return {f: q, b: verso, origem: nomeAula(a), url: a.url};
     });
   }
@@ -100,7 +121,7 @@
 
   window.Bioguara = {
     KEYS: KEYS, load: load, save: save, esc: esc, norm: norm, hoje: hoje, somaDias: somaDias,
-    carregarIndice: carregarIndice, nomeAula: nomeAula, toast: toast,
+    carregarIndice: carregarIndice, carregarRespostas: carregarRespostas, nomeAula: nomeAula, toast: toast,
     agendarRevisao: agendarRevisao, adicionarOrganizador: adicionarOrganizador,
     cardsDaAula: cardsDaAula, adicionarFlashcards: adicionarFlashcards
   };
@@ -166,6 +187,31 @@
     document.addEventListener('click', function(e){ if (!box.contains(e.target)) lista.hidden = true; });
   }
 
+
+  /* ---------- barra "Minhas ferramentas" nas páginas de aulas ---------- */
+  function contar(key){ var a = load(key, []); return Array.isArray(a) ? a.length : 0; }
+  function initBarraFerramentas(){
+    var primeira = document.querySelector('.lesson-card[id^="aula-"]');
+    if (!primeira || document.querySelector('.bg-toolbar')) return;
+    var hojeISO = hoje();
+    var pend = load(KEYS.revisoes, []).filter(function(it){ return !it.done && it.date <= hojeISO; }).length;
+    var bar = document.createElement('nav');
+    bar.className = 'bg-toolbar'; bar.setAttribute('aria-label', 'Minhas ferramentas de estudo');
+    bar.innerHTML = '<strong>🧰 Minhas ferramentas</strong>' +
+      '<a href="organizador-resumos.html">📚 Organizador <span data-k="org">' + contar(KEYS.organizador) + '</span></a>' +
+      '<a href="flashcards-bioguara.html">🃏 Flashcards <span data-k="fc">' + contar(KEYS.flashcards) + '</span></a>' +
+      '<a href="revisao-espacada.html">📅 Revisões' + (pend ? ' <span class="due">' + pend + ' hoje</span>' : '') + '</a>' +
+      '<a href="simulador-provas.html">🎯 Simulador</a>';
+    var alvo = document.querySelector('.intro-alert');
+    if (alvo) alvo.parentNode.insertBefore(bar, alvo.nextSibling); else primeira.parentNode.insertBefore(bar, primeira);
+    window.addEventListener('storage', atualizarBarra);
+  }
+  function atualizarBarra(){
+    var o = document.querySelector('.bg-toolbar [data-k="org"]'), f = document.querySelector('.bg-toolbar [data-k="fc"]');
+    if (o) o.textContent = contar(KEYS.organizador);
+    if (f) f.textContent = contar(KEYS.flashcards);
+  }
+
   /* ---------- botões em cada aula ---------- */
   function initAcoesAula(){
     var cards = document.querySelectorAll('.lesson-card[id^="aula-"]');
@@ -185,17 +231,19 @@
       bar.addEventListener('click', function(e){
         var btn = e.target.closest('button'); if (!btn) return;
         var url = pagina + '#' + card.id;
-        carregarIndice().then(function(aulas){
+        Promise.all([carregarIndice(), carregarRespostas()]).then(function(res){
+          var aulas = res[0];
+          setTimeout(atualizarBarra, 50);
           var a = aulas.filter(function(x){ return x.url === url; })[0];
           if (!a){ toast('Não foi possível ler esta aula agora. Tente de novo em instantes.'); return; }
           var nome = nomeAula(a);
           if (btn.dataset.acao === 'revisao'){
-            toast(agendarRevisao(nome) ? 'Revisões agendadas para 1, 3, 7, 15 e 30 dias. Veja em Revisão Espaçada.' : 'Esta aula já tem revisões agendadas.');
+            toast(agendarRevisao(nome) ? 'Revisões agendadas para 1, 3, 7, 15 e 30 dias.' : 'Esta aula já tem revisões agendadas.', {href:'revisao-espacada.html', label:'Abrir Revisão Espaçada →'});
           } else if (btn.dataset.acao === 'organizador'){
-            toast(adicionarOrganizador(a.disciplina, nome, a.url) ? 'Aula adicionada ao Organizador de Resumos.' : 'Esta aula já está no organizador.');
+            toast(adicionarOrganizador(a.disciplina, nome, a.url) ? 'Aula adicionada ao Organizador de Resumos.' : 'Esta aula já está no organizador.', {href:'organizador-resumos.html', label:'Abrir Organizador →'});
           } else {
             var n = adicionarFlashcards(cardsDaAula(a));
-            toast(n ? n + ' flashcards criados com as questões da aula. Veja em Flashcards.' : 'Os flashcards desta aula já foram criados.');
+            toast(n ? n + ' flashcards criados com as questões da aula.' : 'Os flashcards desta aula já foram criados.', {href:'flashcards-bioguara.html', label:'Estudar os flashcards →'});
           }
         });
       });
@@ -287,6 +335,6 @@
     });
   }
 
-  function init(){ initBusca(); initAcoesAula(); initOrganizadorBimestre(); initPlanejadorTurma(); initMeusDados(); }
+  function init(){ initBusca(); initBarraFerramentas(); initAcoesAula(); initOrganizadorBimestre(); initPlanejadorTurma(); initMeusDados(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
