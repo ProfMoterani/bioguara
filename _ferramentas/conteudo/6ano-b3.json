@@ -1,0 +1,454 @@
+{
+"serie": "6", "turma": "6º Ano", "disciplina": "Ciências", "slug": "ciencias", "bimestre": 3,
+"aulas": [
+{"tema": "A célula como unidade básica da vida: teoria celular",
+ "resumo": [
+  "A **célula** é a menor unidade que forma os seres vivos. A ideia de que todos os seres vivos são feitos de células foi construída ao longo de cerca de dois séculos e é um dos fundamentos da Biologia.",
+  "Em **1665**, o inglês **Robert Hooke** observou um pedaço de cortiça ao microscópio e viu pequenos compartimentos, que chamou de **células** (pequenas celas). Hoje sabemos que ele viu as paredes de células vegetais mortas.",
+  "A **teoria celular** pode ser resumida em três pilares: **todos os seres vivos são formados por uma ou mais células**; a célula é a **unidade estrutural e funcional** dos seres vivos, isto é, é nela que acontecem processos como a respiração e a digestão; e **toda célula surge de outra célula preexistente**.",
+  "Os seres vivos podem ser **unicelulares**, formados por uma única célula, como as bactérias e muitos protozoários, ou **pluricelulares**, formados por muitas células, como as plantas e os animais."
+ ],
+ "pontos": [
+  "A célula é a menor unidade dos seres vivos.",
+  "Robert Hooke observou células de cortiça em 1665.",
+  "Todos os seres vivos são formados por células.",
+  "Toda célula surge de outra célula.",
+  "Seres vivos podem ser unicelulares ou pluricelulares."
+ ],
+ "prova": [
+  "Você precisa **reconhecer os princípios da teoria celular** e diferenciar seres unicelulares e pluricelulares.",
+  "Se a questão perguntar se uma célula pode surgir do nada, a resposta é não: segundo a teoria celular, **toda célula vem de outra célula**. Lembre que os vírus não são formados por células."
+ ],
+ "questoes": [
+  "O que Robert Hooke observou em 1665 e por que deu o nome de célula?",
+  "Quais são os três pilares da teoria celular?",
+  "O que significa dizer que a célula é a unidade funcional dos seres vivos?",
+  "Qual é a diferença entre seres unicelulares e pluricelulares? Dê exemplos."
+ ]},
+
+{"tema": "Desenvolvimento da microscopia",
+ "resumo": [
+  "O **microscópio** é um instrumento que amplia a imagem de objetos muito pequenos por meio de lentes. Sem ele, não conheceríamos as células nem os microrganismos.",
+  "Por volta de **1590**, **Zacharias Janssen** construiu um dos primeiros aparelhos com lentes para ampliar objetos. Em **1665**, Robert Hooke observou células de cortiça. Em **1675**, **Anton van Leeuwenhoek**, com microscópios que ele mesmo fabricava, foi o primeiro a observar bactérias e outros microrganismos.",
+  "O **microscópio óptico** é o mais usado em escolas, laboratórios e hospitais. Ele usa a **luz** para ampliar a imagem de células, tecidos e microrganismos e tem uma parte **mecânica** (base, braço, platina, parafusos de ajuste) e uma parte **óptica** (lentes oculares, objetivas e fonte de luz).",
+  "O **microscópio eletrônico** usa feixes de elétrons e amplia muito mais. Ele permite observar estruturas minúsculas, como os **vírus**, que não aparecem no microscópio óptico. A microscopia foi essencial para estudar microrganismos, desenvolver vacinas e pesquisar doenças como o câncer."
+ ],
+ "pontos": [
+  "O microscópio amplia imagens de objetos muito pequenos.",
+  "Janssen, Hooke e Leeuwenhoek marcaram a história da microscopia.",
+  "Leeuwenhoek foi o primeiro a observar bactérias.",
+  "O microscópio óptico usa luz e lentes.",
+  "O microscópio eletrônico permite ver vírus."
+ ],
+ "prova": [
+  "Você precisa **reconhecer como o desenvolvimento do microscópio contribuiu para o conhecimento sobre as células**.",
+  "Se perguntarem como os vírus são observados, lembre que eles só aparecem no **microscópio eletrônico**. Associe cada cientista à sua contribuição: Hooke às células e Leeuwenhoek aos microrganismos."
+ ],
+ "questoes": [
+  "Por que o microscópio foi tão importante para a Biologia?",
+  "Qual foi a contribuição de Anton van Leeuwenhoek?",
+  "Quais são as partes mecânicas e ópticas de um microscópio óptico?",
+  "Qual é a diferença entre o microscópio óptico e o eletrônico?"
+ ]},
+
+{"tema": "Introdução à estrutura celular",
+ "resumo": [
+  "Neurônios, glóbulos vermelhos, células de gordura e glóbulos brancos têm formas e funções diferentes, mas compartilham estruturas básicas. **Todas as células** têm **membrana plasmática**, **citoplasma** e **material genético**.",
+  "A **membrana plasmática** envolve a célula e separa o meio interno (intracelular) do meio externo (extracelular). Ela tem **permeabilidade seletiva**: controla a entrada e a saída de substâncias, deixando passar apenas o que é necessário.",
+  "O **citoplasma** é a região entre a membrana e o material genético. É formado por um líquido gelatinoso, o **citosol**, onde ficam as estruturas internas e onde acontecem muitas reações químicas da célula.",
+  "O **material genético** (DNA) contém as informações que controlam o funcionamento da célula e as características que são transmitidas aos descendentes. Em muitas células ele fica dentro do **núcleo**. As imagens de células nos livros são ilustrações: as cores ajudam a entender, mas não são as cores reais."
+ ],
+ "pontos": [
+  "Todas as células têm membrana, citoplasma e material genético.",
+  "A membrana controla o que entra e sai da célula.",
+  "O citoplasma abriga as estruturas internas e muitas reações.",
+  "O material genético controla a célula e a hereditariedade.",
+  "Em muitas células, o material genético fica no núcleo."
+ ],
+ "prova": [
+  "Você precisa **reconhecer os principais componentes celulares**: membrana, citoplasma e núcleo, e suas funções.",
+  "Pegadinha comum: a membrana **não** deixa passar qualquer coisa; ela é **seletiva**. E lembre que o material genético existe em todas as células, mesmo nas que não têm núcleo."
+ ],
+ "questoes": [
+  "Quais estruturas estão presentes em todas as células?",
+  "Qual é a função da membrana plasmática? O que significa permeabilidade seletiva?",
+  "O que é o citoplasma?",
+  "Qual é a importância do material genético para a célula?"
+ ]},
+
+{"tema": "Seres eucariontes e procariontes",
+ "resumo": [
+  "Com o microscópio, os cientistas perceberam uma diferença importante entre as células: a presença ou a ausência de um **núcleo delimitado por membrana** (a membrana nuclear ou carioteca).",
+  "As **células eucariontes** têm o material genético dentro de um **núcleo** envolvido por membrana. Os seres formados por essas células são chamados de **eucariontes**: animais, plantas, fungos e protozoários.",
+  "As **células procariontes** não têm membrana nuclear: o material genético fica **disperso no citoplasma**. Elas também não têm organelas envolvidas por membrana. Os seres formados por essas células são os **procariontes**: as **bactérias** e as **arqueias**.",
+  "Mesmo diferentes, procariontes e eucariontes têm em comum a membrana plasmática, o citoplasma, o material genético e os ribossomos."
+ ],
+ "pontos": [
+  "Eucariontes têm núcleo delimitado por membrana.",
+  "Procariontes têm o material genético disperso no citoplasma.",
+  "Bactérias e arqueias são procariontes.",
+  "Animais, plantas, fungos e protozoários são eucariontes.",
+  "Os dois tipos têm membrana, citoplasma, material genético e ribossomos."
+ ],
+ "prova": [
+  "Você precisa **classificar células em procariontes e eucariontes** de acordo com a presença ou ausência de núcleo organizado.",
+  "Em imagens de células, procure o **núcleo com membrana**: se houver, é eucarionte; se o material genético estiver solto no citoplasma, é procarionte. Lembre: bactéria é **procarionte**."
+ ],
+ "questoes": [
+  "Qual é a principal diferença entre células procariontes e eucariontes?",
+  "Cite dois exemplos de seres procariontes e dois de seres eucariontes.",
+  "Quais estruturas estão presentes nos dois tipos de célula?",
+  "Uma célula tem o material genético disperso no citoplasma. Como ela é classificada? Justifique."
+ ]},
+
+{"tema": "Célula animal",
+ "resumo": [
+  "A célula animal é **eucarionte**. Seu citoplasma é formado pelo citosol e pelas **organelas**, estruturas que realizam funções específicas e trabalham de forma integrada.",
+  "As **mitocôndrias** produzem **energia** a partir dos nutrientes, num processo chamado respiração celular. Os **ribossomos** produzem **proteínas**. O **retículo endoplasmático granuloso** (rugoso), que tem ribossomos aderidos, produz e transporta proteínas; o **não granuloso** (liso) produz lipídios.",
+  "O **complexo golgiense** (ou de Golgi) armazena, modifica e envia substâncias para dentro ou para fora da célula. Os **lisossomos** têm enzimas que digerem partículas e eliminam partes desgastadas da célula.",
+  "Os **centríolos** participam da divisão celular e da formação de cílios e flagelos. O **núcleo** guarda o material genético e controla as atividades da célula."
+ ],
+ "pontos": [
+  "A célula animal é eucarionte e tem organelas.",
+  "Mitocôndrias produzem energia.",
+  "Ribossomos e retículo granuloso produzem proteínas.",
+  "Complexo golgiense armazena e envia substâncias; lisossomos digerem.",
+  "Centríolos participam da divisão celular."
+ ],
+ "prova": [
+  "Você precisa **relacionar as organelas da célula animal às suas funções**.",
+  "Associe função e organela: **energia** = mitocôndria; **proteína** = ribossomo; **digestão** = lisossomo; **secreção** = complexo golgiense. Lembre que a célula animal **não tem** parede celular nem cloroplastos."
+ ],
+ "questoes": [
+  "O que são organelas?",
+  "Qual é a função das mitocôndrias?",
+  "Qual é a diferença entre o retículo endoplasmático granuloso e o não granuloso?",
+  "Explique a função dos lisossomos e do complexo golgiense."
+ ]},
+
+{"tema": "Célula vegetal",
+ "resumo": [
+  "As células das plantas também são **eucariontes** e têm muitas das organelas da célula animal, como mitocôndrias, ribossomos, retículo endoplasmático e complexo golgiense. Mas têm estruturas próprias.",
+  "A **parede celular** é uma camada externa à membrana plasmática, formada principalmente por **celulose**. Ela dá resistência, proteção e sustentação à célula vegetal.",
+  "Os **cloroplastos** contêm **clorofila**, o pigmento verde que capta a luz do Sol. Neles acontece a **fotossíntese**: a planta usa **gás carbônico**, **água** e **luz** para produzir **glicose**, que é sua fonte de energia, e libera **gás oxigênio**.",
+  "O **vacúolo** da célula vegetal costuma ser grande e armazena água e outras substâncias, ajudando a manter a célula firme. As células vegetais também têm **mitocôndrias**, pois as plantas fazem respiração celular."
+ ],
+ "pontos": [
+  "A célula vegetal é eucarionte.",
+  "A parede celular de celulose dá sustentação.",
+  "Os cloroplastos têm clorofila e realizam a fotossíntese.",
+  "Fotossíntese: gás carbônico + água + luz → glicose + oxigênio.",
+  "O vacúolo grande armazena água; a célula vegetal também tem mitocôndrias."
+ ],
+ "prova": [
+  "Você precisa **relacionar as organelas da célula vegetal às suas funções e à fotossíntese**, comparando-a com a célula animal.",
+  "Diferenças que mais caem: **parede celular**, **cloroplastos** e **vacúolo grande** são da célula vegetal. Pegadinha: plantas **também têm mitocôndrias** e respiram."
+ ],
+ "questoes": [
+  "Quais estruturas diferenciam a célula vegetal da célula animal?",
+  "Qual é a função da parede celular?",
+  "Em qual organela ocorre a fotossíntese? Quais são os reagentes e os produtos desse processo?",
+  "Por que as células vegetais também possuem mitocôndrias?"
+ ]},
+
+{"tema": "Construção de um modelo celular – Parte 1",
+ "resumo": [
+  "As células são microscópicas, por isso os **modelos** ajudam a estudar sua organização. A **citologia** (ou biologia celular) é a área que estuda as células.",
+  "Nesta aula, a turma começa a construir três modelos: uma **célula bacteriana**, uma **célula animal** e uma **célula vegetal**. Cada grupo fica responsável por um tipo de célula.",
+  "Antes de montar, o grupo preenche uma tabela com os componentes **presentes e ausentes** na sua célula. A célula bacteriana tem membrana, citoplasma, material genético disperso e ribossomos, mas não tem núcleo nem organelas membranosas. A animal tem núcleo e organelas, mas não tem parede nem cloroplastos. A vegetal tem parede celular, cloroplastos e vacúolo grande.",
+  "O modelo pode ser bidimensional ou tridimensional, feito com materiais simples. Cada material deve ser escolhido para representar bem a forma e a função de cada estrutura."
+ ],
+ "pontos": [
+  "Modelos ajudam a estudar estruturas microscópicas.",
+  "Serão construídas células bacteriana, animal e vegetal.",
+  "A bactéria não tem núcleo nem organelas membranosas.",
+  "A célula animal não tem parede celular nem cloroplastos.",
+  "A célula vegetal tem parede celular, cloroplastos e vacúolo grande."
+ ],
+ "prova": [
+  "Você precisa **identificar as estruturas de diferentes tipos de células** e comparar suas organizações.",
+  "Em questões com tabelas de presença e ausência, verifique **núcleo**, **parede celular** e **cloroplastos**: são as estruturas que mais diferenciam bactéria, célula animal e célula vegetal."
+ ],
+ "questoes": [
+  "Por que construir modelos ajuda a estudar as células?",
+  "Quais componentes a célula bacteriana possui e quais não possui?",
+  "Quais estruturas devem aparecer no modelo da célula vegetal e não no da animal?",
+  "Que materiais você usaria para representar o núcleo e as mitocôndrias? Por quê?"
+ ]},
+
+{"tema": "Construção de um modelo celular – Parte 2",
+ "resumo": [
+  "Nesta aula, os grupos finalizam e **apresentam** seus modelos de células. Assim como uma célula de crochê ou de massinha, o modelo é uma representação que ajuda a entender a organização da célula real.",
+  "Na apresentação, cada grupo deve explicar o **tipo de célula** representado, os **materiais** usados e por que foram escolhidos, os **componentes** representados e suas **funções**.",
+  "Comparando os três modelos, fica claro que **todas as células** têm membrana plasmática, citoplasma, material genético e ribossomos. O que muda é a presença do núcleo, das organelas membranosas, da parede celular e dos cloroplastos.",
+  "Todo modelo tem **limitações**: tamanhos, cores e formas são simplificações. Reconhecer essas limitações também faz parte do trabalho científico."
+ ],
+ "pontos": [
+  "Modelos representam a organização das células.",
+  "A apresentação explica tipo, materiais, componentes e funções.",
+  "Todas as células têm membrana, citoplasma, material genético e ribossomos.",
+  "Núcleo, parede e cloroplastos diferenciam os tipos de célula.",
+  "Todo modelo tem limitações."
+ ],
+ "prova": [
+  "Você precisa **comparar os componentes de células de diferentes seres vivos**.",
+  "Ao analisar um modelo ou ilustração, lembre que as **cores e os tamanhos são ilustrativos**. Concentre-se em quais estruturas aparecem e quais estão ausentes."
+ ],
+ "questoes": [
+  "Cite um componente presente em todas as células estudadas.",
+  "O que muda entre os modelos de célula bacteriana, animal e vegetal?",
+  "Quais são as limitações de um modelo de célula?",
+  "Como a atividade de construir e apresentar o modelo ajudou você a entender as células?"
+ ]},
+
+{"tema": "Bactérias",
+ "resumo": [
+  "As **bactérias** são seres **unicelulares** e **procariontes**: não têm membrana nuclear nem organelas membranosas. Em cada centímetro quadrado da nossa pele vivem entre 10 mil e 1 milhão de bactérias.",
+  "Elas têm formatos variados: **cocos** (esféricas), **bacilos** (em forma de bastão) e formas **espiraladas**. Embora unicelulares, algumas permanecem unidas, formando agrupamentos.",
+  "As bactérias vivem em quase todos os ambientes: água, solo, dentro e fora de outros seres vivos e até em ambientes extremos, muito quentes ou ácidos. Algumas são **autótrofas**, como as cianobactérias, que fazem fotossíntese; outras são **heterótrofas** e obtêm alimento do ambiente.",
+  "Muitas bactérias são benéficas: atuam na **decomposição** da matéria orgânica, fazem parte da **microbiota** que ajuda na digestão e são usadas na produção de **iogurte** e **queijo**. Algumas causam doenças, como a leptospirose e a tuberculose."
+ ],
+ "pontos": [
+  "Bactérias são unicelulares e procariontes.",
+  "Formatos: cocos, bacilos e espiraladas.",
+  "Podem ser autótrofas ou heterótrofas.",
+  "Atuam na decomposição, na microbiota e na produção de alimentos.",
+  "Algumas causam doenças."
+ ],
+ "prova": [
+  "Você precisa **classificar as bactérias a partir de suas características celulares** e reconhecer seus papéis nos ecossistemas.",
+  "Não conclua que toda bactéria causa doença: a maioria é **inofensiva ou benéfica**. Em imagens, reconheça os formatos: bolinha é coco; bastão é bacilo."
+ ],
+ "questoes": [
+  "Por que as bactérias são classificadas como procariontes?",
+  "Quais são os formatos que as bactérias podem ter?",
+  "Dê exemplos de bactérias autótrofas e explique como obtêm alimento.",
+  "Cite três funções benéficas das bactérias."
+ ]},
+
+{"tema": "Fungos",
+ "resumo": [
+  "Os **fungos** são seres **eucariontes** e podem ser **unicelulares**, como as leveduras do fermento de pão, ou **pluricelulares**, como os bolores e os cogumelos.",
+  "Nos fungos pluricelulares, as células formam filamentos chamados **hifas**. O conjunto de hifas forma o **micélio**, que geralmente não é visível a olho nu. Em alguns fungos, o micélio forma estruturas visíveis, como o cogumelo. A parede celular dos fungos é feita de **quitina**.",
+  "Os fungos são **heterótrofos**: não fazem fotossíntese. Eles liberam enzimas no ambiente, digerem a matéria orgânica fora do corpo e absorvem os nutrientes. Reproduzem-se principalmente por **esporos**, espalhados pelo ar e pela água.",
+  "Os fungos são importantes **decompositores**. São usados para fazer pães, queijos e bebidas e na produção de medicamentos: a **penicilina**, primeiro antibiótico, foi descoberta por Alexander Fleming em 1928 a partir de um fungo. Alguns fungos causam doenças, como micoses, e outros podem ser venenosos."
+ ],
+ "pontos": [
+  "Fungos são eucariontes, unicelulares ou pluricelulares.",
+  "Hifas formam o micélio; a parede celular tem quitina.",
+  "Fungos são heterótrofos e digerem o alimento fora do corpo.",
+  "Reproduzem-se por esporos.",
+  "São decompositores e originaram a penicilina."
+ ],
+ "prova": [
+  "Você precisa **classificar os fungos a partir de suas características celulares** e reconhecer seus papéis no ambiente.",
+  "Pegadinha clássica: fungos **não são plantas**. Eles não têm clorofila e não fazem fotossíntese. O cogumelo é só uma parte visível de um micélio maior."
+ ],
+ "questoes": [
+  "Por que os fungos não são classificados como plantas?",
+  "O que são hifas e micélio?",
+  "Como os fungos obtêm seus nutrientes?",
+  "Cite duas utilidades dos fungos para o ser humano e uma doença causada por eles."
+ ]},
+
+{"tema": "Protozoários",
+ "resumo": [
+  "Os **protozoários** são microrganismos **eucariontes**, **unicelulares** e **heterótrofos**. Como as células animais, vegetais e de fungos, suas células têm núcleo.",
+  "Uma forma de classificá-los é pela **locomoção**. Os **ciliados**, como o **paramécio**, têm cílios. Os **flagelados**, como o **tripanossomo**, causador da doença de Chagas, têm flagelos. Os **amebozoários**, como a **ameba**, se movem por **pseudópodes**, prolongamentos do citoplasma.",
+  "Há também protozoários **sem estruturas de locomoção**, como o causador da toxoplasmose e o da malária.",
+  "Muitos protozoários vivem livres na água e no solo e são alimento para outros seres em cadeias alimentares aquáticas. Outros são **parasitas** e causam doenças, como a doença de Chagas, a amebíase, a giardíase e a malária."
+ ],
+ "pontos": [
+  "Protozoários são eucariontes, unicelulares e heterótrofos.",
+  "Ciliados têm cílios (paramécio).",
+  "Flagelados têm flagelos (tripanossomo).",
+  "Amebozoários se movem por pseudópodes (ameba).",
+  "Alguns protozoários são parasitas e causam doenças."
+ ],
+ "prova": [
+  "Você precisa **classificar os protozoários a partir de suas características celulares** e de suas formas de locomoção.",
+  "Associe estrutura e exemplo: **cílios** = paramécio; **flagelo** = tripanossomo; **pseudópodes** = ameba. Lembre que protozoário é **eucarionte**, diferente da bactéria."
+ ],
+ "questoes": [
+  "Quais são as características gerais dos protozoários?",
+  "Como os protozoários podem ser classificados de acordo com a locomoção? Dê um exemplo de cada grupo.",
+  "O que são pseudópodes?",
+  "Cite duas doenças causadas por protozoários."
+ ]},
+
+{"tema": "Vírus",
+ "resumo": [
+  "Os **vírus** desafiam a teoria celular: eles **não são formados por células**. Não têm membrana plasmática, citoplasma nem organelas. São formados basicamente por **material genético** envolvido por uma **cápsula de proteínas**.",
+  "Sozinhos, os vírus não realizam nenhuma atividade vital, como metabolismo ou reprodução. Eles precisam invadir uma **célula hospedeira** e usar os recursos dela para se multiplicar, muitas vezes destruindo-a. Por isso são chamados de **parasitas intracelulares obrigatórios**.",
+  "**Não há consenso** entre os cientistas sobre se os vírus são seres vivos. Quem diz que não, argumenta que eles não têm células nem metabolismo próprio. Quem diz que sim, lembra que têm material genético, se multiplicam e sofrem mutações.",
+  "Os vírus causam doenças como **gripe**, **covid-19**, **dengue**, **sarampo** e **catapora**. A principal forma de prevenção é a **vacinação**. Antibióticos **não** agem contra vírus."
+ ],
+ "pontos": [
+  "Vírus não são formados por células.",
+  "São formados por material genético e cápsula de proteínas.",
+  "Só se multiplicam dentro de células hospedeiras.",
+  "Não há consenso se os vírus são seres vivos.",
+  "Antibióticos não agem contra vírus; vacinas previnem doenças virais."
+ ],
+ "prova": [
+  "Você precisa **compreender a natureza dos vírus** e por que eles são parasitas intracelulares obrigatórios.",
+  "Pegadinha frequente: **antibiótico não trata virose**. E vírus não aparecem no microscópio óptico comum: só no eletrônico."
+ ],
+ "questoes": [
+  "Por que os vírus desafiam a teoria celular?",
+  "Do que os vírus são formados?",
+  "O que significa dizer que os vírus são parasitas intracelulares obrigatórios?",
+  "Por que não se deve tomar antibiótico para tratar uma gripe?"
+ ]},
+
+{"tema": "Doenças causadas por bactérias, fungos e protozoários",
+ "resumo": [
+  "Bactérias, fungos e protozoários têm papéis importantes nos ecossistemas, como a **decomposição**, a produção de alimentos e medicamentos e a participação em cadeias alimentares. Mas algumas espécies causam doenças em pessoas, animais e plantas.",
+  "A **leptospirose** é causada por uma **bactéria** e transmitida pelo contato com água ou lama contaminadas pela urina de animais, principalmente ratos, comum em enchentes. Causa febre, dor de cabeça e vômitos. Outras doenças bacterianas são a tuberculose e o tétano.",
+  "Os **fungos** causam **micoses**, como o pé de atleta e as micoses de unha, favorecidas por umidade e calor. Também causam doenças em plantas. A prevenção inclui manter a pele seca e não compartilhar toalhas e calçados.",
+  "Os **protozoários** causam a **doença de Chagas** (transmitida pelo barbeiro), a **amebíase** e a **giardíase** (por água e alimentos contaminados) e a **malária** (pela picada de mosquitos). Saneamento, higiene e combate aos vetores são as principais formas de prevenção."
+ ],
+ "pontos": [
+  "Microrganismos têm funções importantes, mas alguns causam doenças.",
+  "Leptospirose é bacteriana e está ligada a enchentes e ratos.",
+  "Micoses são causadas por fungos.",
+  "Chagas, amebíase, giardíase e malária são causadas por protozoários.",
+  "Saneamento, higiene e controle de vetores previnem doenças."
+ ],
+ "prova": [
+  "Você precisa **associar os grupos de microrganismos às doenças que causam** e às formas de prevenção.",
+  "Relacione a forma de transmissão à prevenção: doença por **água contaminada** se previne com saneamento e higiene; por **vetor** (barbeiro, mosquito), com o combate ao vetor."
+ ],
+ "questoes": [
+  "Como a leptospirose é transmitida e como pode ser evitada?",
+  "Cite uma doença causada por fungos e uma forma de prevenção.",
+  "Cite duas doenças causadas por protozoários e como são transmitidas.",
+  "Por que não é correto dizer que todos os microrganismos são prejudiciais?"
+ ]},
+
+{"tema": "Saneamento básico e saúde",
+ "resumo": [
+  "Segundo o IBGE, 92,9% dos brasileiros têm acesso à internet, mas apenas cerca de 66% contam com **saneamento básico**. Isso mostra uma grande desigualdade no acesso a serviços essenciais para a saúde.",
+  "Saneamento básico é o conjunto de serviços que melhora a saúde e o bem-estar da população. Ele tem quatro focos: **abastecimento de água tratada**, **coleta e tratamento de esgoto**, **limpeza urbana e manejo dos resíduos sólidos** e **drenagem e controle das águas da chuva**.",
+  "Nas cidades, o esgoto deve ir para as **Estações de Tratamento de Esgoto (ETE)** antes de voltar aos rios. A água captada passa pelas **Estações de Tratamento de Água (ETA)** antes de chegar às casas.",
+  "Sem saneamento, aumentam as doenças transmitidas por **água e alimentos contaminados**, como diarreias, hepatite A, cólera, leptospirose, amebíase e giardíase. Lixo acumulado e água parada também favorecem ratos e mosquitos, como o da dengue."
+ ],
+ "pontos": [
+  "Saneamento básico protege a saúde da população.",
+  "Quatro focos: água, esgoto, resíduos e águas da chuva.",
+  "ETE trata o esgoto; ETA trata a água para consumo.",
+  "Falta de saneamento aumenta doenças por água contaminada.",
+  "O acesso ao saneamento no Brasil é desigual."
+ ],
+ "prova": [
+  "Você precisa **relacionar saneamento básico e saúde**, analisando dados e situações-problema.",
+  "Em questões com gráficos ou tabelas, relacione **menos saneamento** com **mais doenças de veiculação hídrica**. Não confunda ETA (água) com ETE (esgoto)."
+ ],
+ "questoes": [
+  "Quais são os quatro serviços que formam o saneamento básico?",
+  "Qual é a diferença entre uma ETA e uma ETE?",
+  "Cite três doenças relacionadas à falta de saneamento básico.",
+  "Por que o lixo acumulado pode prejudicar a saúde da população?"
+ ]},
+
+{"tema": "Níveis de organização dos seres vivos",
+ "resumo": [
+  "Seres **unicelulares**, como as bactérias, são formados por uma única célula que realiza todas as funções vitais. Nos seres **pluricelulares**, como os seres humanos, as células trabalham em conjunto e cada tipo tem uma função específica.",
+  "Nos pluricelulares, células semelhantes e especializadas se agrupam e formam **tecidos**. O tecido muscular, por exemplo, é formado por células musculares, que permitem os movimentos.",
+  "Diferentes tecidos se organizam e formam **órgãos**. O **coração** é um órgão formado por tecido muscular e outros tecidos, e bombeia o sangue pelo corpo.",
+  "Órgãos que trabalham juntos formam **sistemas**, como o sistema digestório e o cardiovascular. O conjunto de sistemas forma o **organismo**. A sequência é: **célula → tecido → órgão → sistema → organismo**."
+ ],
+ "pontos": [
+  "Unicelulares têm uma só célula; pluricelulares têm muitas.",
+  "Células semelhantes formam tecidos.",
+  "Tecidos formam órgãos.",
+  "Órgãos formam sistemas.",
+  "Célula → tecido → órgão → sistema → organismo."
+ ],
+ "prova": [
+  "Você precisa **associar células, tecidos, órgãos e sistemas aos níveis de organização dos seres vivos**.",
+  "Coloque em ordem do menor para o maior. Pegadinha: seres unicelulares **não têm tecidos**, porque têm apenas uma célula."
+ ],
+ "questoes": [
+  "Qual é a diferença entre um ser unicelular e um pluricelular?",
+  "O que é um tecido? Dê um exemplo.",
+  "Por que o coração é considerado um órgão?",
+  "Coloque em ordem, do menor para o maior: órgão, célula, organismo, tecido, sistema."
+ ]},
+
+{"tema": "Tecidos e órgãos",
+ "resumo": [
+  "No corpo humano há muitos tipos de células. Células que se organizam e atuam juntas na mesma função formam os **tecidos**, que se organizam para formar os **órgãos**. Os tecidos humanos são classificados em quatro tipos.",
+  "O **tecido epitelial** reveste o corpo por fora, como a pele, e por dentro, revestindo órgãos e cavidades. Ele protege e também pode produzir secreções, como o suor.",
+  "O **tecido conjuntivo** liga, sustenta e protege outras partes do corpo. Tem vários tipos: **ósseo** (ossos), **cartilaginoso** (cartilagens), **adiposo** (gordura, que armazena energia) e **sanguíneo** (sangue).",
+  "O **tecido muscular** é formado por células capazes de se **contrair**, permitindo os movimentos do corpo, os batimentos do coração e o movimento de órgãos internos. O **tecido nervoso**, formado pelos **neurônios**, recebe estímulos e transmite informações, coordenando as atividades do corpo."
+ ],
+ "pontos": [
+  "Os tecidos humanos são de quatro tipos.",
+  "Epitelial: reveste e protege.",
+  "Conjuntivo: liga e sustenta (ósseo, cartilaginoso, adiposo e sanguíneo).",
+  "Muscular: contrai e permite movimentos.",
+  "Nervoso: formado por neurônios, transmite informações."
+ ],
+ "prova": [
+  "Você precisa **reconhecer os tipos de tecidos** e sua relação com a formação dos órgãos.",
+  "Associe função e tecido: **revestir** = epitelial; **sustentar e ligar** = conjuntivo; **contrair** = muscular; **transmitir impulsos** = nervoso. Lembre que o sangue é um tipo de **tecido conjuntivo**."
+ ],
+ "questoes": [
+  "Quais são os quatro tipos de tecidos do corpo humano?",
+  "Qual é a função do tecido epitelial? Onde ele é encontrado?",
+  "Cite três tipos de tecido conjuntivo.",
+  "Qual tecido permite os movimentos do corpo e qual coordena as atividades do organismo?"
+ ]},
+
+{"tema": "Retomada: Biologia celular",
+ "resumo": [
+  "As células são tão pequenas que não as vemos a olho nu, mas são as **unidades básicas da vida**. O **microscópio** permitiu descobri-las: Janssen construiu um dos primeiros aparelhos por volta de 1590; Hooke observou células de cortiça em 1665; e Leeuwenhoek observou bactérias em 1675.",
+  "A **teoria celular** afirma que todos os seres vivos são formados por células, que a célula é a unidade estrutural e funcional da vida e que toda célula vem de outra célula.",
+  "As células podem ser **procariontes**, sem núcleo delimitado (bactérias e arqueias), ou **eucariontes**, com núcleo (animais, plantas, fungos e protozoários). A célula animal tem organelas como mitocôndrias, ribossomos e lisossomos; a vegetal tem também **parede celular**, **cloroplastos** e **vacúolo** grande.",
+  "Nos cloroplastos ocorre a **fotossíntese**, que produz glicose e oxigênio e é a **base das cadeias alimentares**. Ao retirar gás carbônico da atmosfera, a fotossíntese também ajuda a reduzir o **efeito estufa** e o **aquecimento global**."
+ ],
+ "pontos": [
+  "O microscópio permitiu descobrir as células.",
+  "A teoria celular tem três pilares.",
+  "Procariontes não têm núcleo; eucariontes têm.",
+  "A célula vegetal tem parede celular, cloroplastos e vacúolo grande.",
+  "A fotossíntese é a base das cadeias alimentares e retira CO₂ do ar."
+ ],
+ "prova": [
+  "Você precisa **relacionar os conceitos de biologia celular**: teoria celular, microscopia, tipos de células e organelas.",
+  "Faça uma revisão comparativa: para cada tipo de célula, saiba dizer se tem **núcleo**, **parede celular** e **cloroplastos**. Lembre que fotossíntese **retira** gás carbônico da atmosfera."
+ ],
+ "questoes": [
+  "Por que as células são consideradas as unidades básicas da vida?",
+  "Explique a importância do microscópio para a teoria celular.",
+  "Monte uma comparação entre célula bacteriana, animal e vegetal.",
+  "Como a fotossíntese se relaciona com as cadeias alimentares e com o aquecimento global?"
+ ]},
+
+{"tema": "Retomada: meio ambiente e saúde",
+ "resumo": [
+  "**Microrganismos** são seres tão pequenos que só podem ser vistos ao microscópio. Bactérias, fungos unicelulares e protozoários são exemplos. Os vírus também são microscópicos, mas não são formados por células.",
+  "Os **protozoários** são eucariontes, unicelulares e heterótrofos. Podem ser **ciliados** (paramécio), **flagelados** (tripanossomo, causador da doença de Chagas), **amebozoários** (ameba, que se move por pseudópodes) ou **sem estruturas de locomoção** (como o causador da toxoplasmose).",
+  "Os **vírus** são formados por material genético e um envoltório de proteínas e só se multiplicam dentro de células. Por causarem doenças e por suas características, sua classificação como seres vivos ainda é discutida pela Biologia.",
+  "Nos seres pluricelulares, **células especializadas** formam os **tecidos** (epitelial, conjuntivo, muscular e nervoso), que formam **órgãos** e **sistemas**. Cuidar do ambiente, com saneamento e higiene, é também cuidar da saúde, porque reduz as doenças causadas por microrganismos."
+ ],
+ "pontos": [
+  "Microrganismos só são vistos ao microscópio.",
+  "Protozoários são classificados pela forma de locomoção.",
+  "Vírus não têm células e só se multiplicam em células hospedeiras.",
+  "Células especializadas formam tecidos, órgãos e sistemas.",
+  "Saneamento e higiene reduzem doenças causadas por microrganismos."
+ ],
+ "prova": [
+  "Você precisa **relacionar meio ambiente, saúde e organização dos seres vivos**.",
+  "Em questões sobre doenças, identifique o **agente** (vírus, bactéria, fungo ou protozoário), a **transmissão** e a **prevenção**. Lembre que vírus não são células."
+ ],
+ "questoes": [
+  "O que são microrganismos? Dê dois exemplos que causam doenças.",
+  "Compare um protozoário e um vírus quanto à organização.",
+  "Como os protozoários se locomovem? Dê exemplos.",
+  "Por que cuidar do ambiente também é cuidar da saúde?"
+ ]}
+]
+}

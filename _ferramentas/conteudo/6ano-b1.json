@@ -1,0 +1,479 @@
+{
+"serie": "6", "turma": "6º Ano", "disciplina": "Ciências", "slug": "ciencias", "bimestre": 1,
+"aulas": [
+{"tema": "Big Bang e surgimento do Sistema Solar",
+ "resumo": [
+  "Para explicar fenômenos da natureza, a Ciência começa com **hipóteses**: ideias iniciais que podem ser testadas por observações ou experimentos. Quando uma hipótese é testada muitas vezes e confirmada por diferentes evidências, ela pode dar origem a uma **teoria científica**.",
+  "Uma teoria não é uma simples opinião. Ela é a melhor explicação disponível, apoiada em evidências. Mesmo assim, a Ciência está sempre em construção: novas descobertas podem mostrar que uma teoria precisa ser ajustada ou substituída.",
+  "A teoria do **Big Bang** explica que o Universo começou há cerca de **13,8 bilhões de anos**, a partir de um ponto muito quente e denso que começou a se expandir. Uma das principais evidências é que o Universo **continua em expansão**: as galáxias estão se afastando umas das outras.",
+  "Depois do Big Bang, formaram-se as primeiras estrelas e galáxias. O **Sistema Solar** surgiu há cerca de **4,6 bilhões de anos**, a partir de uma nuvem de gás e poeira chamada **nebulosa solar**. A gravidade fez a nuvem girar e se concentrar: no centro surgiu o Sol e, ao redor, planetas, luas, asteroides e cometas."
+ ],
+ "pontos": [
+  "Hipótese é uma ideia inicial que pode ser testada.",
+  "Teoria científica é uma explicação apoiada por muitas evidências.",
+  "O Big Bang explica a origem do Universo há cerca de 13,8 bilhões de anos.",
+  "O afastamento das galáxias é evidência de que o Universo se expande.",
+  "O Sistema Solar se formou de uma nebulosa há cerca de 4,6 bilhões de anos."
+ ],
+ "prova": [
+  "Você precisa **identificar teorias científicas sobre a origem do Universo** e diferenciar hipótese, teoria e opinião.",
+  "Se a questão disser que uma teoria \"é só uma ideia\", desconfie: teoria científica é sustentada por evidências. Se perguntar qual observação apoia o Big Bang, lembre do **afastamento das galáxias** (expansão do Universo)."
+ ],
+ "questoes": [
+  "Qual é a diferença entre uma hipótese e uma teoria científica?",
+  "O que afirma a teoria do Big Bang sobre a origem do Universo?",
+  "Cite uma evidência que apoia a teoria do Big Bang.",
+  "Como o Sistema Solar se formou, segundo a Ciência?"
+ ]},
+
+{"tema": "O Sistema Solar",
+ "resumo": [
+  "**Corpos celestes**, ou astros, são os objetos naturais que existem no espaço. Eles podem ser **luminosos**, quando emitem luz própria, como o Sol e as outras estrelas, ou **iluminados**, quando apenas refletem a luz que recebem, como os planetas e a Lua.",
+  "O **Sol** é a única estrela do Sistema Solar e o maior corpo do sistema. Todos os outros astros fazem uma **órbita** ao seu redor, isto é, percorrem um caminho em volta dele. Esse movimento acontece por causa da gravidade.",
+  "Oito planetas orbitam o Sol. Os **planetas rochosos** (internos ou telúricos) são Mercúrio, Vênus, Terra e Marte: formados por rochas e minerais, sem anéis. Os **planetas gasosos** (externos ou jovianos) são Júpiter e Saturno, gigantes gasosos, e Urano e Netuno, gigantes de gelo, formados principalmente por hidrogênio e hélio.",
+  "Também orbitam o Sol cinco **planetas anões**: Ceres, Plutão, Haumea, Makemake e Éris. Plutão foi considerado planeta até 2006. As estrelas que vemos à noite estão fora do Sistema Solar, muito mais longe que o Sol, que é uma estrela de tamanho médio."
+ ],
+ "pontos": [
+  "Corpos luminosos emitem luz; corpos iluminados refletem luz.",
+  "O Sol é a única estrela do Sistema Solar.",
+  "Planetas rochosos: Mercúrio, Vênus, Terra e Marte.",
+  "Planetas gasosos: Júpiter, Saturno, Urano e Netuno.",
+  "Plutão é um planeta anão desde 2006."
+ ],
+ "prova": [
+  "Você precisa **classificar os corpos celestes do Sistema Solar**: estrela, planetas rochosos e gasosos, planetas anões e satélites.",
+  "Atenção à pegadinha: a Lua e os planetas brilham no céu, mas **não têm luz própria**, apenas refletem a luz do Sol. Saiba também a ordem dos planetas a partir do Sol."
+ ],
+ "questoes": [
+  "Qual é a diferença entre corpos celestes luminosos e iluminados? Dê um exemplo de cada.",
+  "Por que o Sol é considerado o centro do Sistema Solar?",
+  "Compare os planetas rochosos e os gasosos quanto à composição e à posição em relação ao Sol.",
+  "Por que Plutão deixou de ser classificado como planeta em 2006?"
+ ]},
+
+{"tema": "Terra primitiva: formação do planeta Terra",
+ "resumo": [
+  "A Terra se formou há cerca de **4,6 bilhões de anos**, junto com o Sistema Solar. Partículas do disco de gás e poeira que girava ao redor do Sol se aglomeraram em pequenos corpos chamados **planetesimais**. Eles colidiram e se fundiram, formando **protoplanetas**; um deles cresceu até originar a Terra.",
+  "A **Terra primitiva** era muito diferente da atual. As temperaturas eram altíssimas e a superfície era formada por material derretido, que aos poucos foi esfriando e se solidificando, dando origem à **crosta terrestre**.",
+  "Durante o resfriamento, o planeta foi atingido por asteroides ricos em gelo, que trouxeram parte da água. O vapor d'água liberado na atmosfera se **condensou** e caiu como chuva, formando os primeiros **oceanos**.",
+  "A atmosfera primitiva tinha muito **gás carbônico** e quase nenhum oxigênio. Os primeiros seres fotossintetizantes usaram esse gás e liberaram **oxigênio**, que se acumulou lentamente até formar a atmosfera que conhecemos hoje."
+ ],
+ "pontos": [
+  "A Terra se formou pela união de planetesimais e protoplanetas.",
+  "No início, a superfície era quente e derretida.",
+  "O resfriamento formou a crosta; a condensação do vapor formou os oceanos.",
+  "A atmosfera primitiva era rica em gás carbônico.",
+  "A fotossíntese tornou a atmosfera rica em oxigênio."
+ ],
+ "prova": [
+  "Você precisa **reconhecer a formação e a transformação da Terra ao longo do tempo**, colocando os eventos em ordem: formação, resfriamento, oceanos e atmosfera com oxigênio.",
+  "Se aparecer uma linha do tempo, lembre que o **oxigênio da atmosfera veio da fotossíntese** de seres vivos, muito depois da formação do planeta."
+ ],
+ "questoes": [
+  "O que são planetesimais e como eles participaram da formação da Terra?",
+  "Descreva como era a superfície da Terra primitiva.",
+  "Explique como se formaram os primeiros oceanos.",
+  "Como a fotossíntese transformou a atmosfera da Terra?"
+ ]},
+
+{"tema": "Tempo histórico × tempo geológico × tempo cronológico",
+ "resumo": [
+  "Usamos diferentes **escalas de tempo** conforme o que queremos representar. A escala precisa ser escolhida pelo tamanho dos intervalos: o maior intervalo define a extensão da linha do tempo, e o menor indica a unidade de medida mais adequada.",
+  "O **tempo cronológico** organiza os acontecimentos da vida de uma pessoa em dias, meses e anos, como numa linha do tempo pessoal: nascimento, entrada na escola, mudança para o 6º ano.",
+  "O **tempo histórico** representa a história de um povo, de uma nação ou da humanidade. Por isso usa unidades maiores, como décadas e séculos. A chegada dos portugueses ao Brasil é um exemplo de evento histórico.",
+  "O **tempo geológico** representa a história do planeta e da vida, que se estende por **milhões e bilhões de anos**. A Terra tem cerca de 4,6 bilhões de anos. Para ter noção desse tamanho: 1 milhão de segundos dá menos de 12 dias, enquanto 1 bilhão de segundos passa de 31 anos."
+ ],
+ "pontos": [
+  "Tempo cronológico: vida de uma pessoa, em dias, meses e anos.",
+  "Tempo histórico: história dos povos, em décadas e séculos.",
+  "Tempo geológico: história da Terra, em milhões e bilhões de anos.",
+  "A escala deve ser escolhida conforme o tamanho dos intervalos.",
+  "Fósseis e rochas registram eventos do tempo geológico."
+ ],
+ "prova": [
+  "Você precisa **diferenciar tempo cronológico, histórico e geológico** e escolher a unidade adequada para cada situação.",
+  "Se a questão falar de formação de rochas, fósseis ou dinossauros, a escala é a **geológica**. Para a vida de uma pessoa, séculos não são uma boa unidade."
+ ],
+ "questoes": [
+  "Qual escala de tempo você usaria para representar os principais acontecimentos da sua vida? Por quê?",
+  "Dê um exemplo de evento que deve ser representado no tempo histórico.",
+  "Por que a história da Terra precisa de uma escala própria, o tempo geológico?",
+  "Explique como o maior e o menor intervalo ajudam a montar uma linha do tempo."
+ ]},
+
+{"tema": "Tempo geológico",
+ "resumo": [
+  "Para organizar a longa história da Terra, os cientistas dividem o tempo geológico em **éons**, que por sua vez se dividem em **eras**. São quatro éons: Hadeano, Arqueano, Proterozoico e Fanerozoico.",
+  "No **Hadeano** (de 4,6 a 4 bilhões de anos atrás), a Terra se formou, era muito quente, tinha intenso vulcanismo e era atingida por meteoros. No **Arqueano**, a Terra esfriou, surgiram as primeiras rochas sólidas, os primeiros seres vivos e o início da liberação de oxigênio pela fotossíntese.",
+  "No **Proterozoico** (a partir de 2,5 bilhões de anos), a atmosfera ganhou mais oxigênio, surgiram seres formados por mais de uma célula e houve períodos de quase total congelamento. O **Fanerozoico** começou há cerca de 541 milhões de anos e tem grande diversidade de vida.",
+  "O Fanerozoico se divide em três eras. Na **Paleozoica**, peixes e corais dominaram os mares e plantas, insetos e anfíbios ocuparam os continentes. Na **Mesozoica**, dominaram os dinossauros, surgiram as plantas com flores, os primeiros mamíferos e as aves; ela terminou com a extinção dos dinossauros. Na **Cenozoica**, mamíferos e aves se diversificaram e surgiram os seres humanos."
+ ],
+ "pontos": [
+  "O tempo geológico se divide em éons e eras.",
+  "Éons: Hadeano, Arqueano, Proterozoico e Fanerozoico.",
+  "Os primeiros seres vivos surgiram no Arqueano.",
+  "O Fanerozoico se divide nas eras Paleozoica, Mesozoica e Cenozoica.",
+  "Dinossauros e seres humanos não viveram na mesma época."
+ ],
+ "prova": [
+  "Você precisa **relacionar os principais acontecimentos geológicos e biológicos aos éons e eras**, em ordem cronológica.",
+  "Cuidado com filmes e desenhos: os dinossauros foram extintos no fim da **Mesozoica**, cerca de 66 milhões de anos atrás, e os seres humanos só surgiram na **Cenozoica**."
+ ],
+ "questoes": [
+  "Coloque os quatro éons em ordem, do mais antigo ao mais recente.",
+  "Em qual éon surgiram os primeiros seres vivos? Cite outra característica desse éon.",
+  "Cite um acontecimento marcante de cada era do éon Fanerozoico.",
+  "Um desenho mostra pessoas convivendo com dinossauros. Essa representação está cientificamente correta? Justifique."
+ ]},
+
+{"tema": "Gravidade",
+ "resumo": [
+  "Ao estudar o Sistema Solar, **Isaac Newton** se perguntou por que os planetas permanecem em órbita ao redor do Sol. Ele propôs que uma força invisível, a **força gravitacional**, atrai os corpos uns para os outros e mantém os planetas girando em volta do Sol.",
+  "A força gravitacional atua entre todos os corpos que têm **massa**, que é a quantidade de matéria de um corpo. Por isso Newton a chamou de **gravitação universal**.",
+  "Duas regras descrevem essa força: **quanto maior a massa**, maior a atração gravitacional; e **quanto maior a distância** entre os corpos, menor a atração. O Sol, que tem a maior massa do sistema, mantém todos os planetas em órbita.",
+  "A Terra também atrai tudo o que está ao seu redor em direção ao seu centro. É por isso que os objetos caem quando os soltamos, que não flutuamos e que a Lua continua girando em volta do planeta."
+ ],
+ "pontos": [
+  "Força gravitacional é a atração entre corpos com massa.",
+  "Newton explicou as órbitas pela gravitação universal.",
+  "Mais massa significa mais atração.",
+  "Mais distância significa menos atração.",
+  "A gravidade da Terra faz os objetos caírem em direção ao seu centro."
+ ],
+ "prova": [
+  "Você precisa **reconhecer os efeitos da gravidade na organização do Sistema Solar e em fenômenos do cotidiano**.",
+  "Em questões sobre órbitas, lembre que o Sol fica no centro porque tem a **maior massa**. Se a pergunta comparar distâncias, quanto mais longe, mais fraca a atração."
+ ],
+ "questoes": [
+  "O que é a força gravitacional?",
+  "Por que os planetas permanecem em órbita ao redor do Sol?",
+  "Explique como a massa e a distância influenciam a força gravitacional.",
+  "Cite duas situações do dia a dia em que percebemos a ação da gravidade."
+ ]},
+
+{"tema": "Evidências da esfericidade da Terra",
+ "resumo": [
+  "Quando um corpo celeste tem massa suficiente, a **gravidade** puxa toda a sua matéria em direção ao centro. Foi isso que aconteceu com a Terra quando ainda era quente e derretida: a gravidade a moldou num formato quase esférico. Corpos pequenos, como muitos asteroides, têm formas irregulares.",
+  "**Evidências científicas** são elementos usados para confirmar ou negar uma hipótese. Há muitas evidências de que a Terra é arredondada, e algumas são conhecidas há mais de 2 mil anos.",
+  "Na Grécia Antiga, **Pitágoras** já descrevia a Terra como uma esfera. **Aristóteles** observou que, nos eclipses lunares, a sombra da Terra projetada na Lua é sempre curva, o que só acontece se a Terra for redonda.",
+  "**Eratóstenes** comparou as sombras de estacas ao meio-dia em duas cidades do Egito, Siena e Alexandria. Em Siena não havia sombra, mas em Alexandria havia. Essa diferença só se explica se a superfície for curva, e permitiu calcular a circunferência da Terra. Hoje, fotos tiradas do espaço também mostram o formato do planeta."
+ ],
+ "pontos": [
+  "A gravidade deu à Terra um formato quase esférico.",
+  "A sombra da Terra na Lua, nos eclipses, é curva.",
+  "Eratóstenes usou sombras para mostrar a curvatura e medir a Terra.",
+  "Fotos do espaço confirmam o formato arredondado.",
+  "Evidências servem para confirmar ou negar hipóteses."
+ ],
+ "prova": [
+  "Você precisa **apresentar argumentos científicos que comprovem a esfericidade da Terra**.",
+  "Se a questão mostrar sombras de mesmo tamanho em cidades distantes no mesmo horário, isso indicaria uma superfície plana. Sombras **diferentes** ao mesmo tempo, como no experimento de Eratóstenes, indicam superfície **curva**."
+ ],
+ "questoes": [
+  "Por que a Terra tem formato arredondado e muitos asteroides não?",
+  "Como a observação dos eclipses lunares ajudou Aristóteles a defender a esfericidade da Terra?",
+  "Explique o experimento de Eratóstenes e o que ele permitiu concluir.",
+  "Cite uma evidência atual de que a Terra é arredondada."
+ ]},
+
+{"tema": "Movimento de rotação",
+ "resumo": [
+  "Na Grécia Antiga, Aristóteles propôs que a Terra estava parada e que o Sol e os planetas giravam ao seu redor: o **geocentrismo**, depois detalhado por Ptolomeu. Séculos mais tarde, **Copérnico** propôs o **heliocentrismo**, com o Sol no centro. Com as contribuições de Galileu e Newton, o heliocentrismo passou a ser aceito.",
+  "**Rotação** é o movimento em que a Terra gira em torno do próprio **eixo**, uma linha imaginária que passa pelos polos Norte e Sul. O giro acontece de **oeste para leste** e o eixo é inclinado cerca de **23,5 graus**.",
+  "Uma volta completa leva cerca de **24 horas** (23 h 56 min em relação às estrelas), o que corresponde a um dia. Enquanto gira, metade do planeta fica voltada para o Sol (dia) e a outra metade fica no escuro (noite). Por isso a rotação explica a **sucessão dos dias e das noites**.",
+  "Na região do Equador, a velocidade da rotação é de cerca de **1.670 km/h**. Não sentimos esse movimento porque a velocidade é **constante** e a Terra é enorme em comparação conosco; percebemos apenas variações de velocidade, como quando um ônibus freia."
+ ],
+ "pontos": [
+  "Geocentrismo: Terra no centro; heliocentrismo: Sol no centro.",
+  "Rotação é o giro da Terra em torno do próprio eixo.",
+  "A rotação ocorre de oeste para leste e dura cerca de 24 horas.",
+  "A rotação causa a sucessão dos dias e das noites.",
+  "Não sentimos a rotação porque a velocidade é constante."
+ ],
+ "prova": [
+  "Você precisa **relacionar o movimento de rotação terrestre com a ocorrência da sucessão dia e noite**.",
+  "Não confunda: o dia e a noite vêm da **rotação**; as estações do ano vêm da **translação com o eixo inclinado**. Se a imagem mostra metade da Terra iluminada, quem está na parte escura está à noite."
+ ],
+ "questoes": [
+  "Qual é a diferença entre o geocentrismo e o heliocentrismo?",
+  "O que é o movimento de rotação e quanto tempo ele dura?",
+  "Explique como a rotação da Terra produz o dia e a noite.",
+  "Se a Terra gira a cerca de 1.670 km/h, por que não sentimos esse movimento?"
+ ]},
+
+{"tema": "Movimento de translação",
+ "resumo": [
+  "O Sol fica no centro do Sistema Solar porque é o corpo de **maior massa**. Sua gravidade mantém os planetas em **órbita**, isto é, percorrendo um caminho ao seu redor. Essa órbita tem a forma de uma **elipse**, parecida com um círculo levemente achatado.",
+  "**Translação** é o movimento que a Terra realiza ao redor do Sol, percorrendo sua órbita. Uma volta completa leva cerca de **365 dias e 6 horas**, o que define a duração de um ano.",
+  "Como o calendário tem 365 dias, as 6 horas que sobram a cada ano se acumulam. A cada quatro anos, elas somam cerca de um dia, acrescentado ao calendário como **29 de fevereiro**. Esses anos são chamados de **bissextos**.",
+  "Durante a translação, a Terra mantém o **eixo inclinado** sempre na mesma direção. Por isso, ao longo do ano, cada hemisfério recebe a luz do Sol de forma diferente. Essa é a base para entender as estações do ano."
+ ],
+ "pontos": [
+  "Translação é o movimento da Terra ao redor do Sol.",
+  "A órbita da Terra tem a forma de uma elipse.",
+  "Uma translação dura cerca de 365 dias e 6 horas.",
+  "As 6 horas acumuladas formam o dia 29 de fevereiro dos anos bissextos.",
+  "O eixo inclinado durante a translação causa variações ao longo do ano."
+ ],
+ "prova": [
+  "Você precisa **relacionar a translação e a inclinação do eixo às mudanças que ocorrem ao longo do ano**.",
+  "Se perguntarem a duração do ano ou a origem do ano bissexto, a resposta está na **translação**. A rotação está ligada ao dia; a translação, ao ano."
+ ],
+ "questoes": [
+  "Por que os planetas giram ao redor do Sol e não o contrário?",
+  "O que é o movimento de translação e quanto tempo ele dura?",
+  "Explique por que existem os anos bissextos.",
+  "Qual é a forma da órbita da Terra ao redor do Sol?"
+ ]},
+
+{"tema": "Movimento aparente do Sol",
+ "resumo": [
+  "Ao longo do dia, temos a impressão de que o Sol se move no céu: ele surge num lado do horizonte pela manhã, fica mais alto perto do meio-dia e se põe no lado oposto ao fim da tarde. Esse caminho é chamado de **movimento aparente do Sol**.",
+  "O movimento é **aparente** porque não é o Sol que dá a volta na Terra: é a Terra que gira em torno do próprio eixo, no movimento de **rotação**, de oeste para leste. Por isso o Sol parece se deslocar de leste para oeste.",
+  "O lado em que o Sol nasce indica, de modo geral, o **leste** (nascente), e o lado em que se põe indica o **oeste** (poente). A partir deles definimos os **pontos cardeais**: com o braço direito apontado para o leste, o norte fica à frente, o sul atrás e o oeste à esquerda.",
+  "O ponto exato do nascer e do pôr do Sol varia um pouco ao longo do ano e conforme o lugar da Terra onde estamos, por causa da inclinação do eixo e da translação."
+ ],
+ "pontos": [
+  "O Sol parece nascer, subir no céu e se pôr no lado oposto.",
+  "Esse movimento é aparente: quem gira é a Terra.",
+  "O Sol nasce, aproximadamente, do lado leste e se põe do lado oeste.",
+  "Os pontos cardeais são norte, sul, leste e oeste.",
+  "O ponto do nascer do Sol varia ao longo do ano."
+ ],
+ "prova": [
+  "Você precisa **compreender o movimento aparente do Sol e usá-lo para localizar os pontos cardeais**.",
+  "Se a questão perguntar para onde olhar ao entardecer para ver o Sol se pôr, a resposta é o **oeste**. Lembre que o movimento aparente é consequência da **rotação** da Terra."
+ ],
+ "questoes": [
+  "Descreva o caminho que o Sol parece fazer no céu ao longo de um dia.",
+  "Por que esse movimento é chamado de aparente?",
+  "Se você apontar o braço direito para onde o Sol nasce, onde estarão o norte, o sul e o oeste?",
+  "Em que direção você deve olhar para ver o pôr do Sol? Explique."
+ ]},
+
+{"tema": "Relógio de sol: aula prática – Parte I",
+ "resumo": [
+  "O **gnômon** é um instrumento antigo, usado por civilizações como os egípcios para estudar os astros e marcar o tempo. É simplesmente uma haste vertical cuja **sombra** muda de posição e de tamanho ao longo do dia, conforme o movimento aparente do Sol.",
+  "Nesta aula a turma monta um gnômon: um cabo de vassoura fixado em um balde com areia, terra ou pedras, sobre uma cartolina para as anotações. O local deve ser aberto e ensolarado, sem muros ou pilares que façam sombra sobre o instrumento.",
+  "Antes de observar, a turma faz **previsões**: onde a sombra estará de manhã, ao meio-dia e à tarde? Registrar previsões e depois comparar com o que acontece é uma etapa importante do trabalho científico.",
+  "As marcações devem incluir o **horário** de cada observação. Fotos tiradas sempre do mesmo ponto ajudam a comparar as sombras em momentos diferentes."
+ ],
+ "pontos": [
+  "O gnômon é uma haste que projeta sombra e marca o tempo.",
+  "A sombra muda ao longo do dia por causa do movimento aparente do Sol.",
+  "O local precisa ser aberto e sem outras sombras.",
+  "Previsões devem ser registradas antes da observação.",
+  "Cada marcação deve ter o horário anotado."
+ ],
+ "prova": [
+  "Você precisa **relacionar as mudanças na sombra dos objetos ao longo do dia ao movimento da Terra**.",
+  "Se a questão mostrar um gnômon, lembre que a sombra fica sempre do **lado oposto ao Sol** e que seu comprimento muda conforme a altura do Sol no céu."
+ ],
+ "questoes": [
+  "O que é um gnômon e para que ele era usado?",
+  "Por que o gnômon deve ser instalado em um local aberto e sem obstáculos?",
+  "Por que é importante registrar previsões antes das observações?",
+  "Qual movimento da Terra faz a sombra do gnômon mudar de posição ao longo do dia?"
+ ]},
+
+{"tema": "Relógio de sol: aula prática – Parte II",
+ "resumo": [
+  "Depois das observações, a turma compara as sombras registradas com as previsões feitas na aula anterior. Conferir se as previsões estavam certas e explicar as diferenças faz parte do trabalho científico.",
+  "A **sombra é sempre projetada para o lado oposto ao Sol**. Pela manhã, com o Sol a leste, a sombra aponta para o **oeste**; à tarde, com o Sol a oeste, a sombra aponta para o **leste**.",
+  "O **tamanho** da sombra também muda: ela é mais longa no início da manhã e no fim da tarde, quando o Sol está baixo, e mais curta perto do **meio-dia**, quando o Sol está mais alto no céu.",
+  "Em São Paulo, que fica no **Hemisfério Sul**, ao sul do Equador, a sombra do meio-dia aponta para o **norte** em boa parte do ano. Com essas observações é possível localizar os pontos cardeais no lugar onde estamos."
+ ],
+ "pontos": [
+  "A sombra fica sempre do lado oposto ao Sol.",
+  "De manhã a sombra aponta para o oeste; à tarde, para o leste.",
+  "A sombra é mais curta perto do meio-dia.",
+  "Em São Paulo, a sombra do meio-dia aponta para o norte em boa parte do ano.",
+  "As sombras ajudam a localizar os pontos cardeais."
+ ],
+ "prova": [
+  "Você precisa **explicar as mudanças na sombra de objetos ao longo do dia e em diferentes épocas do ano**.",
+  "Em questões com desenhos de sombras, associe sombra longa a Sol baixo (manhã ou fim de tarde) e sombra curta a Sol alto (perto do meio-dia). A direção da sombra é **oposta** à do Sol."
+ ],
+ "questoes": [
+  "Para qual direção a sombra do gnômon aponta pela manhã? Por quê?",
+  "Em que momento do dia a sombra fica mais curta? Explique.",
+  "Suas previsões sobre as sombras se confirmaram? O que você observou de diferente?",
+  "Como as sombras podem ser usadas para encontrar os pontos cardeais?"
+ ]},
+
+{"tema": "Movimentos da Lua",
+ "resumo": [
+  "Assim como a Terra, a Lua também se movimenta. Ela gira em torno do próprio eixo (**rotação**), gira ao redor da Terra (**revolução**) e acompanha a Terra em sua volta ao redor do Sol (**translação**). Esse conjunto forma o **sistema Sol-Terra-Lua**.",
+  "A rotação e a revolução da Lua têm a **mesma duração**, cerca de 27 dias. Por isso a Lua mostra sempre a **mesma face** para a Terra. A outra face não é escura: ela também recebe luz do Sol, mas não conseguimos vê-la daqui.",
+  "A Lua não tem luz própria: ela **reflete a luz do Sol**. Conforme ela se move ao redor da Terra, vemos partes diferentes da sua metade iluminada. Essas diferentes aparências são as **fases da Lua**.",
+  "As principais fases são **nova** (face visível escura), **quarto crescente**, **cheia** (face visível toda iluminada) e **quarto minguante**. O ciclo completo das fases dura cerca de **29,5 dias**."
+ ],
+ "pontos": [
+  "A Lua faz rotação, revolução e translação.",
+  "Rotação e revolução da Lua têm a mesma duração.",
+  "Por isso vemos sempre a mesma face da Lua.",
+  "A Lua reflete a luz do Sol; as fases mostram partes iluminadas diferentes.",
+  "Fases principais: nova, quarto crescente, cheia e quarto minguante."
+ ],
+ "prova": [
+  "Você precisa **analisar as interações entre Sol, Terra e Lua na ocorrência das fases da Lua**.",
+  "Pegadinha comum: as fases **não** são causadas pela sombra da Terra (isso é eclipse). Elas dependem da posição da Lua em relação ao Sol e à Terra, que muda a parte iluminada que enxergamos."
+ ],
+ "questoes": [
+  "Quais são os movimentos da Lua? Descreva cada um.",
+  "Por que vemos sempre a mesma face da Lua?",
+  "Explique por que a Lua apresenta fases.",
+  "Qual é a diferença entre a lua nova e a lua cheia?"
+ ]},
+
+{"tema": "Eclipse lunar e solar",
+ "resumo": [
+  "**Eclipse** é o fenômeno em que um astro deixa de ser visível, total ou parcialmente, porque outro astro bloqueia a luz que ele emite ou reflete. Os eclipses acontecem quando Sol, Terra e Lua ficam **alinhados**.",
+  "Para entender os eclipses, usamos dois conceitos: **umbra**, a região de sombra onde a luz é totalmente bloqueada, e **penumbra**, a região onde a luz é bloqueada só em parte.",
+  "No **eclipse lunar**, a **Terra fica entre o Sol e a Lua** e projeta sua sombra sobre ela. Só acontece na fase de **lua cheia**. Pode ser penumbral (a Lua escurece de leve), parcial (só parte da Lua entra na umbra) ou total (a Lua inteira fica na umbra e costuma ficar avermelhada).",
+  "No **eclipse solar**, a **Lua fica entre o Sol e a Terra** e bloqueia a luz do Sol para algumas regiões. Só acontece na fase de **lua nova**. Quem está na umbra vê um eclipse total; quem está na penumbra vê um eclipse parcial. Nunca se deve olhar o Sol diretamente, nem durante um eclipse."
+ ],
+ "pontos": [
+  "Eclipses ocorrem com o alinhamento Sol-Terra-Lua.",
+  "Umbra: sombra total; penumbra: sombra parcial.",
+  "Eclipse lunar: Terra entre o Sol e a Lua, na lua cheia.",
+  "Eclipse solar: Lua entre o Sol e a Terra, na lua nova.",
+  "Nunca olhe para o Sol diretamente, nem durante um eclipse."
+ ],
+ "prova": [
+  "Você precisa **analisar a posição de Sol, Terra e Lua na ocorrência dos eclipses**.",
+  "Guarde a ordem: no eclipse **lunar**, quem fica no meio é a **Terra**; no eclipse **solar**, quem fica no meio é a **Lua**. Relacione também com as fases: lunar na cheia, solar na nova."
+ ],
+ "questoes": [
+  "O que é um eclipse?",
+  "Qual é a diferença entre umbra e penumbra?",
+  "Desenhe ou descreva a posição de Sol, Terra e Lua em um eclipse lunar e em um eclipse solar.",
+  "Por que o eclipse lunar só acontece na fase de lua cheia?"
+ ]},
+
+{"tema": "Estações do ano: solstício e equinócio",
+ "resumo": [
+  "As **estações do ano** (primavera, verão, outono e inverno) são períodos com características climáticas próprias e com diferenças na duração dos dias e das noites.",
+  "Elas resultam da combinação entre a **inclinação do eixo da Terra** (cerca de 23,5 graus) e o movimento de **translação**. Por causa da inclinação, em alguns meses o Hemisfério Sul recebe mais luz solar e, em outros, é o Hemisfério Norte que recebe mais.",
+  "O hemisfério que recebe mais luz solar ao longo do dia está no **verão**; o que recebe menos, no **inverno**. Por isso as estações são **opostas** nos dois hemisférios: quando é verão no Sul, é inverno no Norte. As estações **não** acontecem porque a Terra fica mais perto ou mais longe do Sol.",
+  "Os **solstícios** marcam o início do verão e do inverno: são os dias mais longo e mais curto do ano. Os **equinócios** marcam o início da primavera e do outono: nesses dias, os dois hemisférios recebem quantidades parecidas de luz, e o dia e a noite têm durações quase iguais."
+ ],
+ "pontos": [
+  "As estações resultam da inclinação do eixo e da translação.",
+  "O hemisfério mais iluminado está no verão; o menos iluminado, no inverno.",
+  "As estações são opostas nos hemisférios Norte e Sul.",
+  "Solstícios iniciam verão e inverno.",
+  "Equinócios iniciam primavera e outono, com dia e noite quase iguais."
+ ],
+ "prova": [
+  "Você precisa **relacionar as estações do ano à inclinação do eixo terrestre e ao movimento de translação**.",
+  "A pegadinha mais comum diz que o verão acontece porque a Terra fica mais perto do Sol. Isso está **errado**: se fosse assim, seria verão nos dois hemisférios ao mesmo tempo."
+ ],
+ "questoes": [
+  "Quais fatores explicam a existência das estações do ano?",
+  "Por que, quando é verão no Hemisfério Sul, é inverno no Hemisfério Norte?",
+  "Qual é a diferença entre solstício e equinócio?",
+  "Uma pessoa afirma que o verão acontece porque a Terra está mais perto do Sol. Ela está certa? Justifique."
+ ]},
+
+{"tema": "Estações do ano no Brasil",
+ "resumo": [
+  "No Hemisfério Sul, a **primavera** vai de cerca de 22 de setembro a 21 de dezembro, o **verão** de 21 de dezembro a 20 de março, o **outono** de 20 de março a 21 de junho e o **inverno** de 21 de junho a 22 de setembro.",
+  "O Brasil tem dimensões continentais e é cortado por duas linhas imaginárias: a **Linha do Equador**, que passa pelo Amapá, Pará, Roraima e Amazonas, e o **Trópico de Capricórnio**, que passa por Mato Grosso do Sul, Paraná e São Paulo.",
+  "Quanto mais longe da Linha do Equador, **mais marcadas** são as estações. Na Região Norte, a temperatura muda pouco ao longo do ano e as estações se diferenciam mais pelas chuvas. Na Região Sul, o inverno é frio e pode ter geada, e as diferenças entre as estações são mais evidentes.",
+  "No verão, as temperaturas são altas em todo o país, com dias mais longos e chuvas intensas em grande parte do território. No inverno, os dias são mais curtos e, no Centro-Oeste e no Sudeste, o tempo costuma ficar mais seco."
+ ],
+ "pontos": [
+  "No Hemisfério Sul, o verão começa em dezembro e o inverno em junho.",
+  "A Linha do Equador corta o norte do Brasil; o Trópico de Capricórnio passa por São Paulo.",
+  "Quanto mais longe do Equador, mais marcadas são as estações.",
+  "No Norte, as estações se diferenciam mais pelas chuvas.",
+  "No Sul, o inverno é mais frio e as estações são mais evidentes."
+ ],
+ "prova": [
+  "Você precisa **compreender como as estações do ano são percebidas nas diferentes regiões do Brasil**.",
+  "Se a questão comparar Manaus e Porto Alegre, lembre que Porto Alegre, mais longe do Equador, tem **estações bem definidas**, enquanto em Manaus a temperatura varia pouco."
+ ],
+ "questoes": [
+  "Em quais meses começam o verão e o inverno no Hemisfério Sul?",
+  "Quais linhas imaginárias atravessam o território brasileiro e por quais estados elas passam?",
+  "Por que as estações são mais marcadas na Região Sul do que na Região Norte?",
+  "Como são o verão e o inverno na região onde você mora?"
+ ]},
+
+{"tema": "Condições para a existência de vida na Terra",
+ "resumo": [
+  "A Terra é o terceiro planeta do Sistema Solar, depois de Mercúrio e Vênus. Essa **distância do Sol** proporciona a quantidade adequada de luz e calor para manter a **água em estado líquido**, essencial para a vida como a conhecemos.",
+  "A **atmosfera** é fundamental: ela contém os gases que respiramos, filtra parte da radiação solar e produz o **efeito estufa** natural, que retém parte do calor e mantém o planeta aquecido inclusive durante a noite.",
+  "O Sol também movimenta o **ciclo da água**: aquece oceanos, rios e lagos, provoca a evaporação e redistribui a água pelo planeta. E a luz do Sol permite a **fotossíntese**, em que plantas e algas produzem alimento e liberam oxigênio. Os seres fotossintetizantes são a base das cadeias alimentares.",
+  "A forma esférica da Terra, a inclinação do eixo e os movimentos de rotação e translação distribuem a luz e o calor de forma desigual, criando os diferentes **climas** e ambientes do planeta, onde vivem diferentes seres vivos."
+ ],
+ "pontos": [
+  "A distância do Sol permite a existência de água líquida.",
+  "A atmosfera fornece gases e mantém a temperatura pelo efeito estufa natural.",
+  "O Sol movimenta o ciclo da água.",
+  "A luz solar permite a fotossíntese, base das cadeias alimentares.",
+  "Formato, eixo inclinado e movimentos da Terra criam os diferentes climas."
+ ],
+ "prova": [
+  "Você precisa **reconhecer as características que tornam a Terra um planeta habitável**.",
+  "Em questões que comparam a Terra a outros planetas, destaque **água líquida, atmosfera adequada e temperatura estável**. Lembre que o efeito estufa natural é necessário à vida; o problema é sua intensificação."
+ ],
+ "questoes": [
+  "Por que a distância entre a Terra e o Sol é importante para a vida?",
+  "Qual é o papel da atmosfera na manutenção da vida na Terra?",
+  "Explique a importância da fotossíntese para os seres vivos.",
+  "Como os movimentos e a inclinação da Terra contribuem para a diversidade de climas?"
+ ]},
+
+{"tema": "Modelo Terra-Sol-Lua: construindo o modelo",
+ "resumo": [
+  "**Modelos** são representações que ajudam a entender fenômenos difíceis de observar diretamente. Nesta aula, a turma começa a construir três modelos do sistema Terra-Sol-Lua: um dos **movimentos da Terra e da Lua**, um das **fases da Lua** e um dos **eclipses**.",
+  "Os modelos usam bolas de isopor de tamanhos diferentes para o Sol, a Terra e a Lua, além de papelão, palitos e tinta. Os **tamanhos diferentes** lembram que esses astros têm dimensões muito distintas, embora o modelo não esteja em escala real.",
+  "Ao montar, é preciso lembrar que o **eixo da Terra é inclinado**, que a Terra gira em torno do Sol e que a Lua gira em torno da Terra. A posição correta dos astros é o que permite representar fases e eclipses.",
+  "Nesta primeira etapa, os grupos organizam o material, pintam os astros e preparam as tiras de papelão que vão ligar o Sol à Terra e a Terra à Lua."
+ ],
+ "pontos": [
+  "Modelos representam fenômenos difíceis de observar.",
+  "Serão construídos modelos de movimentos, fases da Lua e eclipses.",
+  "Tamanhos diferentes representam as diferenças entre os astros.",
+  "O eixo da Terra deve aparecer inclinado no modelo.",
+  "A Lua gira em torno da Terra, e a Terra em torno do Sol."
+ ],
+ "prova": [
+  "Você precisa **usar modelos para analisar as interações entre Sol, Terra e Lua**.",
+  "Ao interpretar um modelo ou esquema na prova, verifique quem está no centro, quem gira em torno de quem e se o eixo da Terra está inclinado. Lembre que esquemas costumam estar **fora de escala**."
+ ],
+ "questoes": [
+  "Por que os cientistas usam modelos para estudar o sistema Terra-Sol-Lua?",
+  "Por que as esferas do Sol, da Terra e da Lua devem ter tamanhos diferentes no modelo?",
+  "Como os astros devem ser posicionados para representar seus movimentos?",
+  "Por que é importante representar o eixo da Terra inclinado?"
+ ]},
+
+{"tema": "Aula prática: modelo Terra-Sol-Lua – Sistematização",
+ "resumo": [
+  "Nesta aula, os grupos finalizam os três modelos. No modelo de **movimentos**, tiras de papelão ligam o Sol à Terra e a Terra à Lua, formando um sistema articulado em que a Terra gira em torno do Sol e a Lua em torno da Terra.",
+  "No modelo das **fases da Lua**, quatro luas são posicionadas ao redor da Terra para mostrar a parte iluminada que vemos em cada fase: nova, quarto crescente, cheia e quarto minguante.",
+  "No modelo dos **eclipses**, os grupos desenham as regiões de **umbra** e **penumbra** e posicionam os astros para representar o eclipse solar (Lua entre o Sol e a Terra) e o lunar (Terra entre o Sol e a Lua).",
+  "Com os modelos prontos, a turma retoma as ideias do bimestre: a rotação explica o dia, a noite e a mudança das sombras; a translação com o eixo inclinado explica as estações; e a Lua mostra sempre a mesma face porque sua rotação e sua revolução duram o mesmo tempo."
+ ],
+ "pontos": [
+  "O modelo articulado mostra a Terra girando ao redor do Sol e a Lua ao redor da Terra.",
+  "O modelo das fases mostra a parte iluminada da Lua vista da Terra.",
+  "O modelo dos eclipses mostra umbra e penumbra.",
+  "Rotação explica dia, noite e sombras; translação explica estações.",
+  "A Lua mostra sempre a mesma face."
+ ],
+ "prova": [
+  "Você precisa **explicar fenômenos como fases da Lua, eclipses, sombras e estações a partir das posições de Sol, Terra e Lua**.",
+  "Use o modelo como roteiro mental na prova: para cada fenômeno, pergunte qual movimento está envolvido e qual astro está entre os outros dois."
+ ],
+ "questoes": [
+  "Como os movimentos de rotação e translação influenciam a sombra ao longo do dia e as estações do ano?",
+  "Por que a Lua sempre mostra a mesma face para a Terra?",
+  "Como o modelo das fases ajuda a explicar por que a Lua muda de aparência?",
+  "No modelo dos eclipses, qual astro fica no meio em cada tipo de eclipse?"
+ ]}
+]
+}

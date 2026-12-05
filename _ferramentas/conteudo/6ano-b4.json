@@ -1,0 +1,454 @@
+{
+"serie": "6", "turma": "6º Ano", "disciplina": "Ciências", "slug": "ciencias", "bimestre": 4,
+"aulas": [
+{"tema": "Organização dos órgãos em sistemas do corpo humano",
+ "resumo": [
+  "O corpo humano é organizado em níveis: **célula → tecido → órgão → sistema → organismo**. Essa organização permite que o corpo funcione de forma integrada e coordenada.",
+  "Os quatro tipos de tecido são o **conjuntivo**, que liga, sustenta e transporta substâncias (osso e sangue); o **nervoso**, que recebe e transmite impulsos (neurônios); o **epitelial**, que reveste e protege (pele); e o **muscular**, que permite os movimentos.",
+  "Os **órgãos** geralmente são formados por mais de um tipo de tecido. A **pele**, por exemplo, é o maior órgão do corpo, formada por camadas com diferentes tecidos; ela protege o corpo, participa do tato e ajuda a regular a temperatura.",
+  "Órgãos que trabalham juntos formam **sistemas**: o **digestório** transforma os alimentos; o **respiratório** faz as trocas de gases; o **cardiovascular** transporta o sangue; o **nervoso** coordena o corpo; e o **locomotor**, formado pelos sistemas esquelético e muscular, sustenta e movimenta o corpo."
+ ],
+ "pontos": [
+  "Célula → tecido → órgão → sistema → organismo.",
+  "Os tecidos são conjuntivo, nervoso, epitelial e muscular.",
+  "Órgãos são formados por diferentes tecidos.",
+  "A pele é o maior órgão do corpo humano.",
+  "Sistemas são conjuntos de órgãos que trabalham juntos."
+ ],
+ "prova": [
+  "Você precisa **reconhecer que os sistemas do corpo humano são formados por conjuntos de órgãos** e identificar os principais sistemas.",
+  "Pegadinha: a pele **é um órgão**, e não só um tecido. Ao identificar um sistema, pense na função que os órgãos realizam juntos."
+ ],
+ "questoes": [
+  "Complete a sequência: célula – tecido – ____ – sistema – organismo.",
+  "Por que a pele é considerada um órgão? Cite duas funções dela.",
+  "O que é um sistema do corpo humano? Dê dois exemplos e suas funções.",
+  "Como os diferentes sistemas trabalham juntos quando você corre?"
+ ]},
+
+{"tema": "Sistema nervoso",
+ "resumo": [
+  "O **sistema nervoso** percebe **estímulos** e produz **respostas**. Estímulo é qualquer mudança dentro ou fora do corpo que pode ser percebida, como o calor de uma xícara ou o cheiro de um alimento. Resposta é a reação do corpo, como tirar a mão da xícara quente.",
+  "Ele é formado pelo **encéfalo**, pela **medula espinal**, pelos **nervos** e pelos **gânglios nervosos**, e está presente em todo o organismo.",
+  "Os **neurônios** são células do sistema nervoso que recebem estímulos e enviam mensagens rápidas, os **impulsos nervosos**, para outros neurônios, músculos e glândulas. Assim o corpo pode se movimentar, sentir dor ou reagir a perigos.",
+  "O sistema nervoso também tem as **células da glia**, que dão suporte, nutrição e proteção aos neurônios."
+ ],
+ "pontos": [
+  "O sistema nervoso percebe estímulos e produz respostas.",
+  "É formado por encéfalo, medula espinal, nervos e gânglios.",
+  "Neurônios transmitem impulsos nervosos.",
+  "Células da glia apoiam e protegem os neurônios.",
+  "Tirar a mão de algo quente é uma resposta a um estímulo."
+ ],
+ "prova": [
+  "Você precisa **reconhecer a estrutura e o funcionamento do sistema nervoso**.",
+  "Em situações do cotidiano, separe o **estímulo** (o que foi percebido) da **resposta** (o que o corpo fez). Lembre que o neurônio é a célula que transmite o impulso."
+ ],
+ "questoes": [
+  "O que são estímulo e resposta? Dê um exemplo.",
+  "Quais estruturas formam o sistema nervoso?",
+  "Qual é a função dos neurônios?",
+  "Ao encostar em uma xícara muito quente, o que acontece no seu sistema nervoso?"
+ ]},
+
+{"tema": "Estrutura do neurônio",
+ "resumo": [
+  "Os **neurônios** recebem estímulos e os transmitem como **impulsos nervosos** até o sistema nervoso central, que processa a informação e elabora respostas, como o movimento de chutar uma bola.",
+  "O neurônio tem três partes básicas. Os **dendritos** são ramificações curtas que **recebem** estímulos e sinais de outros neurônios. O **corpo celular** contém o núcleo e realiza as funções vitais da célula. O **axônio** é um prolongamento longo que **transmite** o impulso para outras células.",
+  "O impulso nervoso percorre o neurônio sempre no mesmo sentido: **dendrito → corpo celular → axônio**.",
+  "A comunicação entre neurônios, ou entre um neurônio e outra célula, acontece na **sinapse**, um pequeno espaço entre o fim do axônio e a célula seguinte. Ali são liberadas substâncias químicas, os **neurotransmissores**, que passam a mensagem adiante."
+ ],
+ "pontos": [
+  "O neurônio tem dendritos, corpo celular e axônio.",
+  "Dendritos recebem os estímulos.",
+  "O axônio transmite o impulso para outras células.",
+  "Sentido do impulso: dendrito → corpo celular → axônio.",
+  "Sinapse é a região de comunicação entre neurônios."
+ ],
+ "prova": [
+  "Você precisa **reconhecer a estrutura do neurônio humano** e o sentido do impulso nervoso.",
+  "Em esquemas, identifique a parte ramificada curta (**dendritos**, entrada) e o prolongamento longo (**axônio**, saída). O impulso **nunca** vai do axônio para os dendritos do mesmo neurônio."
+ ],
+ "questoes": [
+  "Quais são as três partes de um neurônio?",
+  "Qual é a função dos dendritos e do axônio?",
+  "Qual é o sentido do impulso nervoso no neurônio?",
+  "O que é uma sinapse?"
+ ]},
+
+{"tema": "Sistema nervoso central",
+ "resumo": [
+  "O sistema nervoso tem duas partes: o **sistema nervoso central (SNC)** e o **sistema nervoso periférico (SNP)**. O SNC recebe as informações, processa e gera as respostas do organismo.",
+  "O SNC é formado pelo **encéfalo**, protegido pelo crânio, e pela **medula espinal**, protegida pela coluna vertebral.",
+  "O encéfalo tem três partes. O **cérebro** é responsável pelo pensamento, pela memória, pelas emoções e pelos **movimentos voluntários**. O **cerebelo** mantém o **equilíbrio** e coordena os movimentos. O **tronco encefálico** controla funções **involuntárias**, como a respiração e os batimentos cardíacos.",
+  "A **medula espinal** é um cordão de tecido nervoso que liga o encéfalo ao resto do corpo. Ela conduz as informações e também comanda os **atos reflexos**, respostas rápidas e automáticas, como tirar a mão de algo quente antes mesmo de pensar."
+ ],
+ "pontos": [
+  "O SNC é formado pelo encéfalo e pela medula espinal.",
+  "Cérebro: pensamento, memória e movimentos voluntários.",
+  "Cerebelo: equilíbrio e coordenação dos movimentos.",
+  "Tronco encefálico: respiração e batimentos cardíacos.",
+  "A medula liga o encéfalo ao corpo e comanda reflexos."
+ ],
+ "prova": [
+  "Você precisa **diferenciar o sistema nervoso central do periférico** e reconhecer as funções das partes do encéfalo.",
+  "Associe: **equilíbrio** = cerebelo; **respiração e coração** = tronco encefálico; **pensar e decidir** = cérebro; **reflexo rápido** = medula espinal."
+ ],
+ "questoes": [
+  "Quais estruturas formam o sistema nervoso central e onde ficam protegidas?",
+  "Qual é a função do cerebelo?",
+  "Qual parte do encéfalo controla a respiração e os batimentos cardíacos?",
+  "O que é um ato reflexo e qual estrutura o comanda?"
+ ]},
+
+{"tema": "Sistema nervoso periférico",
+ "resumo": [
+  "O **sistema nervoso periférico (SNP)** é formado pelos **nervos**, que partem do encéfalo e da medula espinal, e pelos **gânglios nervosos**, localizados ao longo desses nervos. Ele conecta o sistema nervoso central às outras partes do corpo.",
+  "Os **nervos sensoriais** levam as informações dos órgãos dos sentidos e de outras partes do corpo **até o SNC**. Os **nervos motores** levam os impulsos **do SNC até os músculos e glândulas**, que executam as respostas.",
+  "A parte motora do SNP se divide em **somática**, que controla os movimentos **voluntários** dos músculos esqueléticos, e **autônoma**, que controla as funções **involuntárias**, como os batimentos do coração, a digestão e o suor.",
+  "O sistema autônomo tem duas partes que agem de forma oposta. O **simpático** prepara o corpo para situações de estresse ou perigo: acelera o coração e a respiração. O **parassimpático** acalma o corpo e faz as funções voltarem ao normal, como depois de uma volta na montanha-russa."
+ ],
+ "pontos": [
+  "O SNP é formado por nervos e gânglios.",
+  "Nervos sensoriais levam informações ao SNC.",
+  "Nervos motores levam ordens aos músculos e glândulas.",
+  "O sistema autônomo controla funções involuntárias.",
+  "Simpático acelera o corpo; parassimpático acalma."
+ ],
+ "prova": [
+  "Você precisa **diferenciar o sistema nervoso central do periférico quanto às estruturas e funções**.",
+  "Lembre o sentido: **sensorial chega** ao SNC; **motor sai** do SNC. Em situações de susto ou perigo, quem age é o **simpático**."
+ ],
+ "questoes": [
+  "Quais estruturas formam o sistema nervoso periférico?",
+  "Qual é a diferença entre nervos sensoriais e motores?",
+  "O que o sistema nervoso autônomo controla?",
+  "Em uma situação de susto, o coração acelera. Qual parte do sistema nervoso causa essa reação? E qual faz o corpo voltar ao normal?"
+ ]},
+
+{"tema": "Sentido da visão",
+ "resumo": [
+  "Para enxergar as cores, são necessários três elementos: uma **fonte de luz**, o **objeto** observado e o **observador**. A **luz branca**, como a do Sol, é formada pela mistura de várias cores, as mesmas do arco-íris.",
+  "Quando a luz atinge um objeto, parte dela é **absorvida** e parte é **refletida**. A cor que vemos é a da luz **refletida**: uma maçã parece vermelha porque reflete principalmente a luz vermelha e absorve as outras cores.",
+  "A luz entra no olho pela **córnea**, passa pela **pupila**, a abertura cujo tamanho é controlado pela **íris**, e atravessa o **cristalino**, a lente que focaliza a imagem sobre a **retina**, no fundo do olho.",
+  "Na retina estão as células sensíveis à luz: os **bastonetes**, que percebem a claridade e funcionam com pouca luz, e os **cones**, que percebem as cores, principalmente vermelho, verde e azul. O **nervo óptico** leva as informações ao **cérebro**, que interpreta a imagem."
+ ],
+ "pontos": [
+  "A luz branca é formada por várias cores.",
+  "A cor de um objeto é a cor da luz que ele reflete.",
+  "Córnea, pupila, íris e cristalino levam a luz até a retina.",
+  "Cones percebem cores; bastonetes percebem claridade.",
+  "O nervo óptico leva a informação ao cérebro."
+ ],
+ "prova": [
+  "Você precisa **relacionar os estímulos luminosos ao olho e ao sistema nervoso**, explicando a percepção das cores.",
+  "Pegadinha: a imagem **não** é formada no olho e pronto. Quem interpreta é o **cérebro**. E o objeto vermelho **reflete** o vermelho, não o absorve."
+ ],
+ "questoes": [
+  "Por que uma maçã parece vermelha quando iluminada por luz branca?",
+  "Qual é o caminho da luz dentro do olho até a retina?",
+  "Qual é a diferença entre cones e bastonetes?",
+  "Qual é o papel do nervo óptico e do cérebro na visão?"
+ ]},
+
+{"tema": "Simulador: funcionamento do olho humano",
+ "resumo": [
+  "Nesta aula, a turma usa o simulador **PhET \"Visão de cor\"** para investigar como o olho percebe as cores. O simulador mostra uma lâmpada, os feixes de luz e a cor que a pessoa enxerga.",
+  "Na primeira etapa, com **uma lâmpada**, a luz branca passa por **filtros**. O filtro deixa passar só certas cores. Se a luz que chega ao olho é vermelha, a pessoa vê vermelho; se o filtro bloqueia toda a luz, ela não vê nada.",
+  "Na segunda etapa, com **três lâmpadas** (vermelha, verde e azul), a turma combina as cores. Vermelho e verde juntos são percebidos como **amarelo**; vermelho e azul, como **magenta**; verde e azul, como **ciano**; e as três juntas, como **branco**.",
+  "Isso acontece porque os **cones** da retina são sensíveis principalmente ao vermelho, ao verde e ao azul. O **cérebro** combina os sinais dos três tipos de cones e forma todas as cores que percebemos. É assim que funcionam as telas de celular e de TV."
+ ],
+ "pontos": [
+  "Filtros deixam passar apenas algumas cores de luz.",
+  "As cores primárias da luz são vermelho, verde e azul.",
+  "Vermelho + verde = amarelo; as três juntas = branco.",
+  "Os cones percebem vermelho, verde e azul.",
+  "O cérebro combina os sinais e forma as cores."
+ ],
+ "prova": [
+  "Você precisa **relacionar estímulos luminosos à percepção das cores pelo olho e pelo cérebro**.",
+  "Não confunda as cores primárias da **luz** (vermelho, verde e azul) com as da tinta. Em questões com filtros, a cor vista é a que **passa** pelo filtro."
+ ],
+ "questoes": [
+  "Qual é a função de um filtro de cor no simulador?",
+  "Quais são as cores primárias da luz?",
+  "Que cor a pessoa percebe ao receber luz vermelha e verde ao mesmo tempo?",
+  "Como os cones e o cérebro trabalham juntos para formarmos a visão em cores?"
+ ]},
+
+{"tema": "Sentidos do paladar e do olfato",
+ "resumo": [
+  "A **gustação** (paladar) e o **olfato** funcionam juntos na percepção dos alimentos. Os dois dependem de **quimiorreceptores**, células sensíveis a substâncias químicas do ambiente.",
+  "A **língua** é o principal órgão da gustação. A mastigação libera as substâncias do alimento, que se dissolvem na **saliva** e entram em contato com as **papilas gustativas**. Os gostos básicos são **doce**, **salgado**, **azedo** (ácido), **amargo** e **umami** (gosto de carnes e caldos).",
+  "O paladar ajuda a identificar alimentos estragados e estimula a produção de saliva, iniciando a digestão.",
+  "No **olfato**, as substâncias voláteis do ar entram pelo nariz e estimulam os quimiorreceptores da **cavidade nasal**. Os sinais vão ao **cérebro** pelo nervo olfatório. Grande parte do que chamamos de \"sabor\" vem do cheiro: por isso, quando estamos resfriados, a comida parece sem gosto."
+ ],
+ "pontos": [
+  "Paladar e olfato dependem de quimiorreceptores.",
+  "As papilas gustativas ficam na língua.",
+  "Gostos básicos: doce, salgado, azedo, amargo e umami.",
+  "O olfato capta substâncias do ar na cavidade nasal.",
+  "O sabor depende do paladar e do olfato juntos."
+ ],
+ "prova": [
+  "Você precisa **relacionar estímulos químicos aos órgãos dos sentidos** e ao papel do sistema nervoso na sua interpretação.",
+  "Se a questão disser que, com o nariz entupido, a comida perde o gosto, explique pela **integração entre olfato e paladar**. Quem interpreta os sinais é o **cérebro**."
+ ],
+ "questoes": [
+  "O que são quimiorreceptores?",
+  "Quais são os gostos básicos percebidos pela língua?",
+  "Como sentimos o cheiro de um alimento?",
+  "Por que, quando estamos resfriados, a comida parece ter menos sabor?"
+ ]},
+
+{"tema": "Sentido do tato",
+ "resumo": [
+  "O **tato** permite perceber **pressão**, **temperatura**, **textura** e **dor**. Ele é essencial para interagir com o ambiente e para proteger o corpo, porque avisa sobre estímulos que podem causar danos.",
+  "O órgão do tato é a **pele**, o maior órgão do corpo. Nela existem diferentes **receptores** nervosos, cada um especializado em um tipo de estímulo: toque leve, pressão, calor, frio ou dor.",
+  "Os receptores captam o estímulo e enviam as informações pelos nervos ao **sistema nervoso central**, que as interpreta e gera respostas.",
+  "A sensibilidade não é igual em todo o corpo. As **pontas dos dedos**, os **lábios** e a **língua** têm muitos receptores e percebem detalhes de forma, textura e temperatura. Por isso as pessoas cegas leem o **braile** com as pontas dos dedos, um exemplo de **acessibilidade**."
+ ],
+ "pontos": [
+  "O tato percebe pressão, temperatura, textura e dor.",
+  "A pele é o órgão do tato.",
+  "Há receptores diferentes para cada tipo de estímulo.",
+  "Pontas dos dedos, lábios e língua são mais sensíveis.",
+  "O braile usa o tato como recurso de acessibilidade."
+ ],
+ "prova": [
+  "Você precisa **relacionar estímulos externos aos órgãos dos sentidos**, reconhecendo o papel do sistema nervoso.",
+  "Se a questão perguntar por que o braile é lido com os dedos, responda que as pontas dos dedos têm **mais receptores**. A dor é uma sensação importante de **proteção**."
+ ],
+ "questoes": [
+  "Quais sensações percebemos pelo tato?",
+  "Por que a pele é considerada o órgão do tato?",
+  "Por que algumas regiões do corpo são mais sensíveis que outras?",
+  "Como o tato contribui para a acessibilidade de pessoas cegas?"
+ ]},
+
+{"tema": "Sentido da audição e equilíbrio",
+ "resumo": [
+  "A **orelha** é responsável pela **audição** e pelo **equilíbrio**. Ela se divide em três partes: externa, média e interna.",
+  "A **orelha externa** tem o **pavilhão auditivo** e o **canal auditivo**, que captam e direcionam as ondas sonoras até o **tímpano**. O canal produz **cera**, que protege contra poeira e microrganismos. A **orelha média** tem três ossinhos, o **martelo**, a **bigorna** e o **estribo**, que amplificam as vibrações do tímpano.",
+  "Na **orelha interna** está a **cóclea**, que transforma as vibrações em impulsos nervosos. Sons **agudos** são detectados na base da cóclea e sons **graves** no topo. O **nervo auditivo** leva os impulsos ao cérebro, que interpreta os sons.",
+  "Também na orelha interna está o **aparelho vestibular**, com líquidos e células sensoriais que informam ao cérebro a posição e o movimento da cabeça. Junto com o cerebelo, ele permite manter o **equilíbrio** ao andar, correr ou praticar slackline. Sons muito altos podem causar perda auditiva."
+ ],
+ "pontos": [
+  "A orelha tem partes externa, média e interna.",
+  "O tímpano vibra com o som; martelo, bigorna e estribo amplificam.",
+  "A cóclea transforma vibrações em impulsos nervosos.",
+  "O aparelho vestibular participa do equilíbrio.",
+  "Sons muito altos podem causar perda auditiva."
+ ],
+ "prova": [
+  "Você precisa **relacionar os estímulos sonoros e de movimento à orelha e ao sistema nervoso**.",
+  "Pegadinha: a orelha não serve só para ouvir; a **orelha interna** também controla o **equilíbrio**. Em sequências, siga o caminho: pavilhão → canal → tímpano → ossículos → cóclea → nervo → cérebro."
+ ],
+ "questoes": [
+  "Quais são as partes da orelha e o que cada uma contém?",
+  "Qual é a função dos ossículos martelo, bigorna e estribo?",
+  "Qual estrutura transforma as vibrações sonoras em impulsos nervosos?",
+  "Como a orelha participa do equilíbrio do corpo?"
+ ]},
+
+{"tema": "Sistema esquelético",
+ "resumo": [
+  "Os seres humanos têm um **endoesqueleto**, ou seja, um esqueleto interno. No adulto, ele tem cerca de **206 ossos** e é a principal estrutura de **sustentação** do corpo.",
+  "O esqueleto também **protege órgãos vitais**, como o crânio que protege o encéfalo e as costelas que protegem o coração e os pulmões, e **permite os movimentos** junto com os músculos. Os ossos ainda são uma **reserva de cálcio** para o organismo e, em seu interior, a medula óssea produz as células do sangue.",
+  "O sistema esquelético é formado por **ossos**, **cartilagens** e **articulações**. As cartilagens reduzem o atrito e absorvem impactos. As articulações são os pontos onde dois ou mais ossos se encontram, e os **ligamentos** mantêm os ossos unidos.",
+  "O esqueleto se divide em **axial**, com crânio, coluna vertebral, costelas e esterno, que sustenta e protege os órgãos internos, e **apendicular**, com os membros superiores e inferiores e as cinturas escapular e pélvica, que permite a movimentação."
+ ],
+ "pontos": [
+  "O esqueleto humano adulto tem cerca de 206 ossos.",
+  "Funções: sustentação, proteção, movimento e reserva de cálcio.",
+  "É formado por ossos, cartilagens e articulações.",
+  "Esqueleto axial: crânio, coluna, costelas e esterno.",
+  "Esqueleto apendicular: membros e cinturas."
+ ],
+ "prova": [
+  "Você precisa **identificar as funções dos ossos no sistema locomotor**.",
+  "Lembre que os ossos não servem só para sustentar: também **protegem órgãos**, guardam **cálcio** e produzem células do sangue. O movimento depende da ação conjunta de ossos, músculos e sistema nervoso."
+ ],
+ "questoes": [
+  "O que significa dizer que os seres humanos têm um endoesqueleto?",
+  "Cite três funções do sistema esquelético.",
+  "Qual é a função das cartilagens e das articulações?",
+  "Qual é a diferença entre esqueleto axial e esqueleto apendicular?"
+ ]},
+
+{"tema": "Sistema muscular",
+ "resumo": [
+  "O **sistema muscular** é formado principalmente por **músculos** e **tendões**. Os músculos **contraem e relaxam**, permitindo os movimentos e a postura; ao se contraírem, também geram calor, ajudando a manter a temperatura do corpo.",
+  "Os **tendões** ligam os músculos aos ossos. Quando o músculo se contrai, ele puxa o tendão e o osso se move. Os músculos também ajudam a manter as articulações firmes e no lugar.",
+  "Há três tipos de músculo. O **músculo esquelético** está ligado aos ossos e faz movimentos **voluntários**, como andar e escrever. O **músculo liso** está nas paredes de órgãos como o estômago e o intestino e faz movimentos **involuntários**. O **músculo cardíaco** forma o coração e também é involuntário.",
+  "Os movimentos do corpo, como a corrida ou os passos do samba, dependem da integração entre **músculos**, **ossos**, **articulações** e o **sistema nervoso**, que envia os comandos."
+ ],
+ "pontos": [
+  "Músculos contraem e relaxam para produzir movimentos.",
+  "Tendões ligam os músculos aos ossos.",
+  "Músculo esquelético: movimentos voluntários.",
+  "Músculos liso e cardíaco: movimentos involuntários.",
+  "O movimento depende de músculos, ossos e sistema nervoso."
+ ],
+ "prova": [
+  "Você precisa **classificar os tipos de músculos de acordo com suas características** estruturais e funcionais.",
+  "Associe local e controle: **ligado ao osso** = esquelético (voluntário); **órgãos internos** = liso (involuntário); **coração** = cardíaco (involuntário)."
+ ],
+ "questoes": [
+  "Qual é a função dos músculos e dos tendões?",
+  "Quais são os três tipos de músculo? Onde cada um é encontrado?",
+  "Qual tipo de músculo é responsável pelos movimentos voluntários?",
+  "Explique como músculos, ossos e sistema nervoso trabalham juntos em um movimento."
+ ]},
+
+{"tema": "Mão biônica: acessibilidade",
+ "resumo": [
+  "**Acessibilidade** é criar condições para que todas as pessoas, independentemente de limitações físicas, sensoriais ou cognitivas, possam usar espaços, serviços e informações com **autonomia** e **segurança**.",
+  "Muitos recursos tecnológicos promovem a acessibilidade: **próteses**, que substituem um membro ou parte do corpo; **órteses**, que dão suporte a um membro; cadeiras de rodas e andadores; aparelhos auditivos; e programas de leitura de tela. O **SUS** oferece próteses gratuitamente.",
+  "Nesta aula, a turma começa a construir uma **mão biônica**, um modelo de papelão, canudos e barbante que simula como um instrumento pode ajudar na mobilidade.",
+  "O trabalho segue um **checklist**: estrutura resistente, dedos e articulações firmes, movimentação independente de cada dedo e uso consciente dos materiais. O barbante faz o papel dos **tendões**, puxando os dedos como os músculos puxam os ossos."
+ ],
+ "pontos": [
+  "Acessibilidade garante autonomia e segurança a todas as pessoas.",
+  "Próteses substituem partes do corpo; órteses dão suporte.",
+  "O SUS oferece próteses gratuitamente.",
+  "A mão biônica é um modelo de auxílio à mobilidade.",
+  "No modelo, o barbante representa os tendões."
+ ],
+ "prova": [
+  "Você precisa **relacionar o funcionamento do sistema locomotor a tecnologias que melhoram a qualidade de vida**.",
+  "Diferencie: **prótese substitui**, **órtese apoia**. No modelo da mão, relacione cada material à estrutura do corpo que ele representa."
+ ],
+ "questoes": [
+  "O que é acessibilidade? Dê dois exemplos.",
+  "Qual é a diferença entre prótese e órtese?",
+  "No modelo da mão biônica, o que o barbante representa?",
+  "Por que é importante que tecnologias como as próteses sejam acessíveis a todos?"
+ ]},
+
+{"tema": "Mão biônica: finalização",
+ "resumo": [
+  "Nesta aula, a turma termina a **mão biônica**. Primeiro retoma o **checklist** para ver o que falta: estrutura firme, movimento independente dos dedos, uso adequado dos materiais, acabamento e identificação com nome e data.",
+  "No modelo, o papelão representa os **ossos** dos dedos, as dobras representam as **articulações**, os canudos guiam os fios e o barbante faz o papel dos **tendões**. Ao puxar o barbante, o dedo se dobra, como acontece quando um músculo se contrai.",
+  "O modelo mostra que o movimento depende de **estrutura** (ossos e articulações), de **força** (músculos e tendões) e de **comando** (sistema nervoso). As próteses reais modernas podem até ser controladas por sinais dos músculos.",
+  "A aula termina com uma reflexão: como a nossa escola poderia ser mais **acessível**? Rampas, corrimãos, piso tátil, materiais em braile e intérpretes de Libras são alguns exemplos."
+ ],
+ "pontos": [
+  "O checklist orienta a finalização do projeto.",
+  "Papelão representa ossos; dobras, articulações; barbante, tendões.",
+  "Puxar o barbante imita a contração muscular.",
+  "O movimento depende de estrutura, força e comando nervoso.",
+  "Rampas, piso tátil, braile e Libras tornam a escola acessível."
+ ],
+ "prova": [
+  "Você precisa **relacionar a estrutura, a sustentação e a movimentação do corpo à interação entre os sistemas muscular, ósseo e nervoso**.",
+  "Use o modelo para explicar: sem o \"tendão\" o dedo não dobra; sem a \"articulação\" ele não se move. O mesmo vale para o corpo humano."
+ ],
+ "questoes": [
+  "Que estrutura do corpo cada material da mão biônica representa?",
+  "Explique o que acontece com o dedo do modelo quando o barbante é puxado e relacione com o corpo humano.",
+  "Quais sistemas do corpo precisam funcionar juntos para mexer os dedos?",
+  "Proponha duas mudanças que tornariam a sua escola mais acessível."
+ ]},
+
+{"tema": "Efeitos das drogas no organismo",
+ "resumo": [
+  "Situações como uma prova difícil podem alterar o funcionamento do sistema nervoso. Certas **substâncias** também fazem isso: são as **drogas psicotrópicas**, que modificam o funcionamento do sistema nervoso central e afetam a forma como percebemos, sentimos e agimos.",
+  "**Drogas** são substâncias que, ao entrar no organismo, alteram funções do corpo ou da mente. Podem ser **lícitas** (permitidas por lei, como o álcool e o tabaco) ou **ilícitas**. Mesmo as lícitas trazem riscos à saúde.",
+  "As drogas psicotrópicas são classificadas em **estimulantes**, que aceleram a atividade do sistema nervoso (como a nicotina, a cocaína e, de forma leve, a cafeína); **depressoras**, que diminuem essa atividade (como o álcool e os solventes); e **perturbadoras** ou alucinógenas, que alteram a percepção da realidade.",
+  "O uso de drogas pode causar **dependência**, prejudicar a memória, a atenção e a coordenação, provocar acidentes e doenças graves e afetar a vida escolar, familiar e social. Durante a adolescência, o cérebro ainda está em desenvolvimento e é mais vulnerável."
+ ],
+ "pontos": [
+  "Drogas psicotrópicas alteram o sistema nervoso central.",
+  "Drogas podem ser lícitas ou ilícitas; ambas têm riscos.",
+  "Estimulantes aceleram; depressoras diminuem a atividade nervosa.",
+  "Perturbadoras alteram a percepção da realidade.",
+  "O uso pode causar dependência e prejuízos à saúde e à vida social."
+ ],
+ "prova": [
+  "Você precisa **identificar os efeitos de substâncias psicoativas no corpo** e seus impactos na saúde e na qualidade de vida.",
+  "Pegadinha: ser **lícito** não significa ser **seguro**. Álcool e tabaco são permitidos para adultos, mas causam dependência e doenças. Classifique pelo efeito: acelera = estimulante; diminui = depressora."
+ ],
+ "questoes": [
+  "O que são drogas psicotrópicas?",
+  "Qual é a diferença entre drogas lícitas e ilícitas? Dê exemplos.",
+  "Explique a diferença entre drogas estimulantes, depressoras e perturbadoras.",
+  "Por que o uso de drogas na adolescência é especialmente prejudicial?"
+ ]},
+
+{"tema": "Conscientização sobre o enfrentamento ao uso de drogas",
+ "resumo": [
+  "Prevenir o uso de drogas **não é responsabilidade de uma pessoa só**. Escolas, famílias, comunidades e governo devem atuar juntos, com campanhas, projetos educativos e ações comunitárias que promovam um ambiente saudável e seguro.",
+  "A prevenção pode acontecer em diferentes níveis: ações para **toda a população**, ações para **grupos mais vulneráveis** e **apoio a quem já usa** drogas. Grupos de apoio e serviços de saúde ajudam na recuperação.",
+  "Uma **campanha de conscientização** informa e sensibiliza o público para mudar comportamentos e estimular o debate. Ela pode alertar sobre os efeitos das drogas, **desfazer mitos** e oferecer informações baseadas em **evidências científicas**.",
+  "Nesta aula, a turma produz uma campanha. Uma boa campanha tem uma mensagem **clara e acessível**, conhece seu **público** e usa os meios certos para alcançá-lo, como cartazes, vídeos curtos e redes sociais."
+ ],
+ "pontos": [
+  "A prevenção é responsabilidade coletiva.",
+  "Há ações para todos, para grupos vulneráveis e para quem já usa.",
+  "Campanhas informam, desfazem mitos e usam evidências.",
+  "A mensagem deve ser clara e pensada para o público.",
+  "Grupos de apoio e serviços de saúde ajudam na recuperação."
+ ],
+ "prova": [
+  "Você precisa **relacionar os efeitos das substâncias psicoativas aos impactos na saúde** e reconhecer formas de prevenção.",
+  "Em questões sobre campanhas, prefira mensagens com **informação científica** e **acolhimento**, em vez de mensagens que apenas assustam ou culpam."
+ ],
+ "questoes": [
+  "Por que a prevenção ao uso de drogas deve envolver toda a sociedade?",
+  "Qual é o objetivo de uma campanha de conscientização?",
+  "Por que é importante usar informações científicas em uma campanha?",
+  "Descreva a campanha que sua turma criou: público, mensagem e forma de divulgação."
+ ]},
+
+{"tema": "Retomada: Sistema nervoso",
+ "resumo": [
+  "Numa montanha-russa, o coração acelera, as mãos suam e a respiração muda: é o **sistema nervoso** coordenando o corpo. Ele se divide em **central** (encéfalo e medula espinal) e **periférico** (nervos e gânglios).",
+  "Os **neurônios** captam estímulos e transmitem **impulsos nervosos**. Eles têm **dendritos**, que recebem sinais, **corpo celular**, com o núcleo, e **axônio**, que envia sinais. A comunicação entre neurônios acontece nas **sinapses**, com a liberação de neurotransmissores.",
+  "No encéfalo, o **cérebro** cuida do pensamento e dos movimentos voluntários, o **cerebelo** do equilíbrio e o **tronco encefálico** das funções involuntárias. A medula comanda os **reflexos**. O sistema **simpático** prepara o corpo para o perigo e o **parassimpático** o acalma.",
+  "Os **órgãos dos sentidos** (olhos, orelhas, nariz, língua e pele) captam estímulos e o cérebro os interpreta. **Drogas psicotrópicas** alteram o funcionamento do sistema nervoso e prejudicam a saúde."
+ ],
+ "pontos": [
+  "SNC: encéfalo e medula; SNP: nervos e gânglios.",
+  "Neurônios: dendritos, corpo celular e axônio.",
+  "Sinapse é a comunicação entre neurônios.",
+  "Simpático prepara para o perigo; parassimpático acalma.",
+  "Os sentidos captam estímulos que o cérebro interpreta."
+ ],
+ "prova": [
+  "Você precisa **diferenciar o SNC do SNP** e **relacionar estímulos externos aos órgãos dos sentidos**, reconhecendo o papel do sistema nervoso.",
+  "Revise as associações principais: cerebelo e equilíbrio; tronco encefálico e respiração; medula e reflexo; cones e cores; cóclea e audição."
+ ],
+ "questoes": [
+  "Quais são as partes do sistema nervoso central e do periférico?",
+  "Descreva o caminho do impulso nervoso em um neurônio.",
+  "Em uma situação de medo, qual parte do sistema nervoso entra em ação e o que ela provoca no corpo?",
+  "Escolha um órgão dos sentidos e explique como o estímulo chega até o cérebro."
+ ]},
+
+{"tema": "Retomada: sistema locomotor",
+ "resumo": [
+  "Os movimentos de um ginasta unem força, coordenação e equilíbrio. Isso só é possível pela **integração** entre os sistemas **esquelético**, **muscular** e **nervoso**.",
+  "O **sistema esquelético** é formado por ossos, cartilagens e articulações. O esqueleto **axial** (crânio, coluna, costelas e esterno) sustenta e protege; o **apendicular** (membros e cinturas) permite a movimentação. Os ossos também guardam cálcio.",
+  "O **sistema muscular** tem músculos e tendões. O músculo **esquelético** faz movimentos voluntários; o **liso** e o **cardíaco**, involuntários. Quando o músculo se contrai, puxa o tendão e move o osso.",
+  "O **sistema nervoso** envia os comandos para os músculos, e a **orelha interna**, com o aparelho vestibular, informa a posição do corpo para que o **cerebelo** mantenha o **equilíbrio**."
+ ],
+ "pontos": [
+  "Movimento = integração dos sistemas esquelético, muscular e nervoso.",
+  "Esqueleto axial sustenta e protege; apendicular movimenta.",
+  "Músculo esquelético é voluntário; liso e cardíaco são involuntários.",
+  "Músculos puxam os ossos por meio dos tendões.",
+  "Orelha interna e cerebelo mantêm o equilíbrio."
+ ],
+ "prova": [
+  "Você precisa **concluir que a sustentação e a movimentação do corpo resultam da interação entre os sistemas muscular, ósseo e nervoso**.",
+  "Em situações como uma lesão no tendão ou no nervo, explique por que o movimento é prejudicado: **qualquer uma das partes** pode comprometer o movimento."
+ ],
+ "questoes": [
+  "Explique como os sistemas esquelético, muscular e nervoso trabalham juntos em um movimento.",
+  "Qual é a diferença entre esqueleto axial e apendicular?",
+  "Classifique os músculos quanto ao controle voluntário ou involuntário.",
+  "Como a orelha interna e o cerebelo contribuem para o equilíbrio?"
+ ]}
+]
+}

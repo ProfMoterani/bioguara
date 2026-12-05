@@ -1,0 +1,529 @@
+{
+"serie": "6", "turma": "6º Ano", "disciplina": "Ciências", "slug": "ciencias", "bimestre": 2,
+"aulas": [
+{"tema": "Camadas da Terra",
+ "resumo": [
+  "A Terra pode ser estudada em grandes porções, chamadas **esferas**. A **litosfera** é a parte sólida da superfície, também chamada de crosta terrestre, formada por minerais, rochas e solo. A **hidrosfera** é toda a água do planeta: oceanos, rios, lagos, geleiras, águas subterrâneas e vapor d'água.",
+  "A **atmosfera** é a camada de gases que envolve o planeta. Nas regiões mais baixas, próximas da superfície, estão os gases essenciais à sobrevivência dos seres vivos. Aves e insetos podem ser encontrados até cerca de 2.000 metros de altitude.",
+  "A **biosfera** é o conjunto de todas as regiões da Terra habitadas por seres vivos. Ela não é uma camada separada: abrange partes da litosfera (solo e rochas), da hidrosfera (rios, lagos e oceanos) e da atmosfera (ar próximo à superfície).",
+  "As esferas estão **interligadas**. A água evapora da hidrosfera para a atmosfera, chove sobre a litosfera e é usada pelos seres vivos. Uma alteração em uma esfera, como a poluição do ar, afeta as outras."
+ ],
+ "pontos": [
+  "Litosfera: parte sólida, com rochas, minerais e solo.",
+  "Hidrosfera: toda a água do planeta.",
+  "Atmosfera: camada de gases que envolve a Terra.",
+  "Biosfera: regiões da Terra onde existe vida.",
+  "As esferas estão interligadas."
+ ],
+ "prova": [
+  "Você precisa **reconhecer as esferas que estruturam a Terra** (litosfera, hidrosfera, atmosfera e biosfera), com suas funções e características.",
+  "Se a questão perguntar onde está a biosfera, lembre que ela **inclui partes das outras três esferas**. Um peixe no rio, uma ave no ar e uma minhoca no solo fazem parte da biosfera."
+ ],
+ "questoes": [
+  "O que forma a litosfera, a hidrosfera e a atmosfera?",
+  "O que é a biosfera e quais esferas ela abrange?",
+  "Dê um exemplo de interação entre duas esferas da Terra.",
+  "Como a poluição de uma esfera pode afetar as outras?"
+ ]},
+
+{"tema": "Atmosfera",
+ "resumo": [
+  "A palavra **atmosfera** vem do grego e significa \"esfera de gases\". Ela é dividida em cinco camadas: **troposfera**, **estratosfera**, **mesosfera**, **termosfera** e **exosfera**.",
+  "A **troposfera** é a camada mais próxima da superfície, indo até cerca de 15 km de altitude. É onde vivem os seres vivos, onde se formam as nuvens e onde acontece a maior parte dos fenômenos do tempo, como a chuva. Nela, a temperatura diminui à medida que a altitude aumenta.",
+  "O ar seco da troposfera é uma **mistura de gases**: cerca de **78% de gás nitrogênio**, **21% de gás oxigênio** e 1% de outros gases, como argônio e gás carbônico. Também há quantidades variáveis de vapor d'água.",
+  "Com o aumento da altitude, a temperatura e a **pressão atmosférica** diminuem. Por isso há neve em montanhas altas e as pessoas sentem falta de ar em lugares muito elevados: o ar fica mais rarefeito. Na **estratosfera** está a **camada de ozônio**, que filtra parte da radiação ultravioleta do Sol."
+ ],
+ "pontos": [
+  "A atmosfera tem cinco camadas.",
+  "A troposfera é onde vivemos e onde ocorrem os fenômenos do tempo.",
+  "O ar tem cerca de 78% de nitrogênio e 21% de oxigênio.",
+  "Com a altitude, a temperatura e a pressão diminuem na troposfera.",
+  "A camada de ozônio, na estratosfera, filtra radiação ultravioleta."
+ ],
+ "prova": [
+  "Você precisa **reconhecer as características da atmosfera**, a composição do ar e as variações com a altitude.",
+  "Pegadinha comum: o gás mais abundante do ar **não é o oxigênio**, é o **nitrogênio**. E lembre que a falta de ar em montanhas acontece porque o ar é mais rarefeito."
+ ],
+ "questoes": [
+  "Quais são as camadas da atmosfera, da mais próxima à mais distante da superfície?",
+  "Por que a troposfera é tão importante para os seres vivos?",
+  "Qual é o gás mais abundante no ar? E o segundo?",
+  "Por que as pessoas sentem falta de ar em lugares muito altos?"
+ ]},
+
+{"tema": "Hidrosfera: distribuição da água no planeta",
+ "resumo": [
+  "A água é o principal componente do corpo dos seres vivos. Cerca de **75%** do corpo humano é formado por água, e muitos frutos, como a maçã, têm cerca de 80%.",
+  "Na natureza, a água aparece nos três **estados físicos**: **líquido** (oceanos, rios e lagos), **sólido** (geleiras, icebergs e granizo) e **gasoso** (vapor d'água na atmosfera, que pode formar nuvens e neblina).",
+  "Cerca de **97,5%** da água do planeta é **salgada** e está nos mares e oceanos; o sal mais abundante é o cloreto de sódio. Apenas **2,5%** é **água doce**, e a maior parte dela (cerca de 69%) está nas **geleiras**, de difícil acesso. Uma parte está nos **aquíferos** subterrâneos, e só uma pequena fração está nos rios e lagos.",
+  "Por isso a água doce disponível para o consumo é um **recurso limitado** e precisa ser usada com cuidado e protegida da poluição."
+ ],
+ "pontos": [
+  "A água é o principal componente dos seres vivos.",
+  "A água aparece nos estados sólido, líquido e gasoso.",
+  "97,5% da água do planeta é salgada.",
+  "Só 2,5% é doce, e a maior parte está nas geleiras.",
+  "A água doce disponível é um recurso limitado."
+ ],
+ "prova": [
+  "Você precisa **compreender como a água está distribuída no planeta** e por que a água doce disponível é escassa.",
+  "Se um gráfico mostrar a distribuição da água, lembre que \"muita água no planeta\" não significa muita água disponível: quase toda é **salgada** ou está **congelada**."
+ ],
+ "questoes": [
+  "Em quais estados físicos a água pode ser encontrada na natureza? Dê um exemplo de cada.",
+  "Qual porcentagem da água do planeta é doce? Onde está a maior parte dela?",
+  "Por que a água doce é considerada um recurso limitado?",
+  "O que são aquíferos?"
+ ]},
+
+{"tema": "Estados de organização da matéria",
+ "resumo": [
+  "**Matéria** é tudo o que tem **massa** e ocupa lugar no espaço (**volume**). Massa é a quantidade de matéria, medida com uma balança; **peso** é o resultado da ação da gravidade sobre essa massa. Volume é o espaço ocupado, medido em litros, mililitros ou metros cúbicos.",
+  "Toda matéria tem **propriedades gerais**, como massa e volume, **impenetrabilidade** (dois corpos não ocupam o mesmo lugar ao mesmo tempo), **compressibilidade** (o volume diminui sob pressão, como nos gases) e **elasticidade** (voltar à forma original depois de deformado, como uma mola).",
+  "A matéria pode estar nos estados **sólido** (forma e volume definidos), **líquido** (volume definido, forma do recipiente) e **gasoso** (forma e volume variáveis). A diferença está na organização e na agitação das partículas.",
+  "As **mudanças de estado físico** são: **fusão** (sólido para líquido), **solidificação** (líquido para sólido), **vaporização** (líquido para gasoso, que inclui a evaporação e a ebulição), **condensação** (gasoso para líquido) e **sublimação** (sólido direto para gasoso). A poça que some depois da chuva passou por evaporação."
+ ],
+ "pontos": [
+  "Matéria tem massa e ocupa lugar no espaço.",
+  "Massa é diferente de peso.",
+  "Estados físicos: sólido, líquido e gasoso.",
+  "Mudanças: fusão, solidificação, vaporização, condensação e sublimação.",
+  "O aquecimento aumenta a agitação das partículas."
+ ],
+ "prova": [
+  "Você precisa **reconhecer os estados físicos da matéria e as mudanças de estado** no cotidiano.",
+  "Em situações do dia a dia, identifique a mudança: gelo derretendo é **fusão**; espelho embaçado depois do banho é **condensação**; roupa secando no varal é **evaporação**."
+ ],
+ "questoes": [
+  "O que é matéria? Qual é a diferença entre massa e peso?",
+  "Compare os estados sólido, líquido e gasoso quanto à forma e ao volume.",
+  "Uma poça de água sumiu depois de um dia de sol. Que mudança de estado aconteceu?",
+  "Dê um exemplo do cotidiano de fusão, de condensação e de solidificação."
+ ]},
+
+{"tema": "Ciclo da água",
+ "resumo": [
+  "Cerca de 70% da superfície da Terra é coberta por água. Há duas hipóteses principais para sua origem: ela teria chegado por meio de **cometas** e outros corpos ricos em gelo, ou já estaria presente desde a **formação do planeta**.",
+  "A água da natureza muda continuamente de estado físico e de lugar. Esse movimento é o **ciclo da água** (ou ciclo hidrológico), e a principal fonte de energia que o movimenta é o **Sol**.",
+  "O calor do Sol provoca a **evaporação** da água de oceanos, rios, lagos e solos, e as plantas e os animais liberam vapor pela **transpiração**. O vapor sobe, esfria nas camadas mais altas da atmosfera e se **condensa**, formando as **nuvens**.",
+  "Quando as gotas ficam pesadas, ocorre a **precipitação**: chuva, neve ou granizo. A água que cai pode escorrer até rios e mares ou **infiltrar** no solo, abastecendo os lençóis freáticos e os aquíferos. Depois, o ciclo recomeça."
+ ],
+ "pontos": [
+  "O ciclo da água é movido pela energia do Sol.",
+  "Evaporação e transpiração levam vapor para a atmosfera.",
+  "A condensação do vapor forma as nuvens.",
+  "A precipitação devolve a água à superfície.",
+  "Parte da água infiltra no solo e abastece os aquíferos."
+ ],
+ "prova": [
+  "Você precisa **relacionar as mudanças de estado físico às etapas do ciclo da água**.",
+  "Se aparecer um esquema do ciclo, identifique em cada seta a mudança de estado: subindo é **evaporação**; formando nuvem é **condensação**; caindo é **precipitação**. Lembre que o Sol é a fonte de energia."
+ ],
+ "questoes": [
+  "Quais são as hipóteses para a origem da água na Terra?",
+  "Qual é o papel do Sol no ciclo da água?",
+  "Explique como as nuvens se formam.",
+  "O que acontece com a água da chuva que se infiltra no solo?"
+ ]},
+
+{"tema": "Poluição da água",
+ "resumo": [
+  "Em 2010, a ONU reconheceu o acesso à **água limpa** como um direito humano. Mas a água doce é escassa e sua **qualidade** é afetada principalmente por atividades humanas: industriais, agrícolas e domésticas.",
+  "A água está **contaminada** quando contém organismos causadores de doenças ou substâncias tóxicas. Mesmo a água tratada pode se contaminar se for armazenada em caixas d'água sujas ou distribuída de forma inadequada.",
+  "As principais fontes de poluição são o **esgoto doméstico** sem tratamento, os **resíduos industriais** lançados em rios, os **agrotóxicos e fertilizantes** levados pela chuva das lavouras e o **lixo** descartado de forma incorreta.",
+  "O **rio Tietê** é um exemplo paulista: ele nasce limpo em Salesópolis, mas começa a ficar poluído a partir de Mogi das Cruzes, ao atravessar a região metropolitana. Tratamento de esgoto, controle das indústrias e descarte correto do lixo ajudam a recuperar os rios."
+ ],
+ "pontos": [
+  "O acesso à água limpa é um direito humano.",
+  "Água contaminada tem microrganismos ou substâncias tóxicas.",
+  "Esgoto, indústrias, agrotóxicos e lixo poluem a água.",
+  "O rio Tietê fica poluído ao passar pela região metropolitana.",
+  "Tratamento de esgoto e descarte correto reduzem a poluição."
+ ],
+ "prova": [
+  "Você precisa **identificar formas de poluição da água causadas por ações humanas** e suas consequências para a saúde e o ambiente.",
+  "Em questões sobre um rio poluído, relacione o problema à fonte: espuma e mau cheiro indicam **esgoto**; mortandade de peixes perto de lavouras pode indicar **agrotóxicos**. Água transparente nem sempre é água própria para beber."
+ ],
+ "questoes": [
+  "Quando a água é considerada contaminada?",
+  "Cite três atividades humanas que poluem a água.",
+  "Por que a água tratada pode se contaminar dentro das casas?",
+  "O que poderia ser feito para diminuir a poluição de um rio como o Tietê?"
+ ]},
+
+{"tema": "Biosfera",
+ "resumo": [
+  "O ser humano, como todos os seres vivos, faz parte da **biosfera**. Por isso nossas ações devem ser cuidadosas para não prejudicar o equilíbrio do ambiente.",
+  "O ambiente é formado por **componentes bióticos**, que são os seres vivos, e por **componentes abióticos**, os elementos não vivos, como água, ar, solo, luz e temperatura. O prefixo \"bio\" vem do grego e significa vida.",
+  "O conjunto dos componentes bióticos e abióticos e das **interações** entre eles forma um **ecossistema**. Há ecossistemas de diferentes tamanhos: um oceano, uma floresta, uma lagoa ou até uma árvore.",
+  "A **Ecologia** é a ciência que estuda as relações entre os seres vivos e entre eles e o ambiente. A disponibilidade de **recursos**, como água, alimento, espaço e luz, afeta a sobrevivência, o crescimento e o comportamento dos seres vivos."
+ ],
+ "pontos": [
+  "Componentes bióticos são os seres vivos.",
+  "Componentes abióticos são água, ar, solo, luz e temperatura.",
+  "Ecossistema é o conjunto de bióticos, abióticos e suas interações.",
+  "Ecologia estuda as relações entre os seres vivos e o ambiente.",
+  "A quantidade de recursos afeta a vida no ambiente."
+ ],
+ "prova": [
+  "Você precisa **reconhecer a biosfera e diferenciar componentes bióticos e abióticos** de um ecossistema.",
+  "Se a questão listar elementos de um ambiente, separe: tudo o que é vivo (plantas, animais, fungos, bactérias) é **biótico**; luz, água, ar, solo e temperatura são **abióticos**."
+ ],
+ "questoes": [
+  "Qual é a diferença entre componentes bióticos e abióticos? Dê exemplos.",
+  "O que é um ecossistema?",
+  "Por que uma árvore pode ser considerada um ecossistema?",
+  "Como a falta de um recurso, como a água, afeta os seres vivos de um ambiente?"
+ ]},
+
+{"tema": "Produção de charge: o planeta Terra, a nossa casa",
+ "resumo": [
+  "A **charge** é um texto visual, geralmente com humor, sátira ou crítica, formado por desenhos ou por desenhos com pequenos textos, em uma ou duas cenas. O chargista usa a arte para expressar uma opinião e provocar reflexão.",
+  "Nesta aula, a turma produz charges sobre as esferas da Terra e sua preservação. Os temas sugeridos são: a **atmosfera** e sua importância, a **hidrosfera** e a poluição das águas, a relação entre água e **saúde**, e os **desequilíbrios ambientais** na biosfera.",
+  "Para criar a charge, é preciso retomar o conteúdo: a troposfera é onde respiramos e o ar tem 78% de nitrogênio; queimadas, indústrias e veículos poluem o ar; a água doce é escassa, o acesso à água potável é desigual e nem todas as regiões têm saneamento básico.",
+  "A aula também valoriza as práticas de conservação de **povos indígenas e comunidades locais**, que mostram que é possível usar os recursos da natureza sem destruí-la."
+ ],
+ "pontos": [
+  "Charge é um texto visual crítico, muitas vezes com humor.",
+  "A charge expressa uma opinião e provoca reflexão.",
+  "Os temas envolvem atmosfera, hidrosfera e biosfera.",
+  "A poluição e a falta de saneamento afetam a saúde.",
+  "Povos indígenas e comunidades locais têm práticas de conservação."
+ ],
+ "prova": [
+  "Você precisa **relacionar as partes que constituem o planeta Terra às questões de preservação ambiental**.",
+  "Em questões com charges ou tirinhas, identifique **qual problema ambiental** está sendo criticado e qual esfera da Terra é afetada."
+ ],
+ "questoes": [
+  "O que é uma charge e qual é a sua finalidade?",
+  "Escolha um problema ambiental estudado e explique qual esfera da Terra ele afeta.",
+  "O que podemos aprender com as práticas de conservação de povos indígenas e comunidades locais?",
+  "Descreva a ideia da charge que você criou e a mensagem que ela transmite."
+ ]},
+
+{"tema": "Litosfera: tipos de rochas",
+ "resumo": [
+  "A Terra tem três camadas principais: **crosta**, **manto** e **núcleo**. A crosta é a camada mais externa e mais fina. Junto com a parte superior do manto, forma a **litosfera**. A crosta pode ser **oceânica**, no fundo dos oceanos, ou **continental**, formando os continentes.",
+  "A crosta é formada por **rochas**, que são agregados de **minerais**. Muitas vezes elas estão cobertas por solo, vegetação ou água, mas aparecem em lugares como a Pedra do Baú, em Campos do Jordão.",
+  "As **rochas magmáticas** ou **ígneas** se formam pelo resfriamento e solidificação do **magma**. O granito se forma lentamente no interior da crosta; o basalto se forma rapidamente quando a lava esfria na superfície.",
+  "As **rochas sedimentares** se formam pelo acúmulo e compactação de **sedimentos**, fragmentos de outras rochas e restos de seres vivos, como o arenito. É nelas que se formam os fósseis. As **rochas metamórficas** surgem quando outras rochas são submetidas a alta **temperatura e pressão**, como o mármore, que se forma a partir do calcário."
+ ],
+ "pontos": [
+  "A Terra tem crosta, manto e núcleo.",
+  "Rochas são formadas por minerais.",
+  "Rochas magmáticas vêm do resfriamento do magma.",
+  "Rochas sedimentares vêm da compactação de sedimentos.",
+  "Rochas metamórficas vêm da transformação por calor e pressão."
+ ],
+ "prova": [
+  "Você precisa **classificar os diferentes tipos de rochas** de acordo com sua origem.",
+  "Associe palavras-chave: **magma ou lava** indica rocha magmática; **camadas e sedimentos** indicam sedimentar (e possibilidade de fósseis); **calor e pressão** indicam metamórfica."
+ ],
+ "questoes": [
+  "Quais são as camadas principais da Terra? O que forma a litosfera?",
+  "Como se formam as rochas magmáticas? Dê um exemplo.",
+  "Por que os fósseis são encontrados principalmente em rochas sedimentares?",
+  "Como uma rocha metamórfica se forma? Cite um exemplo."
+ ]},
+
+{"tema": "Formação do solo",
+ "resumo": [
+  "O **solo** é a camada que recobre a superfície da Terra. Nele muitos seres vivos encontram abrigo e alimento, as florestas se desenvolvem e nós produzimos alimentos e retiramos materiais de construção.",
+  "O solo se forma a partir da **rocha-mãe** (ou rocha matriz). O desgaste e a fragmentação dessa rocha recebem o nome de **intemperismo**. Ele é causado por fatores abióticos, como água, vento e variações de temperatura, e por fatores bióticos, como raízes de plantas e microrganismos.",
+  "O intemperismo transforma a rocha em grãos cada vez menores, formando a **parte mineral** do solo. Esse processo é muito lento e pode levar centenas ou milhares de anos.",
+  "Aos grãos minerais se juntam restos de seres vivos, como folhas, galhos, frutos, animais mortos e fezes. Ao se decompor, esses restos formam a **matéria orgânica** (húmus), que torna o solo fértil. O solo também tem **ar** e **água** entre os grãos."
+ ],
+ "pontos": [
+  "O solo se forma a partir da rocha-mãe.",
+  "Intemperismo é o desgaste e a fragmentação das rochas.",
+  "Fatores abióticos e bióticos causam o intemperismo.",
+  "A formação do solo leva centenas ou milhares de anos.",
+  "O solo tem minerais, matéria orgânica, ar e água."
+ ],
+ "prova": [
+  "Você precisa **identificar as etapas da formação do solo**.",
+  "Se a questão perguntar o nome do processo que desgasta as rochas, a resposta é **intemperismo**. E lembre que a matéria orgânica vem da **decomposição** de restos de seres vivos."
+ ],
+ "questoes": [
+  "O que é a rocha-mãe?",
+  "O que é intemperismo? Cite um fator abiótico e um fator biótico que causam esse processo.",
+  "Como se forma a matéria orgânica do solo?",
+  "Por que o solo deve ser preservado, considerando o tempo que leva para se formar?"
+ ]},
+
+{"tema": "Fossilização",
+ "resumo": [
+  "**Fósseis** são vestígios de seres vivos que ficaram preservados em rochas ou em materiais como gelo e âmbar. Podem ser ossos, dentes, conchas, pegadas, ovos ou até fezes. A fossilização é um processo **raro** e conserva principalmente as **partes duras** dos organismos.",
+  "Um fóssil pode se formar quando um organismo morto é rapidamente **soterrado por sedimentos**. Com o tempo, novas camadas se acumulam e formam uma **rocha sedimentar**, que guarda o vestígio daquele ser vivo.",
+  "Em muitos casos, a matéria orgânica do organismo é substituída lentamente por **minerais**. Em outros, o organismo é destruído, mas sua forma fica marcada na rocha, formando **moldes**, **impressões** e **pegadas**.",
+  "Os fósseis ajudam a contar a história da Terra. Em geral, nas camadas de rochas sedimentares, os fósseis mais **profundos** são mais **antigos** e os mais próximos da superfície, mais recentes. O mesmo fóssil em camadas de lugares diferentes indica que elas são da mesma época."
+ ],
+ "pontos": [
+  "Fósseis são vestígios de seres vivos preservados.",
+  "A fossilização é rara e conserva principalmente partes duras.",
+  "Fósseis se formam principalmente em rochas sedimentares.",
+  "Moldes, impressões e pegadas também são fósseis.",
+  "Camadas mais profundas costumam ter fósseis mais antigos."
+ ],
+ "prova": [
+  "Você precisa **analisar o processo de fossilização** e sua importância para entender a história geológica da Terra.",
+  "Em esquemas de camadas de rocha, lembre a regra: **mais fundo, mais antigo**. Fósseis iguais em camadas diferentes indicam a **mesma época geológica**."
+ ],
+ "questoes": [
+  "O que são fósseis? Dê exemplos.",
+  "Explique como um fóssil se forma em uma rocha sedimentar.",
+  "Por que a fossilização é considerada um processo raro?",
+  "Como os fósseis ajudam a descobrir a idade das camadas de rochas?"
+ ]},
+
+{"tema": "Minerais e minérios",
+ "resumo": [
+  "**Minerais** são estruturas sólidas de origem **inorgânica**, isto é, que não vêm de seres vivos. São encontrados nas rochas e no solo. Exemplos: ouro, quartzo e hematita.",
+  "Os minerais se diferenciam por características como **dureza** (resistência a riscos e deformações), **densidade** (massa por volume) e **cor**, que depende da composição.",
+  "**Minérios** são minerais que contêm um metal ou outro elemento de **interesse econômico**. Da **hematita** extrai-se o ferro, usado no aço, na construção civil e nos eletrodomésticos; o Brasil é um dos maiores produtores do mundo. Da **bauxita** extrai-se o alumínio, usado em latas, panelas e cabos. O **quartzo** é usado em celulares e microchips.",
+  "A **mineração** gera empregos e matérias-primas, mas causa impactos: desmatamento, erosão, poluição de rios e riscos às comunidades, como o rompimento de barragens de rejeitos. Por isso precisa de fiscalização, recuperação das áreas e **reciclagem** dos metais."
+ ],
+ "pontos": [
+  "Minerais são sólidos de origem inorgânica.",
+  "Dureza, densidade e cor diferenciam os minerais.",
+  "Minérios contêm elementos de interesse econômico.",
+  "Ferro vem da hematita; alumínio vem da bauxita.",
+  "A mineração traz benefícios, mas causa impactos ambientais e sociais."
+ ],
+ "prova": [
+  "Você precisa **reconhecer a importância dos minerais para a humanidade** e analisar os impactos da mineração.",
+  "Diferencie: todo minério é um mineral, mas só é minério se tiver **valor econômico** para extração. Em questões sobre mineração, considere os lados econômico, ambiental e social."
+ ],
+ "questoes": [
+  "O que são minerais? Onde podem ser encontrados?",
+  "Qual é a diferença entre mineral e minério?",
+  "Cite dois minérios e o que se produz a partir de cada um.",
+  "Quais impactos ambientais e sociais a mineração pode causar? Como reduzi-los?"
+ ]},
+
+{"tema": "Uso do solo e impactos das ações humanas",
+ "resumo": [
+  "O solo é formado por **minerais**, **matéria orgânica**, **ar** e **água**. Ele serve de base para o crescimento das plantas e para a sobrevivência de muitos seres vivos, e é essencial para a agricultura.",
+  "A **agricultura** produz alimentos e matérias-primas e gera empregos. Mas pode causar impactos: o uso excessivo de **fertilizantes e agrotóxicos** contamina o solo e a água; o **desmatamento**, as **queimadas** e a **monocultura** (cultivo de uma única espécie em grandes áreas por muito tempo) empobrecem o solo.",
+  "Sem a vegetação, o solo fica exposto e sofre **erosão**, o desgaste causado pela chuva e pelo vento. A terra levada pela água se acumula no fundo dos rios, causando o **assoreamento**, que diminui a profundidade e pode provocar enchentes.",
+  "Práticas como a **rotação de culturas** (alternar espécies na mesma área), o plantio direto, a preservação das matas ciliares e o uso controlado de produtos químicos ajudam a manter o solo saudável e fértil."
+ ],
+ "pontos": [
+  "O solo é a base para as plantas e para a agricultura.",
+  "Agrotóxicos e fertilizantes em excesso contaminam solo e água.",
+  "Desmatamento e queimadas deixam o solo exposto à erosão.",
+  "Assoreamento é o acúmulo de sedimentos no leito dos rios.",
+  "Rotação de culturas e matas ciliares protegem o solo."
+ ],
+ "prova": [
+  "Você precisa **relacionar os impactos das ações humanas à qualidade e à saúde do solo**.",
+  "Não confunda: **erosão** é o desgaste do solo; **assoreamento** é o acúmulo do material erodido nos rios. Em questões de solução, prefira práticas que mantêm o solo coberto."
+ ],
+ "questoes": [
+  "Quais são os componentes do solo?",
+  "Cite dois impactos da agricultura sobre o solo.",
+  "Qual é a diferença entre erosão e assoreamento?",
+  "O que é rotação de culturas e por que ela ajuda a conservar o solo?"
+ ]},
+
+{"tema": "Simulador de erosão",
+ "resumo": [
+  "Nesta aula, um experimento mostra a relação entre as plantas e o solo. São montados três frascos: **1** só com solo, **2** com solo e folhas secas, e **3** com solo e plantas. A chuva é simulada com um regador e a água que escorre é recolhida.",
+  "Antes do experimento, a turma levanta **hipóteses** sobre o que vai acontecer em cada frasco. Depois, compara os resultados com as previsões, como em qualquer investigação científica.",
+  "No frasco **só com solo**, a água arrasta muita terra e sai barrenta: é a **erosão**. Na natureza, esse solo vai parar nos rios e causa **assoreamento**. No frasco com **folhas secas**, a camada de folhas diminui o impacto das gotas e menos terra é levada.",
+  "No frasco **com plantas**, as raízes seguram o solo e absorvem parte da água, que sai mais limpa. O experimento mostra que a **cobertura vegetal** é fundamental para conservar o solo."
+ ],
+ "pontos": [
+  "O experimento compara solo nu, solo com folhas e solo com plantas.",
+  "Solo sem cobertura sofre mais erosão.",
+  "Folhas secas reduzem o impacto da chuva.",
+  "Raízes seguram o solo e absorvem água.",
+  "A cobertura vegetal protege o solo."
+ ],
+ "prova": [
+  "Você precisa **explicar a importância da cobertura vegetal para a conservação do solo**.",
+  "Em questões com experimentos, identifique o que muda entre os frascos (a cobertura do solo) e o que é observado (a quantidade de terra arrastada). Água mais barrenta indica **mais erosão**."
+ ],
+ "questoes": [
+  "Qual era a diferença entre os três frascos do experimento?",
+  "Em qual frasco a água saiu mais barrenta? Por quê?",
+  "Como as raízes das plantas protegem o solo?",
+  "Relacione o resultado do experimento ao desmatamento e ao assoreamento dos rios."
+ ]},
+
+{"tema": "Substância pura, simples e composta",
+ "resumo": [
+  "A matéria é formada por partículas muito pequenas chamadas **átomos**, a unidade fundamental da matéria. Eles são tão pequenos que não podem ser vistos nem com microscópios comuns. Átomos de um mesmo tipo formam um **elemento químico**.",
+  "Quando dois ou mais átomos se unem, formam uma **molécula**, a menor parte de uma substância. Uma **substância pura** é formada por um único tipo de molécula. A **água destilada**, por exemplo, tem apenas moléculas de H₂O; a água da torneira tem minerais dissolvidos e, por isso, não é pura.",
+  "As **substâncias simples** são formadas por átomos de **um só elemento químico**, como o gás hidrogênio (H₂), o gás oxigênio (O₂) e o gás ozônio (O₃).",
+  "As **substâncias compostas** são formadas por átomos de **dois ou mais elementos diferentes**, como a água (H₂O), formada por hidrogênio e oxigênio, e o gás carbônico (CO₂), formado por carbono e oxigênio."
+ ],
+ "pontos": [
+  "A matéria é formada por átomos.",
+  "Molécula é a união de dois ou mais átomos.",
+  "Substância pura tem um único tipo de molécula.",
+  "Substância simples: um só elemento químico (H₂, O₂, O₃).",
+  "Substância composta: dois ou mais elementos (H₂O, CO₂)."
+ ],
+ "prova": [
+  "Você precisa **classificar substâncias em simples ou compostas** a partir de sua composição.",
+  "Olhe a fórmula: se só aparece **um símbolo** (O₃, H₂), é simples; se aparecem **símbolos diferentes** (H₂O, CO₂), é composta. Água da torneira não é substância pura."
+ ],
+ "questoes": [
+  "O que são átomos e moléculas?",
+  "O que é uma substância pura? A água da torneira é uma substância pura? Explique.",
+  "Qual é a diferença entre substância simples e substância composta?",
+  "Classifique como simples ou composta: O₂, H₂O, O₃ e CO₂."
+ ]},
+
+{"tema": "Misturas homogêneas e heterogêneas",
+ "resumo": [
+  "Quando duas ou mais substâncias se juntam, formam uma **mistura**. Podem se misturar substâncias em qualquer estado físico: líquidos (água e óleo), gases (o ar atmosférico), sólidos (ligas metálicas, como o aço e o ouro 18 quilates), sólido e líquido (água com gelo ou água com sal) e outros.",
+  "Cada parte visível de uma mistura é chamada de **fase**. As misturas são classificadas pelo número de fases que conseguimos ver.",
+  "Na **mistura homogênea** não é possível distinguir os componentes: ela tem uma só fase. Exemplos: água com sal dissolvido, água com álcool, o ar e o ouro 18 quilates.",
+  "Na **mistura heterogênea** é possível ver os componentes separados: ela tem duas ou mais fases. Exemplos: água e óleo, água e areia, e água com gelo (que tem a mesma substância em dois estados físicos)."
+ ],
+ "pontos": [
+  "Mistura é a junção de duas ou mais substâncias.",
+  "Fase é cada parte visível de uma mistura.",
+  "Mistura homogênea tem uma só fase.",
+  "Mistura heterogênea tem duas ou mais fases.",
+  "O ar e as ligas metálicas são misturas homogêneas."
+ ],
+ "prova": [
+  "Você precisa **classificar misturas em homogêneas ou heterogêneas** a partir da observação.",
+  "Conte as fases: se você vê **partes separadas**, é heterogênea. Atenção: água com gelo tem duas fases, mesmo sendo a mesma substância; e o ar, apesar de ter vários gases, é homogêneo."
+ ],
+ "questoes": [
+  "O que é uma mistura?",
+  "O que são as fases de uma mistura?",
+  "Classifique como homogênea ou heterogênea: água e óleo, água com sal dissolvido, água e areia, ar.",
+  "Por que água com gelo é uma mistura heterogênea, se é formada por uma só substância?"
+ ]},
+
+{"tema": "Transformações químicas e físicas",
+ "resumo": [
+  "A matéria está em constante **transformação**, ou seja, muda de forma, aparência ou composição. As transformações podem ser físicas ou químicas.",
+  "Na **transformação física**, a matéria muda de forma, tamanho ou estado físico, mas a **substância continua a mesma**. Exemplos: o gelo derretendo, o vapor que embaça o espelho, o papel rasgado e o vidro quebrado.",
+  "Na **transformação química** (ou **reação química**), as substâncias iniciais, chamadas **reagentes**, se transformam em **novas substâncias**, chamadas **produtos**. Exemplos: a queima do papel, o cozimento de um bolo, o apodrecimento de uma fruta e a ferrugem do ferro.",
+  "Algumas **evidências** indicam que houve transformação química: mudança de cor, liberação de gás (bolhas), mudança de cheiro, formação de um sólido, liberação de luz ou calor."
+ ],
+ "pontos": [
+  "Transformação física não muda a substância.",
+  "Mudanças de estado físico são transformações físicas.",
+  "Transformação química forma novas substâncias.",
+  "Reagentes se transformam em produtos.",
+  "Evidências: mudança de cor, gás, cheiro, luz ou calor."
+ ],
+ "prova": [
+  "Você precisa **diferenciar transformações físicas e químicas** e reconhecer evidências de reações químicas.",
+  "Pergunte-se: **surgiu uma substância nova?** Se sim, é química (queima, ferrugem, cozimento). Se só mudou a forma ou o estado, é física (derreter, rasgar, evaporar)."
+ ],
+ "questoes": [
+  "Qual é a diferença entre transformação física e transformação química?",
+  "O que são reagentes e produtos?",
+  "Classifique como física ou química: gelo derretendo, papel queimando, fruta apodrecendo, vidro quebrando.",
+  "Cite três evidências de que ocorreu uma transformação química."
+ ]},
+
+{"tema": "Métodos de separação de misturas homogêneas",
+ "resumo": [
+  "**Separar misturas** é usar processos para obter os componentes de uma mistura. Nas misturas homogêneas os componentes não são visíveis, por isso os métodos usam diferenças nas propriedades, como a temperatura de ebulição.",
+  "Na **evaporação**, o líquido evapora e o sólido dissolvido fica no recipiente. É assim que se obtém o sal de cozinha nas **salinas**, a partir da água do mar.",
+  "Na **destilação simples**, a mistura é aquecida, o líquido vira vapor, passa por um tubo resfriado (condensador), volta ao estado líquido e é recolhido em outro frasco. Serve para separar um sólido dissolvido em um líquido, como água e sal, obtendo a água pura (destilada).",
+  "Na **destilação fracionada**, separam-se líquidos com **temperaturas de ebulição diferentes**. O etanol ferve a 78,4 °C e a água a 100 °C; por isso, depois da fermentação da cana-de-açúcar, o etanol é separado da água por destilação. O petróleo também é separado assim."
+ ],
+ "pontos": [
+  "Misturas homogêneas são separadas por diferenças de propriedades.",
+  "Evaporação separa sólido dissolvido em líquido, como nas salinas.",
+  "Destilação simples recupera o líquido e separa o sólido.",
+  "Destilação fracionada separa líquidos com pontos de ebulição diferentes.",
+  "O etanol é separado da água por destilação."
+ ],
+ "prova": [
+  "Você precisa **escolher o método de separação adequado** com base nas características da mistura.",
+  "Para obter só o **sólido**, basta a evaporação. Para obter o **líquido** também, use a destilação. Para dois líquidos misturados, compare as **temperaturas de ebulição**."
+ ],
+ "questoes": [
+  "Como o sal de cozinha é obtido nas salinas?",
+  "Explique como funciona a destilação simples.",
+  "Qual é a diferença entre evaporação e destilação simples quanto ao que se recupera?",
+  "Por que é possível separar o etanol da água por destilação?"
+ ]},
+
+{"tema": "Métodos de separação de misturas heterogêneas",
+ "resumo": [
+  "Nas misturas heterogêneas, as fases podem ser vistas a olho nu, como na água com areia. Para cada tipo de mistura há um método adequado, e muitos deles são usados no **tratamento da água**.",
+  "Na **catação**, os componentes são separados com as mãos ou com pinças, como na separação de grãos de feijão ou de materiais recicláveis. Na **peneiração**, uma peneira separa sólidos de tamanhos diferentes, como areia e pedras.",
+  "Na **decantação**, a mistura fica em repouso até que o componente mais denso se deposite no fundo. Serve para separar água e areia ou água e óleo (com o funil de decantação). No tratamento da água, os flocos de sujeira decantam nos tanques.",
+  "Na **filtração**, um filtro retém as partículas sólidas e deixa passar o líquido, como no preparo do café. Outros métodos são a **separação magnética**, que usa um ímã para retirar limalha de ferro, e a **centrifugação**, que acelera a separação girando a mistura."
+ ],
+ "pontos": [
+  "Catação separa componentes com as mãos ou pinças.",
+  "Peneiração separa sólidos de tamanhos diferentes.",
+  "Decantação usa o repouso e a diferença de densidade.",
+  "Filtração retém sólidos e deixa passar líquidos.",
+  "O tratamento de água usa decantação e filtração."
+ ],
+ "prova": [
+  "Você precisa **relacionar cada método de separação ao tipo de mistura heterogênea**.",
+  "Observe o que se quer separar: sólido de sólido por tamanho é **peneiração**; sólido de líquido é **filtração** ou **decantação**; ferro de outro sólido é **separação magnética**."
+ ],
+ "questoes": [
+  "Que método você usaria para separar água e areia? Explique.",
+  "Como funciona a filtração? Dê um exemplo do cotidiano.",
+  "Qual é a diferença entre catação e peneiração?",
+  "Quais métodos de separação são usados no tratamento da água?"
+ ]},
+
+{"tema": "Materiais sintéticos",
+ "resumo": [
+  "**Recursos naturais** são obtidos diretamente da natureza, como madeira, areia, calcário, lã e minérios. Eles podem ser transformados em **matérias-primas**, como o alumínio metálico obtido da bauxita, e depois em **produtos acabados**, como uma lata.",
+  "Os **materiais sintéticos** ou **artificiais** não existem na natureza na forma em que são usados. São produzidos pela indústria a partir de matérias-primas naturais, como o petróleo, e ganham propriedades novas.",
+  "Exemplos: o **náilon**, usado em fios de pesca, cordas e tecidos; o **poliéster**, usado em roupas e em garrafas PET; o **polietileno**, usado em embalagens; e muitos **medicamentos**, produzidos em laboratório com diferentes tecnologias.",
+  "Os materiais sintéticos melhoraram a qualidade de vida, mas muitos, como os plásticos, demoram centenas de anos para se decompor e poluem rios e oceanos. Por isso é importante **reduzir, reutilizar e reciclar**."
+ ],
+ "pontos": [
+  "Recursos naturais vêm diretamente da natureza.",
+  "Matérias-primas são transformadas em produtos acabados.",
+  "Materiais sintéticos não existem prontos na natureza.",
+  "Náilon, poliéster, polietileno e muitos medicamentos são sintéticos.",
+  "Plásticos demoram a se decompor e precisam ser reciclados."
+ ],
+ "prova": [
+  "Você precisa **reconhecer o uso de tecnologias na produção de materiais sintéticos** e seus impactos.",
+  "Diferencie: algodão e lã são **naturais**; náilon e poliéster são **sintéticos**. Em questões sobre impactos, lembre do descarte de plásticos e da importância da reciclagem."
+ ],
+ "questoes": [
+  "Qual é a diferença entre recurso natural, matéria-prima e produto acabado?",
+  "O que são materiais sintéticos? Dê dois exemplos e seus usos.",
+  "Como o desenvolvimento tecnológico contribuiu para a produção de medicamentos?",
+  "Quais problemas ambientais os plásticos podem causar? Como reduzi-los?"
+ ]},
+
+{"tema": "Simulador: estados de organização da matéria",
+ "resumo": [
+  "Nesta aula, a turma usa o simulador **PhET \"Estados da Matéria: Básico\"** para observar como as partículas se comportam em cada estado físico. No simulador, os átomos e moléculas aparecem como pequenas bolas.",
+  "No estado **sólido**, as partículas estão muito próximas, organizadas e apenas vibram. No **líquido**, ficam próximas, mas deslizam umas sobre as outras. No **gasoso**, estão muito afastadas e se movem rapidamente em todas as direções.",
+  "Ao **aquecer** a substância, a **agitação** das partículas aumenta e elas se afastam; é isso que provoca a fusão e a vaporização. Ao **resfriar**, a agitação diminui e ocorrem a condensação e a solidificação.",
+  "Cada substância muda de estado em temperaturas próprias. A água, ao nível do mar, funde a **0 °C** e ferve a **100 °C**. O oxigênio só fica líquido ou sólido em temperaturas muito baixas, por isso o encontramos como gás no ambiente."
+ ],
+ "pontos": [
+  "No sólido, as partículas estão próximas e organizadas.",
+  "No líquido, as partículas deslizam umas sobre as outras.",
+  "No gasoso, as partículas estão afastadas e muito agitadas.",
+  "Aquecer aumenta a agitação das partículas.",
+  "A água funde a 0 °C e ferve a 100 °C ao nível do mar."
+ ],
+ "prova": [
+  "Você precisa **relacionar os estados físicos à organização e à agitação das partículas**.",
+  "Se aparecer um desenho de partículas, identifique o estado pela distância e organização: **juntas e em ordem** = sólido; **juntas e desorganizadas** = líquido; **afastadas** = gasoso."
+ ],
+ "questoes": [
+  "Como as partículas estão organizadas nos estados sólido, líquido e gasoso?",
+  "O que acontece com as partículas quando uma substância é aquecida?",
+  "Em que temperaturas a água funde e ferve ao nível do mar?",
+  "Por que encontramos o oxigênio no estado gasoso no ambiente?"
+ ]}
+]
+}

@@ -1171,5 +1171,253 @@
    "e": "Contato visual, variação de voz e exemplos concretos aproximam o público da mensagem.",
    "aula": "bimestre-4-2-lideranca-oratoria.html#aula-07"
   }
+ ],
+ "6ano-ciencias-b1": [
+  {
+   "q": "A teoria do Big Bang é apoiada principalmente pela observação de que:",
+   "o": [
+    "A Terra é plana",
+    "O Sol gira em torno da Terra",
+    "As galáxias estão se afastando umas das outras",
+    "As estrelas não se movem"
+   ],
+   "a": 2,
+   "e": "O afastamento das galáxias mostra que o Universo continua em expansão, uma das principais evidências do Big Bang.",
+   "aula": "bimestre-1-6-ciencias.html#aula-01"
+  },
+  {
+   "q": "A sucessão dos dias e das noites é causada:",
+   "o": [
+    "Pela rotação da Terra",
+    "Pelas fases da Lua",
+    "Pela distância entre a Terra e o Sol",
+    "Pela translação da Terra"
+   ],
+   "a": 0,
+   "e": "Na rotação, a Terra gira em torno do próprio eixo em cerca de 24 horas, e cada lado fica ora voltado para o Sol, ora no escuro.",
+   "aula": "bimestre-1-6-ciencias.html#aula-08"
+  },
+  {
+   "q": "As estações do ano acontecem por causa:",
+   "o": [
+    "Da distância entre a Terra e o Sol",
+    "Da inclinação do eixo da Terra e da translação",
+    "Da rotação da Lua",
+    "Dos eclipses"
+   ],
+   "a": 1,
+   "e": "A inclinação do eixo faz cada hemisfério receber mais ou menos luz ao longo da translação. Por isso as estações são opostas nos dois hemisférios.",
+   "aula": "bimestre-1-6-ciencias.html#aula-15"
+  },
+  {
+   "q": "No eclipse lunar, o astro que fica entre os outros dois é:",
+   "o": [
+    "Marte",
+    "A Lua",
+    "O Sol",
+    "A Terra"
+   ],
+   "a": 3,
+   "e": "No eclipse lunar, a Terra fica entre o Sol e a Lua e projeta sua sombra sobre ela. Só ocorre na lua cheia.",
+   "aula": "bimestre-1-6-ciencias.html#aula-14"
+  },
+  {
+   "q": "Em qual era geológica viveram os dinossauros?",
+   "o": [
+    "Cenozoica",
+    "Mesozoica",
+    "Paleozoica",
+    "Arqueana"
+   ],
+   "a": 1,
+   "e": "Os dinossauros dominaram a era Mesozoica e foram extintos no fim dela. Os seres humanos só surgiram na era Cenozoica.",
+   "aula": "bimestre-1-6-ciencias.html#aula-05"
+  }
+ ],
+ "6ano-ciencias-b2": [
+  {
+   "q": "O gás mais abundante no ar atmosférico é o:",
+   "o": [
+    "Nitrogênio",
+    "Gás carbônico",
+    "Hidrogênio",
+    "Oxigênio"
+   ],
+   "a": 0,
+   "e": "O ar seco tem cerca de 78% de gás nitrogênio, 21% de oxigênio e 1% de outros gases.",
+   "aula": "bimestre-2-6-ciencias.html#aula-02"
+  },
+  {
+   "q": "Fósseis são encontrados principalmente em rochas:",
+   "o": [
+    "Vulcânicas",
+    "Metamórficas",
+    "Sedimentares",
+    "Magmáticas"
+   ],
+   "a": 2,
+   "e": "Fósseis se formam quando organismos são soterrados por sedimentos que, ao se compactarem, formam rochas sedimentares.",
+   "aula": "bimestre-2-6-ciencias.html#aula-11"
+  },
+  {
+   "q": "O processo de desgaste das rochas que dá origem ao solo chama-se:",
+   "o": [
+    "Fossilização",
+    "Condensação",
+    "Intemperismo",
+    "Fotossíntese"
+   ],
+   "a": 2,
+   "e": "O intemperismo, causado por água, vento, temperatura e seres vivos, fragmenta a rocha-mãe e forma a parte mineral do solo.",
+   "aula": "bimestre-2-6-ciencias.html#aula-10"
+  },
+  {
+   "q": "Água e óleo formam uma mistura:",
+   "o": [
+    "Que é uma substância simples",
+    "Homogênea, com uma fase",
+    "Heterogênea, com duas fases",
+    "Que é uma substância pura"
+   ],
+   "a": 2,
+   "e": "É possível ver o óleo separado da água: são duas fases, o que caracteriza uma mistura heterogênea.",
+   "aula": "bimestre-2-6-ciencias.html#aula-16"
+  },
+  {
+   "q": "Qual destas é uma transformação química?",
+   "o": [
+    "Gelo derretendo",
+    "Água evaporando",
+    "Papel queimando",
+    "Papel rasgado"
+   ],
+   "a": 2,
+   "e": "Na queima, o papel se transforma em novas substâncias, como cinzas e gases. As outras opções são transformações físicas.",
+   "aula": "bimestre-2-6-ciencias.html#aula-17"
+  }
+ ],
+ "6ano-ciencias-b3": [
+  {
+   "q": "Segundo a teoria celular:",
+   "o": [
+    "Todos os seres vivos são formados por células",
+    "Células surgem da matéria sem vida",
+    "Os vírus são formados por células",
+    "Só os animais têm células"
+   ],
+   "a": 0,
+   "e": "A teoria celular afirma que todos os seres vivos são formados por células e que toda célula surge de outra célula.",
+   "aula": "bimestre-3-6-ciencias.html#aula-01"
+  },
+  {
+   "q": "A principal diferença entre células procariontes e eucariontes é:",
+   "o": [
+    "A presença de material genético",
+    "A presença de membrana plasmática",
+    "A presença de núcleo delimitado por membrana",
+    "A presença de citoplasma"
+   ],
+   "a": 2,
+   "e": "Eucariontes têm núcleo envolvido por membrana; nos procariontes, como as bactérias, o material genético fica disperso no citoplasma.",
+   "aula": "bimestre-3-6-ciencias.html#aula-04"
+  },
+  {
+   "q": "A organela responsável pela fotossíntese é:",
+   "o": [
+    "Ribossomo",
+    "Cloroplasto",
+    "Lisossomo",
+    "Mitocôndria"
+   ],
+   "a": 1,
+   "e": "Os cloroplastos têm clorofila, que capta a luz usada para transformar gás carbônico e água em glicose e oxigênio.",
+   "aula": "bimestre-3-6-ciencias.html#aula-06"
+  },
+  {
+   "q": "Os fungos não são classificados como plantas porque:",
+   "o": [
+    "São procariontes",
+    "Vivem só na água",
+    "Não têm células",
+    "Não fazem fotossíntese e são heterótrofos"
+   ],
+   "a": 3,
+   "e": "Fungos não têm clorofila: liberam enzimas, digerem a matéria orgânica fora do corpo e absorvem os nutrientes.",
+   "aula": "bimestre-3-6-ciencias.html#aula-10"
+  },
+  {
+   "q": "Antibióticos não devem ser usados para tratar a gripe porque:",
+   "o": [
+    "Antibióticos só servem para adultos",
+    "A gripe é causada por vírus, e antibióticos agem contra bactérias",
+    "A gripe é causada por fungos",
+    "A gripe não tem cura"
+   ],
+   "a": 1,
+   "e": "Vírus não são células e não são afetados por antibióticos. A prevenção de muitas viroses é feita com vacinas.",
+   "aula": "bimestre-3-6-ciencias.html#aula-12"
+  }
+ ],
+ "6ano-ciencias-b4": [
+  {
+   "q": "A parte do encéfalo responsável pelo equilíbrio e pela coordenação dos movimentos é o:",
+   "o": [
+    "Cerebelo",
+    "Medula espinal",
+    "Tronco encefálico",
+    "Cérebro"
+   ],
+   "a": 0,
+   "e": "O cerebelo mantém o equilíbrio e coordena os movimentos; o tronco encefálico controla funções como a respiração.",
+   "aula": "bimestre-4-6-ciencias.html#aula-04"
+  },
+  {
+   "q": "No neurônio, o impulso nervoso percorre o sentido:",
+   "o": [
+    "Axônio → dendritos → corpo celular",
+    "Dendritos → corpo celular → axônio",
+    "Corpo celular → dendritos → axônio",
+    "Axônio → corpo celular → dendritos"
+   ],
+   "a": 1,
+   "e": "Os dendritos recebem o estímulo, o corpo celular processa e o axônio transmite o impulso para outras células.",
+   "aula": "bimestre-4-6-ciencias.html#aula-03"
+  },
+  {
+   "q": "Uma maçã parece vermelha sob luz branca porque:",
+   "o": [
+    "Reflete principalmente a luz vermelha",
+    "Absorve a luz vermelha",
+    "Os cones não percebem o vermelho",
+    "Produz luz vermelha"
+   ],
+   "a": 0,
+   "e": "A cor que vemos é a da luz refletida pelo objeto; as outras cores são absorvidas.",
+   "aula": "bimestre-4-6-ciencias.html#aula-06"
+  },
+  {
+   "q": "O músculo responsável pelos movimentos voluntários é o:",
+   "o": [
+    "Músculo esquelético",
+    "Músculo liso",
+    "Músculo cardíaco",
+    "Tendão"
+   ],
+   "a": 0,
+   "e": "O músculo esquelético, ligado aos ossos por tendões, faz movimentos voluntários. Liso e cardíaco são involuntários.",
+   "aula": "bimestre-4-6-ciencias.html#aula-12"
+  },
+  {
+   "q": "Álcool e tabaco são drogas lícitas. Isso significa que:",
+   "o": [
+    "Não alteram o sistema nervoso",
+    "Não fazem mal à saúde",
+    "São usadas como remédio",
+    "São permitidas por lei, mas também causam dependência e doenças"
+   ],
+   "a": 3,
+   "e": "Ser permitido por lei não torna uma droga segura: álcool e tabaco causam dependência e problemas graves de saúde.",
+   "aula": "bimestre-4-6-ciencias.html#aula-15"
+  }
  ]
 }
