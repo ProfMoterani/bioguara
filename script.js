@@ -1,3 +1,26 @@
+/* =========================================================
+   MENU RECOLHÍVEL NO CELULAR
+   ========================================================= */
+(function(){
+  document.documentElement.classList.add('js');
+  function initMenu(){
+    var nav=document.querySelector('.mainnav');
+    if(!nav || document.querySelector('.menu-toggle')) return;
+    nav.id = nav.id || 'menu-principal';
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='menu-toggle';
+    btn.setAttribute('aria-controls', nav.id); btn.setAttribute('aria-expanded','false');
+    btn.innerHTML='<span aria-hidden="true">☰</span> Menu';
+    btn.addEventListener('click', function(){
+      var open=nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.innerHTML = open ? '<span aria-hidden="true">✕</span> Fechar menu' : '<span aria-hidden="true">☰</span> Menu';
+    });
+    nav.parentNode.insertBefore(btn, nav);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', initMenu); else initMenu();
+})();
+
 const searchInput = document.querySelector('#siteSearch');
 if (searchInput) {
   searchInput.addEventListener('input', () => {
