@@ -1,0 +1,86 @@
+{
+"aula-01": [
+ "Bióticos são os seres vivos, como plantas, animais e fungos; abióticos são os componentes não vivos, como luz, água, temperatura e solo.",
+ "A energia solar é captada pelos produtores na fotossíntese e armazenada na glicose; depois passa aos consumidores pelas cadeias e teias alimentares, e os decompositores reciclam os nutrientes.",
+ "Produtores (autótrofos) fabricam o próprio alimento; consumidores (heterótrofos) obtêm energia comendo outros seres; decompositores degradam a matéria orgânica e reciclam nutrientes.",
+ "A cadeia é uma relação linear de alimentação; a teia reúne várias cadeias interligadas. A teia é mais complexa porque mostra que cada espécie se alimenta de várias outras e serve de alimento para várias."
+],
+"aula-02": [
+ "São as posições dos organismos na cadeia ou teia alimentar, conforme obtêm energia. Mostram as etapas da transferência de matéria e energia.",
+ "Produtores são autótrofos e formam o primeiro nível; consumidores são heterótrofos e ocupam os níveis seguintes: primários, secundários, terciários e superiores.",
+ "Decompõem a matéria orgânica e reciclam nutrientes. Não têm nível específico porque atuam sobre restos de organismos de todos os níveis.",
+ "A de energia sempre diminui e nunca é invertida; a de biomassa mostra a massa de cada nível e pode ser invertida em alguns ambientes aquáticos; a de números mostra a quantidade de indivíduos e pode ser invertida, como uma árvore com muitos insetos."
+],
+"aula-03": [
+ "É a transformação gradual de um ecossistema. Ocorre após uma perturbação, como queimadas, ou na formação de um novo ambiente.",
+ "A primária ocorre em áreas sem vida anterior, como rocha nua, e é mais lenta; a secundária ocorre em áreas que já tinham vida e foram perturbadas, como após queimadas.",
+ "Comunidade pioneira: as primeiras espécies a ocupar o ambiente. Intermediária: espécies mais complexas substituem as pioneiras. Clímax: maior biodiversidade, biomassa e estabilidade.",
+ "Porque o solo, a matéria orgânica e os nutrientes precisam ser reconstruídos aos poucos, e as espécies se substituem em etapas até o fluxo de energia e a ciclagem de matéria voltarem a funcionar."
+],
+"aula-04": [
+ "É uma grande região natural com características próprias de clima, solo, relevo e seres vivos. Os fatores abióticos determinam quais organismos, adaptados a essas condições, vivem ali.",
+ "É a reorganização do ecossistema após uma perturbação. As espécies pioneiras ocupam primeiro o ambiente, depois surgem espécies mais complexas, até a comunidade clímax, mais estável.",
+ "Porque pode ser alterada por perturbações naturais, como fogo, seca e cheias, e por ações humanas, como desmatamento e agricultura.",
+ "Exemplo: na Amazônia, a vegetação cresce rápido, mas o solo pobre torna a recuperação demorada; no Cerrado, adaptado ao fogo, as plantas rebrotam de raízes e caules subterrâneos após as queimadas."
+],
+"aula-05": [
+ "É o conjunto de reações químicas das células. O anabolismo constrói moléculas e armazena energia, e o catabolismo as quebra e libera energia. A fotossíntese é anabólica.",
+ "A luz é usada para transformar gás carbônico e água em glicose, liberando oxigênio (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). A energia luminosa vira energia química na glicose.",
+ "A fase clara ocorre nos tilacoides: a luz quebra a água, libera oxigênio e produz ATP e NADPH. O Ciclo de Calvin ocorre no estroma e usa ATP, NADPH e CO₂ para formar glicose.",
+ "Porque libera o oxigênio que respiramos, produz o alimento que sustenta as cadeias alimentares e retira CO₂ da atmosfera, ajudando no equilíbrio do clima."
+],
+"aula-06": [
+ "É a quebra da glicose dentro das células para obter energia na forma de ATP. A energia química da glicose é transformada em ATP, usado nas atividades da célula.",
+ "A aeróbia usa oxigênio e produz mais ATP; a anaeróbia ocorre sem oxigênio e produz menos ATP.",
+ "Glicólise, no citoplasma: a glicose vira piruvato. Ciclo de Krebs, na mitocôndria: o piruvato é degradado, liberando CO₂. Fosforilação oxidativa, na mitocôndria: o oxigênio forma água e é produzida a maior parte do ATP.",
+ "Os produtos de um são os reagentes do outro: a fotossíntese produz glicose e oxigênio, usados na respiração, que devolve gás carbônico e água."
+],
+"aula-07": [
+ "A respiração aeróbia usa oxigênio e produz muito ATP; a fermentação lática ocorre com pouco oxigênio, produz pouco ATP e forma ácido lático.",
+ "Porque, sem oxigênio suficiente, os músculos fazem fermentação lática, que gera ácido lático, queimação e fadiga.",
+ "Ela fornece energia para as atividades. Em atividades longas e moderadas, como caminhada e ciclismo, predomina a respiração aeróbia; em esforços intensos, como corridas curtas, a fermentação lática.",
+ "Na produção de pão, cerveja, queijo e iogurte, em que microrganismos fermentam os alimentos."
+],
+"aula-08": [
+ "A fotossíntese usa luz, água e CO₂ e produz glicose e oxigênio. A respiração usa glicose e oxigênio e produz ATP, CO₂ e água.",
+ "Porque os produtos de um processo são os reagentes do outro.",
+ "As bolhas eram de oxigênio liberado na fotossíntese. Eram mais abundantes com bicarbonato porque ele libera CO₂, aumentando a fotossíntese.",
+ "Luz, concentração de CO₂, temperatura e água. No experimento, o fundamental foi a concentração de CO₂, aumentada pelo bicarbonato."
+],
+"aula-09": [
+ "É o funcionamento estável do ecossistema, com populações controladas e recursos usados de forma sustentável. É mantido pela interação equilibrada entre fatores bióticos e abióticos.",
+ "Bióticos são os seres vivos e suas relações, como predação e competição; abióticos são elementos físicos e químicos, como luz, temperatura, pH e solo.",
+ "São interações entre os seres vivos, como predação, competição, mutualismo, comensalismo e parasitismo. Elas controlam as populações e mantêm o funcionamento do ecossistema.",
+ "A espécie invasora não tem predadores naturais e se multiplica, reduzindo a biodiversidade. Exemplo: o peixe-leão."
+],
+"aula-10": [
+ "São atividades humanas que afetam o ambiente. São positivas quando ajudam, como o reflorestamento, e negativas quando causam degradação.",
+ "É a perda da qualidade dos recursos naturais. Pode afetar solo, água, ar, plantas e animais.",
+ "Desmatamento: perda de biodiversidade, erosão e mudanças climáticas. Monocultura: menos biodiversidade e solo contaminado por agrotóxicos. Pecuária: solo compactado, emissão de gases e destruição de habitats.",
+ "No Pantanal, desmatamento, pecuária, queimadas, agricultura e urbanização causaram perda de espécies, poluição da água, degradação do solo e alteração dos rios."
+],
+"aula-11": [
+ "É buscar manter o equilíbrio da natureza no presente e no futuro. É importante para preservar e recuperar os ecossistemas.",
+ "Recupera áreas degradadas, protege o solo, aumenta a biodiversidade e reduz o gás carbônico da atmosfera.",
+ "A monocultura planta sempre a mesma espécie; a rotação alterna culturas. A rotação é mais sustentável porque evita o desgaste do solo e reduz pragas.",
+ "Porque promove consciência, mudança de hábitos e atitudes sustentáveis."
+],
+"aula-12": [
+ "É toda matéria orgânica vegetal ou animal, como bagaço de cana. Ela é queimada em caldeiras; o calor gera vapor que gira turbinas, e o gerador produz eletricidade.",
+ "São combustíveis produzidos a partir da biomassa: etanol, biodiesel e biogás. Substituem parcialmente os combustíveis fósseis e são renováveis.",
+ "É a fonte que se recompõe naturalmente em pouco tempo. A biomassa é renovável porque as plantas podem ser cultivadas novamente.",
+ "Garantir energia limpa, acessível e sustentável para todos até 2030. Desafios: levar energia a regiões isoladas e melhorar a eficiência energética. Também reduzir impactos ambientais."
+],
+"aula-13": [
+ "População é formada por indivíduos da mesma espécie na mesma área; comunidade é o conjunto de espécies diferentes que vivem e interagem no mesmo local.",
+ "É formado pelos fatores bióticos (seres vivos), pelos abióticos (elementos não vivos) e pelas interações entre eles.",
+ "Hábitat é o local onde a espécie vive, encontra alimento, abrigo e se reproduz; nicho é o papel da espécie no ambiente: como vive, se alimenta e interage.",
+ "É o conjunto de todos os ecossistemas do planeta. É o maior nível porque reúne todos os outros: populações, comunidades e ecossistemas."
+],
+"aula-14": [
+ "Porque reúne indivíduos da mesma espécie vivendo na mesma área.",
+ "Fatores bióticos como predadores, competição, disponibilidade de alimento e doenças faziam a população aumentar ou diminuir.",
+ "O hábitat é a floresta, onde encontram alimento e abrigo; o nicho é seu papel: onívoros e consumidores que participam do equilíbrio do ecossistema.",
+ "É o limite de indivíduos que o ambiente sustenta. É determinada por fatores bióticos, como alimento e predadores, e abióticos, como clima, chuva, fogo e desmatamento, que limitaram ou favoreceram a população."
+]
+}
