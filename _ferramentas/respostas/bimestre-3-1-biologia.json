@@ -1,0 +1,74 @@
+{
+"aula-01": [
+ "São processos em que elementos químicos circulam continuamente entre os seres vivos e o ambiente.",
+ "Retira CO₂ do ambiente e transforma o carbono inorgânico em matéria orgânica.",
+ "Pela alimentação: os consumidores comem os produtores e o carbono passa pelas cadeias alimentares.",
+ "A fotossíntese consome CO₂ e água e libera O₂; a respiração consome O₂ e libera CO₂ e água; a decomposição devolve carbono, água e outros elementos ao ambiente."
+],
+"aula-02": [
+ "Porque não conseguem transformar o N₂ do ar em compostos que possam usar.",
+ "Fixação: N₂ do ar vira compostos nitrogenados por bactérias. Nitrificação: amônio vira nitrito e nitrato. Desnitrificação: nitrato volta a N₂ na atmosfera.",
+ "Vivem em nódulos das raízes e fixam nitrogênio, fornecendo compostos nitrogenados à planta em troca de nutrientes e proteção.",
+ "Bactérias fixam o N₂, as plantas assimilam o nitrogênio em proteínas e ácidos nucleicos, e os animais o obtêm ao comer as plantas."
+],
+"aula-03": [
+ "Porque retira sempre os mesmos nutrientes do solo sem reposição e reduz a matéria orgânica e os microrganismos.",
+ "Orgânicos vêm de esterco, compostagem e restos vegetais, liberam nutrientes aos poucos e melhoram o solo; minerais vêm de minerais ou indústria e fornecem nutrientes rápido e com precisão.",
+ "Salinização e acidificação do solo e lixiviação de nitratos para corpos d'água. Também emissão de compostos ligados ao efeito estufa.",
+ "Porque abrigam bactérias que fixam o nitrogênio do ar."
+],
+"aula-04": [
+ "É o enriquecimento excessivo da água com nutrientes, principalmente nitrogênio e fósforo.",
+ "A chuva leva o excesso de fertilizantes aos rios e lagos, enriquecendo a água com nutrientes.",
+ "Porque a grande biomassa de algas aumenta a respiração e a decomposição, que consomem o oxigênio.",
+ "Ambientais: morte de organismos e perda de biodiversidade. Econômicos: prejuízos à pesca. Sociais: riscos à saúde por toxinas em mariscos."
+],
+"aula-05": [
+ "É cultivar plantas, principalmente leguminosas, para melhorar o solo. As leguminosas aumentam o nitrogênio do solo.",
+ "Capturam CO₂, protegem o solo e aumentam a matéria orgânica.",
+ "Equilibra os nutrientes, interrompe ciclos de pragas e mantém a diversidade de microrganismos do solo.",
+ "Mantêm o equilíbrio dos ciclos do carbono e do nitrogênio, aumentando a matéria orgânica e reduzindo erosão e lixiviação."
+],
+"aula-06": [
+ "Fato é observável ou mensurável; crença se baseia em fé ou tradição; senso comum vem das experiências cotidianas.",
+ "A hipótese é uma explicação provisória e testável; a teoria é uma explicação ampla sustentada por muitas evidências.",
+ "Observação, formulação de hipótese, experimentação, análise dos resultados e conclusão.",
+ "Porque permite verificar se os resultados se confirmam e se a hipótese é apoiada ou refutada."
+],
+"aula-07": [
+ "Abiogênese: seres vivos surgiriam de matéria não viva. Biogênese: seres vivos surgem de outros seres vivos.",
+ "Porque não havia controle: o local não estava isolado, e os ratos podiam ter entrado atraídos pelo alimento.",
+ "Que a vida ou seus componentes químicos teriam chegado à Terra do espaço, por meteoritos, cometas ou poeira cósmica.",
+ "A panspermia propõe origem extraterrestre; a evolução química propõe formação gradual de moléculas orgânicas na própria Terra primitiva."
+],
+"aula-08": [
+ "Colocou carne em frascos abertos, cobertos com gaze e fechados; larvas só apareceram onde as moscas tinham acesso. Concluiu que as larvas vinham de ovos das moscas.",
+ "Uns ficaram fechados e outros abertos após a fervura; os microrganismos cresceram apenas nos abertos.",
+ "Porque deixava o ar entrar, mas retinha microrganismos na curva, mostrando que o ar não tinha uma “força vital”.",
+ "Mostraram que os seres vivos surgiam de outros seres vivos (moscas, microrganismos do ambiente), e não da matéria sem vida."
+],
+"aula-09": [
+ "Intensa atividade vulcânica, altas temperaturas, muitas descargas elétricas, forte radiação e atmosfera diferente.",
+ "Substâncias inorgânicas reagiriam com energia de descargas, radiação ultravioleta e calor, formando moléculas orgânicas.",
+ "A sopa primordial seria o acúmulo de moléculas orgânicas nos oceanos; coacervados seriam aglomerados dessas moléculas, que não eram seres vivos.",
+ "Produziu aminoácidos em condições abióticas; não produziu vida."
+],
+"aula-10": [
+ "O fixismo considera as espécies imutáveis; o evolucionismo explica as transformações das espécies por mecanismos como a seleção natural.",
+ "Uso e desuso: estruturas usadas se desenvolvem e as não usadas atrofiam. Herança dos caracteres adquiridos: essas modificações passariam aos descendentes.",
+ "Há variação nas populações; indivíduos com características favoráveis sobrevivem e se reproduzem mais, transmitindo-as; com o tempo, as populações mudam.",
+ "Mostrou que as mutações geram variações genéticas, sobre as quais atua a seleção natural."
+],
+"aula-11": [
+ "É um diagrama que representa hipóteses sobre o parentesco evolutivo entre organismos.",
+ "Um ancestral comum hipotético.",
+ "Porque todos têm uma história evolutiva até o presente; a árvore mostra graus de parentesco, não uma escala de superioridade.",
+ "Na irradiação, grupos de um ancestral comum se diversificam sob pressões diferentes (homologias); na convergência, grupos distantes desenvolvem características parecidas de forma independente (analogias)."
+],
+"aula-12": [
+ "Propõe que mitocôndrias e cloroplastos vieram de bactérias de vida livre englobadas por células ancestrais, em relação simbiótica.",
+ "Dupla membrana, DNA próprio e circular, divisão por fissão binária e ribossomos próprios.",
+ "Homólogas têm a mesma origem, mesmo com funções diferentes; análogas têm função semelhante, mas origem diferente.",
+ "Porque têm a mesma origem evolutiva e embrionária, embora tenham funções diferentes."
+]
+}
