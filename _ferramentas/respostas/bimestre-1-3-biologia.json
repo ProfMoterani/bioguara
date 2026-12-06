@@ -1,0 +1,74 @@
+{
+ "aula-01": [
+  "1/4 (25%). No quadro de Punnett, das quatro combinações (AA, Aa, aA, aa), apenas uma é aa.",
+  "A regra do “e” (multiplicação) é usada quando eventos independentes precisam ocorrer ao mesmo tempo; a regra do “ou” (soma) é usada quando eventos que se excluem e basta um deles acontecer.",
+  "1/2 (menina) × 1/4 (aa) = 1/8.",
+  "Continua sendo 1/4, porque cada gestação é um evento independente: o resultado do filho anterior não altera a chance do próximo."
+ ],
+ "aula-02": [
+  "Que os alelos de genes diferentes, localizados em cromossomos diferentes, se separam de forma independente na formação dos gametas.",
+  "Quatro tipos, em igual proporção: AB, Ab, aB e ab.",
+  "8 tipos. Pela fórmula 2ⁿ, só contam os pares em heterozigose (Aa, Bb, Cc): n = 3, então 2³ = 8. O par DD é homozigoto e não aumenta o número de gametas.",
+  "1/16. Analisando cada gene separadamente: aa tem chance 1/4 e bb tem chance 1/4; pela regra do “e”, 1/4 × 1/4 = 1/16."
+ ],
+ "aula-03": [
+  "É quando dois ou mais pares de genes atuam juntos para determinar uma única característica.",
+  "Epistasia é quando um gene inibe a manifestação de outro. Nos labradores, o gene B define pelo preto ou marrom, mas cães ee são dourados qualquer que seja o gene B, porque o gene E controla a deposição do pigmento.",
+  "Porque é uma herança quantitativa: vários genes têm efeito aditivo, gerando variação contínua com muitos fenótipos intermediários; a exposição ao Sol também influencia.",
+  "7 fenótipos. Três pares de genes têm 6 alelos, e o número de fenótipos é o número de alelos + 1."
+ ],
+ "aula-04": [
+  "Porque os homens têm um só X: basta um alelo recessivo para a característica se manifestar, enquanto as mulheres precisam de dois.",
+  "Que ela tem um alelo do daltonismo e um alelo normal: não manifesta a condição, mas pode transmiti-la aos filhos.",
+  "Não. O pai passa o Y para os filhos homens; o X, que carrega o gene, vai apenas para as filhas.",
+  "50%. Os filhos homens recebem o Y do pai e um dos dois X da mãe; metade recebe o Xᵈ e será daltônica."
+ ],
+ "aula-05": [
+  "É quando um par de cromossomos não se separa na meiose; o gameta fica com um cromossomo a mais ou a menos, o que pode originar uma aneuploidia.",
+  "Down: trissomia do 21 (47 cromossomos). Turner: 45, X0 (um único X). Klinefelter: 47, XXY.",
+  "É o conjunto de cromossomos de uma célula, organizado por tamanho e forma; serve para diagnosticar alterações cromossômicas.",
+  "Exemplos: deleção (perda de um pedaço do cromossomo) e translocação (pedaço trocado entre cromossomos diferentes). Também duplicação e inversão."
+ ],
+ "aula-06": [
+  "É uma alteração na sequência de bases de um gene. Pode ocorrer por substituição, inserção ou deleção de bases.",
+  "Radiação ultravioleta e raios X. Também substâncias químicas da fumaça do cigarro e alguns vírus.",
+  "A troca de uma base muda um aminoácido da hemoglobina; a proteína alterada deixa as hemácias em forma de foice.",
+  "Porque são a fonte original da variabilidade genética, sobre a qual a seleção natural atua."
+ ],
+ "aula-07": [
+  "As frequências dos alelos em uma população e como elas mudam ao longo das gerações.",
+  "População muito grande, cruzamentos ao acaso e ausência de mutação, migração e seleção natural.",
+  "q² = 0,09, então q = 0,3 (30%); p = 1 − 0,3 = 0,7 (70%).",
+  "2pq = 2 × 0,7 × 0,3 = 0,42, ou seja, 42%."
+ ],
+ "aula-08": [
+  "É o estudo das mudanças na expressão dos genes que não alteram a sequência do DNA.",
+  "A mutação altera a sequência de bases do DNA; a alteração epigenética muda apenas a expressão dos genes, por exemplo pela metilação, sem mudar a sequência.",
+  "Porque, mesmo com o mesmo DNA, ambiente e estilo de vida diferentes alteram as marcas epigenéticas e a expressão dos genes.",
+  "Alimentação, estresse e tabagismo. Também poluição e atividade física."
+ ],
+ "aula-09": [
+  "Foi o sequenciamento dos cerca de 3 bilhões de pares de bases do DNA humano, concluído em 2003. Revelou que temos cerca de 20 mil genes codificadores de proteínas, que ocupam uma pequena parte do genoma.",
+  "Pequenas variações, como os SNPs (variações de uma única base), que influenciam características, riscos de doenças e respostas a remédios.",
+  "É o uso de informações genéticas para escolher o tratamento mais adequado a cada pessoa. Exemplo: remédios dirigidos a mutações específicas de um tumor.",
+  "Porque o ambiente e outros genes também influenciam o aparecimento da doença."
+ ],
+ "aula-10": [
+  "Porque variam muito entre as pessoas: o número de repetições em várias regiões forma um perfil genético praticamente único.",
+  "A PCR multiplica trechos específicos do DNA de amostras pequenas; a eletroforese separa os fragmentos por tamanho, formando bandas.",
+  "As bandas do filho que não vieram da mãe precisam estar todas no suposto pai; se faltar alguma, ele é excluído como pai biológico.",
+  "Consentimento e privacidade dos dados genéticos. Também controle de qualidade para evitar contaminação e erros."
+ ],
+ "aula-11": [
+  "É um atendimento em que profissionais explicam os riscos de doenças hereditárias, como são herdadas e as opções de exames e cuidados. É indicado quando há doença genética na família ou casamento entre parentes.",
+  "Por causa do princípio da autonomia: o profissional informa e apoia, sem impor escolhas.",
+  "Detecta cedo doenças tratáveis. Exemplo: na fenilcetonúria, a dieta pobre em fenilalanina iniciada cedo evita danos ao sistema nervoso.",
+  "Porque revelam riscos para a pessoa e toda a família e podem ser usados para discriminar, por exemplo em empregos ou planos de saúde; a LGPD os classifica como sensíveis."
+ ],
+ "aula-12": [
+  "Os dois são heterozigotos (Aa), porque pais com o mesmo fenótipo que têm um filho diferente indicam que o filho é recessivo (aa) e que cada pai tem um alelo recessivo.",
+  "Homozigoto recessivo (aa).",
+  "Epistasia (interação gênica).",
+  "Herança recessiva ligada ao cromossomo X."
+ ]
+}

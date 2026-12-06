@@ -1,0 +1,401 @@
+{
+"serie": "3", "turma": "3º Ano", "disciplina": "Biologia", "slug": "biologia", "bimestre": 3,
+"aulas": [
+{
+"tema": "Tecidos epitelial e conjuntivo",
+"resumo": [
+"**Tecido** é um conjunto de células semelhantes que realizam uma mesma função, junto com o material entre elas (matriz extracelular). O corpo humano tem quatro tipos básicos: **epitelial**, **conjuntivo**, **muscular** e **nervoso**. O estudo dos tecidos chama-se **histologia**.",
+"O **tecido epitelial** tem células **muito unidas** e **pouca matriz**, e não tem vasos sanguíneos. O **epitélio de revestimento** cobre a superfície do corpo (epiderme) e reveste órgãos e cavidades, protegendo e absorvendo substâncias. O **epitélio glandular** forma as glândulas: **exócrinas**, que liberam secreções por ductos (suor, saliva), e **endócrinas**, que liberam hormônios no sangue.",
+"O **tecido conjuntivo** tem células mais **espaçadas** e **muita matriz**. Ele une, sustenta e nutre outros tecidos. Seus tipos incluem o **conjuntivo propriamente dito** (une órgãos e forma tendões), o **adiposo** (reserva de energia e isolamento térmico), o **cartilaginoso** (orelha, nariz, articulações), o **ósseo** (sustentação, proteção e reserva de cálcio) e o **sangue**, cuja matriz é o plasma.",
+"Na pele, por exemplo, a **epiderme** é tecido epitelial e a **derme**, logo abaixo, é tecido conjuntivo com vasos, fibras de colágeno e terminações nervosas. Como a epiderme não tem vasos, ela é nutrida pela derme."
+],
+"pontos": [
+"Quatro tecidos básicos: epitelial, conjuntivo, muscular e nervoso.",
+"Epitelial: células unidas, pouca matriz, sem vasos.",
+"Glândulas exócrinas usam ductos; endócrinas liberam no sangue.",
+"Conjuntivo: muita matriz; une, sustenta e nutre.",
+"Tipos de conjuntivo: adiposo, cartilaginoso, ósseo, sangue.",
+"Epiderme é epitelial; derme é conjuntiva."
+],
+"prova": [
+"Saiba diferenciar os tecidos pela quantidade de matriz e pela união das células.",
+"Lembre que o sangue é um tecido conjuntivo."
+],
+"questoes": [
+"O que é um tecido e quais são os quatro tipos básicos do corpo humano?",
+"Diferencie glândulas exócrinas e endócrinas.",
+"Por que o sangue é considerado um tecido conjuntivo?",
+"Como a epiderme é nutrida, se não possui vasos sanguíneos?"
+],
+"respostas": [
+"É um conjunto de células semelhantes que realizam a mesma função, junto com a matriz entre elas. Os tipos são epitelial, conjuntivo, muscular e nervoso.",
+"As exócrinas liberam secreções por ductos, como suor e saliva; as endócrinas liberam hormônios diretamente no sangue.",
+"Porque tem células espaçadas em grande quantidade de matriz, que no sangue é o plasma.",
+"Pela derme, o tecido conjuntivo logo abaixo, que tem vasos sanguíneos."
+]
+},
+{
+"tema": "Tecidos muscular e nervoso",
+"resumo": [
+"O **tecido muscular** é formado por células alongadas, as **fibras musculares**, que se **contraem** graças às proteínas **actina** e **miosina**. A contração gasta energia na forma de **ATP**.",
+"Existem três tipos. O **estriado esquelético** está ligado aos ossos, tem contração **voluntária** e rápida. O **estriado cardíaco** forma o coração, tem contração **involuntária** e rítmica. O **liso** está nas paredes de órgãos como estômago, intestino e vasos sanguíneos, com contração **involuntária** e lenta.",
+"O **tecido nervoso** é formado pelos **neurônios**, que transmitem **impulsos nervosos**, e pelas **células da glia**, que sustentam, nutrem e protegem os neurônios. Algumas células da glia formam a **bainha de mielina**, que acelera a condução do impulso.",
+"Músculos e nervos trabalham juntos: o impulso nervoso chega à fibra muscular pela **junção neuromuscular** e provoca a contração. Doenças que destroem a mielina, como a **esclerose múltipla**, prejudicam essa comunicação."
+],
+"pontos": [
+"Fibras musculares se contraem com actina, miosina e ATP.",
+"Esquelético: voluntário. Cardíaco e liso: involuntários.",
+"Neurônios transmitem impulsos nervosos.",
+"Células da glia sustentam, nutrem e protegem os neurônios.",
+"Mielina acelera o impulso nervoso.",
+"Junção neuromuscular liga nervo e músculo."
+],
+"prova": [
+"Monte uma tabela comparando os três tipos de músculo: localização, controle e velocidade.",
+"Não esqueça as células da glia: o tecido nervoso não é só neurônio."
+],
+"questoes": [
+"Quais proteínas permitem a contração muscular e qual a fonte de energia usada?",
+"Compare os três tipos de tecido muscular quanto à localização e ao controle.",
+"Qual é a função das células da glia?",
+"Por que doenças que destroem a mielina prejudicam os movimentos?"
+],
+"respostas": [
+"Actina e miosina; a energia vem do ATP.",
+"Estriado esquelético: ligado aos ossos, voluntário. Estriado cardíaco: no coração, involuntário e rítmico. Liso: nas paredes de órgãos e vasos, involuntário e lento.",
+"Sustentar, nutrir e proteger os neurônios; algumas formam a bainha de mielina.",
+"Porque a mielina acelera a condução do impulso nervoso; sem ela, a comunicação entre nervos e músculos fica prejudicada."
+]
+},
+{
+"tema": "Sistema digestório humano e enzimas",
+"resumo": [
+"A digestão transforma os alimentos em moléculas pequenas que podem ser absorvidas. Ela é **mecânica** (mastigação e movimentos peristálticos) e **química**, feita por **enzimas**, proteínas que aceleram reações e são **específicas** para cada substrato.",
+"Na **boca**, a **amilase salivar** inicia a digestão do **amido**. No **estômago**, o **suco gástrico**, muito ácido (ácido clorídrico), ativa a **pepsina**, que inicia a digestão das **proteínas**. O ácido também elimina muitos microrganismos.",
+"No **intestino delgado** a digestão se completa. O **pâncreas** libera o suco pancreático com enzimas para amido (amilase), proteínas (tripsina) e gorduras (**lipase**). O **fígado** produz a **bile**, armazenada na vesícula biliar, que **emulsiona** as gorduras (quebra em gotículas), facilitando a ação da lipase. A bile não é enzima.",
+"A **absorção** dos nutrientes ocorre principalmente no intestino delgado, cuja superfície é enorme graças às **vilosidades** e **microvilosidades**. O **intestino grosso** absorve água e abriga a **microbiota intestinal**, que produz vitaminas e protege contra microrganismos nocivos."
+],
+"pontos": [
+"Enzimas são proteínas específicas que aceleram reações.",
+"Boca: amilase salivar (amido).",
+"Estômago: pepsina (proteínas) em meio ácido.",
+"Pâncreas: amilase, tripsina e lipase.",
+"Bile emulsiona gorduras, mas não é enzima.",
+"Vilosidades aumentam a absorção no intestino delgado."
+],
+"prova": [
+"Saiba associar cada enzima ao local de ação e ao nutriente digerido.",
+"Atenção à pegadinha: a bile não é enzima."
+],
+"questoes": [
+"O que são enzimas e por que se diz que são específicas?",
+"Onde começa a digestão do amido e onde começa a digestão das proteínas?",
+"Qual é a função da bile? Ela é uma enzima?",
+"Por que as vilosidades são importantes para a absorção dos nutrientes?"
+],
+"respostas": [
+"São proteínas que aceleram reações químicas; são específicas porque cada uma age sobre um substrato determinado.",
+"O amido começa a ser digerido na boca, pela amilase salivar; as proteínas, no estômago, pela pepsina.",
+"A bile emulsiona as gorduras, quebrando-as em gotículas e facilitando a ação da lipase. Não é enzima.",
+"Porque aumentam muito a superfície do intestino delgado, onde ocorre a absorção."
+]
+},
+{
+"tema": "Sistema urinário e homeostase",
+"resumo": [
+"**Homeostase** é a manutenção das condições internas do corpo (temperatura, quantidade de água, sais, pH) relativamente constantes. O **sistema urinário** é essencial para ela: elimina resíduos e regula a água e os sais do sangue.",
+"O sistema é formado por **dois rins**, **dois ureteres**, a **bexiga** e a **uretra**. Cada rim tem cerca de um milhão de **néfrons**, as unidades que produzem a urina. O principal resíduo eliminado é a **ureia**, produzida no fígado a partir da degradação das proteínas.",
+"A urina se forma em três etapas. Na **filtração**, no glomérulo, água, sais, glicose e ureia passam do sangue para o néfron. Na **reabsorção**, substâncias úteis, como **glicose** e a maior parte da **água**, voltam ao sangue. Na **secreção**, outras substâncias são lançadas do sangue para o néfron. Em uma pessoa saudável, não há glicose na urina.",
+"O **hormônio antidiurético (ADH)** controla a quantidade de água reabsorvida. Quando bebemos pouca água, mais ADH é liberado, os rins reabsorvem mais água e a urina fica **concentrada**. O **álcool inibe o ADH**, aumentando o volume de urina e causando desidratação. Beber água e controlar a pressão e o açúcar no sangue ajudam a prevenir **cálculos renais** e **doença renal crônica**."
+],
+"pontos": [
+"Homeostase: manutenção do equilíbrio interno.",
+"Rins, ureteres, bexiga e uretra.",
+"Néfron: unidade que forma a urina.",
+"Etapas: filtração, reabsorção e secreção.",
+"ADH aumenta a reabsorção de água.",
+"Álcool inibe o ADH e desidrata."
+],
+"prova": [
+"Saiba explicar o caminho da urina e as etapas de formação no néfron.",
+"Relacione glicose na urina ao diabetes descontrolado."
+],
+"questoes": [
+"O que é homeostase e como o sistema urinário contribui para ela?",
+"Descreva as três etapas de formação da urina.",
+"Como o ADH atua quando uma pessoa bebe pouca água?",
+"Por que o consumo de álcool aumenta o volume de urina?"
+],
+"respostas": [
+"É a manutenção das condições internas relativamente constantes. O sistema urinário elimina resíduos e regula a água e os sais do sangue.",
+"Filtração: água, sais, glicose e ureia passam do sangue para o néfron. Reabsorção: substâncias úteis, como glicose e a maior parte da água, voltam ao sangue. Secreção: outras substâncias são lançadas do sangue para o néfron.",
+"Mais ADH é liberado, os rins reabsorvem mais água e a urina fica concentrada.",
+"Porque o álcool inibe o ADH; menos água é reabsorvida e o volume de urina aumenta."
+]
+},
+{
+"tema": "Sistema imune: alergias e doenças autoimunes",
+"resumo": [
+"O **sistema imune** reconhece o que é estranho ao organismo e o combate. Ele precisa ser **equilibrado**: deve reagir aos agentes perigosos, mas **tolerar** as próprias células e substâncias inofensivas.",
+"A **alergia** é uma resposta **exagerada** do sistema imune a substâncias normalmente inofensivas, os **alérgenos** (pólen, ácaros, alguns alimentos, picadas de insetos). Anticorpos do tipo **IgE** ativam células que liberam **histamina**, causando coceira, espirros, inchaço e, nos casos graves, **anafilaxia**, uma reação que pode fechar as vias aéreas e exige atendimento imediato.",
+"Nas **doenças autoimunes**, o sistema imune **perde a tolerância** e ataca células do próprio corpo. Exemplos: **diabetes tipo 1** (ataque às células do pâncreas que produzem insulina), **lúpus**, **artrite reumatoide** e **esclerose múltipla**.",
+"Já nas **imunodeficiências** o sistema imune fica **enfraquecido**, como na infecção pelo HIV sem tratamento, deixando a pessoa vulnerável a infecções oportunistas. Os **anti-histamínicos** aliviam alergias, e os **imunossupressores** reduzem a resposta imune em doenças autoimunes e em transplantes."
+],
+"pontos": [
+"Sistema imune deve combater invasores e tolerar o próprio corpo.",
+"Alergia: resposta exagerada a alérgenos inofensivos.",
+"Histamina causa os sintomas alérgicos.",
+"Anafilaxia é uma emergência.",
+"Autoimunidade: ataque a células do próprio corpo.",
+"Imunodeficiência: sistema imune enfraquecido."
+],
+"prova": [
+"Diferencie alergia (exagero), autoimunidade (ataque ao próprio corpo) e imunodeficiência (fraqueza).",
+"Relacione diabetes tipo 1 à autoimunidade."
+],
+"questoes": [
+"O que é uma alergia e qual substância causa seus sintomas?",
+"Por que a anafilaxia é uma emergência médica?",
+"O que é uma doença autoimune? Dê dois exemplos.",
+"Diferencie doença autoimune e imunodeficiência."
+],
+"respostas": [
+"É uma resposta exagerada do sistema imune a substâncias normalmente inofensivas (alérgenos). A histamina causa os sintomas.",
+"Porque é uma reação alérgica grave que pode fechar as vias aéreas e exige atendimento imediato.",
+"É quando o sistema imune perde a tolerância e ataca células do próprio corpo. Exemplos: diabetes tipo 1 e lúpus. Também artrite reumatoide e esclerose múltipla.",
+"Na autoimune, o sistema imune ataca o próprio corpo; na imunodeficiência, ele está enfraquecido e não combate bem as infecções."
+]
+},
+{
+"tema": "Sistema locomotor",
+"resumo": [
+"O **sistema locomotor** é formado pelo **sistema esquelético** (ossos, cartilagens, articulações e ligamentos) e pelo **sistema muscular**. Ele permite a sustentação, a proteção dos órgãos e os movimentos.",
+"Os **ossos** são órgãos vivos, com vasos e células que se renovam. Eles armazenam **cálcio** e fósforo, e a **medula óssea vermelha** produz as células do sangue. Para ossos fortes são importantes **cálcio**, **vitamina D** (produzida na pele com o Sol) e **atividade física**. A **osteoporose** é a perda de massa óssea, comum em idosos, que facilita fraturas.",
+"As **articulações** são as uniões entre ossos. Nas **móveis** (joelho, ombro), a cartilagem e o líquido sinovial reduzem o atrito. Os **ligamentos** ligam osso a osso, e os **tendões** ligam músculo a osso.",
+"Os músculos esqueléticos trabalham em **pares antagônicos**: quando o **bíceps** se contrai e o **tríceps** relaxa, o braço se dobra; quando o tríceps se contrai e o bíceps relaxa, o braço se estende. A **postura** inadequada e o uso excessivo do celular podem causar dores e lesões; alongamento e ergonomia ajudam a preveni-las."
+],
+"pontos": [
+"Esqueleto: sustentação, proteção e movimento.",
+"Ossos são vivos e armazenam cálcio.",
+"Medula óssea vermelha produz células do sangue.",
+"Ligamentos: osso-osso. Tendões: músculo-osso.",
+"Músculos agem em pares antagônicos.",
+"Cálcio, vitamina D e exercício fortalecem os ossos."
+],
+"prova": [
+"Saiba explicar o movimento do braço com bíceps e tríceps.",
+"Não confunda ligamento com tendão."
+],
+"questoes": [
+"Cite três funções do sistema esquelético.",
+"Diferencie ligamentos e tendões.",
+"Explique como os músculos bíceps e tríceps atuam no movimento do braço.",
+"O que é osteoporose e como ela pode ser prevenida?"
+],
+"respostas": [
+"Sustentação, proteção dos órgãos e movimento. Também armazenar cálcio e produzir células do sangue na medula óssea vermelha.",
+"Ligamentos ligam osso a osso; tendões ligam músculo a osso.",
+"Funcionam em pares antagônicos: o bíceps se contrai e o tríceps relaxa para dobrar o braço; o tríceps se contrai e o bíceps relaxa para estendê-lo.",
+"É a perda de massa óssea, que facilita fraturas. É prevenida com cálcio, vitamina D (Sol) e atividade física."
+]
+},
+{
+"tema": "Hormônios, estresse e metabolismo",
+"resumo": [
+"O **sistema endócrino** usa hormônios para regular funções do corpo. A **hipófise**, controlada pelo **hipotálamo**, é chamada de glândula-mestra porque regula outras glândulas, como a tireoide e as adrenais. Esse controle funciona por **retroalimentação negativa**: quando o nível de um hormônio sobe, a produção dos hormônios que o estimulam diminui.",
+"A **tireoide** produz **T3 e T4**, hormônios que regulam o **metabolismo**. Eles precisam de **iodo**: a falta desse elemento causa o **bócio** (aumento da tireoide). Por isso o sal de cozinha é iodado no Brasil. O **hipotireoidismo** deixa o metabolismo lento (cansaço, ganho de peso); o **hipertireoidismo**, acelerado (agitação, perda de peso).",
+"As **glândulas adrenais** produzem a **adrenalina**, que prepara o corpo para situações de “luta ou fuga”: acelera o coração e a respiração e aumenta a glicose no sangue. Também produzem o **cortisol**, o hormônio do estresse prolongado.",
+"O **estresse crônico** mantém o cortisol alto por muito tempo, o que pode prejudicar o sono, a imunidade, a memória e aumentar o risco de doenças cardiovasculares. Sono adequado, atividade física, lazer e apoio social ajudam a regular a resposta ao estresse."
+],
+"pontos": [
+"Hipotálamo e hipófise controlam outras glândulas.",
+"Retroalimentação negativa mantém o equilíbrio hormonal.",
+"Tireoide (T3 e T4) regula o metabolismo e precisa de iodo.",
+"Falta de iodo causa bócio.",
+"Adrenalina: luta ou fuga. Cortisol: estresse prolongado.",
+"Estresse crônico prejudica sono, imunidade e coração."
+],
+"prova": [
+"Explique a retroalimentação negativa com o exemplo da tireoide.",
+"Relacione o sal iodado à prevenção do bócio."
+],
+"questoes": [
+"O que é retroalimentação negativa no sistema endócrino?",
+"Por que o sal de cozinha é iodado no Brasil?",
+"Quais efeitos a adrenalina provoca no corpo?",
+"Como o estresse crônico pode afetar a saúde?"
+],
+"respostas": [
+"É o mecanismo em que, quando o nível de um hormônio sobe, a produção dos hormônios que o estimulam diminui, mantendo o equilíbrio.",
+"Porque a tireoide precisa de iodo para produzir T3 e T4; a falta de iodo causa bócio.",
+"Acelera o coração e a respiração e aumenta a glicose no sangue, preparando para “luta ou fuga”.",
+"Mantém o cortisol alto por muito tempo, prejudicando o sono, a imunidade e a memória e aumentando o risco de doenças cardiovasculares."
+]
+},
+{
+"tema": "Sono, cérebro e saúde mental",
+"resumo": [
+"O **sono** é uma necessidade biológica. Durante o sono, o cérebro **consolida a memória** e a aprendizagem, elimina resíduos do metabolismo, regula hormônios e fortalece a imunidade. Adolescentes precisam de cerca de **8 a 10 horas** de sono por noite.",
+"O sono é regulado pelo **ciclo circadiano**, um relógio biológico de cerca de 24 horas sincronizado pela luz. No escuro, a glândula **pineal** libera **melatonina**, que induz o sono. A **luz azul das telas** à noite reduz a melatonina e atrasa o sono.",
+"A **saúde mental** envolve o bem-estar emocional, psicológico e social. Transtornos como **ansiedade** e **depressão** são condições de saúde, com fatores biológicos (como alterações em **neurotransmissores**, entre eles a **serotonina**), psicológicos e sociais. Não são fraqueza nem falta de vontade.",
+"Privação de sono, uso excessivo de redes sociais, isolamento e uso de drogas podem piorar a saúde mental. Sono regular, atividade física, convivência e **buscar ajuda** são fatores de proteção. No Brasil, é possível procurar a **UBS**, os **CAPS** e o **CVV (188)**, que oferece apoio emocional gratuito."
+],
+"pontos": [
+"Sono consolida memória e regula hormônios e imunidade.",
+"Adolescentes: cerca de 8 a 10 horas de sono.",
+"Melatonina induz o sono; luz das telas a reduz.",
+"Ansiedade e depressão são condições de saúde.",
+"Neurotransmissores, como a serotonina, participam do humor.",
+"Buscar ajuda: UBS, CAPS e CVV (188)."
+],
+"prova": [
+"Relacione luz, melatonina e ciclo circadiano.",
+"Reconheça os fatores biológicos, psicológicos e sociais da saúde mental."
+],
+"questoes": [
+"Cite três funções do sono para o organismo.",
+"Por que usar o celular antes de dormir pode atrasar o sono?",
+"Por que ansiedade e depressão não devem ser vistas como fraqueza?",
+"Cite dois fatores de proteção para a saúde mental e um lugar onde buscar ajuda."
+],
+"respostas": [
+"Consolidar a memória e a aprendizagem, eliminar resíduos do metabolismo e regular hormônios. Também fortalecer a imunidade.",
+"Porque a luz azul das telas reduz a liberação de melatonina, que induz o sono.",
+"Porque são condições de saúde com fatores biológicos, como alterações nos neurotransmissores, além de psicológicos e sociais.",
+"Sono regular e atividade física (também convivência). Ajuda: UBS, CAPS ou CVV (188)."
+]
+},
+{
+"tema": "Arboviroses e controle de vetores",
+"resumo": [
+"**Arboviroses** são doenças causadas por vírus transmitidos por **artrópodes**, principalmente mosquitos. No Brasil, as mais importantes são **dengue**, **zika**, **chikungunya** e **febre amarela**. O mosquito ***Aedes aegypti*** transmite dengue, zika e chikungunya nas cidades.",
+"Só a **fêmea** do mosquito pica, porque precisa de sangue para produzir os ovos. Os ovos são colocados em **água parada** e podem sobreviver secos por mais de um ano. O ciclo tem **ovo, larva, pupa e adulto**. Por isso a principal forma de prevenção é **eliminar os criadouros**: tampar caixas-d'água, não deixar água em pneus, vasos e garrafas.",
+"Sinais de alarme na dengue (dor abdominal intensa, vômitos persistentes, sangramentos, tontura) exigem atendimento imediato. Não se deve usar **ácido acetilsalicílico** (AAS) em suspeita de dengue, pelo risco de sangramento. O **zika** na gestação pode causar **microcefalia** no bebê.",
+"Novas estratégias complementam o combate: o **método Wolbachia**, que solta mosquitos com uma bactéria que reduz a capacidade de transmitir os vírus; **vacinas** contra a dengue (incluída no SUS para alguns grupos) e contra a **febre amarela**. O controle depende de ações coletivas: saneamento, coleta de lixo e participação de toda a comunidade."
+],
+"pontos": [
+"Arboviroses: vírus transmitidos por artrópodes.",
+"Aedes aegypti: dengue, zika e chikungunya.",
+"Só a fêmea pica; ovos em água parada.",
+"Eliminar criadouros é a principal prevenção.",
+"Não usar AAS em suspeita de dengue.",
+"Wolbachia e vacinas complementam o controle."
+],
+"prova": [
+"Relacione o ciclo de vida do mosquito às medidas de prevenção.",
+"Reconheça o controle de vetores como ação coletiva e de saúde pública."
+],
+"questoes": [
+"O que são arboviroses? Cite três exemplos.",
+"Por que eliminar a água parada é a principal forma de prevenção da dengue?",
+"Por que não se deve usar AAS quando há suspeita de dengue?",
+"Explique como funciona o método Wolbachia."
+],
+"respostas": [
+"São doenças causadas por vírus transmitidos por artrópodes, principalmente mosquitos. Exemplos: dengue, zika e chikungunya. Também febre amarela.",
+"Porque os ovos do Aedes aegypti são colocados em água parada, onde se desenvolvem larvas e pupas; sem criadouros, o ciclo é interrompido.",
+"Por causa do risco de sangramento.",
+"Mosquitos com a bactéria Wolbachia são soltos no ambiente; a bactéria reduz a capacidade do mosquito de transmitir os vírus."
+]
+},
+{
+"tema": "Doenças negligenciadas",
+"resumo": [
+"**Doenças negligenciadas** são doenças que afetam principalmente populações **pobres**, em regiões com **pouco saneamento** e acesso limitado à saúde, e que recebem **pouco investimento** em pesquisa e novos medicamentos. No Brasil, exemplos são a **doença de Chagas**, a **esquistossomose**, as **leishmanioses** e a **hanseníase**.",
+"A **doença de Chagas** é causada pelo protozoário ***Trypanosoma cruzi***, transmitido pelo **barbeiro**: o inseto pica e defeca perto da ferida, e as fezes contaminadas entram pela pele. Também pode ser transmitida por alimentos contaminados, como **caldo de cana** e **açaí** mal processados. Pode afetar o **coração** e o sistema digestório anos depois.",
+"A **esquistossomose** é causada pelo verme ***Schistosoma mansoni***. Os ovos saem nas fezes da pessoa infectada; na água, as larvas infectam **caramujos**, que liberam outras larvas (cercárias). Estas **penetram na pele** de quem entra em água contaminada. A doença pode aumentar o fígado e o baço (“barriga d'água”).",
+"As **leishmanioses** são causadas por protozoários do gênero *Leishmania*, transmitidos pela picada do **mosquito-palha**, e podem causar feridas na pele ou atingir órgãos internos. A prevenção dessas doenças depende de **saneamento básico**, **moradia adequada**, controle de vetores, diagnóstico precoce e **políticas públicas**."
+],
+"pontos": [
+"Negligenciadas: afetam populações pobres e recebem pouco investimento.",
+"Chagas: Trypanosoma cruzi, transmitido pelo barbeiro.",
+"Chagas também por alimentos contaminados.",
+"Esquistossomose: verme, caramujo e água contaminada.",
+"Leishmaniose: transmitida pelo mosquito-palha.",
+"Prevenção: saneamento, moradia e políticas públicas."
+],
+"prova": [
+"Saiba descrever o ciclo da esquistossomose e onde ele pode ser interrompido.",
+"Relacione doenças negligenciadas às condições sociais."
+],
+"questoes": [
+"Por que algumas doenças são chamadas de negligenciadas?",
+"Como ocorre a transmissão da doença de Chagas?",
+"Descreva o ciclo da esquistossomose e o papel do caramujo.",
+"Por que saneamento e moradia adequada ajudam a prevenir essas doenças?"
+],
+"respostas": [
+"Porque afetam principalmente populações pobres, em regiões com pouco saneamento e acesso à saúde, e recebem pouco investimento em pesquisa e medicamentos.",
+"O barbeiro pica e defeca perto da ferida, e as fezes com Trypanosoma cruzi entram pela pele. Também por alimentos contaminados, como caldo de cana e açaí mal processados.",
+"Os ovos saem nas fezes da pessoa infectada; na água, as larvas infectam caramujos, que liberam cercárias; estas penetram na pele de quem entra na água contaminada.",
+"Porque o saneamento impede que fezes contaminem a água e a moradia adequada reduz o contato com vetores, como o barbeiro."
+]
+},
+{
+"tema": "Resistência aos antimicrobianos",
+"resumo": [
+"Os **antibióticos** são medicamentos que matam bactérias ou impedem sua multiplicação. A **penicilina**, descoberta por **Alexander Fleming** em 1928 a partir de um fungo, revolucionou o tratamento de infecções. Antibióticos **não funcionam contra vírus**, como os da gripe e do resfriado.",
+"A **resistência bacteriana** é um exemplo de **seleção natural** acontecendo hoje. Em uma população de bactérias existem variações genéticas. Quando o antibiótico é usado, as bactérias sensíveis morrem, e as **resistentes sobrevivem e se multiplicam**. O antibiótico não cria a resistência: ele **seleciona** as bactérias que já eram resistentes.",
+"O uso **inadequado** acelera esse processo: tomar antibiótico sem receita, para infecções virais, **interromper o tratamento** antes do prazo ou usar antibióticos em excesso na criação de animais. Bactérias também podem trocar genes de resistência entre si.",
+"As **superbactérias**, resistentes a vários antibióticos, causam infecções difíceis de tratar. A Organização Mundial da Saúde considera a resistência antimicrobiana uma das grandes ameaças à saúde global. Para combatê-la: usar antibióticos só com **receita** e pelo tempo indicado, lavar as mãos, vacinar-se e não descartar remédios no lixo comum ou no esgoto."
+],
+"pontos": [
+"Antibióticos agem contra bactérias, não contra vírus.",
+"Fleming descobriu a penicilina em 1928.",
+"Resistência é seleção natural: o antibiótico seleciona as resistentes.",
+"Interromper o tratamento favorece a resistência.",
+"Superbactérias resistem a vários antibióticos.",
+"Use antibióticos só com receita e pelo tempo indicado."
+],
+"prova": [
+"Explique a resistência pelo darwinismo (variação + seleção), e não pelo lamarckismo (“a bactéria se adaptou porque precisava”).",
+"Relacione o uso consciente de antibióticos à saúde coletiva."
+],
+"questoes": [
+"Por que antibióticos não devem ser usados para tratar gripe?",
+"Explique, usando a seleção natural, como surgem populações de bactérias resistentes.",
+"Por que interromper o tratamento antes do prazo é perigoso?",
+"Cite três atitudes que ajudam a combater a resistência antimicrobiana."
+],
+"respostas": [
+"Porque a gripe é causada por vírus, e antibióticos só agem contra bactérias.",
+"Na população há variações; o antibiótico mata as bactérias sensíveis e as resistentes sobrevivem e se multiplicam. O antibiótico seleciona as que já eram resistentes.",
+"Porque as bactérias mais resistentes podem sobreviver e se multiplicar, tornando a resistência mais comum.",
+"Usar antibióticos só com receita e pelo tempo indicado, lavar as mãos e vacinar-se. Também não descartar remédios no lixo comum ou no esgoto."
+]
+},
+{
+"tema": "Doação de sangue, órgãos e transplantes",
+"resumo": [
+"A **doação de sangue** é segura e salva vidas: uma bolsa pode ajudar mais de uma pessoa, porque é separada em **hemácias**, **plaquetas** e **plasma**. Em geral podem doar pessoas entre **16 e 69 anos** (menores de 18 com autorização dos responsáveis), com pelo menos **50 kg** e em boas condições de saúde.",
+"A transfusão precisa respeitar a **compatibilidade sanguínea** (sistema ABO e fator Rh). Se o receptor tiver anticorpos contra os antígenos das hemácias recebidas, ocorre **aglutinação**, uma reação grave. Pessoas do tipo **O−** são doadoras universais de hemácias.",
+"No **transplante de órgãos**, o principal problema é a **rejeição**: o sistema imune do receptor reconhece o órgão como estranho, por causa de proteínas da superfície das células chamadas **HLA**. Por isso se busca a maior **compatibilidade** entre doador e receptor e o paciente usa **imunossupressores**, que reduzem a resposta imune.",
+"O Brasil tem um dos maiores **sistemas públicos de transplantes** do mundo, organizado pelo SUS. Na doação após a morte, que ocorre em casos de **morte encefálica**, a **família precisa autorizar**. Por isso é importante conversar com a família sobre o desejo de ser doador. A **medula óssea** pode ser doada em vida, com cadastro no **REDOME**."
+],
+"pontos": [
+"Uma bolsa de sangue ajuda mais de uma pessoa.",
+"Transfusões respeitam ABO e Rh.",
+"O− é doador universal de hemácias.",
+"Rejeição ocorre por incompatibilidade de HLA.",
+"Imunossupressores reduzem a rejeição.",
+"Doação após a morte exige autorização da família."
+],
+"prova": [
+"Relacione imunologia (antígenos e anticorpos) às transfusões e transplantes.",
+"Saiba explicar por que o receptor de transplante usa imunossupressores."
+],
+"questoes": [
+"Por que uma única doação de sangue pode ajudar mais de uma pessoa?",
+"O que acontece se uma transfusão não respeitar a compatibilidade sanguínea?",
+"Por que pode ocorrer rejeição em um transplante e como ela é evitada?",
+"Por que é importante conversar com a família sobre o desejo de ser doador de órgãos?"
+],
+"respostas": [
+"Porque a bolsa é separada em hemácias, plaquetas e plasma, que podem ir para pacientes diferentes.",
+"Os anticorpos do receptor reagem contra os antígenos das hemácias recebidas e ocorre aglutinação, uma reação grave.",
+"Porque o sistema imune do receptor reconhece o órgão como estranho, por causa das proteínas HLA. É evitada buscando compatibilidade e usando imunossupressores.",
+"Porque, na doação após a morte, a família precisa autorizar."
+]
+}
+]
+}

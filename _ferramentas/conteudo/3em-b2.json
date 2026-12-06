@@ -1,0 +1,401 @@
+{
+"serie": "3", "turma": "3º Ano", "disciplina": "Biologia", "slug": "biologia", "bimestre": 2,
+"aulas": [
+{
+"tema": "Classificação biológica e nomenclatura",
+"resumo": [
+"A **taxonomia** é a ciência que identifica, descreve, nomeia e classifica os seres vivos. Classificar organiza a enorme biodiversidade e facilita a comunicação entre cientistas do mundo todo.",
+"**Lineu**, no século XVIII, organizou os seres vivos em categorias hierárquicas. Da mais ampla para a mais específica: **domínio, reino, filo, classe, ordem, família, gênero e espécie**. Quanto mais categorias dois organismos compartilham, mais características têm em comum.",
+"Lineu também criou a **nomenclatura binomial**: o nome científico tem duas palavras em latim. A primeira é o **gênero**, com inicial maiúscula; a segunda é o **epíteto específico**, em minúscula. O nome é escrito em **itálico** ou sublinhado. Exemplo: *Homo sapiens*, *Panthera onca* (onça-pintada).",
+"Nomes populares mudam de região para região (macaxeira, aipim e mandioca são a mesma planta, *Manihot esculenta*), mas o nome científico é **único** no mundo. Hoje a classificação também busca refletir o **parentesco evolutivo**, usando dados de DNA."
+],
+"pontos": [
+"Taxonomia identifica, nomeia e classifica seres vivos.",
+"Categorias: domínio, reino, filo, classe, ordem, família, gênero, espécie.",
+"Nome científico: gênero + epíteto específico, em itálico.",
+"Gênero com maiúscula; epíteto com minúscula.",
+"Nome científico é único; nomes populares variam.",
+"A classificação moderna reflete o parentesco evolutivo."
+],
+"prova": [
+"Saiba identificar um nome científico escrito corretamente.",
+"Organismos do mesmo gênero são mais aparentados do que organismos apenas da mesma família."
+],
+"questoes": [
+"Por que é importante classificar os seres vivos?",
+"Coloque em ordem, da mais ampla para a mais específica, as categorias taxonômicas.",
+"Quais são as regras para escrever um nome científico? Dê um exemplo.",
+"Por que o nome científico é mais útil do que o nome popular?"
+],
+"respostas": [
+"Porque organiza a enorme biodiversidade e facilita a comunicação entre cientistas do mundo todo.",
+"Domínio, reino, filo, classe, ordem, família, gênero e espécie.",
+"Duas palavras em latim: o gênero com inicial maiúscula e o epíteto específico em minúscula, em itálico ou sublinhado. Exemplo: Homo sapiens.",
+"Porque é único no mundo, enquanto os nomes populares mudam de região para região."
+]
+},
+{
+"tema": "Domínios e reinos",
+"resumo": [
+"Durante muito tempo os seres vivos foram divididos em **cinco reinos** (Whittaker): **Monera**, **Protoctista**, **Fungi**, **Plantae** e **Animalia**. Os critérios eram o tipo de célula (procarionte ou eucarionte), o número de células e o modo de nutrição.",
+"Com a comparação do **RNA ribossômico**, Carl Woese propôs, em 1990, os **três domínios**: **Bacteria**, **Archaea** e **Eukarya**. As arqueias, antes agrupadas com as bactérias, mostraram-se tão diferentes delas quanto dos eucariontes.",
+"**Bacteria** e **Archaea** são procariontes. Muitas arqueias vivem em ambientes extremos (muito quentes, salgados ou ácidos). **Eukarya** reúne todos os eucariontes: protistas, fungos, plantas e animais.",
+"Os **vírus** não fazem parte de nenhum reino ou domínio porque **não têm células** e só se reproduzem dentro de uma célula hospedeira. As classificações são **modelos** e mudam quando surgem novas evidências."
+],
+"pontos": [
+"Cinco reinos: Monera, Protoctista, Fungi, Plantae, Animalia.",
+"Três domínios: Bacteria, Archaea, Eukarya.",
+"Domínios propostos por Woese pela comparação do RNA ribossômico.",
+"Bacteria e Archaea são procariontes.",
+"Vírus não estão em nenhum reino ou domínio.",
+"Classificações mudam com novas evidências."
+],
+"prova": [
+"Identifique o domínio de um organismo pelo tipo de célula e pelo ambiente.",
+"Explique por que os vírus ficam fora da classificação em reinos."
+],
+"questoes": [
+"Quais critérios eram usados para separar os cinco reinos?",
+"Quais são os três domínios e como eles foram propostos?",
+"Por que os vírus não são incluídos em nenhum reino ou domínio?",
+"Por que se diz que a classificação dos seres vivos é um modelo que pode mudar?"
+],
+"respostas": [
+"O tipo de célula (procarionte ou eucarionte), o número de células e o modo de nutrição.",
+"Bacteria, Archaea e Eukarya. Foram propostos por Carl Woese, em 1990, com base na comparação do RNA ribossômico.",
+"Porque não têm células e só se reproduzem dentro de uma célula hospedeira.",
+"Porque as classificações mudam quando surgem novas evidências, como os dados do RNA que separaram as arqueias das bactérias."
+]
+},
+{
+"tema": "Especiação",
+"resumo": [
+"Pelo **conceito biológico**, **espécie** é um grupo de populações cujos indivíduos podem se cruzar na natureza e gerar **descendentes férteis**. O cavalo e a jumenta podem se cruzar, mas geram a mula, que é estéril; por isso são espécies diferentes.",
+"**Especiação** é a formação de novas espécies. Na **especiação alopátrica**, uma **barreira geográfica** (rio, montanha, mar) separa uma população. Sem troca de genes, as populações acumulam diferenças por mutação, seleção natural e deriva genética até ficarem **reprodutivamente isoladas**.",
+"Na **especiação simpátrica**, novas espécies surgem na **mesma área**, por exemplo por mudança no número de cromossomos (comum em plantas) ou pela exploração de recursos diferentes.",
+"Os **mecanismos de isolamento reprodutivo** impedem o cruzamento ou a formação de descendentes férteis. **Pré-zigóticos**: épocas de reprodução diferentes, comportamento de corte diferente, incompatibilidade dos órgãos reprodutores. **Pós-zigóticos**: morte do embrião ou híbridos estéreis, como a mula."
+],
+"pontos": [
+"Espécie: populações que geram descendentes férteis.",
+"Alopátrica: barreira geográfica separa populações.",
+"Simpátrica: especiação na mesma área.",
+"Isolamento pré-zigótico impede o cruzamento ou a fecundação.",
+"Isolamento pós-zigótico: híbridos inviáveis ou estéreis.",
+"Mula: híbrido estéril de cavalo e jumenta."
+],
+"prova": [
+"Relacione barreira geográfica → isolamento → diferenças acumuladas → nova espécie.",
+"Classifique exemplos de isolamento reprodutivo como pré ou pós-zigóticos."
+],
+"questoes": [
+"Por que o cavalo e a jumenta são considerados espécies diferentes?",
+"Explique as etapas da especiação alopátrica.",
+"Diferencie especiação alopátrica e simpátrica.",
+"Dê um exemplo de isolamento reprodutivo pré-zigótico e um pós-zigótico."
+],
+"respostas": [
+"Porque o cruzamento entre eles gera a mula, que é estéril; pelo conceito biológico, espécies diferentes não geram descendentes férteis.",
+"Uma barreira geográfica separa a população; sem troca de genes, as populações acumulam diferenças por mutação, seleção natural e deriva genética até ficarem reprodutivamente isoladas.",
+"Na alopátrica, uma barreira geográfica separa as populações; na simpátrica, as novas espécies surgem na mesma área.",
+"Pré-zigótico: épocas de reprodução ou comportamentos de corte diferentes. Pós-zigótico: híbrido estéril, como a mula."
+]
+},
+{
+"tema": "Evolução humana",
+"resumo": [
+"Os seres humanos fazem parte do grupo dos **primatas**. Nossos parentes vivos mais próximos são os **chimpanzés** e os **bonobos**, com quem compartilhamos um **ancestral comum** que viveu há cerca de 6 a 7 milhões de anos. Não descendemos dos macacos atuais: somos ramos diferentes da mesma árvore.",
+"Os **fósseis** mostram que a linhagem humana surgiu na **África**. Os **australopitecos**, como a famosa **Lucy**, já andavam sobre duas pernas (**bipedalismo**), mas tinham cérebro pequeno. Depois surgiram espécies do gênero *Homo*, como *Homo habilis* (ferramentas de pedra) e *Homo erectus* (uso do fogo e migração para fora da África).",
+"O *Homo sapiens* surgiu na África há cerca de **300 mil anos** e depois se espalhou pelos continentes. Ele conviveu com outras espécies humanas, como os **neandertais**, com os quais chegou a cruzar: muitas pessoas atuais têm uma pequena porcentagem de DNA neandertal.",
+"Ao longo da evolução humana aumentaram o **tamanho do cérebro**, o uso de **ferramentas**, a **linguagem** e a **cultura**. A evolução humana não foi uma linha reta, mas uma **árvore ramificada**, com várias espécies que viveram ao mesmo tempo."
+],
+"pontos": [
+"Humanos e chimpanzés têm um ancestral comum.",
+"A linhagem humana surgiu na África.",
+"Australopitecos já eram bípedes.",
+"Homo sapiens surgiu há cerca de 300 mil anos.",
+"Sapiens e neandertais conviveram e cruzaram.",
+"A evolução humana é uma árvore ramificada, não uma linha reta."
+],
+"prova": [
+"Combata o erro comum “o ser humano veio do macaco”: o correto é “temos um ancestral comum”.",
+"Relacione bipedalismo, aumento do cérebro e uso de ferramentas à evolução humana."
+],
+"questoes": [
+"Por que é incorreto dizer que o ser humano “veio do macaco”?",
+"Qual foi a importância dos australopitecos na evolução humana?",
+"Onde e quando surgiu o Homo sapiens?",
+"Por que a evolução humana é representada como uma árvore ramificada e não como uma linha reta?"
+],
+"respostas": [
+"Porque humanos e chimpanzés compartilham um ancestral comum; somos ramos diferentes da mesma árvore, e não descendentes dos macacos atuais.",
+"Eles já andavam sobre duas pernas (bipedalismo), embora tivessem cérebro pequeno.",
+"Na África, há cerca de 300 mil anos.",
+"Porque várias espécies humanas surgiram em ramos diferentes e algumas viveram ao mesmo tempo, como o Homo sapiens e os neandertais."
+]
+},
+{
+"tema": "Plantas sem sementes: briófitas e pteridófitas",
+"resumo": [
+"As plantas evoluíram a partir de **algas verdes** e conquistaram o ambiente terrestre. Elas podem ser divididas em quatro grupos: **briófitas**, **pteridófitas**, **gimnospermas** e **angiospermas**.",
+"As **briófitas** (musgos) são plantas pequenas, **sem vasos condutores**: a água passa de célula em célula, por isso vivem em locais úmidos e sombreados. Têm rizoides em vez de raízes verdadeiras. A fase dominante do ciclo é o **gametófito**.",
+"As **pteridófitas** (samambaias e avencas) foram as primeiras plantas com **vasos condutores** (xilema e floema), o que permitiu atingir **tamanhos maiores**. Têm raiz, caule e folhas. A fase dominante é o **esporófito**, que produz **esporos** nos **soros**, sob as folhas.",
+"Os dois grupos **não têm sementes** e dependem da **água** para a reprodução: o anterozoide (gameta masculino) precisa nadar até a oosfera (gameta feminino). Essas plantas têm **alternância de gerações**, com uma fase que produz gametas (gametófito) e outra que produz esporos (esporófito)."
+],
+"pontos": [
+"Briófitas: sem vasos, pequenas, ambientes úmidos.",
+"Pteridófitas: primeiras plantas com vasos condutores.",
+"Musgos: gametófito dominante. Samambaias: esporófito dominante.",
+"Esporos das samambaias ficam nos soros.",
+"Os dois grupos dependem da água para a fecundação.",
+"Alternância de gerações: gametófito e esporófito."
+],
+"prova": [
+"Relacione a ausência de vasos ao pequeno tamanho das briófitas.",
+"Explique por que esses grupos dependem da água para a reprodução."
+],
+"questoes": [
+"Por que os musgos são pequenos e vivem em locais úmidos?",
+"Qual novidade evolutiva surgiu nas pteridófitas e qual sua vantagem?",
+"Por que briófitas e pteridófitas dependem da água para a reprodução?",
+"O que é alternância de gerações?"
+],
+"respostas": [
+"Porque não têm vasos condutores: a água passa de célula em célula, o que limita o tamanho e exige ambientes úmidos.",
+"Os vasos condutores (xilema e floema), que permitiram atingir tamanhos maiores.",
+"Porque o gameta masculino (anterozoide) precisa nadar até o gameta feminino (oosfera).",
+"É o ciclo com uma fase que produz gametas (gametófito) e outra que produz esporos (esporófito)."
+]
+},
+{
+"tema": "Plantas com sementes: gimnospermas e angiospermas",
+"resumo": [
+"A **semente** foi uma grande conquista evolutiva: ela contém o **embrião**, uma **reserva de nutrientes** e um **envoltório protetor**, e pode esperar condições favoráveis para germinar. Junto com o **grão de pólen**, que leva o gameta masculino, ela tornou a reprodução **independente da água**.",
+"As **gimnospermas** (pinheiros, araucária, ciprestes) têm **sementes nuas**, sem fruto, presas a estruturas chamadas **estróbilos** (pinhas). A polinização é feita principalmente pelo **vento**. O pinhão é a semente da araucária, árvore típica da Mata de Araucárias no Sul do Brasil.",
+"As **angiospermas** são o grupo com mais espécies e têm duas novidades: a **flor** e o **fruto**. Na flor, o estame produz o pólen e o pistilo contém o ovário com os óvulos. Após a fecundação, o **óvulo vira semente** e o **ovário vira fruto**, que protege a semente e ajuda na **dispersão** por animais, vento ou água.",
+"As flores atraem **polinizadores** (abelhas, aves, morcegos) com cores, perfume e néctar. Essa relação de **coevolução** entre plantas e animais ajudou a diversificar as angiospermas. As angiospermas incluem quase todas as plantas que usamos como alimento."
+],
+"pontos": [
+"Semente: embrião + reserva + envoltório.",
+"Grão de pólen e semente tornaram a reprodução independente da água.",
+"Gimnospermas: sementes nuas, sem fruto (ex.: araucária).",
+"Angiospermas: flores e frutos.",
+"Óvulo → semente; ovário → fruto.",
+"Fruto protege e dispersa a semente."
+],
+"prova": [
+"Saiba diferenciar gimnospermas (sem fruto) de angiospermas (com fruto).",
+"Relacione as estruturas da flor ao que elas originam após a fecundação."
+],
+"questoes": [
+"Quais são as partes de uma semente e por que ela foi uma vantagem evolutiva?",
+"Por que se diz que as gimnospermas têm sementes nuas?",
+"Após a fecundação, o que origina a semente e o que origina o fruto nas angiospermas?",
+"Qual é a importância dos polinizadores para as angiospermas?"
+],
+"respostas": [
+"Embrião, reserva de nutrientes e envoltório protetor. Foi uma vantagem porque protege o embrião, pode esperar condições favoráveis e, junto com o pólen, tornou a reprodução independente da água.",
+"Porque as sementes não ficam dentro de um fruto; ficam presas aos estróbilos (pinhas).",
+"O óvulo origina a semente e o ovário origina o fruto.",
+"Eles transportam o pólen entre as flores, permitindo a reprodução; essa coevolução ajudou a diversificar as angiospermas."
+]
+},
+{
+"tema": "Fisiologia vegetal: água e seiva",
+"resumo": [
+"As plantas vasculares têm dois tecidos condutores. O **xilema** transporta a **seiva bruta** (água e sais minerais) das raízes até as folhas. O **floema** transporta a **seiva elaborada** (açúcares produzidos na fotossíntese) das folhas para todas as partes da planta.",
+"A água entra principalmente pelos **pelos absorventes** da raiz. A subida da seiva bruta é explicada pela **teoria da coesão-tensão**: a **transpiração** nas folhas puxa a coluna de água, e as moléculas de água ficam unidas entre si (**coesão**), formando uma coluna contínua até o topo, mesmo em árvores muito altas.",
+"A **transpiração** ocorre principalmente pelos **estômatos**, poros nas folhas que também permitem a entrada de **CO₂** para a fotossíntese. Os estômatos **se fecham** quando falta água, reduzindo a perda de água, mas isso também diminui a fotossíntese.",
+"O **anelamento** (retirada de um anel da casca do tronco) remove o floema. A seiva elaborada não chega às raízes, que acabam morrendo, e com o tempo a planta morre. Isso mostra que o floema leva os açúcares até as raízes."
+],
+"pontos": [
+"Xilema: seiva bruta (água e sais), da raiz às folhas.",
+"Floema: seiva elaborada (açúcares), das folhas para a planta.",
+"Teoria da coesão-tensão explica a subida da seiva bruta.",
+"Transpiração puxa a água para cima.",
+"Estômatos controlam a perda de água e a entrada de CO₂.",
+"Anelamento remove o floema e mata a planta."
+],
+"prova": [
+"Não confunda: xilema = seiva bruta; floema = seiva elaborada.",
+"Explique o “dilema” dos estômatos: fechar economiza água, mas reduz a fotossíntese."
+],
+"questoes": [
+"Diferencie xilema e floema quanto ao tipo de seiva transportada.",
+"Explique a teoria da coesão-tensão.",
+"Por que o fechamento dos estômatos em dias secos reduz a fotossíntese?",
+"Por que uma árvore morre depois do anelamento do tronco?"
+],
+"respostas": [
+"O xilema transporta a seiva bruta (água e sais minerais) da raiz às folhas; o floema transporta a seiva elaborada (açúcares) das folhas para toda a planta.",
+"A transpiração nas folhas puxa a coluna de água, e as moléculas de água ficam unidas entre si (coesão), formando uma coluna contínua até o topo.",
+"Porque os estômatos também permitem a entrada de CO₂; fechados, entra menos CO₂ para a fotossíntese.",
+"Porque o anelamento remove o floema; a seiva elaborada não chega às raízes, que morrem, e com o tempo a planta toda morre."
+]
+},
+{
+"tema": "Hormônios vegetais e tropismos",
+"resumo": [
+"Os **hormônios vegetais** (fitormônios) regulam o crescimento e o desenvolvimento das plantas. A **auxina** estimula o alongamento das células e participa dos tropismos. As **giberelinas** estimulam o crescimento do caule e a germinação. As **citocininas** estimulam a divisão celular.",
+"O **etileno** é um gás que acelera o **amadurecimento dos frutos**. Por isso, colocar uma banana madura junto de frutas verdes faz com que elas amadureçam mais rápido. O **ácido abscísico** promove o fechamento dos estômatos e a dormência das sementes em condições desfavoráveis.",
+"**Tropismos** são crescimentos orientados por um estímulo. No **fototropismo**, o caule cresce em direção à luz: a auxina se acumula no lado **sombreado**, que cresce mais e faz o caule se curvar para a luz. No **gravitropismo**, as raízes crescem para baixo e o caule para cima.",
+"Os hormônios vegetais têm uso na agricultura: auxinas sintéticas ajudam no **enraizamento de estacas**, o etileno é usado para **amadurecer frutos** depois da colheita e as giberelinas aumentam o tamanho de frutos como a uva."
+],
+"pontos": [
+"Auxina: alongamento celular e tropismos.",
+"Giberelina: crescimento do caule e germinação.",
+"Citocinina: divisão celular.",
+"Etileno: amadurecimento dos frutos.",
+"Ácido abscísico: fecha estômatos e mantém a dormência.",
+"Fototropismo: auxina acumula no lado sombreado."
+],
+"prova": [
+"Saiba explicar o fototropismo pela distribuição da auxina.",
+"Use o exemplo da fruta madura que acelera o amadurecimento das outras (etileno)."
+],
+"questoes": [
+"Qual hormônio vegetal acelera o amadurecimento dos frutos? Dê um exemplo prático.",
+"Explique por que uma planta na janela se curva em direção à luz.",
+"Qual é a função do ácido abscísico?",
+"Cite duas aplicações dos hormônios vegetais na agricultura."
+],
+"respostas": [
+"O etileno. Colocar uma banana madura junto de frutas verdes faz elas amadurecerem mais rápido.",
+"Por fototropismo: a auxina se acumula no lado sombreado, que cresce mais, e o caule se curva para a luz.",
+"Promover o fechamento dos estômatos e a dormência das sementes em condições desfavoráveis.",
+"Auxinas sintéticas no enraizamento de estacas e etileno para amadurecer frutos após a colheita. Também giberelinas para aumentar o tamanho de frutos."
+]
+},
+{
+"tema": "Invertebrados: dos poríferos aos anelídeos",
+"resumo": [
+"Os animais são **eucariontes, pluricelulares e heterótrofos**. A maioria das espécies são **invertebrados**, animais sem coluna vertebral. Ao comparar os grupos, observamos o surgimento gradual de **tecidos**, **simetria**, **cavidades** e **sistemas** mais complexos.",
+"Os **poríferos** (esponjas) não têm tecidos verdadeiros e filtram a água pelos poros. Os **cnidários** (águas-vivas, corais, anêmonas) têm **simetria radial**, tecidos verdadeiros e **cnidócitos**, células urticantes usadas na defesa e captura de presas.",
+"Os **platelmintos** (planárias, tênias, esquistossomo) têm corpo achatado e **simetria bilateral**, com uma cabeça. Os **nematoides** (lombriga, ancilóstomo) têm corpo cilíndrico e **tubo digestório completo**, com boca e ânus. Vários platelmintos e nematoides são **parasitas** humanos.",
+"Os **anelídeos** (minhocas, sanguessugas) têm corpo dividido em **anéis (segmentação)** e **sistema circulatório fechado**. As minhocas cavam túneis que **arejam o solo** e produzem húmus, sendo importantes para a agricultura."
+],
+"pontos": [
+"Poríferos: sem tecidos verdadeiros, filtradores.",
+"Cnidários: simetria radial e cnidócitos.",
+"Platelmintos: corpo achatado e simetria bilateral.",
+"Nematoides: tubo digestório completo.",
+"Anelídeos: segmentação e circulação fechada.",
+"Minhocas arejam e enriquecem o solo."
+],
+"prova": [
+"Associe cada grupo a uma novidade evolutiva (tecidos, simetria bilateral, tubo digestório completo, segmentação).",
+"Relacione platelmintos e nematoides a doenças humanas e ao saneamento."
+],
+"questoes": [
+"O que caracteriza os animais?",
+"Qual estrutura dos cnidários causa queimaduras e qual sua função?",
+"Qual novidade evolutiva aparece nos nematoides em relação aos platelmintos?",
+"Por que as minhocas são importantes para a agricultura?"
+],
+"respostas": [
+"São eucariontes, pluricelulares e heterótrofos.",
+"Os cnidócitos, células urticantes usadas na defesa e na captura de presas.",
+"O tubo digestório completo, com boca e ânus.",
+"Porque cavam túneis que arejam o solo e produzem húmus."
+]
+},
+{
+"tema": "Invertebrados: moluscos, artrópodes e equinodermos",
+"resumo": [
+"Os **moluscos** (caramujos, mexilhões, polvos, lulas) têm corpo mole, geralmente protegido por uma **concha** de calcário. Os polvos e as lulas não têm concha externa e têm sistema nervoso muito desenvolvido.",
+"Os **artrópodes** são o maior grupo animal. Têm **exoesqueleto** de quitina e **patas articuladas**. Para crescer, trocam o exoesqueleto em um processo chamado **muda (ecdise)**. Incluem os **insetos** (3 pares de patas e corpo em cabeça, tórax e abdome), os **aracnídeos** (4 pares de patas, como aranhas e escorpiões), os **crustáceos** (camarões, caranguejos) e os **miriápodes** (centopeias e piolhos-de-cobra).",
+"Os insetos são essenciais como **polinizadores**, mas alguns são **vetores de doenças**, como o *Aedes aegypti* (dengue, zika e chikungunya) e o barbeiro (doença de Chagas). Muitos têm **metamorfose**: completa (ovo, larva, pupa, adulto), como borboletas, ou incompleta (ovo, ninfa, adulto), como gafanhotos.",
+"Os **equinodermos** (estrelas-do-mar, ouriços) são exclusivamente **marinhos**, têm **endoesqueleto** calcário com espinhos e um **sistema hidrovascular** que movimenta os pés ambulacrais. Apesar da aparência, são evolutivamente mais próximos dos vertebrados do que os outros invertebrados."
+],
+"pontos": [
+"Moluscos: corpo mole, geralmente com concha.",
+"Artrópodes: exoesqueleto e patas articuladas.",
+"Insetos: 3 pares de patas; aracnídeos: 4 pares.",
+"Muda (ecdise) permite o crescimento dos artrópodes.",
+"Metamorfose completa: ovo, larva, pupa, adulto.",
+"Equinodermos: marinhos, endoesqueleto e sistema hidrovascular."
+],
+"prova": [
+"Saiba diferenciar insetos e aracnídeos pelo número de patas.",
+"Relacione o ciclo de vida do Aedes aegypti ao combate aos criadouros."
+],
+"questoes": [
+"Quais características definem os artrópodes?",
+"Diferencie insetos e aracnídeos.",
+"Por que os artrópodes precisam passar pela muda para crescer?",
+"Cite uma característica exclusiva dos equinodermos."
+],
+"respostas": [
+"Exoesqueleto de quitina e patas articuladas.",
+"Insetos têm 3 pares de patas e corpo em cabeça, tórax e abdome; aracnídeos têm 4 pares de patas, como aranhas e escorpiões.",
+"Porque o exoesqueleto é rígido; para crescer, eles precisam trocá-lo (ecdise).",
+"O sistema hidrovascular, que movimenta os pés ambulacrais. Também são exclusivamente marinhos e têm endoesqueleto com espinhos."
+]
+},
+{
+"tema": "Vertebrados e a conquista do ambiente terrestre",
+"resumo": [
+"Os **vertebrados** são **cordados** com **coluna vertebral** e crânio. Os grupos são: **peixes**, **anfíbios**, **répteis**, **aves** e **mamíferos**.",
+"Os **peixes** respiram por **brânquias** e vivem na água. Os **anfíbios** (sapos, rãs, salamandras) foram os primeiros vertebrados a ocupar a terra, mas ainda dependem da água para a reprodução: os ovos não têm casca e as larvas (girinos) são aquáticas. Respiram também pela pele úmida.",
+"Os **répteis** conquistaram de vez o ambiente terrestre com a **pele seca com escamas**, que evita a perda de água, e o **ovo amniótico**, com casca e anexos embrionários (âmnio, alantoide, saco vitelino), que protege o embrião fora da água.",
+"As **aves** têm penas, ossos ocos e sacos aéreos, adaptações ao voo. Aves e **mamíferos** são **endotérmicos**: mantêm a temperatura do corpo constante. Os mamíferos têm **pelos** e **glândulas mamárias**, e a maioria tem **placenta**, que nutre o embrião dentro do corpo da mãe. Peixes, anfíbios e répteis são **ectotérmicos**: a temperatura do corpo depende do ambiente."
+],
+"pontos": [
+"Vertebrados: coluna vertebral e crânio.",
+"Anfíbios dependem da água para reproduzir.",
+"Répteis: pele com escamas e ovo amniótico.",
+"Aves: penas, ossos ocos e sacos aéreos.",
+"Mamíferos: pelos, glândulas mamárias e, na maioria, placenta.",
+"Aves e mamíferos são endotérmicos."
+],
+"prova": [
+"Relacione cada adaptação à conquista do ambiente terrestre (pele impermeável, ovo amniótico).",
+"Diferencie endotérmicos e ectotérmicos."
+],
+"questoes": [
+"Por que os anfíbios ainda dependem da água?",
+"Quais adaptações permitiram aos répteis conquistar o ambiente terrestre?",
+"Diferencie animais endotérmicos e ectotérmicos e dê exemplos.",
+"Quais características exclusivas definem os mamíferos?"
+],
+"respostas": [
+"Porque seus ovos não têm casca e as larvas (girinos) são aquáticas; também respiram pela pele, que precisa ficar úmida.",
+"A pele seca com escamas, que evita a perda de água, e o ovo amniótico com casca, que protege o embrião fora da água.",
+"Endotérmicos mantêm a temperatura do corpo constante, como aves e mamíferos; ectotérmicos dependem do ambiente, como peixes, anfíbios e répteis.",
+"Pelos e glândulas mamárias."
+]
+},
+{
+"tema": "Biodiversidade brasileira e extinção",
+"resumo": [
+"O Brasil é um dos **países megadiversos**: abriga cerca de **20% das espécies** conhecidas do planeta, distribuídas em seis biomas: Amazônia, Cerrado, Mata Atlântica, Caatinga, Pantanal e Pampa. Muitas espécies são **endêmicas**, isto é, só existem aqui.",
+"A **extinção** é natural ao longo da história da vida, mas hoje ocorre em ritmo muito mais rápido por causa das ações humanas. As principais causas são a **destruição e fragmentação de habitats**, a **caça e o tráfico de animais silvestres**, as **espécies exóticas invasoras**, a **poluição** e as **mudanças climáticas**.",
+"As **listas vermelhas** classificam o risco de extinção das espécies (vulnerável, em perigo, criticamente em perigo). No Brasil, o **mico-leão-dourado** é um exemplo de recuperação: com proteção de habitat, corredores florestais e reintrodução, sua população aumentou muito desde os anos 1970.",
+"Perder espécies significa perder **serviços ecossistêmicos** (polinização, água limpa, controle de pragas), **recursos genéticos** para remédios e alimentos e o equilíbrio dos ecossistemas. A conservação envolve **unidades de conservação**, combate ao tráfico, restauração ecológica e **bancos de germoplasma**, que guardam sementes e material genético."
+],
+"pontos": [
+"Brasil: país megadiverso, cerca de 20% das espécies conhecidas.",
+"Espécies endêmicas só existem em uma região.",
+"Principais causas de extinção: destruição de habitats, tráfico, invasoras, poluição e clima.",
+"Listas vermelhas classificam o risco de extinção.",
+"Mico-leão-dourado: exemplo de recuperação.",
+"Bancos de germoplasma guardam material genético."
+],
+"prova": [
+"Relacione a perda de biodiversidade à perda de serviços ecossistêmicos.",
+"Saiba citar causas e estratégias de conservação com exemplos brasileiros."
+],
+"questoes": [
+"Por que o Brasil é considerado um país megadiverso?",
+"Cite três causas atuais da extinção de espécies.",
+"Explique como o mico-leão-dourado se tornou um exemplo de recuperação.",
+"Quais as consequências da perda de biodiversidade para os seres humanos?"
+],
+"respostas": [
+"Porque abriga cerca de 20% das espécies conhecidas do planeta, em seis biomas, com muitas espécies endêmicas.",
+"Destruição e fragmentação de habitats, caça e tráfico de animais e espécies exóticas invasoras. Também poluição e mudanças climáticas.",
+"Com proteção de habitat, corredores florestais e reintrodução, sua população aumentou muito desde os anos 1970.",
+"Perda de serviços ecossistêmicos (polinização, água limpa, controle de pragas), de recursos genéticos para remédios e alimentos e do equilíbrio dos ecossistemas."
+]
+}
+]
+}

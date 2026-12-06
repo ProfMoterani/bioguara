@@ -1,0 +1,405 @@
+{
+ "serie": "3",
+ "turma": "3º Ano",
+ "disciplina": "Biologia",
+ "slug": "biologia",
+ "bimestre": 4,
+ "aulas": [
+  {
+   "tema": "Biotecnologia: dos fermentados à indústria",
+   "resumo": [
+    "**Biotecnologia** é o uso de seres vivos, células ou suas moléculas para produzir bens e serviços. Ela é muito antiga: há milhares de anos os seres humanos usam **microrganismos** para fazer pão, queijo, iogurte, vinho e vinagre, mesmo sem saber que eles existiam. Essa é a **biotecnologia clássica**.",
+    "Na **fermentação alcoólica**, leveduras (fungos) transformam açúcar em **etanol e gás carbônico**: o CO₂ faz a massa do pão crescer, e o etanol é usado em bebidas e como combustível. Na **fermentação lática**, bactérias transformam açúcar em **ácido lático**, que coagula o leite no iogurte e no queijo.",
+    "A **biotecnologia moderna** usa técnicas de **DNA recombinante** e cultivo em larga escala em **biorreatores**. Microrganismos modificados produzem **insulina**, **hormônio do crescimento**, **vacinas** e **enzimas** usadas em sabão em pó (que removem manchas de gordura e proteína em água fria) e na indústria de alimentos.",
+    "A biotecnologia tem grande importância econômica no Brasil, por exemplo na produção de **etanol de cana-de-açúcar** e no **controle biológico** de pragas na agricultura. Seu uso exige avaliação de riscos, regulamentação (biossegurança) e discussão ética."
+   ],
+   "pontos": [
+    "Biotecnologia: uso de seres vivos para produzir bens e serviços.",
+    "Clássica: pão, queijo, iogurte e vinho.",
+    "Fermentação alcoólica: açúcar → etanol + CO₂.",
+    "Fermentação lática: açúcar → ácido lático.",
+    "Moderna: DNA recombinante e biorreatores.",
+    "Exemplos: insulina, vacinas e enzimas industriais."
+   ],
+   "prova": [
+    "Saiba diferenciar fermentação alcoólica e lática pelos produtos.",
+    "Relacione o CO₂ da fermentação ao crescimento da massa do pão."
+   ],
+   "questoes": [
+    "O que é biotecnologia? Dê um exemplo de biotecnologia clássica.",
+    "Por que a massa do pão cresce quando se usa fermento biológico?",
+    "Diferencie a fermentação alcoólica da lática quanto aos produtos.",
+    "Cite dois produtos da biotecnologia moderna."
+   ],
+   "respostas": [
+    "É o uso de seres vivos, células ou suas moléculas para produzir bens e serviços. Exemplo clássico: pão, queijo, iogurte ou vinho feitos com microrganismos.",
+    "Porque as leveduras fazem fermentação alcoólica e liberam gás carbônico, que forma bolhas na massa.",
+    "A alcoólica produz etanol e gás carbônico; a lática produz ácido lático.",
+    "Insulina e vacinas. Também hormônio do crescimento e enzimas para sabão em pó."
+   ]
+  },
+  {
+   "tema": "Células-tronco e medicina regenerativa",
+   "resumo": [
+    "**Células-tronco** são células **não especializadas** capazes de se **multiplicar** e de se **diferenciar** em outros tipos celulares. Elas são importantes no desenvolvimento do embrião e na renovação dos tecidos ao longo da vida.",
+    "As **células-tronco embrionárias** vêm do embrião em estágio inicial (blastocisto) e são **pluripotentes**: podem originar quase todos os tipos de células do corpo. As **células-tronco adultas** existem em tecidos como a **medula óssea** e têm capacidade **mais limitada**: a da medula óssea origina principalmente células do sangue.",
+    "Em 2006, cientistas conseguiram **reprogramar células adultas** (como as da pele) para voltar a um estado pluripotente: são as **iPS** (células-tronco pluripotentes induzidas). Elas evitam o uso de embriões e podem ser obtidas do próprio paciente, reduzindo o risco de rejeição.",
+    "O **transplante de medula óssea** é a terapia com células-tronco mais consolidada, usada em leucemias e outras doenças do sangue. Outras terapias ainda estão em **pesquisa**. É preciso desconfiar de clínicas que vendem tratamentos “milagrosos” com células-tronco sem comprovação científica. No Brasil, a **Lei de Biossegurança** permite pesquisas com embriões congelados há mais de três anos, com autorização dos genitores."
+   ],
+   "pontos": [
+    "Células-tronco: multiplicam-se e diferenciam-se.",
+    "Embrionárias são pluripotentes.",
+    "Adultas têm capacidade mais limitada.",
+    "iPS: células adultas reprogramadas.",
+    "Transplante de medula óssea é a terapia mais consolidada.",
+    "Desconfie de tratamentos sem comprovação científica."
+   ],
+   "prova": [
+    "Compare células-tronco embrionárias, adultas e iPS quanto à origem e ao potencial.",
+    "Relacione as iPS à redução das questões éticas e do risco de rejeição."
+   ],
+   "questoes": [
+    "O que são células-tronco?",
+    "Diferencie células-tronco embrionárias e adultas.",
+    "O que são células iPS e quais suas vantagens?",
+    "Por que é preciso desconfiar de tratamentos “milagrosos” com células-tronco?"
+   ],
+   "respostas": [
+    "São células não especializadas capazes de se multiplicar e de se diferenciar em outros tipos celulares.",
+    "As embrionárias vêm do embrião inicial e são pluripotentes; as adultas existem em tecidos como a medula óssea e têm capacidade mais limitada.",
+    "São células adultas reprogramadas para um estado pluripotente. Evitam o uso de embriões e, obtidas do próprio paciente, reduzem o risco de rejeição.",
+    "Porque, além do transplante de medula óssea, a maioria das terapias ainda está em pesquisa, sem comprovação científica."
+   ]
+  },
+  {
+   "tema": "Agricultura sustentável e segurança alimentar",
+   "resumo": [
+    "**Segurança alimentar** é o acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades. O mundo produz alimento suficiente para todos, mas a **fome** persiste por causa da **desigualdade**, da pobreza e do **desperdício**: cerca de um terço dos alimentos produzidos é perdido ou desperdiçado.",
+    "A agricultura convencional em larga escala aumentou a produção, mas pode causar **desmatamento**, perda de biodiversidade, **erosão** do solo, contaminação por agrotóxicos e alto consumo de água.",
+    "A **agricultura sustentável** busca produzir alimentos conservando os recursos. Exemplos: **agroecologia**, **sistemas agroflorestais** (árvores junto com cultivos), **rotação de culturas**, **plantio direto** (sem revolver o solo, mantendo a palha), **controle biológico** de pragas e **adubação verde** com leguminosas, que fixam nitrogênio.",
+    "A **agricultura familiar** produz grande parte dos alimentos consumidos no Brasil. Políticas como a compra de alimentos da agricultura familiar para a **merenda escolar** fortalecem pequenos produtores e a alimentação saudável. Reduzir o desperdício em casa e preferir alimentos **in natura** e da época também contribuem."
+   ],
+   "pontos": [
+    "Segurança alimentar: acesso regular a alimentos de qualidade.",
+    "A fome está ligada à desigualdade e ao desperdício.",
+    "Cerca de um terço dos alimentos é perdido ou desperdiçado.",
+    "Práticas sustentáveis: agroecologia, agroflorestas, plantio direto, controle biológico.",
+    "Leguminosas fixam nitrogênio no solo.",
+    "Agricultura familiar abastece grande parte da mesa brasileira."
+   ],
+   "prova": [
+    "Relacione cada prática sustentável ao problema que ela reduz.",
+    "Explique por que a fome não é causada apenas pela falta de produção."
+   ],
+   "questoes": [
+    "O que é segurança alimentar?",
+    "Se o mundo produz alimento suficiente, por que ainda existe fome?",
+    "Cite três práticas de agricultura sustentável e explique uma delas.",
+    "Qual é a importância da agricultura familiar para a alimentação no Brasil?"
+   ],
+   "respostas": [
+    "É o acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades.",
+    "Por causa da desigualdade, da pobreza e do desperdício: cerca de um terço dos alimentos é perdido ou desperdiçado.",
+    "Exemplos: sistemas agroflorestais, plantio direto e controle biológico. O plantio direto não revolve o solo e mantém a palha, protegendo-o da erosão.",
+    "Ela produz grande parte dos alimentos consumidos no Brasil, e políticas como a compra para a merenda escolar fortalecem pequenos produtores e a alimentação saudável."
+   ]
+  },
+  {
+   "tema": "Saúde Única e pandemias",
+   "resumo": [
+    "A abordagem **Saúde Única** (One Health) reconhece que a **saúde humana**, a **saúde animal** e a **saúde do ambiente** estão interligadas. Cerca de **60% das doenças infecciosas** humanas conhecidas são **zoonoses**, transmitidas entre animais e seres humanos.",
+    "Uma **pandemia** ocorre quando uma doença infecciosa se espalha por vários países e continentes. A pandemia de **covid-19** foi causada pelo coronavírus **SARS-CoV-2**. Outras pandemias marcaram a história, como a **peste bubônica** e a **gripe espanhola** (1918).",
+    "O risco de novas pandemias aumenta com o **desmatamento**, que aproxima pessoas de animais silvestres; o **comércio de animais silvestres**; a criação intensiva de animais; a **urbanização** acelerada e as **viagens internacionais**, que espalham agentes em poucos dias.",
+    "A prevenção exige **vigilância epidemiológica**, cooperação entre médicos, veterinários e ambientalistas, conservação dos ecossistemas, **vacinação**, saneamento e comunicação científica confiável. Durante uma epidemia, medidas como **higiene das mãos**, **ventilação** dos ambientes e **isolamento** de doentes reduzem a transmissão."
+   ],
+   "pontos": [
+    "Saúde Única: saúde humana, animal e ambiental interligadas.",
+    "Cerca de 60% das doenças infecciosas humanas são zoonoses.",
+    "Pandemia: doença espalhada por vários continentes.",
+    "Desmatamento e tráfico de animais aumentam o risco.",
+    "Viagens internacionais espalham agentes rapidamente.",
+    "Vigilância, vacinação e conservação previnem pandemias."
+   ],
+   "prova": [
+    "Relacione ações ambientais (desmatamento) ao surgimento de doenças.",
+    "Diferencie surto, epidemia e pandemia pela abrangência."
+   ],
+   "questoes": [
+    "O que propõe a abordagem Saúde Única?",
+    "O que é uma pandemia? Dê um exemplo.",
+    "Cite três fatores que aumentam o risco de novas pandemias.",
+    "Por que a conservação dos ecossistemas ajuda a prevenir pandemias?"
+   ],
+   "respostas": [
+    "Reconhece que a saúde humana, a saúde animal e a saúde do ambiente estão interligadas.",
+    "É quando uma doença infecciosa se espalha por vários países e continentes. Exemplo: covid-19. Também a gripe espanhola.",
+    "Desmatamento, comércio de animais silvestres e viagens internacionais. Também criação intensiva de animais e urbanização acelerada.",
+    "Porque o desmatamento aproxima pessoas de animais silvestres que carregam agentes de doenças; conservar reduz esse contato."
+   ]
+  },
+  {
+   "tema": "Interações ecológicas",
+   "resumo": [
+    "As **interações ecológicas** são as relações entre seres vivos. Elas podem ser **intraespecíficas** (entre indivíduos da mesma espécie) ou **interespecíficas** (entre espécies diferentes), e **harmônicas** (sem prejuízo para ninguém) ou **desarmônicas** (pelo menos um é prejudicado).",
+    "Relações **harmônicas**: no **mutualismo**, as duas espécies se beneficiam e dependem uma da outra, como nos **liquens** (fungo + alga) e nas bactérias fixadoras de nitrogênio das leguminosas. Na **protocooperação**, ambos ganham, mas podem viver separados, como o pássaro-palito e o crocodilo. No **comensalismo**, um se beneficia e o outro não é afetado, como a rêmora e o tubarão. Colônias e sociedades (abelhas, formigas) são relações harmônicas intraespecíficas.",
+    "Relações **desarmônicas**: na **predação**, um animal mata e come outro. No **parasitismo**, o parasita vive no hospedeiro e o prejudica, geralmente sem matá-lo logo (lombriga, carrapato). Na **competição**, indivíduos disputam o mesmo recurso. No **amensalismo**, uma espécie libera substâncias que inibem outra, como o fungo *Penicillium*, que inibe bactérias.",
+    "As interações regulam o tamanho das populações e mantêm o **equilíbrio** dos ecossistemas. Por exemplo, os predadores controlam as populações de presas; quando são eliminados, as presas podem aumentar demais e desequilibrar o ambiente."
+   ],
+   "pontos": [
+    "Intraespecíficas: mesma espécie; interespecíficas: espécies diferentes.",
+    "Harmônicas: ninguém é prejudicado; desarmônicas: alguém é prejudicado.",
+    "Mutualismo: ambos ganham e dependem um do outro (liquens).",
+    "Comensalismo: um ganha, o outro não é afetado.",
+    "Parasitismo, predação, competição e amensalismo são desarmônicas.",
+    "Interações regulam as populações."
+   ],
+   "prova": [
+    "Diferencie mutualismo (dependência) de protocooperação (sem dependência).",
+    "Classifique exemplos rapidamente usando “+/+”, “+/0” e “+/−”."
+   ],
+   "questoes": [
+    "Diferencie relações harmônicas e desarmônicas.",
+    "Por que os liquens são um exemplo de mutualismo?",
+    "Diferencie predação e parasitismo.",
+    "Explique como a eliminação de predadores pode desequilibrar um ecossistema."
+   ],
+   "respostas": [
+    "Nas harmônicas nenhum ser vivo é prejudicado; nas desarmônicas pelo menos um é prejudicado.",
+    "Porque o fungo e a alga se beneficiam e dependem um do outro.",
+    "Na predação, um animal mata e come outro; no parasitismo, o parasita vive no hospedeiro e o prejudica, geralmente sem matá-lo logo.",
+    "Os predadores controlam as populações de presas; sem eles, as presas aumentam demais e desequilibram o ambiente."
+   ]
+  },
+  {
+   "tema": "Bioinformática e inteligência artificial na Biologia",
+   "resumo": [
+    "A **bioinformática** une Biologia, computação e estatística para armazenar e analisar grandes volumes de dados biológicos, como **sequências de DNA** e de proteínas. Os genomas têm bilhões de bases, impossíveis de analisar sem computadores.",
+    "Comparando sequências de DNA de várias espécies em **bancos de dados públicos**, os cientistas constroem **árvores filogenéticas**, identificam genes ligados a doenças e acompanham a evolução de vírus. Durante a covid-19, o **sequenciamento genômico** permitiu identificar novas **variantes** do vírus rapidamente.",
+    "A **inteligência artificial** (IA) também transformou a Biologia. O programa **AlphaFold** passou a prever a **estrutura tridimensional de proteínas** a partir da sequência de aminoácidos, um problema que levava anos em laboratório; o trabalho recebeu o **Prêmio Nobel de Química de 2024**. A IA também ajuda a analisar exames de imagem e a buscar novos medicamentos.",
+    "Essas ferramentas têm **limites**: os resultados dependem da **qualidade dos dados**, podem conter erros e precisam ser **confirmados por experimentos**. Também envolvem questões de **privacidade** dos dados genéticos e de saúde."
+   ],
+   "pontos": [
+    "Bioinformática analisa grandes volumes de dados biológicos.",
+    "Comparação de sequências gera árvores filogenéticas.",
+    "Sequenciamento identificou variantes do SARS-CoV-2.",
+    "AlphaFold prevê a estrutura de proteínas (Nobel 2024).",
+    "IA ajuda em exames de imagem e novos remédios.",
+    "Resultados precisam ser confirmados e dados protegidos."
+   ],
+   "prova": [
+    "Relacione sequência de DNA → sequência de aminoácidos → forma da proteína → função.",
+    "Reconheça os limites da IA: dados de qualidade e confirmação experimental."
+   ],
+   "questoes": [
+    "O que é bioinformática e por que ela é necessária?",
+    "Como o sequenciamento genômico ajudou durante a pandemia de covid-19?",
+    "Qual problema da Biologia o AlphaFold ajudou a resolver?",
+    "Cite dois limites ou cuidados no uso da inteligência artificial na Biologia."
+   ],
+   "respostas": [
+    "É a união de Biologia, computação e estatística para analisar grandes volumes de dados biológicos. É necessária porque os genomas têm bilhões de bases, impossíveis de analisar sem computadores.",
+    "Permitiu identificar rapidamente novas variantes do vírus.",
+    "A previsão da estrutura tridimensional das proteínas a partir da sequência de aminoácidos.",
+    "Os resultados dependem da qualidade dos dados e precisam ser confirmados por experimentos. Também há questões de privacidade dos dados."
+   ]
+  },
+  {
+   "tema": "Como ler uma pesquisa científica",
+   "resumo": [
+    "Um **experimento** testa uma hipótese mudando uma **variável independente** (o que o pesquisador altera) e medindo a **variável dependente** (o resultado). As outras condições devem ser mantidas iguais (**variáveis controladas**).",
+    "O **grupo controle** não recebe o tratamento e serve de comparação. Em testes de medicamentos, usa-se o **placebo** (substância sem efeito) e, de preferência, um estudo **duplo-cego**, em que nem os participantes nem os pesquisadores sabem quem recebeu o quê. Isso evita que expectativas influenciem os resultados.",
+    "**Correlação não é causalidade**: duas coisas podem variar juntas sem que uma cause a outra. Por exemplo, as vendas de sorvete e os afogamentos aumentam no verão, mas o sorvete não causa afogamentos: o calor influencia os dois. Também é importante ver o **tamanho da amostra**: resultados com poucas pessoas são menos confiáveis.",
+    "Pesquisas confiáveis passam pela **revisão por pares** antes da publicação e precisam ser **reproduzidas** por outros grupos. Ao ler uma notícia científica, verifique a **fonte**, se o estudo foi feito em pessoas, animais ou células, e desconfie de títulos sensacionalistas."
+   ],
+   "pontos": [
+    "Variável independente: o que se altera; dependente: o que se mede.",
+    "Grupo controle serve de comparação.",
+    "Placebo e duplo-cego evitam o efeito das expectativas.",
+    "Correlação não é causalidade.",
+    "Amostras pequenas são menos confiáveis.",
+    "Revisão por pares e reprodução aumentam a confiabilidade."
+   ],
+   "prova": [
+    "Em questões de experimento, identifique as variáveis e o grupo controle antes de responder.",
+    "Desconfie de conclusões causais baseadas apenas em correlação."
+   ],
+   "questoes": [
+    "Diferencie variável independente e variável dependente.",
+    "Qual é a função do grupo controle e do placebo?",
+    "Explique, com um exemplo, por que correlação não é causalidade.",
+    "Por que a revisão por pares e a reprodução dos resultados são importantes?"
+   ],
+   "respostas": [
+    "A variável independente é o que o pesquisador altera; a dependente é o resultado medido.",
+    "O grupo controle não recebe o tratamento e serve de comparação; o placebo, uma substância sem efeito, evita que as expectativas influenciem os resultados.",
+    "Duas coisas podem variar juntas sem que uma cause a outra: vendas de sorvete e afogamentos aumentam no verão, mas a causa comum é o calor.",
+    "Porque outros especialistas avaliam o estudo antes da publicação e outros grupos confirmam os resultados, o que aumenta a confiabilidade."
+   ]
+  },
+  {
+   "tema": "Neurociência da aprendizagem",
+   "resumo": [
+    "Aprender modifica o cérebro. A **neuroplasticidade** é a capacidade do sistema nervoso de formar, fortalecer ou enfraquecer **sinapses** de acordo com as experiências. Conexões muito usadas se fortalecem; as pouco usadas enfraquecem.",
+    "O **hipocampo** é importante para formar novas memórias. As informações passam da **memória de curto prazo** para a de **longo prazo** pela **consolidação**, que ocorre em grande parte durante o **sono**. Por isso, estudar a noite toda sem dormir prejudica a memória.",
+    "Algumas estratégias de estudo têm boas evidências científicas: a **prática de recuperação** (tentar lembrar, fazer questões e flashcards em vez de só reler), a **repetição espaçada** (revisar em intervalos crescentes) e a **intercalação** de assuntos. Elas exigem esforço, e esse esforço fortalece as conexões.",
+    "**Atenção**, **emoção** e **sono** influenciam a aprendizagem. O uso de várias telas ao mesmo tempo divide a atenção e reduz o aprendizado. A atividade física melhora o humor e favorece a memória. Saber como o cérebro aprende ajuda a estudar melhor, inclusive com as ferramentas de revisão do Bioguará."
+   ],
+   "pontos": [
+    "Neuroplasticidade: o cérebro muda com a experiência.",
+    "Hipocampo participa da formação de memórias.",
+    "O sono consolida a memória.",
+    "Prática de recuperação funciona melhor do que só reler.",
+    "Repetição espaçada combate o esquecimento.",
+    "Atenção dividida reduz o aprendizado."
+   ],
+   "prova": [
+    "Relacione sinapses e neuroplasticidade à aprendizagem.",
+    "Explique por que a privação de sono prejudica a memória."
+   ],
+   "questoes": [
+    "O que é neuroplasticidade?",
+    "Por que dormir bem é importante para aprender?",
+    "Explique duas estratégias de estudo com boas evidências científicas.",
+    "Por que usar várias telas ao mesmo tempo prejudica o estudo?"
+   ],
+   "respostas": [
+    "É a capacidade do sistema nervoso de formar, fortalecer ou enfraquecer sinapses de acordo com as experiências.",
+    "Porque a consolidação das memórias, que as leva para a memória de longo prazo, ocorre em grande parte durante o sono.",
+    "Prática de recuperação: tentar lembrar, fazer questões e flashcards em vez de só reler. Repetição espaçada: revisar em intervalos crescentes.",
+    "Porque divide a atenção, e a atenção é necessária para aprender."
+   ]
+  },
+  {
+   "tema": "Carreiras e projeto de vida nas Ciências da Natureza",
+   "resumo": [
+    "Os conhecimentos de Biologia abrem caminho para muitas **profissões**: na **saúde** (medicina, enfermagem, farmácia, fisioterapia, nutrição, odontologia, biomedicina), no **ambiente** (biologia, engenharia ambiental, gestão ambiental, oceanografia), na **agropecuária** (agronomia, veterinária, zootecnia) e na **tecnologia** (biotecnologia, bioinformática, engenharia de alimentos).",
+    "Também há **cursos técnicos** de nível médio, como técnico em enfermagem, análises clínicas, meio ambiente, agropecuária e alimentos, que permitem entrar mais cedo no mercado de trabalho.",
+    "Para ingressar no ensino superior, os principais caminhos são o **ENEM**, que dá acesso ao **SISU** (vagas em universidades públicas), ao **ProUni** (bolsas em instituições privadas) e ao **FIES** (financiamento estudantil), além dos **vestibulares** próprios das universidades.",
+    "Um **projeto de vida** relaciona interesses, habilidades e valores a metas concretas. Pesquisar as profissões, conversar com profissionais, conhecer a rotina e o mercado de trabalho e planejar os estudos com metas de curto, médio e longo prazo ajudam a fazer escolhas mais conscientes, que podem ser revistas ao longo da vida."
+   ],
+   "pontos": [
+    "Biologia se relaciona com saúde, ambiente, agropecuária e tecnologia.",
+    "Cursos técnicos permitem entrada mais cedo no mercado.",
+    "ENEM dá acesso ao SISU, ProUni e FIES.",
+    "Vestibulares próprios também são caminhos.",
+    "Projeto de vida liga interesses e valores a metas.",
+    "Escolhas podem ser revistas ao longo da vida."
+   ],
+   "prova": [
+    "Saiba diferenciar SISU, ProUni e FIES.",
+    "Relacione o planejamento de metas ao projeto de vida."
+   ],
+   "questoes": [
+    "Cite três profissões relacionadas à Biologia em áreas diferentes.",
+    "Diferencie SISU, ProUni e FIES.",
+    "Qual é a vantagem de um curso técnico de nível médio?",
+    "Cite duas atitudes que ajudam a escolher uma profissão de forma consciente."
+   ],
+   "respostas": [
+    "Exemplos: enfermagem (saúde), engenharia ambiental (ambiente) e agronomia (agropecuária). Também biotecnologia (tecnologia).",
+    "O SISU oferece vagas em universidades públicas; o ProUni oferece bolsas em instituições privadas; o FIES é um financiamento estudantil. Todos usam a nota do ENEM.",
+    "Permite entrar mais cedo no mercado de trabalho.",
+    "Pesquisar as profissões e conversar com profissionais. Também conhecer a rotina e o mercado e planejar metas."
+   ]
+  },
+  {
+   "tema": "Revisão: ecologia e ciclos da matéria",
+   "resumo": [
+    "A energia entra nos ecossistemas pela **fotossíntese** dos produtores e flui em **um só sentido** pelas cadeias alimentares, diminuindo a cada nível trófico, porque parte é perdida como **calor** na respiração. Em média, apenas cerca de **10%** da energia passa de um nível para o seguinte. Por isso as cadeias têm poucos níveis.",
+    "Já a **matéria é reciclada**: os elementos químicos circulam entre os seres vivos e o ambiente nos **ciclos biogeoquímicos**. Os **decompositores** devolvem os nutrientes ao ambiente. No **ciclo do carbono**, a fotossíntese retira CO₂ do ar e a respiração, a decomposição e a queima de combustíveis o devolvem.",
+    "Substâncias que não são degradadas nem eliminadas, como **mercúrio** e alguns **agrotóxicos**, acumulam-se nos organismos e aumentam de concentração ao longo das cadeias (**magnificação trófica**); por isso os predadores de topo são os mais contaminados.",
+    "Os impactos humanos mais cobrados nas provas são o **aquecimento global** (intensificação do efeito estufa), a **eutrofização** (excesso de nutrientes na água, proliferação de algas e falta de oxigênio), o **desmatamento** e a **perda de biodiversidade**."
+   ],
+   "pontos": [
+    "Energia flui em um sentido e diminui a cada nível.",
+    "Cerca de 10% da energia passa ao nível seguinte.",
+    "Matéria é reciclada nos ciclos biogeoquímicos.",
+    "Decompositores devolvem nutrientes ao ambiente.",
+    "Magnificação trófica: predadores de topo mais contaminados.",
+    "Eutrofização: excesso de nutrientes → falta de oxigênio."
+   ],
+   "prova": [
+    "Frase-chave: “a energia flui, a matéria circula”.",
+    "Em questões de contaminação, procure o organismo do topo da cadeia."
+   ],
+   "questoes": [
+    "Por que se diz que a energia flui e a matéria circula nos ecossistemas?",
+    "Por que as cadeias alimentares raramente têm mais de quatro ou cinco níveis?",
+    "Em uma cadeia contaminada por mercúrio, qual organismo terá maior concentração? Explique.",
+    "Explique as etapas da eutrofização."
+   ],
+   "respostas": [
+    "Porque a energia segue em um só sentido e diminui a cada nível, perdida como calor, enquanto os elementos químicos são reciclados nos ciclos biogeoquímicos pelos decompositores.",
+    "Porque apenas cerca de 10% da energia passa de um nível para o seguinte; a energia disponível fica pequena demais.",
+    "O predador de topo, porque o mercúrio não é eliminado e sua concentração aumenta ao longo da cadeia (magnificação trófica).",
+    "O excesso de nutrientes na água provoca proliferação de algas; sua decomposição consome o oxigênio e causa falta de oxigênio para os outros seres vivos."
+   ]
+  },
+  {
+   "tema": "Revisão: célula, metabolismo e genética",
+   "resumo": [
+    "A **célula** é a unidade dos seres vivos. As **procariontes** (bactérias) não têm núcleo; as **eucariontes** têm núcleo e organelas. A **membrana plasmática** controla a entrada e a saída de substâncias. As **mitocôndrias** fazem a **respiração celular** e os **cloroplastos** fazem a **fotossíntese**. Os **ribossomos** produzem proteínas.",
+    "A **fotossíntese** produz glicose e oxigênio a partir de gás carbônico, água e luz. A **respiração celular** usa glicose e oxigênio para produzir **ATP**, liberando gás carbônico e água. Na falta de oxigênio, algumas células fazem **fermentação**, que produz pouco ATP.",
+    "O **DNA** guarda as informações genéticas. Na **transcrição**, um trecho de DNA origina o **RNA mensageiro**; na **tradução**, os ribossomos leem os **códons** e montam a **proteína**. A **mitose** forma duas células iguais (crescimento e reparo); a **meiose** forma quatro células com metade dos cromossomos (gametas) e gera variabilidade.",
+    "Na **herança**, cada pessoa recebe um alelo de cada genitor. Lembre a **Primeira Lei de Mendel** (proporção 3:1 no cruzamento Aa × Aa), a **Segunda Lei** (9:3:3:1), as regras do **“e”** (multiplica) e do **“ou”** (soma) e a **herança ligada ao X**, mais comum em homens."
+   ],
+   "pontos": [
+    "Procariontes sem núcleo; eucariontes com núcleo.",
+    "Mitocôndria: respiração. Cloroplasto: fotossíntese. Ribossomo: proteínas.",
+    "Respiração produz ATP; fermentação produz pouco ATP.",
+    "DNA → RNA (transcrição) → proteína (tradução).",
+    "Mitose: 2 células iguais. Meiose: 4 gametas com metade dos cromossomos.",
+    "Aa × Aa = 3:1; regras do “e” e do “ou”."
+   ],
+   "prova": [
+    "Organize os processos em pares opostos: fotossíntese × respiração; mitose × meiose; transcrição × tradução.",
+    "Em genética, escreva os genótipos antes de calcular."
+   ],
+   "questoes": [
+    "Qual a função das mitocôndrias, dos cloroplastos e dos ribossomos?",
+    "Compare a fotossíntese e a respiração celular quanto aos reagentes e produtos.",
+    "Diferencie transcrição e tradução.",
+    "Compare mitose e meiose quanto ao número de células formadas e à função."
+   ],
+   "respostas": [
+    "Mitocôndrias fazem a respiração celular; cloroplastos fazem a fotossíntese; ribossomos produzem proteínas.",
+    "A fotossíntese usa gás carbônico, água e luz e produz glicose e oxigênio; a respiração usa glicose e oxigênio e produz ATP, gás carbônico e água.",
+    "Na transcrição, um trecho de DNA origina o RNA mensageiro; na tradução, os ribossomos leem os códons do RNA e montam a proteína.",
+    "A mitose forma duas células iguais, para crescimento e reparo; a meiose forma quatro células com metade dos cromossomos (gametas) e gera variabilidade."
+   ]
+  },
+  {
+   "tema": "Revisão: corpo humano e saúde",
+   "resumo": [
+    "Os sistemas do corpo trabalham de forma **integrada** para manter a **homeostase**. O **digestório** fornece nutrientes; o **respiratório** faz as trocas gasosas nos **alvéolos**; o **cardiovascular** transporta nutrientes, gases e hormônios; o **urinário** elimina resíduos, como a ureia, e regula a água.",
+    "O **sistema nervoso** controla respostas rápidas por **impulsos nervosos** e **neurotransmissores**; o **endócrino** controla respostas mais lentas e duradouras por **hormônios**, como a **insulina** (reduz a glicose no sangue) e o **ADH** (aumenta a reabsorção de água).",
+    "O **sistema imune** defende o corpo. A **vacina** provoca **imunização ativa**, com produção de anticorpos e **memória**; o **soro** traz anticorpos prontos (**imunização passiva**), de ação rápida e temporária. Antibióticos agem contra bactérias, não contra vírus.",
+    "Na **saúde coletiva**, lembre: doenças ligadas à falta de **saneamento** (esquistossomose, amebíase, leptospirose), doenças transmitidas por **vetores** (dengue, Chagas) e a importância do **SUS**, da **vacinação** e da **prevenção**. Na **esquistossomose**, larvas do verme saem de caramujos e **penetram na pele** de quem entra em água contaminada por esgoto; a prevenção é o **saneamento** e evitar essa água. Na **dengue**, a transmissão é pela picada do *Aedes aegypti*; a prevenção é **eliminar os criadouros** de água parada. Muitas questões pedem para relacionar a forma de transmissão à medida de prevenção correta."
+   ],
+   "pontos": [
+    "Sistemas integrados mantêm a homeostase.",
+    "Trocas gasosas ocorrem nos alvéolos.",
+    "Nervoso: rápido. Endócrino: lento e duradouro.",
+    "Vacina: imunização ativa e memória. Soro: passiva e rápida.",
+    "Antibióticos não agem contra vírus.",
+    "Relacione transmissão e prevenção."
+   ],
+   "prova": [
+    "Monte uma tabela: doença → agente → transmissão → prevenção.",
+    "Diferencie bem vacina (prevenção) e soro (tratamento)."
+   ],
+   "questoes": [
+    "Explique como os sistemas respiratório e cardiovascular trabalham juntos.",
+    "Compare o controle nervoso e o controle hormonal.",
+    "Diferencie vacina e soro quanto ao tipo de imunização e ao uso.",
+    "Para a esquistossomose e a dengue, indique a forma de transmissão e uma medida de prevenção."
+   ],
+   "respostas": [
+    "O respiratório faz as trocas gasosas nos alvéolos, e o cardiovascular transporta o oxigênio para as células e traz o gás carbônico de volta.",
+    "O nervoso controla respostas rápidas por impulsos nervosos e neurotransmissores; o endócrino controla respostas mais lentas e duradouras por hormônios.",
+    "A vacina provoca imunização ativa, com memória, e é usada para prevenir; o soro traz anticorpos prontos (imunização passiva), de ação rápida e temporária, e é usado para tratar.",
+    "Esquistossomose: larvas penetram na pele em água contaminada; prevenção: saneamento básico e evitar contato com essa água. Dengue: picada do Aedes aegypti; prevenção: eliminar criadouros de água parada."
+   ]
+  }
+ ]
+}

@@ -1667,5 +1667,253 @@
    "e": "Energia = potência × tempo = 5 kW × 1 h = 5 kWh.",
    "aula": "bimestre-4-8-ciencias.html#aula-18"
   }
+ ],
+ "3em-biologia-b1": [
+  {
+   "q": "Um casal Aa × Aa quer ter um filho. Qual a probabilidade de nascer uma menina aa?",
+   "o": [
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16"
+   ],
+   "a": 2,
+   "e": "Menina (1/2) e aa (1/4): pela regra do “e”, 1/2 × 1/4 = 1/8.",
+   "aula": "bimestre-1-3-biologia.html#aula-01"
+  },
+  {
+   "q": "Quantos tipos de gametas forma um indivíduo AaBbCc?",
+   "o": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "a": 2,
+   "e": "Pela fórmula 2ⁿ, com 3 pares em heterozigose: 2³ = 8.",
+   "aula": "bimestre-1-3-biologia.html#aula-02"
+  },
+  {
+   "q": "Uma mulher portadora do daltonismo tem filhos com um homem de visão normal. A probabilidade de um filho homem ser daltônico é:",
+   "o": [
+    "0%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "a": 2,
+   "e": "Os filhos homens recebem o Y do pai e um dos dois X da mãe; metade recebe o X com o alelo do daltonismo.",
+   "aula": "bimestre-1-3-biologia.html#aula-04"
+  },
+  {
+   "q": "A síndrome de Down é causada por:",
+   "o": [
+    "Deleção no cromossomo X",
+    "Trissomia do cromossomo 21",
+    "Ausência de um cromossomo X",
+    "Mutação em um único gene"
+   ],
+   "a": 1,
+   "e": "A síndrome de Down é uma trissomia do 21 (47 cromossomos), geralmente causada por não disjunção na meiose.",
+   "aula": "bimestre-1-3-biologia.html#aula-05"
+  },
+  {
+   "q": "Em uma população em equilíbrio de Hardy-Weinberg, 16% dos indivíduos são aa. A frequência do alelo a é:",
+   "o": [
+    "0,16",
+    "0,4",
+    "0,6",
+    "0,84"
+   ],
+   "a": 1,
+   "e": "q² = 0,16, então q = 0,4.",
+   "aula": "bimestre-1-3-biologia.html#aula-07"
+  }
+ ],
+ "3em-biologia-b2": [
+  {
+   "q": "Qual nome científico está escrito corretamente?",
+   "o": [
+    "Homo Sapiens",
+    "homo sapiens",
+    "Homo sapiens (em itálico)",
+    "HOMO SAPIENS"
+   ],
+   "a": 2,
+   "e": "O gênero tem inicial maiúscula, o epíteto é em minúscula e o nome vai em itálico.",
+   "aula": "bimestre-2-3-biologia.html#aula-01"
+  },
+  {
+   "q": "O cavalo e a jumenta são espécies diferentes porque:",
+   "o": [
+    "Vivem em continentes diferentes",
+    "Não conseguem cruzar",
+    "Geram a mula, que é estéril",
+    "Têm cores diferentes"
+   ],
+   "a": 2,
+   "e": "Pelo conceito biológico, espécies diferentes não geram descendentes férteis.",
+   "aula": "bimestre-2-3-biologia.html#aula-03"
+  },
+  {
+   "q": "As primeiras plantas com vasos condutores foram as:",
+   "o": [
+    "Briófitas",
+    "Pteridófitas",
+    "Gimnospermas",
+    "Angiospermas"
+   ],
+   "a": 1,
+   "e": "As pteridófitas (samambaias) foram as primeiras com xilema e floema.",
+   "aula": "bimestre-2-3-biologia.html#aula-05"
+  },
+  {
+   "q": "Após a fecundação nas angiospermas, o ovário da flor origina:",
+   "o": [
+    "A semente",
+    "O fruto",
+    "O pólen",
+    "A raiz"
+   ],
+   "a": 1,
+   "e": "O ovário origina o fruto e o óvulo origina a semente.",
+   "aula": "bimestre-2-3-biologia.html#aula-06"
+  },
+  {
+   "q": "A conquista definitiva do ambiente terrestre pelos répteis está ligada a:",
+   "o": [
+    "Brânquias e pele úmida",
+    "Ovo amniótico e pele com escamas",
+    "Penas e ossos ocos",
+    "Glândulas mamárias"
+   ],
+   "a": 1,
+   "e": "O ovo com casca e a pele seca impermeável tornaram a reprodução e a vida independentes da água.",
+   "aula": "bimestre-2-3-biologia.html#aula-11"
+  }
+ ],
+ "3em-biologia-b3": [
+  {
+   "q": "A bile, produzida pelo fígado, tem a função de:",
+   "o": [
+    "Digerir proteínas",
+    "Emulsionar gorduras",
+    "Digerir amido",
+    "Produzir insulina"
+   ],
+   "a": 1,
+   "e": "A bile quebra as gorduras em gotículas, facilitando a ação da lipase; ela não é enzima.",
+   "aula": "bimestre-3-3-biologia.html#aula-03"
+  },
+  {
+   "q": "Quando uma pessoa bebe pouca água, o hormônio ADH:",
+   "o": [
+    "Diminui e a urina fica diluída",
+    "Aumenta e mais água é reabsorvida",
+    "Para de ser produzido",
+    "Aumenta a glicose na urina"
+   ],
+   "a": 1,
+   "e": "Mais ADH faz os rins reabsorverem mais água, e a urina fica concentrada.",
+   "aula": "bimestre-3-3-biologia.html#aula-04"
+  },
+  {
+   "q": "No diabetes tipo 1, o sistema imune ataca as células do pâncreas. Esse é um exemplo de:",
+   "o": [
+    "Alergia",
+    "Doença autoimune",
+    "Imunodeficiência",
+    "Imunização passiva"
+   ],
+   "a": 1,
+   "e": "Na doença autoimune o sistema imune ataca células do próprio corpo.",
+   "aula": "bimestre-3-3-biologia.html#aula-05"
+  },
+  {
+   "q": "A principal forma de prevenção da dengue é:",
+   "o": [
+    "Tomar antibiótico",
+    "Eliminar criadouros de água parada",
+    "Evitar comer carne",
+    "Usar AAS ao primeiro sintoma"
+   ],
+   "a": 1,
+   "e": "Os ovos do Aedes aegypti se desenvolvem em água parada; sem criadouros, o ciclo é interrompido.",
+   "aula": "bimestre-3-3-biologia.html#aula-09"
+  },
+  {
+   "q": "O surgimento de bactérias resistentes a antibióticos é explicado por:",
+   "o": [
+    "O antibiótico cria a resistência nas bactérias",
+    "As bactérias resistentes já existiam e foram selecionadas",
+    "As bactérias se adaptam porque precisam",
+    "Os vírus transferem resistência"
+   ],
+   "a": 1,
+   "e": "O antibiótico mata as sensíveis e seleciona as que já eram resistentes (seleção natural).",
+   "aula": "bimestre-3-3-biologia.html#aula-11"
+  }
+ ],
+ "3em-biologia-b4": [
+  {
+   "q": "Na fermentação alcoólica feita pelas leveduras, os produtos são:",
+   "o": [
+    "Ácido lático e água",
+    "Etanol e gás carbônico",
+    "Glicose e oxigênio",
+    "Oxigênio e água"
+   ],
+   "a": 1,
+   "e": "As leveduras transformam açúcar em etanol e CO₂, que faz a massa do pão crescer.",
+   "aula": "bimestre-4-3-biologia.html#aula-01"
+  },
+  {
+   "q": "As células iPS são:",
+   "o": [
+    "Células do embrião",
+    "Células adultas reprogramadas para um estado pluripotente",
+    "Células do sangue",
+    "Células sem núcleo"
+   ],
+   "a": 1,
+   "e": "As iPS são células adultas reprogramadas, que evitam o uso de embriões.",
+   "aula": "bimestre-4-3-biologia.html#aula-02"
+  },
+  {
+   "q": "O líquen, associação entre fungo e alga em que ambos se beneficiam e dependem um do outro, é exemplo de:",
+   "o": [
+    "Comensalismo",
+    "Parasitismo",
+    "Mutualismo",
+    "Competição"
+   ],
+   "a": 2,
+   "e": "No mutualismo, as duas espécies se beneficiam e dependem uma da outra.",
+   "aula": "bimestre-4-3-biologia.html#aula-05"
+  },
+  {
+   "q": "Em um teste de medicamento, o grupo que recebe placebo serve para:",
+   "o": [
+    "Aumentar a dose",
+    "Servir de comparação e evitar o efeito das expectativas",
+    "Testar outro remédio",
+    "Substituir a revisão por pares"
+   ],
+   "a": 1,
+   "e": "O grupo controle com placebo permite comparar e evita que as expectativas influenciem os resultados.",
+   "aula": "bimestre-4-3-biologia.html#aula-07"
+  },
+  {
+   "q": "Em uma cadeia alimentar contaminada por mercúrio, a maior concentração estará:",
+   "o": [
+    "Nos produtores",
+    "Nos consumidores primários",
+    "No predador de topo",
+    "Nos decompositores, sempre"
+   ],
+   "a": 2,
+   "e": "O mercúrio se acumula e sua concentração aumenta ao longo da cadeia (magnificação trófica).",
+   "aula": "bimestre-4-3-biologia.html#aula-10"
+  }
  ]
 }

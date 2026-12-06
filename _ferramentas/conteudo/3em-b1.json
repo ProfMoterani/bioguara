@@ -1,0 +1,396 @@
+{
+"serie": "3", "turma": "3º Ano", "disciplina": "Biologia", "slug": "biologia", "bimestre": 1,
+"aulas": [
+{
+"tema": "Probabilidade em genética",
+"resumo": [
+"A genética usa a **probabilidade** para prever as chances de um descendente herdar determinada característica. Probabilidade é a razão entre o número de casos favoráveis e o número de casos possíveis. Ela pode ser escrita como fração (1/4), decimal (0,25) ou porcentagem (25%).",
+"A **regra do “e”** (regra do produto) é usada quando dois eventos independentes precisam acontecer **ao mesmo tempo**: multiplicam-se as probabilidades. Exemplo: a chance de um casal ter uma menina **e** ela ser canhota (aa), sendo os pais Aa, é 1/2 × 1/4 = 1/8.",
+"A **regra do “ou”** (regra da soma) é usada quando os eventos são **mutuamente exclusivos** e basta que um deles aconteça: somam-se as probabilidades. Exemplo: em um cruzamento Aa × Aa, a chance de o filho ser AA **ou** Aa é 1/4 + 2/4 = 3/4.",
+"Cada gestação é um **evento independente**: o resultado de um filho não altera a chance do próximo. Se um casal Aa × Aa já teve um filho aa, a chance de o segundo filho também ser aa continua sendo 1/4. Para calcular a chance de dois filhos aa, usa-se a regra do “e”: 1/4 × 1/4 = 1/16."
+],
+"pontos": [
+"Probabilidade = casos favoráveis ÷ casos possíveis.",
+"Regra do “e”: eventos simultâneos e independentes → multiplica.",
+"Regra do “ou”: eventos que se excluem → soma.",
+"A chance de nascer menino ou menina é 1/2.",
+"Cada filho é um evento independente dos anteriores."
+],
+"prova": [
+"Questões do ENEM e da Prova Paulista costumam combinar o quadro de Punnett com as regras do “e” e do “ou”. Leia com atenção: “e” indica multiplicação e “ou” indica soma.",
+"Cuidado com a armadilha “o primeiro filho já nasceu com a doença”: a chance do próximo filho não muda."
+],
+"questoes": [
+"Um casal Aa × Aa quer saber a probabilidade de ter um filho aa. Qual é essa probabilidade e como ela é obtida?",
+"Explique quando usamos a regra do “e” e quando usamos a regra do “ou”.",
+"Em um casal Aa × Aa, qual é a probabilidade de nascer uma menina aa? Mostre o cálculo.",
+"Um casal Aa × Aa teve um filho aa. Qual é a chance de o próximo filho também ser aa? Justifique."
+],
+"respostas": [
+"1/4 (25%). No quadro de Punnett, das quatro combinações (AA, Aa, aA, aa), apenas uma é aa.",
+"A regra do “e” (multiplicação) é usada quando eventos independentes precisam ocorrer ao mesmo tempo; a regra do “ou” (soma) é usada quando eventos que se excluem e basta um deles acontecer.",
+"1/2 (menina) × 1/4 (aa) = 1/8.",
+"Continua sendo 1/4, porque cada gestação é um evento independente: o resultado do filho anterior não altera a chance do próximo."
+]
+},
+{
+"tema": "Segunda Lei de Mendel na prática",
+"resumo": [
+"A **Segunda Lei de Mendel** (segregação independente) afirma que os alelos de **genes diferentes**, localizados em cromossomos diferentes, separam-se de forma independente na formação dos gametas. Assim, um indivíduo **AaBb** forma quatro tipos de gametas em igual proporção: **AB, Ab, aB e ab** (1/4 cada).",
+"O número de tipos de gametas pode ser calculado pela fórmula **2ⁿ**, em que n é o número de pares de genes em heterozigose. Um indivíduo AaBbCc (n = 3) forma 2³ = 8 tipos de gametas.",
+"No cruzamento de dois di-híbridos (AaBb × AaBb), a proporção fenotípica é **9:3:3:1**: 9/16 com as duas características dominantes, 3/16 dominante só para a primeira, 3/16 dominante só para a segunda e 1/16 com as duas recessivas.",
+"Não é preciso montar um quadro com 16 casas: basta analisar **cada gene separadamente** e multiplicar os resultados (regra do “e”). Por exemplo, a chance de um filho aabb no cruzamento AaBb × AaBb é 1/4 (aa) × 1/4 (bb) = 1/16."
+],
+"pontos": [
+"Genes em cromossomos diferentes segregam-se de modo independente.",
+"Número de gametas = 2ⁿ (n = pares em heterozigose).",
+"Di-híbrido × di-híbrido: proporção 9:3:3:1.",
+"Analise cada gene separadamente e multiplique.",
+"A Segunda Lei vale para genes não ligados."
+],
+"prova": [
+"Saiba calcular o número de gametas pela fórmula 2ⁿ e reconhecer a proporção 9:3:3:1.",
+"Em vez de montar quadros grandes, separe os genes e use a regra do “e”."
+],
+"questoes": [
+"O que afirma a Segunda Lei de Mendel?",
+"Quantos e quais tipos de gametas forma um indivíduo AaBb?",
+"Quantos tipos de gametas forma um indivíduo AaBbCcDD? Explique o cálculo.",
+"No cruzamento AaBb × AaBb, qual é a probabilidade de nascer um descendente aabb? Mostre o raciocínio."
+],
+"respostas": [
+"Que os alelos de genes diferentes, localizados em cromossomos diferentes, se separam de forma independente na formação dos gametas.",
+"Quatro tipos, em igual proporção: AB, Ab, aB e ab.",
+"8 tipos. Pela fórmula 2ⁿ, só contam os pares em heterozigose (Aa, Bb, Cc): n = 3, então 2³ = 8. O par DD é homozigoto e não aumenta o número de gametas.",
+"1/16. Analisando cada gene separadamente: aa tem chance 1/4 e bb tem chance 1/4; pela regra do “e”, 1/4 × 1/4 = 1/16."
+]
+},
+{
+"tema": "Interação gênica",
+"resumo": [
+"Na **interação gênica**, dois ou mais pares de genes atuam juntos para determinar **uma única característica**. Isso explica fenótipos que não seguem as proporções simples de Mendel.",
+"Na **epistasia**, um gene (epistático) **inibe** a manifestação de outro gene (hipostático). Em cães labradores, o gene B determina pelo preto (B_) ou marrom (bb), mas o gene E controla a deposição do pigmento: cães **ee** são dourados, qualquer que seja o gene B. No cruzamento BbEe × BbEe a proporção é **9 pretos : 3 marrons : 4 dourados**.",
+"Na **herança quantitativa** (poligênica), vários genes têm **efeito aditivo**: cada alelo efetivo acrescenta um pouco à característica. O resultado é uma **variação contínua**, com muitos fenótipos intermediários. São exemplos a **cor da pele**, a **altura** e o **peso** em seres humanos.",
+"Na herança quantitativa, o número de fenótipos possíveis é igual ao **número de alelos envolvidos + 1**. Com 2 pares de genes (4 alelos), há 5 fenótipos. Além dos genes, o **ambiente** também influencia: a altura depende da alimentação e a cor da pele, da exposição ao Sol."
+],
+"pontos": [
+"Interação gênica: vários genes determinam uma característica.",
+"Epistasia: um gene inibe a expressão de outro.",
+"Labradores: 9 pretos : 3 marrons : 4 dourados.",
+"Herança quantitativa: efeito aditivo e variação contínua.",
+"Nº de fenótipos = nº de alelos + 1.",
+"O ambiente também influencia as características quantitativas."
+],
+"prova": [
+"Reconheça proporções diferentes de 9:3:3:1 (como 9:3:4) como sinal de interação gênica.",
+"Características com muitos fenótipos intermediários, como altura e cor da pele, indicam herança quantitativa."
+],
+"questoes": [
+"O que é interação gênica?",
+"Explique o que é epistasia usando o exemplo da cor dos labradores.",
+"Por que a cor da pele humana apresenta tantas tonalidades?",
+"Em uma herança quantitativa com 3 pares de genes, quantos fenótipos diferentes são possíveis? Explique."
+],
+"respostas": [
+"É quando dois ou mais pares de genes atuam juntos para determinar uma única característica.",
+"Epistasia é quando um gene inibe a manifestação de outro. Nos labradores, o gene B define pelo preto ou marrom, mas cães ee são dourados qualquer que seja o gene B, porque o gene E controla a deposição do pigmento.",
+"Porque é uma herança quantitativa: vários genes têm efeito aditivo, gerando variação contínua com muitos fenótipos intermediários; a exposição ao Sol também influencia.",
+"7 fenótipos. Três pares de genes têm 6 alelos, e o número de fenótipos é o número de alelos + 1."
+]
+},
+{
+"tema": "Herança ligada ao sexo",
+"resumo": [
+"Na espécie humana, o sexo biológico é determinado pelos **cromossomos sexuais**: geralmente pessoas **XX** têm sexo feminino e pessoas **XY**, masculino. O cromossomo **X** é grande e tem muitos genes; o **Y** é pequeno e tem poucos genes, como o **SRY**, que desencadeia o desenvolvimento dos testículos.",
+"Na **herança ligada ao X**, o gene está em uma região do X sem correspondente no Y. Como os homens têm **um só X**, basta um alelo recessivo para a característica se manifestar (são **hemizigotos**). As mulheres precisam de dois alelos recessivos; com um só, são **portadoras**.",
+"Dois exemplos são o **daltonismo** (dificuldade de distinguir cores, como verde e vermelho) e a **hemofilia A** (deficiência na coagulação do sangue). Por isso essas condições são **muito mais frequentes em homens**.",
+"O homem recebe o X sempre da **mãe** e passa o X para todas as **filhas** e o Y para todos os **filhos**. Assim, um pai daltônico não transmite o daltonismo aos filhos homens, mas todas as suas filhas serão pelo menos portadoras. Exemplo: mãe portadora (XᴰXᵈ) × pai normal (XᴰY) → 50% dos filhos homens serão daltônicos e 50% das filhas serão portadoras."
+],
+"pontos": [
+"XX: geralmente sexo feminino; XY: masculino.",
+"Genes ligados ao X: homens precisam de um só alelo recessivo.",
+"Mulheres com um alelo recessivo são portadoras.",
+"Daltonismo e hemofilia são mais comuns em homens.",
+"O pai passa o X às filhas e o Y aos filhos."
+],
+"prova": [
+"Monte os cruzamentos escrevendo o alelo junto ao X (Xᴰ, Xᵈ) e lembre que o Y não tem o alelo.",
+"Cai muito: “filho homem daltônico herdou o gene da mãe”."
+],
+"questoes": [
+"Por que doenças recessivas ligadas ao X são mais comuns em homens?",
+"O que significa uma mulher ser portadora do daltonismo?",
+"Um pai daltônico pode transmitir o daltonismo ao filho homem? Justifique.",
+"Uma mulher portadora do daltonismo tem filhos com um homem de visão normal. Qual a probabilidade de um filho homem ser daltônico?"
+],
+"respostas": [
+"Porque os homens têm um só X: basta um alelo recessivo para a característica se manifestar, enquanto as mulheres precisam de dois.",
+"Que ela tem um alelo do daltonismo e um alelo normal: não manifesta a condição, mas pode transmiti-la aos filhos.",
+"Não. O pai passa o Y para os filhos homens; o X, que carrega o gene, vai apenas para as filhas.",
+"50%. Os filhos homens recebem o Y do pai e um dos dois X da mãe; metade recebe o Xᵈ e será daltônica."
+]
+},
+{
+"tema": "Alterações cromossômicas",
+"resumo": [
+"As **alterações cromossômicas** são mudanças no **número** ou na **estrutura** dos cromossomos. Elas atingem muitos genes ao mesmo tempo e costumam ter efeitos importantes no organismo.",
+"As **alterações numéricas** (aneuploidias) geralmente surgem por **não disjunção** na meiose: um par de cromossomos não se separa, e o gameta fica com um cromossomo a mais ou a menos. Exemplos: **síndrome de Down** (trissomia do 21: 47 cromossomos), **síndrome de Turner** (45, X0: um único X) e **síndrome de Klinefelter** (47, XXY).",
+"As **alterações estruturais** mudam a forma do cromossomo: **deleção** (perda de um pedaço), **duplicação** (pedaço repetido), **inversão** (pedaço invertido) e **translocação** (pedaço trocado entre cromossomos diferentes).",
+"O **cariótipo** é o conjunto de cromossomos de uma célula, organizado por tamanho e forma. Ele permite diagnosticar alterações cromossômicas. O risco de não disjunção aumenta com a **idade materna**, por isso o acompanhamento pré-natal é importante. Pessoas com síndromes cromossômicas têm direito a inclusão, educação e cuidado de saúde adequados."
+],
+"pontos": [
+"Alterações numéricas: cromossomos a mais ou a menos.",
+"Não disjunção na meiose é a principal causa.",
+"Down: trissomia do 21. Turner: 45, X0. Klinefelter: 47, XXY.",
+"Estruturais: deleção, duplicação, inversão e translocação.",
+"Cariótipo permite o diagnóstico.",
+"O risco aumenta com a idade materna."
+],
+"prova": [
+"Saiba ler um cariótipo e identificar a alteração (ex.: três cromossomos 21).",
+"Relacione a origem das aneuploidias à não disjunção na meiose."
+],
+"questoes": [
+"O que é não disjunção e qual sua consequência?",
+"Diferencie as síndromes de Down, Turner e Klinefelter quanto ao cariótipo.",
+"O que é um cariótipo e para que serve?",
+"Cite e explique duas alterações cromossômicas estruturais."
+],
+"respostas": [
+"É quando um par de cromossomos não se separa na meiose; o gameta fica com um cromossomo a mais ou a menos, o que pode originar uma aneuploidia.",
+"Down: trissomia do 21 (47 cromossomos). Turner: 45, X0 (um único X). Klinefelter: 47, XXY.",
+"É o conjunto de cromossomos de uma célula, organizado por tamanho e forma; serve para diagnosticar alterações cromossômicas.",
+"Exemplos: deleção (perda de um pedaço do cromossomo) e translocação (pedaço trocado entre cromossomos diferentes). Também duplicação e inversão."
+]
+},
+{
+"tema": "Mutações gênicas",
+"resumo": [
+"**Mutação** é qualquer alteração na sequência de bases do DNA. As **mutações gênicas** atingem um único gene e podem ocorrer por **substituição**, **inserção** ou **deleção** de bases.",
+"As mutações podem ser **espontâneas**, por erros na duplicação do DNA, ou **induzidas** por agentes **mutagênicos**: radiação ultravioleta, raios X, substâncias químicas da fumaça do cigarro e alguns vírus.",
+"Os efeitos variam. Uma **mutação silenciosa** não muda o aminoácido. Uma **substituição** pode trocar um aminoácido, como na **anemia falciforme**, em que uma única troca de base altera a hemoglobina e deixa as hemácias em forma de foice. Inserções e deleções podem deslocar a leitura dos códons e mudar toda a proteína.",
+"Mutações em **células somáticas** afetam só o indivíduo e podem levar ao câncer; mutações em **células germinativas** podem ser transmitidas aos filhos. As mutações também são a **fonte original da variabilidade genética**, essencial para a evolução."
+],
+"pontos": [
+"Mutação = alteração na sequência de bases do DNA.",
+"Tipos: substituição, inserção e deleção.",
+"Agentes mutagênicos: UV, raios X, substâncias químicas.",
+"Anemia falciforme: troca de uma base altera a hemoglobina.",
+"Somáticas não passam aos filhos; germinativas podem passar.",
+"Mutações geram variabilidade para a evolução."
+],
+"prova": [
+"Relacione a mudança no DNA → mRNA → aminoácido → proteína → fenótipo.",
+"Lembre que nem toda mutação é prejudicial."
+],
+"questoes": [
+"O que é uma mutação gênica e quais são seus tipos?",
+"Cite dois agentes mutagênicos.",
+"Explique como uma única troca de base causa a anemia falciforme.",
+"Por que as mutações são importantes para a evolução?"
+],
+"respostas": [
+"É uma alteração na sequência de bases de um gene. Pode ocorrer por substituição, inserção ou deleção de bases.",
+"Radiação ultravioleta e raios X. Também substâncias químicas da fumaça do cigarro e alguns vírus.",
+"A troca de uma base muda um aminoácido da hemoglobina; a proteína alterada deixa as hemácias em forma de foice.",
+"Porque são a fonte original da variabilidade genética, sobre a qual a seleção natural atua."
+]
+},
+{
+"tema": "Genética de populações",
+"resumo": [
+"A **genética de populações** estuda as **frequências dos alelos** em uma população e como elas mudam ao longo das gerações. Quando essas frequências mudam, dizemos que a população está **evoluindo**.",
+"O princípio de **Hardy-Weinberg** afirma que, em uma população em **equilíbrio**, as frequências não mudam. Se p é a frequência do alelo A e q a do alelo a, então **p + q = 1**, e as frequências dos genótipos são **AA = p²**, **Aa = 2pq** e **aa = q²**.",
+"O equilíbrio só ocorre em condições ideais: população muito grande, cruzamentos ao acaso, ausência de **mutação**, de **migração** e de **seleção natural**. Na natureza essas condições raramente acontecem, por isso o modelo serve para **detectar** quando a evolução está ocorrendo.",
+"Exemplo: se 16% de uma população é aa, então q² = 0,16 e q = 0,4. Assim p = 0,6, e a frequência de heterozigotos (portadores) é 2pq = 2 × 0,6 × 0,4 = 0,48 (48%)."
+],
+"pontos": [
+"Evolução = mudança nas frequências alélicas.",
+"p + q = 1.",
+"AA = p², Aa = 2pq, aa = q².",
+"Equilíbrio exige população grande, cruzamentos ao acaso e ausência de mutação, migração e seleção.",
+"O modelo ajuda a identificar quando há evolução."
+],
+"prova": [
+"Comece sempre pelo recessivo: a frequência de aa é q², então q = raiz quadrada de aa.",
+"Saiba citar as condições do equilíbrio de Hardy-Weinberg."
+],
+"questoes": [
+"O que estuda a genética de populações?",
+"Quais condições são necessárias para uma população estar em equilíbrio de Hardy-Weinberg?",
+"Em uma população em equilíbrio, 9% dos indivíduos são aa. Qual a frequência do alelo a e do alelo A?",
+"Na mesma população, qual a porcentagem de heterozigotos? Mostre o cálculo."
+],
+"respostas": [
+"As frequências dos alelos em uma população e como elas mudam ao longo das gerações.",
+"População muito grande, cruzamentos ao acaso e ausência de mutação, migração e seleção natural.",
+"q² = 0,09, então q = 0,3 (30%); p = 1 − 0,3 = 0,7 (70%).",
+"2pq = 2 × 0,7 × 0,3 = 0,42, ou seja, 42%."
+]
+},
+{
+"tema": "Epigenética: genes e ambiente",
+"resumo": [
+"A **epigenética** estuda mudanças na **expressão dos genes** que **não alteram a sequência do DNA**. Elas funcionam como interruptores que ligam ou desligam genes.",
+"Dois mecanismos importantes são a **metilação do DNA**, em que grupos metil se ligam ao DNA e geralmente **silenciam** o gene, e as **modificações nas histonas**, que deixam o DNA mais compactado (menos expresso) ou mais solto (mais expresso).",
+"Fatores do ambiente e do estilo de vida podem alterar essas marcas: **alimentação**, **estresse**, **tabagismo**, **poluição** e **atividade física**. Por isso **gêmeos idênticos**, com o mesmo DNA, podem ficar diferentes ao longo da vida e ter riscos diferentes de doenças.",
+"Algumas marcas epigenéticas podem ser mantidas nas divisões celulares e, em certos casos, passar de uma geração para outra. A epigenética mostra que o fenótipo resulta da **interação entre genótipo e ambiente**, e não apenas dos genes."
+],
+"pontos": [
+"Epigenética: muda a expressão sem mudar a sequência do DNA.",
+"Metilação do DNA geralmente silencia genes.",
+"Modificações nas histonas alteram a compactação do DNA.",
+"Ambiente e hábitos alteram marcas epigenéticas.",
+"Gêmeos idênticos podem ficar diferentes com o tempo.",
+"Fenótipo = genótipo + ambiente."
+],
+"prova": [
+"Diferencie mutação (muda a sequência) de alteração epigenética (muda a expressão).",
+"Use gêmeos idênticos como exemplo de influência do ambiente."
+],
+"questoes": [
+"O que é epigenética?",
+"Diferencie uma mutação de uma alteração epigenética.",
+"Por que gêmeos idênticos podem desenvolver diferenças ao longo da vida?",
+"Cite três fatores do ambiente ou do estilo de vida que podem alterar marcas epigenéticas."
+],
+"respostas": [
+"É o estudo das mudanças na expressão dos genes que não alteram a sequência do DNA.",
+"A mutação altera a sequência de bases do DNA; a alteração epigenética muda apenas a expressão dos genes, por exemplo pela metilação, sem mudar a sequência.",
+"Porque, mesmo com o mesmo DNA, ambiente e estilo de vida diferentes alteram as marcas epigenéticas e a expressão dos genes.",
+"Alimentação, estresse e tabagismo. Também poluição e atividade física."
+]
+},
+{
+"tema": "Genoma humano e medicina personalizada",
+"resumo": [
+"O **Projeto Genoma Humano**, concluído em 2003, sequenciou os cerca de **3 bilhões de pares de bases** do DNA humano. Descobriu-se que temos aproximadamente **20 mil genes** codificadores de proteínas e que eles ocupam uma pequena parte do genoma.",
+"Duas pessoas quaisquer compartilham cerca de **99,9%** da sequência do DNA. As pequenas diferenças, como os **SNPs** (variações de uma única base), ajudam a explicar diferenças em características, riscos de doenças e respostas a medicamentos.",
+"A **medicina personalizada** (ou de precisão) usa informações genéticas para escolher tratamentos mais adequados a cada pessoa. A **farmacogenética** estuda como os genes influenciam a resposta aos remédios. Alguns tipos de câncer, por exemplo, são tratados com medicamentos dirigidos a mutações específicas do tumor.",
+"Os **testes genéticos** podem diagnosticar doenças, identificar portadores e orientar famílias no **aconselhamento genético**. Mas ter uma variante de risco **não significa** que a pessoa terá a doença, porque o ambiente e outros genes também influenciam."
+],
+"pontos": [
+"O genoma humano tem cerca de 3 bilhões de pares de bases.",
+"Temos cerca de 20 mil genes codificadores de proteínas.",
+"Humanos compartilham cerca de 99,9% do DNA.",
+"Medicina personalizada usa dados genéticos no tratamento.",
+"Farmacogenética: genes e resposta a medicamentos.",
+"Variante de risco não é certeza de doença."
+],
+"prova": [
+"Interprete textos sobre testes genéticos com cuidado: risco aumentado não é diagnóstico.",
+"Relacione o genoma às aplicações em saúde e às questões éticas."
+],
+"questoes": [
+"O que foi o Projeto Genoma Humano e o que ele revelou?",
+"Se os seres humanos compartilham 99,9% do DNA, o que explica parte das diferenças entre as pessoas?",
+"O que é medicina personalizada? Dê um exemplo.",
+"Por que ter uma variante genética de risco não significa ter certeza de desenvolver a doença?"
+],
+"respostas": [
+"Foi o sequenciamento dos cerca de 3 bilhões de pares de bases do DNA humano, concluído em 2003. Revelou que temos cerca de 20 mil genes codificadores de proteínas, que ocupam uma pequena parte do genoma.",
+"Pequenas variações, como os SNPs (variações de uma única base), que influenciam características, riscos de doenças e respostas a remédios.",
+"É o uso de informações genéticas para escolher o tratamento mais adequado a cada pessoa. Exemplo: remédios dirigidos a mutações específicas de um tumor.",
+"Porque o ambiente e outros genes também influenciam o aparecimento da doença."
+]
+},
+{
+"tema": "DNA forense e testes de paternidade",
+"resumo": [
+"A **identificação humana pelo DNA** compara regiões do genoma que variam muito entre as pessoas, chamadas **STRs** (repetições curtas em sequência). O número de repetições em várias dessas regiões forma um **perfil genético** praticamente único, exceto para gêmeos idênticos.",
+"Para obter o perfil, o DNA é extraído de sangue, saliva, cabelo com raiz ou outras células. Como a amostra costuma ser pequena, usa-se a **PCR** (reação em cadeia da polimerase), que **multiplica** trechos específicos do DNA. Depois, a **eletroforese** separa os fragmentos por tamanho, formando bandas.",
+"No **teste de paternidade**, cada pessoa recebe metade do material genético da mãe e metade do pai. Por isso, **toda banda do filho que não veio da mãe precisa estar presente no suposto pai**. Se faltar, ele é excluído como pai biológico.",
+"Na área criminal, o perfil de uma amostra da cena é comparado com o de suspeitos ou com **bancos de perfis genéticos**. Essas aplicações exigem cuidados éticos: **consentimento**, **privacidade** dos dados genéticos e controle de qualidade para evitar contaminação e erros."
+],
+"pontos": [
+"STRs variam muito entre pessoas e formam o perfil genético.",
+"PCR multiplica trechos de DNA.",
+"Eletroforese separa fragmentos por tamanho.",
+"Filho: metade das bandas da mãe e metade do pai.",
+"Bancos de DNA exigem cuidados com privacidade."
+],
+"prova": [
+"Saiba interpretar um gel de eletroforese: identifique as bandas da mãe no filho e verifique se as restantes estão no suposto pai.",
+"Relacione PCR e eletroforese às suas funções."
+],
+"questoes": [
+"Por que as regiões STR são usadas na identificação humana?",
+"Qual é a função da PCR e da eletroforese na análise de DNA?",
+"Em um teste de paternidade, como se conclui se um homem pode ou não ser o pai biológico?",
+"Cite dois cuidados éticos no uso de bancos de perfis genéticos."
+],
+"respostas": [
+"Porque variam muito entre as pessoas: o número de repetições em várias regiões forma um perfil genético praticamente único.",
+"A PCR multiplica trechos específicos do DNA de amostras pequenas; a eletroforese separa os fragmentos por tamanho, formando bandas.",
+"As bandas do filho que não vieram da mãe precisam estar todas no suposto pai; se faltar alguma, ele é excluído como pai biológico.",
+"Consentimento e privacidade dos dados genéticos. Também controle de qualidade para evitar contaminação e erros."
+]
+},
+{
+"tema": "Aconselhamento genético e bioética",
+"resumo": [
+"O **aconselhamento genético** é um atendimento em que profissionais de saúde explicam a uma pessoa ou família os **riscos de doenças hereditárias**, como elas são herdadas, as opções de exames e de cuidados. Ele é indicado, por exemplo, quando há casos de doença genética na família ou **casamento entre parentes**.",
+"O aconselhamento usa **heredogramas**, cálculos de probabilidade e testes genéticos. A decisão final é sempre da pessoa ou do casal: o profissional informa e apoia, **sem impor** escolhas. Esse respeito à decisão é o princípio da **autonomia**.",
+"O **Teste do Pezinho**, oferecido pelo SUS a todos os recém-nascidos, detecta doenças como a **fenilcetonúria**, a **anemia falciforme** e o **hipotireoidismo congênito**. Na fenilcetonúria, uma dieta pobre em fenilalanina, iniciada cedo, evita danos ao sistema nervoso.",
+"As informações genéticas são **sensíveis**: podem revelar riscos para toda a família e não devem ser usadas para **discriminar** pessoas, por exemplo em empregos ou planos de saúde. No Brasil, a **Lei Geral de Proteção de Dados (LGPD)** classifica dados genéticos como dados pessoais sensíveis."
+],
+"pontos": [
+"Aconselhamento genético informa riscos e opções.",
+"Usa heredogramas, probabilidades e testes.",
+"A decisão é da pessoa ou da família (autonomia).",
+"Teste do Pezinho detecta doenças tratáveis precocemente.",
+"Dados genéticos são sensíveis (LGPD).",
+"Informação genética não pode ser usada para discriminar."
+],
+"prova": [
+"Relacione a genética às decisões éticas: autonomia, privacidade e não discriminação.",
+"Lembre o exemplo da fenilcetonúria: diagnóstico precoce + dieta evitam danos."
+],
+"questoes": [
+"O que é aconselhamento genético e quando ele é indicado?",
+"Por que se diz que a decisão final no aconselhamento é da pessoa ou da família?",
+"Qual é a importância do Teste do Pezinho? Dê um exemplo.",
+"Por que os dados genéticos são considerados sensíveis?"
+],
+"respostas": [
+"É um atendimento em que profissionais explicam os riscos de doenças hereditárias, como são herdadas e as opções de exames e cuidados. É indicado quando há doença genética na família ou casamento entre parentes.",
+"Por causa do princípio da autonomia: o profissional informa e apoia, sem impor escolhas.",
+"Detecta cedo doenças tratáveis. Exemplo: na fenilcetonúria, a dieta pobre em fenilalanina iniciada cedo evita danos ao sistema nervoso.",
+"Porque revelam riscos para a pessoa e toda a família e podem ser usados para discriminar, por exemplo em empregos ou planos de saúde; a LGPD os classifica como sensíveis."
+]
+},
+{
+"tema": "Revisão de genética: resolvendo problemas",
+"resumo": [
+"Para resolver problemas de genética, siga um roteiro: **1)** identifique qual característica é dominante e qual é recessiva; **2)** escreva os genótipos que já são conhecidos; **3)** descubra os genótipos que faltam pelos filhos ou pais; **4)** monte o cruzamento; **5)** aplique as regras do “e” e do “ou”.",
+"Pistas úteis: pais com o mesmo fenótipo que têm um filho diferente indicam que esse filho é **recessivo** e os pais são **heterozigotos**. Indivíduos com fenótipo recessivo são sempre **homozigotos** (aa).",
+"Fique atento ao tipo de herança: proporções **3:1** e **1:2:1** indicam um gene com dominância completa ou incompleta; **9:3:3:1** indica dois genes independentes; proporções como **9:3:4** sugerem **epistasia**; características mais comuns em homens e passadas pela mãe sugerem **herança ligada ao X**.",
+"Por fim, **confira** se o resultado faz sentido: probabilidades nunca passam de 1 (100%) e as proporções devem somar o total de combinações."
+],
+"pontos": [
+"Identifique dominante e recessivo primeiro.",
+"Fenótipo recessivo = homozigoto recessivo.",
+"Pais iguais com filho diferente → pais heterozigotos.",
+"3:1, 9:3:3:1 e 9:3:4 indicam tipos diferentes de herança.",
+"Mais comum em homens e passada pela mãe → ligada ao X.",
+"Confira se o resultado faz sentido."
+],
+"prova": [
+"Nas provas, sublinhe as palavras-chave do enunciado (“e”, “ou”, “menino”, “portador”) antes de calcular.",
+"Escreva os genótipos de todos os indivíduos antes de responder."
+],
+"questoes": [
+"Dois pais de pigmentação normal tiveram um filho albino (característica recessiva). Quais são os genótipos dos pais? Justifique.",
+"Qual é o genótipo de qualquer pessoa com fenótipo recessivo?",
+"Que tipo de herança sugere uma proporção fenotípica 9:3:4?",
+"Uma característica aparece quase só em homens e é transmitida por mães que não a manifestam. Que tipo de herança é provável?"
+],
+"respostas": [
+"Os dois são heterozigotos (Aa), porque pais com o mesmo fenótipo que têm um filho diferente indicam que o filho é recessivo (aa) e que cada pai tem um alelo recessivo.",
+"Homozigoto recessivo (aa).",
+"Epistasia (interação gênica).",
+"Herança recessiva ligada ao cromossomo X."
+]
+}
+]
+}

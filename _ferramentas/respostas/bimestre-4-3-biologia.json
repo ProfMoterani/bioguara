@@ -1,0 +1,74 @@
+{
+ "aula-01": [
+  "É o uso de seres vivos, células ou suas moléculas para produzir bens e serviços. Exemplo clássico: pão, queijo, iogurte ou vinho feitos com microrganismos.",
+  "Porque as leveduras fazem fermentação alcoólica e liberam gás carbônico, que forma bolhas na massa.",
+  "A alcoólica produz etanol e gás carbônico; a lática produz ácido lático.",
+  "Insulina e vacinas. Também hormônio do crescimento e enzimas para sabão em pó."
+ ],
+ "aula-02": [
+  "São células não especializadas capazes de se multiplicar e de se diferenciar em outros tipos celulares.",
+  "As embrionárias vêm do embrião inicial e são pluripotentes; as adultas existem em tecidos como a medula óssea e têm capacidade mais limitada.",
+  "São células adultas reprogramadas para um estado pluripotente. Evitam o uso de embriões e, obtidas do próprio paciente, reduzem o risco de rejeição.",
+  "Porque, além do transplante de medula óssea, a maioria das terapias ainda está em pesquisa, sem comprovação científica."
+ ],
+ "aula-03": [
+  "É o acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer outras necessidades.",
+  "Por causa da desigualdade, da pobreza e do desperdício: cerca de um terço dos alimentos é perdido ou desperdiçado.",
+  "Exemplos: sistemas agroflorestais, plantio direto e controle biológico. O plantio direto não revolve o solo e mantém a palha, protegendo-o da erosão.",
+  "Ela produz grande parte dos alimentos consumidos no Brasil, e políticas como a compra para a merenda escolar fortalecem pequenos produtores e a alimentação saudável."
+ ],
+ "aula-04": [
+  "Reconhece que a saúde humana, a saúde animal e a saúde do ambiente estão interligadas.",
+  "É quando uma doença infecciosa se espalha por vários países e continentes. Exemplo: covid-19. Também a gripe espanhola.",
+  "Desmatamento, comércio de animais silvestres e viagens internacionais. Também criação intensiva de animais e urbanização acelerada.",
+  "Porque o desmatamento aproxima pessoas de animais silvestres que carregam agentes de doenças; conservar reduz esse contato."
+ ],
+ "aula-05": [
+  "Nas harmônicas nenhum ser vivo é prejudicado; nas desarmônicas pelo menos um é prejudicado.",
+  "Porque o fungo e a alga se beneficiam e dependem um do outro.",
+  "Na predação, um animal mata e come outro; no parasitismo, o parasita vive no hospedeiro e o prejudica, geralmente sem matá-lo logo.",
+  "Os predadores controlam as populações de presas; sem eles, as presas aumentam demais e desequilibram o ambiente."
+ ],
+ "aula-06": [
+  "É a união de Biologia, computação e estatística para analisar grandes volumes de dados biológicos. É necessária porque os genomas têm bilhões de bases, impossíveis de analisar sem computadores.",
+  "Permitiu identificar rapidamente novas variantes do vírus.",
+  "A previsão da estrutura tridimensional das proteínas a partir da sequência de aminoácidos.",
+  "Os resultados dependem da qualidade dos dados e precisam ser confirmados por experimentos. Também há questões de privacidade dos dados."
+ ],
+ "aula-07": [
+  "A variável independente é o que o pesquisador altera; a dependente é o resultado medido.",
+  "O grupo controle não recebe o tratamento e serve de comparação; o placebo, uma substância sem efeito, evita que as expectativas influenciem os resultados.",
+  "Duas coisas podem variar juntas sem que uma cause a outra: vendas de sorvete e afogamentos aumentam no verão, mas a causa comum é o calor.",
+  "Porque outros especialistas avaliam o estudo antes da publicação e outros grupos confirmam os resultados, o que aumenta a confiabilidade."
+ ],
+ "aula-08": [
+  "É a capacidade do sistema nervoso de formar, fortalecer ou enfraquecer sinapses de acordo com as experiências.",
+  "Porque a consolidação das memórias, que as leva para a memória de longo prazo, ocorre em grande parte durante o sono.",
+  "Prática de recuperação: tentar lembrar, fazer questões e flashcards em vez de só reler. Repetição espaçada: revisar em intervalos crescentes.",
+  "Porque divide a atenção, e a atenção é necessária para aprender."
+ ],
+ "aula-09": [
+  "Exemplos: enfermagem (saúde), engenharia ambiental (ambiente) e agronomia (agropecuária). Também biotecnologia (tecnologia).",
+  "O SISU oferece vagas em universidades públicas; o ProUni oferece bolsas em instituições privadas; o FIES é um financiamento estudantil. Todos usam a nota do ENEM.",
+  "Permite entrar mais cedo no mercado de trabalho.",
+  "Pesquisar as profissões e conversar com profissionais. Também conhecer a rotina e o mercado e planejar metas."
+ ],
+ "aula-10": [
+  "Porque a energia segue em um só sentido e diminui a cada nível, perdida como calor, enquanto os elementos químicos são reciclados nos ciclos biogeoquímicos pelos decompositores.",
+  "Porque apenas cerca de 10% da energia passa de um nível para o seguinte; a energia disponível fica pequena demais.",
+  "O predador de topo, porque o mercúrio não é eliminado e sua concentração aumenta ao longo da cadeia (magnificação trófica).",
+  "O excesso de nutrientes na água provoca proliferação de algas; sua decomposição consome o oxigênio e causa falta de oxigênio para os outros seres vivos."
+ ],
+ "aula-11": [
+  "Mitocôndrias fazem a respiração celular; cloroplastos fazem a fotossíntese; ribossomos produzem proteínas.",
+  "A fotossíntese usa gás carbônico, água e luz e produz glicose e oxigênio; a respiração usa glicose e oxigênio e produz ATP, gás carbônico e água.",
+  "Na transcrição, um trecho de DNA origina o RNA mensageiro; na tradução, os ribossomos leem os códons do RNA e montam a proteína.",
+  "A mitose forma duas células iguais, para crescimento e reparo; a meiose forma quatro células com metade dos cromossomos (gametas) e gera variabilidade."
+ ],
+ "aula-12": [
+  "O respiratório faz as trocas gasosas nos alvéolos, e o cardiovascular transporta o oxigênio para as células e traz o gás carbônico de volta.",
+  "O nervoso controla respostas rápidas por impulsos nervosos e neurotransmissores; o endócrino controla respostas mais lentas e duradouras por hormônios.",
+  "A vacina provoca imunização ativa, com memória, e é usada para prevenir; o soro traz anticorpos prontos (imunização passiva), de ação rápida e temporária, e é usado para tratar.",
+  "Esquistossomose: larvas penetram na pele em água contaminada; prevenção: saneamento básico e evitar contato com essa água. Dengue: picada do Aedes aegypti; prevenção: eliminar criadouros de água parada."
+ ]
+}
