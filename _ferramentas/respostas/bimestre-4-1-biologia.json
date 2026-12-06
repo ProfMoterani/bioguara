@@ -1,0 +1,74 @@
+{
+"aula-01": [
+ "Membrana plasmática, citoplasma, material genético e ribossomos.",
+ "Nas procariontes o material genético fica no citoplasma (nucleoide); nas eucariontes fica no núcleo, delimitado pela carioteca.",
+ "Porque os ribossomos estão presentes em todas as células, procariontes e eucariontes.",
+ "Procarionte, porque não tem núcleo delimitado por membrana."
+],
+"aula-02": [
+ "Que ela controla a entrada e a saída de substâncias, deixando passar umas e outras não.",
+ "Na difusão simples os solutos atravessam a membrana diretamente; na facilitada, proteínas ajudam; na osmose é a água que passa, do meio menos concentrado para o mais concentrado.",
+ "Porque transporta substâncias contra o gradiente de concentração.",
+ "Transporte ativo, porque ocorre contra o gradiente de concentração e exige energia."
+],
+"aula-03": [
+ "São unicelulares, procariontes, têm material genético no citoplasma e ribossomos e, geralmente, parede celular.",
+ "Cocos são arredondados, bacilos têm forma de bastão e vibriões são curvados.",
+ "Aeróbias precisam de oxigênio; anaeróbias obrigatórias vivem só sem oxigênio; facultativas vivem com ou sem oxigênio.",
+ "Que são anaeróbias obrigatórias: só se desenvolvem sem oxigênio."
+],
+"aula-04": [
+ "São eucariontes, heterotróficos, têm parede celular de quitina e podem ser unicelulares ou pluricelulares.",
+ "O fungo libera enzimas sobre o substrato, que quebram moléculas grandes em menores, depois absorvidas.",
+ "Hifa é cada estrutura filamentosa; micélio é a rede formada pelas hifas.",
+ "Porque decompõem a matéria orgânica e devolvem nutrientes ao ambiente."
+],
+"aula-05": [
+ "Na fabricação de pães e bebidas e na produção de etanol.",
+ "É o uso de organismos para reduzir contaminantes no ambiente.",
+ "Porque as enzimas liberadas decompõem moléculas complexas, como herbicidas e alguns plásticos.",
+ "Produção de alimentos e proteínas alternativas e de substâncias farmacêuticas, como antimicrobianos. Também a biorremediação."
+],
+"aula-06": [
+ "A mecânica fragmenta fisicamente o alimento; a química usa principalmente enzimas.",
+ "Capturam partículas da água, e a digestão ocorre dentro das células.",
+ "O incompleto tem uma única abertura; o completo tem boca e ânus.",
+ "O estômago inicia a digestão; o intestino delgado absorve a maior parte dos nutrientes; o intestino grosso absorve água e forma as fezes."
+],
+"aula-07": [
+ "Na aberta, o líquido sai dos vasos e banha os tecidos; na fechada, o sangue permanece dentro dos vasos.",
+ "Na simples, o sangue passa uma vez pelo coração a cada circuito; na dupla, passa duas vezes.",
+ "Na completa não há mistura entre sangue rico em O₂ e rico em CO₂; na incompleta há mistura.",
+ "Porque artéria é o vaso que leva sangue para fora do coração; as artérias pulmonares levam sangue pobre em oxigênio."
+],
+"aula-08": [
+ "A celular são reações que liberam energia nas células; a fisiológica é a troca de gases entre o organismo e o ambiente.",
+ "Porque os gases atravessam as superfícies respiratórias por difusão.",
+ "Cutânea: pela pele fina e úmida. Branquial: pelas brânquias em contato com a água. Traqueal: o ar vai por traqueias direto aos tecidos.",
+ "Nos alvéolos pulmonares, por difusão."
+],
+"aula-09": [
+ "Na sexuada há combinação de material genético de gametas; na assexuada não, e os descendentes são semelhantes ao genitor.",
+ "É o desenvolvimento de um novo indivíduo a partir de uma célula reprodutiva feminina, sem fecundação.",
+ "A interna ocorre dentro do corpo; a externa ocorre no ambiente.",
+ "Ovíparos se desenvolvem em ovos fora do corpo; vivíparos se desenvolvem dentro do corpo, nutridos pela mãe; ovovivíparos têm ovos que ficam dentro do corpo até etapas avançadas."
+],
+"aula-10": [
+ "Um ancestral comum hipotético.",
+ "Pelas que compartilham o ancestral comum mais recente.",
+ "Porque humanos e macacos atuais compartilham ancestrais comuns; um não descende do outro.",
+ "Anatomia comparada, genética (DNA) e paleontologia (fósseis)."
+],
+"aula-11": [
+ "A: antígeno A. B: antígeno B. AB: A e B. O: nenhum.",
+ "Porque os anticorpos do receptor reconhecem os antígenos do sangue doado como estranhos e aglutinam as hemácias.",
+ "A pessoa Rh+ tem o antígeno Rh nas hemácias; a Rh− não tem.",
+ "Uma mãe Rh− sensibilizada por hemácias Rh+ produz anticorpos anti-Rh; numa gestação seguinte de feto Rh+, esses anticorpos destroem as hemácias do feto. Pode ser prevenida com pré-natal e imunoglobulina anti-D."
+],
+"aula-12": [
+ "Cada característica é determinada por um par de alelos que se separam na formação dos gametas; cada gameta recebe um alelo, e os pares se refazem na fecundação.",
+ "Dominância incompleta: o heterozigoto tem fenótipo intermediário. Codominância: os dois alelos se expressam juntos. Polialelia: há mais de dois alelos para o gene na população.",
+ "Porque há três alelos (Iᴬ, Iᴮ e i), o que é polialelia, e Iᴬ e Iᴮ se expressam juntos, o que é codominância.",
+ "Iᴬi × Iᴮi gera IᴬIᴮ (AB), Iᴬi (A), Iᴮi (B) e ii (O): os quatro tipos, 25% cada."
+]
+}

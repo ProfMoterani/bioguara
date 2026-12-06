@@ -1,0 +1,74 @@
+{
+"aula-01": [
+ "Porque continuaram se multiplicando em laboratório e foram usadas em milhares de estudos, contribuindo para vacinas, medicamentos e pesquisas sobre câncer e vírus.",
+ "As células foram coletadas sem o consentimento de Henrietta, e suas informações médicas foram divulgadas sem autorização.",
+ "Consentimento é a autorização livre e informada da pessoa para participar; confidencialidade é a proteção dos dados pessoais e materiais biológicos dos participantes.",
+ "Eles avaliam as pesquisas com seres humanos (sistema CEP/CONEP) e protegem a integridade e a dignidade dos participantes."
+],
+"aula-02": [
+ "DNA: duas fitas, desoxirribose e bases A, T, C e G. RNA: geralmente uma fita, ribose e bases A, U, C e G.",
+ "Gene é uma sequência de DNA com informação hereditária; genoma é o conjunto completo de DNA de um organismo.",
+ "A helicase separa as duas fitas; a DNA-polimerase produz as novas fitas complementares.",
+ "Porque cada nova molécula conserva uma fita original e tem uma fita nova."
+],
+"aula-03": [
+ "É a produção de RNA usando uma sequência de DNA como molde. Em eucariontes, ocorre no núcleo.",
+ "Adicionar os nucleotídeos de RNA complementares à fita molde de DNA, produzindo o RNA.",
+ "O mRNA leva os códons que orientam a ordem dos aminoácidos; o tRNA transporta aminoácidos e tem anticódons; o rRNA, com proteínas, forma os ribossomos.",
+ "Porque o DNA fica no núcleo, e o mRNA leva sua informação ao citoplasma, onde as proteínas são produzidas."
+],
+"aula-04": [
+ "É a produção de proteínas a partir da informação do mRNA. Ocorre nos ribossomos, no citoplasma.",
+ "Códon é uma sequência de três bases do mRNA; anticódon é a sequência complementar no tRNA.",
+ "O mRNA traz os códons; o tRNA leva os aminoácidos correspondentes; o ribossomo lê o mRNA e liga os aminoácidos.",
+ "A alteração muda os códons e, assim, a sequência de aminoácidos, o que pode comprometer a estrutura ou a função da proteína, como na fibrose cística."
+],
+"aula-05": [
+ "São técnicas de manipulação e recombinação de genes, com aplicações na medicina, na agricultura e na pecuária.",
+ "O CRISPR guia a enzima Cas9 até uma região específica do DNA, a Cas9 corta e então a sequência pode ser modificada.",
+ "Tratamento de doenças genéticas, melhoramento de plantas e animais e produção de vacinas. Também terapias gênicas.",
+ "Porque envolve riscos e questões éticas, principalmente quando alterações atingem células germinativas e passam às próximas gerações."
+],
+"aula-06": [
+ "É um organismo, célula ou molécula geneticamente idêntico a outro de origem comum. Exemplo natural: bactérias da reprodução assexuada.",
+ "O gene humano da insulina é inserido em um plasmídeo, formando DNA recombinante; as bactérias recebem o plasmídeo e passam a produzir insulina.",
+ "O núcleo de uma célula somática é transferido para um óvulo sem núcleo; o embrião é estimulado a se desenvolver e implantado em uma fêmea receptora.",
+ "A reprodutiva produz um organismo completo; a terapêutica produz células-tronco para obter células e tecidos para tratamentos."
+],
+"aula-07": [
+ "É tratar ou prevenir doenças alterando o material genético de certas células.",
+ "Substituir um gene defeituoso, inativar um gene que funciona mal ou introduzir um novo gene.",
+ "Células de defesa do paciente são reprogramadas para reconhecer e atacar células tumorais.",
+ "Eficácia e segurança, riscos e incertezas, consentimento informado e equidade no acesso ao tratamento."
+],
+"aula-08": [
+ "Antígeno é uma substância que desencadeia resposta imunológica; anticorpo é uma proteína que reconhece e se liga a um antígeno específico.",
+ "Um cavalo recebe pequenas doses do antígeno, produz anticorpos, e seu sangue é coletado, processado e purificado.",
+ "Porque o soro traz anticorpos prontos que neutralizam o veneno rapidamente, antes que cause danos graves.",
+ "O soro trata, com imunização passiva, rápida e temporária; a vacina previne, com imunização ativa e memória duradoura."
+],
+"aula-09": [
+ "Ela apresenta antígenos de forma segura ao sistema imune, que gera anticorpos e células de memória; num contato futuro, a resposta é mais rápida e eficiente.",
+ "A inata existe desde o nascimento, é rápida e inespecífica; a adquirida surge após exposição a antígenos, é específica e forma memória.",
+ "É a capacidade do organismo de reconhecer rapidamente um antígeno já encontrado, graças às células de memória.",
+ "Porque reduz a circulação dos patógenos e protege toda a população, como mostrou a erradicação da varíola."
+],
+"aula-10": [
+ "Foi uma ideia de Francis Galton de controlar a reprodução humana para favorecer características consideradas desejáveis, levando a esterilizações, segregação e restrição de direitos.",
+ "É o uso distorcido da teoria de Darwin para defender grupos humanos “superiores” e justificar desigualdades. É inadequado porque a evolução não é uma marcha para seres superiores.",
+ "Porque a evolução ocorre por processos como a seleção natural em determinados ambientes, sem direção para organismos “melhores”.",
+ "Porque não há divisões biológicas que separem a humanidade em raças distintas; a variação dentro de uma população pode ser maior do que entre populações."
+],
+"aula-11": [
+ "Beneficência: buscar benefícios. Não maleficência: evitar danos. Autonomia: respeitar a decisão das pessoas sobre seu corpo e sua vida. Justiça: tratamento ético e equitativo.",
+ "Foi o uso de argumentos supostamente científicos para criar hierarquias entre grupos humanos e justificar dominação e desigualdade.",
+ "Porque viola a dignidade, a autonomia e a justiça e se baseia em critérios arbitrários e pseudocientíficos.",
+ "Estabelecer limites éticos para que as tecnologias respeitem a dignidade, os direitos humanos e a diversidade."
+],
+"aula-12": [
+ "Porque pessoas XY têm só um cromossomo X, e um único alelo recessivo basta; pessoas XX precisam do alelo nos dois X.",
+ "É uma representação gráfica das relações de parentesco de uma família. Permite analisar fenótipos, inferir genótipos e calcular probabilidades.",
+ "Porque parentes compartilham mais material genético, e aumenta a chance de ambos terem o mesmo alelo recessivo.",
+ "A reprodução entre parentes diminui a variedade de alelos na descendência."
+]
+}
