@@ -22,7 +22,9 @@ MOLDE = os.path.join(RAIZ, 'bimestre-4-7-ciencias.html')
 def inline(texto):
     """Escapa o texto e converte **negrito** em <strong>."""
     t = html.escape(texto, quote=False)
-    return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
+    t = re.sub(r'\*\*\*(.+?)\*\*\*', r'<strong><em>\1</em></strong>', t)
+    t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
+    return re.sub(r'(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])', r'<em>\1</em>', t)
 
 
 def card(n, aula):
@@ -98,3 +100,5 @@ def main(caminho):
 
 if __name__ == '__main__':
     main(sys.argv[1])
+    import subprocess, sys as _s
+    subprocess.run([_s.executable, os.path.join(RAIZ, '_ferramentas', 'navegacao_bimestres.py')], check=True)

@@ -1,0 +1,30 @@
+/* Bioguará — banco de questões oficiais */
+.banco-filtros{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;padding:16px;background:#fff;border:1px solid #dce8e3;border-radius:14px;position:sticky;top:0;z-index:5;box-shadow:0 4px 14px #152e2512}
+.banco-campo{display:grid;gap:4px;font-size:.85rem;font-weight:700;color:#24493c;min-width:150px;flex:1 1 150px;max-width:100%}
+.banco-campo select{width:100%;max-width:100%;min-width:0;padding:9px 10px;border:1px solid #c6d9cf;border-radius:9px;font:inherit;font-weight:500;background:#fff;color:#1d2b26}
+.banco-btn-sec{padding:10px 14px;border:1px solid #c6d9cf;background:#f3faf6;border-radius:9px;font-weight:700;cursor:pointer;color:#12573f}
+.banco-resumo{font-weight:600;color:#33544a;margin:14px 2px}
+.banco-q h3{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:.3em 0}
+.banco-num{font-size:.8rem;background:#e6f5ec;color:#145c43;border-radius:20px;padding:2px 9px}
+.banco-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.banco-tags span{font-size:.78rem;font-weight:700;background:#eef3fb;color:#24456e;border-radius:20px;padding:3px 10px}
+.banco-tags span.leve{background:#f6f2ea;color:#5d4a26;font-weight:600}
+.banco-texto img,.banco-fig img,.answers img{max-width:100%;height:auto;display:block;margin:10px auto;border-radius:6px}
+.banco-fig{margin:10px 0;padding:8px;border:1px solid #e3ebe7;border-radius:10px;background:#fff}
+.banco-comando{margin:14px 0 10px}
+.answers.letras{grid-template-columns:repeat(5,minmax(0,1fr))}
+.answers.letras label{justify-content:center;font-size:1.05rem}
+.answers.letras .check,.answers.letras .feedback{grid-column:1/-1}
+.answers label.certa{background:#dff3e6!important;border-color:#1f8a5b!important}
+.answers label.errada{background:#fbe5e5!important;border-color:#b23b3b!important}
+.banco-pos{margin-top:8px}
+.banco-paginas{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:26px 0}
+.banco-paginas button{min-width:42px;padding:9px 12px;border:1px solid #c6d9cf;border-radius:9px;background:#fff;cursor:pointer;font-weight:700;color:#14553f}
+.banco-paginas button[aria-current]{background:#166b4d;color:#fff;border-color:#166b4d}
+.banco-paginas span{padding:9px 4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fonte-oficial{padding:16px 18px;background:#eef6fb;border-left:4px solid #2a6f9e;border-radius:10px;line-height:1.7;margin:18px 0}
+.autorais{margin-top:40px}
+.autorais>summary{font-size:1.15rem;padding:14px;background:#fff7e9;border-radius:12px}
+@media (max-width:600px){.banco-filtros{position:static}.banco-campo{min-width:0;flex:1 1 100%}.answers.letras{grid-template-columns:repeat(5,1fr);gap:6px}.answers.letras label{padding:10px 4px}}
+.banco-fig img{max-width:min(100%,680px)}

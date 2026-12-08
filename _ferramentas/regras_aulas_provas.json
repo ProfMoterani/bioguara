@@ -1,0 +1,417 @@
+{
+ "_comentario": "Regras para sugerir a aula do Bioguará ligada a cada questão oficial. A primeira regra cujo padrão (regex, texto sem acentos e minúsculo) aparecer na questão é usada; se nenhuma servir, vale a aula padrão do tema.",
+ "regras": [
+  [
+   "alcool no sangue|bebida alcoolica|droga",
+   "bimestre-4-2-biologia.html#aula-06"
+  ],
+  [
+   "biorremed",
+   "bimestre-4-1-biologia.html#aula-03"
+  ],
+  [
+   "dupla fecundac|segunda fertilizac|triploide|endosperma",
+   "bimestre-2-3-biologia.html#aula-06"
+  ],
+  [
+   "soros?\\b.{0,60}(antiof|antiap|veneno|imunizacao passiva)|imunizacao passiva|soro antiof|soro antiap",
+   "bimestre-3-2-biologia.html#aula-08"
+  ],
+  [
+   "lisossom|organelas?|complexo golgiense",
+   "bimestre-4-1-biologia.html#aula-01"
+  ],
+  [
+   "grupos vegetais|briofit|pteridof",
+   "bimestre-2-3-biologia.html#aula-05"
+  ],
+  [
+   "metodo cientifico|hipotese.{0,40}experiment|formulacao de hipoteses",
+   "bimestre-3-1-biologia.html#aula-06"
+  ],
+  [
+   "ozonio|ultravioleta|radiacao solar",
+   "bimestre-1-2-biologia.html#aula-02"
+  ],
+  [
+   "radioativ|radiac.{0,20}ionizante|radioatividade",
+   "bimestre-1-2-biologia.html#aula-01"
+  ],
+  [
+   "bioetica",
+   "bimestre-1-3-biologia.html#aula-11"
+  ],
+  [
+   "microplast",
+   "bimestre-2-2-biologia.html#aula-13"
+  ],
+  [
+   "niveis de organizac|populacao e comunidade",
+   "bimestre-1-1-biologia.html#aula-13"
+  ],
+  [
+   "ultraprocess|nutric|composicao dos alimentos",
+   "bimestre-4-2-biologia.html#aula-09"
+  ],
+  [
+   "mitocondri.{0,60}(bacteri|endossimbio|dna circular)|endossimbio",
+   "bimestre-3-1-biologia.html#aula-12"
+  ],
+  [
+   "heredograma|genealogia",
+   "bimestre-3-2-biologia.html#aula-12"
+  ],
+  [
+   "\\babo\\b|fator rh|tipo sanguineo|grupo sanguineo|\\brh\\b",
+   "bimestre-4-1-biologia.html#aula-11"
+  ],
+  [
+   "ligad[ao] ao (sexo|cromossomo x)|cromossomo x|daltonism|hemofilia|duchenne",
+   "bimestre-1-3-biologia.html#aula-04"
+  ],
+  [
+   "trissomia|sindrome de down|aneuploid|cariotip|alteracao cromossom|micronucle",
+   "bimestre-1-3-biologia.html#aula-05"
+  ],
+  [
+   "epigen|metilac",
+   "bimestre-1-3-biologia.html#aula-08"
+  ],
+  [
+   "equilibrio genetico|hardy|frequencia (genica|alelica)|genetica de popula",
+   "bimestre-1-3-biologia.html#aula-07"
+  ],
+  [
+   "paternidade|forense|dnamt|mitocondrial materno|identificac.{0,30}dna",
+   "bimestre-1-3-biologia.html#aula-10"
+  ],
+  [
+   "terapia genica|terapia celular",
+   "bimestre-3-2-biologia.html#aula-07"
+  ],
+  [
+   "celulas?-tronco|cordao umbilical|medicina regenerativa",
+   "bimestre-4-3-biologia.html#aula-02"
+  ],
+  [
+   "crispr",
+   "bimestre-3-2-biologia.html#aula-05"
+  ],
+  [
+   "clon",
+   "bimestre-3-2-biologia.html#aula-06"
+  ],
+  [
+   "transgen|dna recombinante|geneticamente modificad|insulina humana|plasmidi",
+   "bimestre-2-2-biologia.html#aula-10"
+  ],
+  [
+   "codon|traducao|ribossom|rna mensageiro|rnam|transcric|peptid",
+   "bimestre-3-2-biologia.html#aula-04"
+  ],
+  [
+   "mutac",
+   "bimestre-1-3-biologia.html#aula-06"
+  ],
+  [
+   "mendel|segregac|dominante|recessiv|genotip|fenotip",
+   "bimestre-4-1-biologia.html#aula-12"
+  ],
+  [
+   "\\bdna\\b|replicac|nucleotide|bases nitrogenad",
+   "bimestre-3-2-biologia.html#aula-02"
+  ],
+  [
+   "soro (antiofidico|antiapilico)|soro\\b.{0,40}anticorp|soro imun",
+   "bimestre-3-2-biologia.html#aula-08"
+  ],
+  [
+   "vacin|imunizac|celulas de memoria|anticorp|imunidade",
+   "bimestre-3-2-biologia.html#aula-09"
+  ],
+  [
+   "dengue|aedes|zika|chikungunya|febre amarela|arbovir",
+   "bimestre-3-3-biologia.html#aula-09"
+  ],
+  [
+   "chagas|leishman|esquistoss|malaria|plasmodium|doencas? negligenciad",
+   "bimestre-3-3-biologia.html#aula-10"
+  ],
+  [
+   "antibiotic|antimicrobian|resistencia bacter",
+   "bimestre-3-3-biologia.html#aula-11"
+  ],
+  [
+   "parasitolog|verme|lombrig|ascaris|ancylostom|giard|ameb|protozoar|saneamento|leptospir|diarreia|clora",
+   "bimestre-4-2-biologia.html#aula-12"
+  ],
+  [
+   "hiv|aids|hpv|sexualmente transmiss|sifilis",
+   "bimestre-4-2-biologia.html#aula-02"
+  ],
+  [
+   "virus|viral|retrovir|ebola|rubeola|variola|gripe|covid|prion",
+   "bimestre-2-2-biologia.html#aula-08"
+  ],
+  [
+   "pilula|anticoncep|contracep|menstrua|corpo luteo|ovario|fertilizacao in vitro|espermatozoide|gravidez|gestante",
+   "bimestre-4-2-biologia.html#aula-03"
+  ],
+  [
+   "insulina|diabet|glicemia|glucagon|glicogenio|hormon|adh|eritropoetina|testosterona|tireoide",
+   "bimestre-4-2-biologia.html#aula-10"
+  ],
+  [
+   "obesid|desnutri|vitamina|anemia|beriberi|escorbuto|dieta",
+   "bimestre-4-2-biologia.html#aula-09"
+  ],
+  [
+   "reflexo|neuronio|sistema nervoso|medula|cerebr",
+   "bimestre-4-2-biologia.html#aula-05"
+  ],
+  [
+   "rim\\b|rins|urina|nefron|ureia|homeostase|sudorese|suor|temperatura corporal|desidrata",
+   "bimestre-3-3-biologia.html#aula-04"
+  ],
+  [
+   "pulm|alveol|respiracao pulmonar|traqueia",
+   "bimestre-2-1-biologia.html#aula-11"
+  ],
+  [
+   "coracao|circulac|sangue|hemacia|eritrocit|plaqueta|coagul|veia|arteria|valvula|eletrocardiograma|hemograma|forame",
+   "bimestre-2-1-biologia.html#aula-12"
+  ],
+  [
+   "intestin|digest|emulsific|bile|microvilosidad|sacarase|lactose",
+   "bimestre-3-3-biologia.html#aula-03"
+  ],
+  [
+   "olho|retina|\\bvisao\\b|\\bcones\\b|bastonetes|pupila",
+   "bimestre-2-1-biologia.html#aula-09"
+  ],
+  [
+   "musculo|muscular",
+   "bimestre-3-3-biologia.html#aula-02"
+  ],
+  [
+   "cadeia respiratoria|fosforilacao|atp|respiracao celular|ciclo de krebs|glicolise|fermenta|levedura|anaerob|desacoplador|termogenina|cianeto",
+   "bimestre-1-1-biologia.html#aula-06"
+  ],
+  [
+   "fotossint|cloroplast|clorofila|espectro de absorcao|engelmann",
+   "bimestre-1-1-biologia.html#aula-05"
+  ],
+  [
+   "membrana|osmose|transporte|fosfolipid|lipossom|bicamada|vacuolo",
+   "bimestre-4-1-biologia.html#aula-02"
+  ],
+  [
+   "mitose|ciclo celular|p53|tumor|cancer|neoplas|quimioterap",
+   "bimestre-1-2-biologia.html#aula-03"
+  ],
+  [
+   "meiose|gametas|recombinacao",
+   "bimestre-1-2-biologia.html#aula-04"
+  ],
+  [
+   "enzima|catalase|amido|hidrolise|desnatura",
+   "bimestre-3-3-biologia.html#aula-03"
+  ],
+  [
+   "celula|organela|golgi|lisossom|reticulo|procariont|eucariont",
+   "bimestre-4-1-biologia.html#aula-01"
+  ],
+  [
+   "geracao espontanea|biogenese|abiogenese|redi|pasteur|spallanzani",
+   "bimestre-3-1-biologia.html#aula-08"
+  ],
+  [
+   "origem da vida|oparin|miller",
+   "bimestre-3-1-biologia.html#aula-07"
+  ],
+  [
+   "especiac|isolamento (geografico|reprodutivo)|subpopulac",
+   "bimestre-2-3-biologia.html#aula-03"
+  ],
+  [
+   "reino fungi|dominios? e reinos|\\bdominio\\b",
+   "bimestre-2-3-biologia.html#aula-02"
+  ],
+  [
+   "filogen|clado|cladograma|whittaker|reino|dominio|classificac",
+   "bimestre-4-1-biologia.html#aula-10"
+  ],
+  [
+   "lamarck|darwin|selecao natural|pressoes? seletiv|evoluc|fossil|carbono-14|teoria sintetica|neodarwin",
+   "bimestre-3-1-biologia.html#aula-10"
+  ],
+  [
+   "corredores? ecologic|fragmentac|unidades? de conservac|area de preservac|mata ciliar",
+   "bimestre-2-2-biologia.html#aula-02"
+  ],
+  [
+   "bioacumul|magnificac|mercurio|metais pesados|organoclorad",
+   "bimestre-2-2-biologia.html#aula-03"
+  ],
+  [
+   "agrotox|pesticid|defensivo|herbicid|atrazina|inseticida",
+   "bimestre-2-2-biologia.html#aula-04"
+  ],
+  [
+   "polinizac|controle biologico|abelha|polen",
+   "bimestre-2-2-biologia.html#aula-05"
+  ],
+  [
+   "eutrofiz|algas.{0,40}(prolifer|florac)|dbo|oxigenio dissolvido|esgoto",
+   "bimestre-3-1-biologia.html#aula-04"
+  ],
+  [
+   "nitrogen|nitrato|nitrific|desnitrific|leguminos|amonia",
+   "bimestre-3-1-biologia.html#aula-02"
+  ],
+  [
+   "fosforo|fosfato|fertiliz|adubo|composto organic|compostagem",
+   "bimestre-3-1-biologia.html#aula-03"
+  ],
+  [
+   "ciclo do carbono|carbono|metano|efeito estufa|aquecimento global|combustiveis fosseis",
+   "bimestre-3-1-biologia.html#aula-01"
+  ],
+  [
+   "especies? exotic|invasor|extinc|biodiversidade",
+   "bimestre-2-3-biologia.html#aula-12"
+  ],
+  [
+   "sucessao|pioneir|reflorest|restaurac|recuperac.{0,20}area|degradad",
+   "bimestre-1-1-biologia.html#aula-03"
+  ],
+  [
+   "bioma|cerrado|caatinga|manguez|deserto|mata atlantica|amazon|pantanal|campo rupestre|araucaria",
+   "bimestre-1-1-biologia.html#aula-04"
+  ],
+  [
+   "predat|parasit|competic|mutualis|comensal|simbios|interac.{0,10}ecolog|nicho",
+   "bimestre-4-3-biologia.html#aula-05"
+  ],
+  [
+   "cadeia alimentar|teia alimentar|nivel trofico|consumidor|produtor|decompositor|produtividade primaria",
+   "bimestre-1-1-biologia.html#aula-01"
+  ],
+  [
+   "semente|fruto|angiosperm|gimnosperm|endosperma|dupla fecundac|tubo polinico|estames|flor",
+   "bimestre-2-3-biologia.html#aula-06"
+  ],
+  [
+   "briofit|pteridof",
+   "bimestre-2-3-biologia.html#aula-05"
+  ],
+  [
+   "seiva|xilema|floema|transpirac|estomat|raiz|raizes|epifit|bromeli",
+   "bimestre-2-3-biologia.html#aula-07"
+  ],
+  [
+   "tropismo|auxina|hormonios? vegeta|estaquia",
+   "bimestre-2-3-biologia.html#aula-08"
+  ],
+  [
+   "anfibi|reptil|repteis|aves?\\b|mamifer|vertebrad|peixe",
+   "bimestre-2-3-biologia.html#aula-11"
+  ],
+  [
+   "insetos?|artropod|aracnid|crustace|exoesquelet|metamorfose|holometab|larva",
+   "bimestre-2-3-biologia.html#aula-10"
+  ],
+  [
+   "fung|bacteri|microrganism",
+   "bimestre-4-1-biologia.html#aula-03"
+  ],
+  [
+   "lixo|residuo|aterro|plastico|polui|petroleo|oleo",
+   "bimestre-2-1-biologia.html#aula-08"
+  ]
+ ],
+ "padrao_por_tema": {
+  "Genética e biotecnologia": "bimestre-4-3-biologia.html#aula-11",
+  "Citologia e bioquímica": "bimestre-4-3-biologia.html#aula-11",
+  "Fisiologia humana e saúde": "bimestre-4-3-biologia.html#aula-12",
+  "Doenças e parasitologia": "bimestre-4-3-biologia.html#aula-04",
+  "Ecologia e meio ambiente": "bimestre-4-3-biologia.html#aula-10",
+  "Evolução e classificação": "bimestre-3-1-biologia.html#aula-10",
+  "Botânica e zoologia": "bimestre-2-3-biologia.html#aula-06"
+ },
+ "fixas": {
+  "enem-2009-42": "bimestre-1-1-biologia.html#aula-10",
+  "enem-2010-60": "bimestre-2-3-biologia.html#aula-07",
+  "enem-2010-61": "bimestre-1-1-biologia.html#aula-01",
+  "enem-2010-64": "bimestre-3-1-biologia.html#aula-10",
+  "enem-2010-71": "bimestre-4-1-biologia.html#aula-03",
+  "enem-2010-85": "bimestre-1-1-biologia.html#aula-10",
+  "enem-2010-87": "bimestre-3-1-biologia.html#aula-02",
+  "enem-2010-88": "bimestre-3-3-biologia.html#aula-08",
+  "enem-2010-90": "bimestre-2-1-biologia.html#aula-08",
+  "enem-2011-48": "bimestre-3-2-biologia.html#aula-08",
+  "enem-2011-51": "bimestre-1-1-biologia.html#aula-11",
+  "enem-2011-76": "bimestre-4-3-biologia.html#aula-05",
+  "enem-2011-87": "bimestre-2-3-biologia.html#aula-01",
+  "enem-2011-88": "bimestre-3-1-biologia.html#aula-04",
+  "enem-2011-89": "bimestre-3-3-biologia.html#aula-09",
+  "enem-2011-90": "bimestre-3-1-biologia.html#aula-01",
+  "enem-2012-62": "bimestre-2-2-biologia.html#aula-12",
+  "enem-2012-63": "bimestre-4-1-biologia.html#aula-05",
+  "enem-2012-80": "bimestre-4-2-biologia.html#aula-09",
+  "enem-2012-85": "bimestre-2-3-biologia.html#aula-06",
+  "enem-2012-86": "bimestre-4-1-biologia.html#aula-02",
+  "enem-2013-50": "bimestre-3-2-biologia.html#aula-09",
+  "enem-2013-55": "bimestre-4-2-biologia.html#aula-03",
+  "enem-2013-62": "bimestre-2-2-biologia.html#aula-10",
+  "enem-2013-80": "bimestre-1-1-biologia.html#aula-02",
+  "enem-2014-61": "bimestre-1-1-biologia.html#aula-04",
+  "enem-2014-73": "bimestre-3-1-biologia.html#aula-12",
+  "enem-2014-89": "bimestre-4-3-biologia.html#aula-02",
+  "enem-2015-48": "bimestre-4-1-biologia.html#aula-01",
+  "enem-2015-54": "bimestre-4-1-biologia.html#aula-09",
+  "enem-2015-69": "bimestre-1-1-biologia.html#aula-06",
+  "enem-2015-83": "bimestre-2-3-biologia.html#aula-11",
+  "enem-2015-87": "bimestre-4-3-biologia.html#aula-02",
+  "enem-2016-53": "bimestre-4-3-biologia.html#aula-01",
+  "enem-2016-61": "bimestre-4-3-biologia.html#aula-05",
+  "enem-2016-65": "bimestre-2-3-biologia.html#aula-10",
+  "enem-2016-69": "bimestre-3-1-biologia.html#aula-02",
+  "enem-2016-75": "bimestre-2-3-biologia.html#aula-07",
+  "enem-2017-109": "bimestre-2-3-biologia.html#aula-11",
+  "enem-2017-111": "bimestre-2-2-biologia.html#aula-03",
+  "enem-2017-135": "bimestre-3-3-biologia.html#aula-12",
+  "enem-2018-101": "bimestre-3-3-biologia.html#aula-04",
+  "enem-2018-107": "bimestre-3-2-biologia.html#aula-06",
+  "enem-2018-123": "bimestre-1-1-biologia.html#aula-05",
+  "enem-2018-129": "bimestre-2-1-biologia.html#aula-09",
+  "enem-2018-133": "bimestre-2-3-biologia.html#aula-10",
+  "enem-2019-93": "bimestre-3-3-biologia.html#aula-10",
+  "enem-2019-125": "bimestre-2-3-biologia.html#aula-06",
+  "enem-2020-121": "bimestre-1-1-biologia.html#aula-05",
+  "enem-2021-104": "bimestre-2-2-biologia.html#aula-03",
+  "enem-2021-112": "bimestre-1-3-biologia.html#aula-09",
+  "enem-2021-118": "bimestre-3-3-biologia.html#aula-09",
+  "enem-2021-119": "bimestre-2-3-biologia.html#aula-07",
+  "enem-2021-123": "bimestre-2-3-biologia.html#aula-08",
+  "enem-2021-127": "bimestre-2-3-biologia.html#aula-06",
+  "enem-2022-98": "bimestre-3-2-biologia.html#aula-07",
+  "enem-2022-102": "bimestre-2-2-biologia.html#aula-08",
+  "enem-2022-110": "bimestre-3-1-biologia.html#aula-10",
+  "enem-2022-122": "bimestre-2-1-biologia.html#aula-12",
+  "enem-2022-125": "bimestre-1-3-biologia.html#aula-04",
+  "enem-2022-130": "bimestre-2-1-biologia.html#aula-09",
+  "enem-2022-133": "bimestre-3-3-biologia.html#aula-05",
+  "enem-2023-95": "bimestre-1-1-biologia.html#aula-06",
+  "enem-2023-103": "bimestre-2-3-biologia.html#aula-06",
+  "enem-2023-105": "bimestre-2-3-biologia.html#aula-07",
+  "enem-2023-106": "bimestre-3-2-biologia.html#aula-09",
+  "enem-2023-107": "bimestre-4-1-biologia.html#aula-09",
+  "enem-2023-116": "bimestre-3-1-biologia.html#aula-02",
+  "enem-2023-127": "bimestre-1-1-biologia.html#aula-06",
+  "pp-2-2023-32": "bimestre-2-1-biologia.html#aula-12",
+  "pp-3-2024-47": "bimestre-3-1-biologia.html#aula-10",
+  "pp-3-2025-42": "bimestre-4-3-biologia.html#aula-04",
+  "pp-2-2025-43": "bimestre-1-3-biologia.html#aula-08"
+ }
+}

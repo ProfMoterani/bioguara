@@ -2140,3 +2140,19 @@ main p,main li,main td{overflow-wrap:anywhere}
 .bg-toolbar a span.due{background:#c2410c}
 @media(max-width:650px){.bg-toolbar{top:4px;padding:8px}.bg-toolbar strong{width:100%}.bg-toolbar a{font-size:12px;padding:6px 10px}}
 @media print{.bg-toolbar{display:none}}
+/* Seletor de bimestre da turma + lateral fixa (sumário e navegação sempre visíveis) */
+.page-actions.top-return{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.bim-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.bim-nav>span{font-weight:800;color:#3c1608;font-size:14px;margin-right:2px}
+.bim-chip{display:inline-flex;align-items:center;justify-content:center;min-width:44px;padding:8px 10px;border:1px solid #f0bd8a;border-radius:10px;background:#fffdf8;color:#8b2f06;font-weight:800;font-size:14px;text-decoration:none}
+.bim-chip:hover{background:#ffe9cf}
+.bim-chip.atual{background:#c2410c;border-color:#c2410c;color:#fff}
+.bim-chip.vazio{opacity:.45;cursor:default}
+.sidebox .bim-row{display:flex;gap:6px;margin:0 0 8px}
+.sidebox .bim-row .bim-chip{flex:1;min-width:0;padding:7px 4px;border-bottom:1px solid #f0bd8a;display:flex;justify-content:center}
+@media(min-width:1101px){
+  aside.aula-aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 170px);display:flex;flex-direction:column;gap:14px}
+  aside.aula-aside>.sidebox{margin:0}
+  aside.aula-aside>.sidebox.sticky{position:static;max-height:none;min-height:0;flex:1 1 auto;overflow:auto}
+  aside.aula-aside>.navbim{flex:none}
+}
