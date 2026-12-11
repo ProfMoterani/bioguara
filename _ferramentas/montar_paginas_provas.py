@@ -49,3 +49,15 @@ main_pp = f'''<main class="exam-main"><p><a href="provas-oficiais.html">← Toda
 </main>'''
 pagina('provas-provao-paulista.html', 'Provão Paulista · Biologia | Provas Oficiais | Bioguará', 'Questões oficiais de Biologia do Provão Paulista Seriado 2023–2025 da 1ª, 2ª e 3ª séries, com gabarito oficial e links para as aulas do Bioguará.', main_pp)
 print('ok', len(enem), cont)
+
+# ---------------- Fundamental: treino autoral SARESP/SAEB ----------------
+tf = json.load(open('dados/provas/treino-fundamental.json'))
+NAV_EF = '<div class="exam-nav"><a href="provas-treino-fundamental.html?serie=6">6º ano</a><a href="provas-treino-fundamental.html?serie=7">7º ano</a><a href="provas-treino-fundamental.html?serie=8">8º ano</a><a href="provas-treino-fundamental.html?serie=9">9º ano</a><a href="provas-oficiais-7-ciencias.html">Revisão SARESP 7º</a><a href="provas-oficiais-9-ciencias.html">Revisão SARESP/SAEB 9º</a></div>'
+main_tf = f'''<main class="exam-main"><p><a href="provas-oficiais.html">← Todas as avaliações</a></p>
+<section class="exam-intro"><h1>Treino SARESP e SAEB · Ciências</h1>
+<p>Ensino Fundamental · {len(tf)} questões de treino no formato das avaliações externas (texto-base, comando e 4 alternativas), {len(tf)//4} por ano do 6º ao 9º, separadas por bimestre e ligadas à aula correspondente.</p>{AJUDA.replace('o gabarito oficial', 'o gabarito com a explicação')}{NAV_EF}</section>
+<section class="fonte-oficial"><strong>Questões autorais:</strong> estas questões foram escritas pelo Bioguará a partir das aulas do site. <strong>Não são itens oficiais</strong> do SARESP nem do SAEB. O SARESP avalia Ciências no 7º e no 9º ano e divulga parte dos itens nos <a href="https://fep.if.usp.br/~profis/arquivo/avaliacao/saresp/RP_CN_2014_online.pdf" target="_blank" rel="noopener noreferrer">Relatórios Pedagógicos</a>. O SAEB avalia Ciências no 9º ano, e o INEP não publica as provas; os <a href="https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/saeb_documentos_referencia_versao_preliminar.pdf" target="_blank" rel="noopener noreferrer">documentos de referência do INEP</a> mostram o que é avaliado. O 6º e o 8º ano treinam aqui o conteúdo do ano, que é base para essas avaliações.</section>
+<section id="banco" data-src="dados/provas/treino-fundamental.json" data-chave="treino-ef" data-serie-rotulo="Ano" data-serie-sufixo="º ano" data-tema-rotulo="Bimestre"></section>
+</main>'''
+pagina('provas-treino-fundamental.html', 'Treino SARESP e SAEB · Ciências 6º ao 9º ano | Bioguará', f'{len(tf)} questões de treino de Ciências no formato SARESP/SAEB para o 6º, 7º, 8º e 9º ano, por bimestre, com gabarito comentado e link para a aula.', main_tf)
+print('treino EF', len(tf))

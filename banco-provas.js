@@ -1,4 +1,4 @@
-/* Bioguará — banco de questões oficiais (ENEM, Provão Paulista, SARESP, SAEB).
+/* Bioguará — banco de questões (oficiais do ENEM e do Provão Paulista; treino autoral SARESP/SAEB).
    Lê um JSON de dados/provas/ e monta filtros, paginação e correção.
    Uso: <section id="banco" data-src="dados/provas/x.json" data-chave="enem"></section> */
 // Exercícios autorais (fora do banco): botão .check com data-answer
@@ -53,12 +53,14 @@ document.querySelectorAll('.check[data-answer]').forEach(b => b.addEventListener
     const series = [...new Set(todas.map(q => q.serie).filter(Boolean))].sort();
     if (series.length > 1) {
       const pedida = params.get('serie');
-      fSerie = select('serie', 'Série', series.map(s => [s, s + 'ª série']), series.includes(pedida) ? pedida : series[0]);
+      const suf = raiz.dataset.serieSufixo || 'ª série';
+      fSerie = select('serie', raiz.dataset.serieRotulo || 'Série', series.map(s => [s, s + suf]), series.includes(pedida) ? pedida : series[0]);
     }
-    const anos = [...new Set(todas.map(q => q.ano))].sort((a, b) => b - a);
-    fAno = select('ano', 'Ano da prova', [['', 'Todos os anos'], ...anos.map(a => [a, a])], params.get('ano') || '');
+    const anos = [...new Set(todas.map(q => q.ano).filter(Boolean))].sort((a, b) => b - a);
+    if (anos.length) fAno = select('ano', 'Ano da prova', [['', 'Todos os anos'], ...anos.map(a => [a, a])], params.get('ano') || '');
     const temas = [...new Set(todas.map(q => q.tema))].sort((a, b) => a.localeCompare(b, 'pt'));
-    fTema = select('tema', 'Tema', [['', 'Todos os temas'], ...temas.map(t => [t, t])], params.get('tema') || '');
+    const rotTema = raiz.dataset.temaRotulo || 'Tema';
+    fTema = select('tema', rotTema, [['', 'Todos' + (rotTema === 'Tema' ? ' os temas' : '')], ...temas.map(t => [t, t])], params.get('tema') || '');
     fSituacao = select('situacao', 'Mostrar', [['', 'Todas'], ['nao', 'Ainda não respondidas'], ['erro', 'Que errei']], '');
     const sortear = el('button', { type: 'button', class: 'banco-btn-sec', text: '🎲 Ordem aleatória' });
     sortear.addEventListener('click', () => {
@@ -71,7 +73,7 @@ document.querySelectorAll('.check[data-answer]').forEach(b => b.addEventListener
   function aplicar(rolar) {
     filtradas = todas.filter(q =>
       (!fSerie || q.serie === fSerie.value) &&
-      (!fAno.value || String(q.ano) === fAno.value) &&
+      (!fAno || !fAno.value || String(q.ano) === fAno.value) &&
       (!fTema.value || q.tema === fTema.value) &&
       (!fSituacao.value || (fSituacao.value === 'nao' ? !(q.id in progresso) : progresso[q.id] === 0)));
     render(rolar);
@@ -111,8 +113,9 @@ document.querySelectorAll('.check[data-answer]').forEach(b => b.addEventListener
 
   function cartao(q, ordem) {
     const art = el('article', { class: 'exercise banco-q', id: q.id });
-    const titulo = `${q.prova} ${q.ano} · Questão ${q.numero}`;
-    art.append(el('div', { class: 'eyebrow', text: `QUESTÃO OFICIAL • ${q.caderno || ''}` }));
+    const oficial = q.oficial !== false;
+    const titulo = oficial ? `${q.prova} ${q.ano} · Questão ${q.numero}` : `${q.caderno} · Questão ${q.numero}`;
+    art.append(el('div', { class: 'eyebrow', text: oficial ? `QUESTÃO OFICIAL • ${q.caderno || ''}` : `QUESTÃO AUTORAL • ${q.prova}` }));
     const h = el('h3'); h.append(el('span', { class: 'banco-num', text: `#${ordem}` }), document.createTextNode(' ' + titulo));
     art.append(h);
     art.append(el('p', { class: 'banco-tags' }, `<span>${q.tema}</span>${q.assunto ? `<span class="leve">${q.assunto}</span>` : ''}`));
@@ -148,7 +151,7 @@ document.querySelectorAll('.check[data-answer]').forEach(b => b.addEventListener
       fb.style.color = ok ? '#116247' : '#a32929';
       form.querySelectorAll('label').forEach((l, i) => { l.classList.toggle('certa', i === q.gabarito); l.classList.toggle('errada', i === escolhida && !ok); });
       pos.hidden = false;
-      pos.innerHTML = `<p><strong>Gabarito oficial: ${LETRAS[q.gabarito]}.</strong></p>` +
+      pos.innerHTML = `<p><strong>Gabarito${oficial ? ' oficial' : ''}: ${LETRAS[q.gabarito]}.</strong>${q.explicacao ? ' ' + q.explicacao : ''}</p>` +
         (q.aula ? `<div class="lesson"><strong>📖 Revise este conteúdo no Bioguará</strong><a href="${q.aula.url}">${q.aula.titulo} →</a></div>` : '');
     };
     bt.addEventListener('click', () => {
