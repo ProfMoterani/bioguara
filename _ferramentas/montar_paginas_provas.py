@@ -22,14 +22,7 @@ AJUDA = '<p>Escolha uma alternativa e clique em <strong>Conferir resposta</stron
 
 enem = json.load(open('dados/provas/enem-biologia.json'))
 anos = sorted({q['ano'] for q in enem})
-autorais = ''
-base = open('provas-enem.html').read()
-m = re.search(r'(<h2>Treino contextualizado.*?)(<p><a href="https://www.gov.br/inep)', base, re.S)
-if m: autorais = m.group(1)
-else:
-    m = re.search(r'<details class="autorais">.*?</details>', base, re.S); autorais = m.group(0) if m else ''
-if autorais and not autorais.startswith('<details'):
-    autorais = '<details class="autorais"><summary>Treino autoral do Bioguará (questões criadas para revisão, não oficiais)</summary>' + autorais.replace('<h2>Treino contextualizado com ligação às aulas</h2>', '') + '</details>'
+autorais = open('_ferramentas/enem-autorais.html').read()  # treino autoral antigo do ENEM, mantido abaixo do banco oficial
 main_enem = f'''<main class="exam-main"><p><a href="provas-oficiais.html">← Todas as avaliações</a></p>
 <section class="exam-intro"><h1>ENEM · Biologia</h1>
 <p>Ensino Médio · {len(enem)} questões <strong>oficiais</strong> de Biologia do caderno de Ciências da Natureza, de {anos[0]} a {anos[-1]} (1ª aplicação). Cada questão traz o ano, o número original e o gabarito oficial do INEP. Filtre por tema ou por ano.</p>{AJUDA}{NAV}</section>
