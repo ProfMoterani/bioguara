@@ -41,6 +41,7 @@ def card(n, aula):
         f'<a class="tab active" href="#{aid}-resumo">Resumo da Aula</a>',
         f'<a class="tab" href="#{aid}-prova-paulista">Prova Paulista</a>',
         f'<a class="tab" href="#{aid}-questoes">Questões</a>',
+        f'<a class="tab" href="#{aid}-video">Vídeo Aula</a>',
         '</div>',
         f'<div class="lesson-section" id="{aid}-resumo">',
         '<h3>Resumo</h3>',
@@ -55,7 +56,8 @@ def card(n, aula):
     partes += ['</div>', f'<div class="lesson-section questions-block" id="{aid}-questoes">',
                f'<h3>Questões da Aula {nn}</h3>', '<ol class="questions">']
     partes += [f'<li>{inline(q)}</li>' for q in aula['questoes']]
-    partes += ['</ol>', '<h3>🎥 Vídeo da aula</h3>']
+    partes += ['</ol>', '</div>', f'<div class="lesson-section video-section" id="{aid}-video">',
+               f'<h3>🎥 Vídeo da Aula {nn}</h3>']
     video = (aula.get('video') or '').strip()
     if re.fullmatch(r'[\w-]{11}', video):
         partes.append(f'<div class="video-container">\n<iframe loading="lazy" allowfullscreen="" src="https://www.youtube.com/embed/{video}" title="Vídeo da Aula {nn}"></iframe>\n</div>')

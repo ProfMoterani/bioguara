@@ -2156,3 +2156,9 @@ main p,main li,main td{overflow-wrap:anywhere}
   aside.aula-aside>.sidebox.sticky{position:static;max-height:none;min-height:0;flex:1 1 auto;overflow:auto}
   aside.aula-aside>.navbim{flex:none}
 }
+/* Quatro abas por aula (Resumo, Prova Paulista, Questões, Vídeo Aula): no celular ficam em 2 × 2, sem rolagem lateral */
+@media(max-width:650px){
+  .tabs.lesson-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;overflow:visible;white-space:normal}
+  .tabs.lesson-tabs .tab{flex:none}
+}
+.video-section .video-container{margin-top:6px}
