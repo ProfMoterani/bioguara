@@ -1,0 +1,521 @@
+[
+ {
+  "tema": "Cell Division: Meiosis",
+  "codigo": "HS-LS3-2",
+  "resumo": [
+   "**Meiosis** is the cell division that makes **gametes** (eggs and sperm). One diploid cell (2n = 46 in humans) divides **twice** and produces **four haploid cells** (n = 23), each genetically different.",
+   "In **meiosis I**, homologous chromosomes pair up and then separate, halving the chromosome number. In **meiosis II**, sister chromatids separate, much like mitosis.",
+   "Meiosis creates **variation** in two ways: **crossing over** (homologous chromosomes swap pieces) and **independent assortment** (each pair lines up in a random orientation).",
+   "At **fertilization**, an egg (n) and a sperm (n) join to form a zygote (2n), restoring the full chromosome number. Errors in meiosis can change the number of chromosomes, as in Down syndrome (an extra chromosome 21)."
+  ],
+  "pontos": [
+   "Meiosis produces gametes.",
+   "One diploid cell → four haploid, different cells.",
+   "Two divisions: meiosis I and meiosis II.",
+   "Crossing over and independent assortment create variation.",
+   "Fertilization restores the diploid number."
+  ],
+  "prova": [
+   "HS-LS3-2 asks you to defend a claim that meiosis produces new genetic combinations. Cite crossing over and independent assortment as evidence.",
+   "Counting items: a cell with 2n = 8 makes gametes with n = 4."
+  ],
+  "questoes": [
+   "What is the purpose of meiosis?",
+   "How many cells does meiosis produce, and how many chromosomes does each have in humans?",
+   "What is crossing over?",
+   "Why must gametes be haploid?"
+  ],
+  "respostas": [
+   "To produce gametes (eggs and sperm) for sexual reproduction.",
+   "Four cells, each with 23 chromosomes.",
+   "The exchange of pieces between homologous chromosomes during meiosis I, creating new combinations of genes.",
+   "So that when two gametes join at fertilization, the zygote has the normal diploid number (46 in humans)."
+  ],
+  "video": "I-sucvMV0Ng",
+  "video_titulo": "Meiosis (Amoeba Sisters)"
+ },
+ {
+  "tema": "Comparing Mitosis and Meiosis",
+  "codigo": "HS-LS1-4 · HS-LS3-2",
+  "resumo": [
+   "**Mitosis** happens in body (somatic) cells: **one division**, **two identical diploid** cells. Its jobs are growth, repair and asexual reproduction.",
+   "**Meiosis** happens in reproductive organs: **two divisions**, **four different haploid** cells. Its job is to make gametes for sexual reproduction.",
+   "Homologous chromosomes **pair and cross over** only in meiosis. In mitosis, chromosomes line up individually.",
+   "Both start with DNA replication in interphase. Mitosis **keeps** genetic information the same; meiosis **mixes and halves** it, which is a key source of variation."
+  ],
+  "pontos": [
+   "Mitosis: 1 division, 2 identical diploid cells.",
+   "Meiosis: 2 divisions, 4 different haploid cells.",
+   "Crossing over happens only in meiosis.",
+   "Mitosis keeps; meiosis halves and mixes genetic information."
+  ],
+  "prova": [
+   "Venn diagram and table items are common: sort features into mitosis, meiosis or both.",
+   "Scenario items: \"A skin wound heals\" (mitosis) versus \"Pollen forms in a flower\" (meiosis)."
+  ],
+  "questoes": [
+   "Where does mitosis happen, and where does meiosis happen?",
+   "How many cells result from each, and are they identical?",
+   "Which process includes crossing over?",
+   "What do mitosis and meiosis have in common?"
+  ],
+  "respostas": [
+   "Mitosis in body cells; meiosis in reproductive organs.",
+   "Mitosis: two identical cells. Meiosis: four genetically different cells.",
+   "Meiosis.",
+   "Both are cell divisions and both begin after the DNA is copied in interphase."
+  ],
+  "video": "zrKdz93WlVk",
+  "video_titulo": "Mitosis vs. Meiosis: Side by Side Comparison (Amoeba Sisters)"
+ },
+ {
+  "tema": "The Basis of Heredity: Alleles, Genotype and Phenotype",
+  "codigo": "HS-LS3-1",
+  "resumo": [
+   "**Heredity** is the passing of traits from parents to offspring through genes. Different versions of the same gene are called **alleles**.",
+   "Each person has **two alleles** for each gene, one from each parent. A **dominant** allele (written in capitals, A) shows its trait even with one copy; a **recessive** allele (a) shows only when there are two copies.",
+   "The **genotype** is the combination of alleles: **homozygous** (AA or aa) or **heterozygous** (Aa). The **phenotype** is the observable trait, like freckles or blood type.",
+   "Phenotype depends on genotype **and** the environment: identical twins can differ in height or skin tone because of diet and sun exposure."
+  ],
+  "pontos": [
+   "Alleles are versions of a gene.",
+   "Each person has two alleles per gene.",
+   "Dominant alleles show with one copy; recessive alleles need two.",
+   "Genotype is the alleles; phenotype is the trait.",
+   "Environment also affects phenotype."
+  ],
+  "prova": [
+   "Vocabulary is tested through scenarios. Example: \"A plant is Tt for height.\" Identify it as heterozygous and give its phenotype (tall, if T is dominant).",
+   "HS-LS3-3 also appears: explain why a trait varies in a population using both genes and environment."
+  ],
+  "questoes": [
+   "What are alleles?",
+   "What is the difference between a dominant and a recessive allele?",
+   "What is the difference between genotype and phenotype?",
+   "Can the environment change a phenotype? Give an example."
+  ],
+  "respostas": [
+   "Different versions of the same gene.",
+   "A dominant allele shows its trait with one copy; a recessive allele shows only with two copies.",
+   "Genotype is the combination of alleles; phenotype is the observable trait.",
+   "Yes. Identical twins can differ in height or skin tone because of diet or sun exposure."
+  ],
+  "video": "pv3Kj0UjiLE",
+  "video_titulo": "Alleles and Genes (Amoeba Sisters)"
+ },
+ {
+  "tema": "Mendel's First Law: Segregation",
+  "codigo": "HS-LS3-2 · HS-LS3-3",
+  "resumo": [
+   "**Gregor Mendel** studied pea plants in the 1860s. He crossed purebred tall and short plants: all offspring (F1) were tall. When F1 plants were crossed, about **3 tall : 1 short** appeared in the F2.",
+   "**Law of segregation**: each individual has two alleles for a trait, and they **separate** when gametes form, so each gamete carries only one.",
+   "A **Punnett square** predicts offspring. For Aa × Aa: AA, Aa, Aa, aa. Genotype ratio **1 : 2 : 1**; phenotype ratio **3 dominant : 1 recessive**.",
+   "Predictions are **probabilities**: each child of two Aa parents has a 25% chance of being aa, no matter how many children they already have."
+  ],
+  "pontos": [
+   "Mendel experimented with pea plants.",
+   "Alleles separate when gametes form.",
+   "Aa × Aa gives a 3 : 1 phenotype ratio.",
+   "Punnett squares predict probabilities, not certainties."
+  ],
+  "prova": [
+   "HS-LS3-3 asks you to use statistics and probability to explain trait variation. Expect a Punnett square with a percentage question.",
+   "Common trap: \"They already have three children with the dominant trait, so the fourth will be recessive.\" Each birth is independent."
+  ],
+  "questoes": [
+   "What did Mendel observe in the F2 generation?",
+   "What does the law of segregation state?",
+   "Cross Aa × Aa. What are the genotype and phenotype ratios?",
+   "Two Aa parents have three children with the dominant trait. What is the chance the fourth will be aa?"
+  ],
+  "respostas": [
+   "About three plants with the dominant trait for every one with the recessive trait.",
+   "The two alleles for a trait separate when gametes form, so each gamete carries only one.",
+   "Genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive.",
+   "25%, because each birth is an independent event."
+  ],
+  "video": "i-0rSv6oxSY",
+  "video_titulo": "Monohybrids and the Punnett Square (Amoeba Sisters)"
+ },
+ {
+  "tema": "Mendel's Second Law: Independent Assortment",
+  "codigo": "HS-LS3-2 · HS-LS3-3",
+  "resumo": [
+   "Mendel also followed **two traits at once**, such as seed color (yellow Y, green y) and seed shape (round R, wrinkled r).",
+   "**Law of independent assortment**: alleles of different genes separate **independently** when gametes form (when the genes are on different chromosomes). A YyRr plant makes four kinds of gametes: YR, Yr, yR, yr.",
+   "A **dihybrid cross** YyRr × YyRr uses a 4 × 4 Punnett square and gives a phenotype ratio of **9 : 3 : 3 : 1**.",
+   "Independent assortment, together with crossing over, explains why siblings with the same parents can look so different."
+  ],
+  "pontos": [
+   "Genes on different chromosomes assort independently.",
+   "YyRr makes four gamete types.",
+   "Dihybrid cross ratio: 9 : 3 : 3 : 1.",
+   "Independent assortment increases variation."
+  ],
+  "prova": [
+   "Dihybrid crosses appear less often than monohybrid ones, but you should be able to list the gametes of a double heterozygote.",
+   "A shortcut: multiply probabilities. The chance of yyrr from YyRr × YyRr is ¼ × ¼ = 1/16."
+  ],
+  "questoes": [
+   "What does the law of independent assortment state?",
+   "Which gametes can a YyRr plant produce?",
+   "What is the phenotype ratio of a YyRr × YyRr cross?",
+   "What is the probability of yyrr from YyRr × YyRr?"
+  ],
+  "respostas": [
+   "Alleles of different genes separate independently of each other when gametes form.",
+   "YR, Yr, yR and yr.",
+   "9 : 3 : 3 : 1.",
+   "¼ × ¼ = 1/16."
+  ],
+  "video": "qIGXTJLrLf8",
+  "video_titulo": "Dihybrid and Two-Trait Crosses (Amoeba Sisters)"
+ },
+ {
+  "tema": "Codominance and Incomplete Dominance",
+  "codigo": "HS-LS3-3",
+  "resumo": [
+   "Not all traits follow simple dominant-recessive patterns.",
+   "**Incomplete dominance**: the heterozygote shows a **blend**. Red snapdragons (RR) × white (WW) give **pink** (RW) flowers. Crossing two pink plants gives 1 red : 2 pink : 1 white.",
+   "**Codominance**: both alleles show **fully and at the same time**. Roan cattle have both red and white hairs. In human **ABO blood types**, alleles A and B are codominant (type AB), and both are dominant over O.",
+   "Blood types matter for **transfusions**: type O negative can be given to almost anyone, and type AB positive can receive from almost anyone."
+  ],
+  "pontos": [
+   "Incomplete dominance: a blended phenotype.",
+   "Codominance: both alleles show fully.",
+   "ABO blood type: A and B codominant, O recessive.",
+   "Blood types matter for transfusions."
+  ],
+  "prova": [
+   "Blood-type items ask for possible children's types. Example: AO × BO can give A, B, AB or O.",
+   "Recognize the pattern from data: a third, intermediate phenotype means incomplete dominance; both traits visible together means codominance."
+  ],
+  "questoes": [
+   "What is incomplete dominance? Give an example.",
+   "What is codominance? Give an example.",
+   "What blood types can children of an AO and a BO parent have?",
+   "How would you tell incomplete dominance from codominance in data?"
+  ],
+  "respostas": [
+   "The heterozygote shows a blend, as in pink snapdragons from red and white parents.",
+   "Both alleles show fully at the same time, as in roan cattle or type AB blood.",
+   "A, B, AB or O.",
+   "Incomplete dominance gives an intermediate phenotype; codominance shows both traits side by side."
+  ],
+  "video": "YJHGfbW55l0",
+  "video_titulo": "Incomplete Dominance, Codominance and More (Amoeba Sisters)"
+ },
+ {
+  "tema": "Lab: Reading Pedigrees",
+  "codigo": "HS-LS3-1 · HS-LS3-3",
+  "resumo": [
+   "A **pedigree** is a family chart that tracks a trait across generations.",
+   "Standard symbols: **squares** are males, **circles** are females, **filled** shapes show the trait, a horizontal line joins parents, and a vertical line leads to their children. Roman numerals label generations.",
+   "Clue for a **recessive** trait: two unaffected parents have an affected child, so both parents must be carriers (Aa). Clue for a **dominant** trait: every affected child has at least one affected parent.",
+   "Genetic counselors use pedigrees to estimate the risk of inherited conditions such as **cystic fibrosis** (recessive) or **Huntington's disease** (dominant)."
+  ],
+  "pontos": [
+   "Squares = males; circles = females; filled = has the trait.",
+   "Unaffected parents with an affected child → recessive trait.",
+   "Dominant traits do not skip generations.",
+   "Pedigrees help estimate genetic risk."
+  ],
+  "prova": [
+   "Pedigree items ask you to decide dominant or recessive and justify it with a specific family in the chart.",
+   "Then fill in genotypes: affected individuals with a recessive trait are aa; their unaffected parents must be Aa."
+  ],
+  "questoes": [
+   "What is a pedigree used for?",
+   "What do squares, circles and filled symbols mean?",
+   "How can a pedigree show that a trait is recessive?",
+   "Why do genetic counselors use pedigrees?"
+  ],
+  "respostas": [
+   "To track how a trait is passed down through generations of a family.",
+   "Squares are males, circles are females, and filled symbols show individuals with the trait.",
+   "When two unaffected parents have an affected child, both must be carriers, so the trait is recessive.",
+   "To estimate the chance that a family member will have or pass on an inherited condition."
+  ],
+  "video": "Gd09V2AkZv4",
+  "video_titulo": "Pedigrees (Amoeba Sisters)"
+ },
+ {
+  "tema": "Practice: Solving Pedigree Problems",
+  "codigo": "HS-LS3-3",
+  "resumo": [
+   "Use a step-by-step method for pedigree problems.",
+   "1) **Look for two unaffected parents with an affected child**: if you find them, the trait is recessive. 2) If not, check whether affected children always have an affected parent: that suggests dominant.",
+   "3) **Assign genotypes**: start with individuals you are sure of (aa for affected with a recessive trait), then work up and down the generations. Unaffected children of an aa parent must be Aa.",
+   "4) **Calculate probabilities** with a Punnett square. For example, the child of two carriers (Aa × Aa) who is unaffected has a **2/3** chance of being a carrier, because the aa possibility is already ruled out."
+  ],
+  "pontos": [
+   "Find unaffected parents with an affected child first.",
+   "Start genotypes from the individuals you are sure of.",
+   "Unaffected children of an aa parent are Aa.",
+   "Use Punnett squares to calculate risk."
+  ],
+  "prova": [
+   "Multi-step items combine a pedigree with a probability question. Show your work: the pattern, the genotypes, then the Punnett square.",
+   "Watch for the 2/3 case: an unaffected child of two carriers."
+  ],
+  "questoes": [
+   "What is the first clue to look for in a pedigree?",
+   "An affected individual has a recessive trait. What is their genotype?",
+   "Two carriers (Aa) have a child. What is the chance the child is affected?",
+   "An unaffected child of two carriers: what is the chance he or she is a carrier?"
+  ],
+  "respostas": [
+   "Two unaffected parents with an affected child, which shows the trait is recessive.",
+   "aa.",
+   "25% (1/4).",
+   "2/3, because among the unaffected outcomes (AA, Aa, Aa), two of three are carriers."
+  ],
+  "video": "11s5Biyi9q4",
+  "video_titulo": "Pedigrees (Khan Academy)"
+ },
+ {
+  "tema": "Sources of Genetic Variation",
+  "codigo": "HS-LS3-2",
+  "resumo": [
+   "**Genetic variation** is the differences in DNA among individuals. It is the raw material of evolution.",
+   "**Mutations** are changes in the DNA sequence. They can be caused by copying errors or by **mutagens** such as UV light, X-rays and some chemicals. Mutations can be harmful, neutral or occasionally helpful.",
+   "Only mutations in **gametes** are passed to offspring. A mutation in a skin cell can cause skin cancer but will not be inherited.",
+   "**Sexual reproduction** reshuffles existing alleles through **crossing over**, **independent assortment** and **random fertilization**, so every child (except identical twins) has a unique combination."
+  ],
+  "pontos": [
+   "Variation comes from mutation and sexual reproduction.",
+   "Mutagens include UV light, X-rays and some chemicals.",
+   "Mutations can be harmful, neutral or helpful.",
+   "Only gamete mutations are inherited.",
+   "Meiosis and fertilization reshuffle alleles."
+  ],
+  "prova": [
+   "HS-LS3-2 asks you to make and defend a claim about where variation comes from. Name all three sources: new mutations, crossing over/independent assortment, and errors during replication.",
+   "Know the difference between inherited and acquired mutations."
+  ],
+  "questoes": [
+   "What is genetic variation, and why does it matter?",
+   "What is a mutation, and what can cause one?",
+   "Why isn't a mutation in a skin cell passed to children?",
+   "How does sexual reproduction increase variation?"
+  ],
+  "respostas": [
+   "The differences in DNA among individuals; it allows populations to adapt and evolve.",
+   "A change in the DNA sequence, caused by copying errors or mutagens like UV light and X-rays.",
+   "Because only mutations in gametes reach the offspring.",
+   "Crossing over, independent assortment and random fertilization create new combinations of alleles."
+  ],
+  "video": "vl6Vlf2thvI",
+  "video_titulo": "Mutations (Amoeba Sisters)"
+ },
+ {
+  "tema": "Genetics and Biotechnology",
+  "codigo": "HS-LS3-1 · HS-ETS1-3",
+  "resumo": [
+   "**Biotechnology** uses living things or their molecules to make products and solve problems. Bread, cheese and yogurt are ancient biotechnology.",
+   "**Genetic engineering** changes an organism's DNA directly. In **recombinant DNA**, a gene is cut out with **restriction enzymes** and inserted into another organism. Bacteria with the human insulin gene have made insulin for people with diabetes since 1982.",
+   "**PCR** copies a piece of DNA millions of times; **gel electrophoresis** separates DNA pieces by size to compare samples, as in **DNA fingerprinting** for forensics and paternity tests.",
+   "**CRISPR-Cas9** edits genes precisely. In 2023 the FDA approved the first CRISPR-based therapy, for sickle cell disease."
+  ],
+  "pontos": [
+   "Biotechnology uses living things to make products.",
+   "Recombinant DNA moves genes between organisms.",
+   "Bacteria make human insulin.",
+   "PCR copies DNA; gel electrophoresis compares it.",
+   "CRISPR edits genes precisely."
+  ],
+  "prova": [
+   "Gel electrophoresis images are common: match a crime-scene sample to a suspect by comparing band patterns.",
+   "HS-ETS1-3 asks you to evaluate a solution with trade-offs. Weigh benefits (medicine) and risks (off-target edits, cost, access)."
+  ],
+  "questoes": [
+   "What is biotechnology? Give an ancient example.",
+   "How are bacteria used to make human insulin?",
+   "What are PCR and gel electrophoresis used for?",
+   "What is CRISPR?"
+  ],
+  "respostas": [
+   "The use of living things or their molecules to make products; bread, cheese and yogurt.",
+   "The human insulin gene is inserted into bacteria, which then produce insulin.",
+   "PCR copies DNA; gel electrophoresis separates DNA pieces by size to compare samples, as in DNA fingerprinting.",
+   "A gene-editing tool that cuts DNA at a precise location so genes can be changed."
+  ],
+  "video": "CDw4WPng2iE",
+  "video_titulo": "Genetic Engineering (Amoeba Sisters)"
+ },
+ {
+  "tema": "GMOs in Food and Health",
+  "codigo": "HS-LS3-1 · HS-ETS1-3",
+  "resumo": [
+   "A **genetically modified organism (GMO)** has DNA changed by genetic engineering. In the US, most corn, soybeans and cotton are GM varieties.",
+   "Examples: **Bt corn** makes a protein that kills certain insect pests, reducing pesticide sprays; herbicide-tolerant soybeans; the **Rainbow papaya**, engineered to resist a virus that nearly wiped out Hawaii's papaya farms; **Golden Rice**, with beta-carotene to fight vitamin A deficiency.",
+   "In medicine, GM microorganisms make insulin, growth hormone, clotting factors and some vaccines.",
+   "Concerns include **gene flow** to wild plants, insects and weeds becoming **resistant**, effects on biodiversity and control of seeds by a few companies. Major scientific reviews have found approved GM foods as safe to eat as their conventional versions."
+  ],
+  "pontos": [
+   "GMOs have engineered DNA.",
+   "Bt corn resists insects; Rainbow papaya resists a virus.",
+   "GM microbes make medicines like insulin.",
+   "Concerns: gene flow, resistance, biodiversity, seed control.",
+   "Approved GM foods are considered safe to eat."
+  ],
+  "prova": [
+   "Argument items give a claim (\"GMOs should be banned\") and data. Separate health evidence from environmental and economic concerns.",
+   "Use precise language: \"approved GM foods\" rather than \"all GMOs.\""
+  ],
+  "questoes": [
+   "What is a GMO?",
+   "How did genetic engineering save Hawaii's papaya farms?",
+   "Name two medicines made by GM microorganisms.",
+   "Name two concerns about GM crops."
+  ],
+  "respostas": [
+   "An organism whose DNA has been changed by genetic engineering.",
+   "The Rainbow papaya was engineered to resist papaya ringspot virus.",
+   "Insulin and growth hormone (also clotting factors or vaccines).",
+   "Gene flow to wild plants and pests becoming resistant (also biodiversity and seed control)."
+  ],
+  "video": "7TmcXYp8xu4",
+  "video_titulo": "Are GMOs Good or Bad? (Kurzgesagt)"
+ },
+ {
+  "tema": "Cloning and Its Uses",
+  "codigo": "HS-LS1-4 · HS-ETS1-3",
+  "resumo": [
+   "A **clone** is a genetically identical copy of an organism, cell or gene. Natural clones include identical twins, plant cuttings and bacteria dividing.",
+   "**Reproductive cloning** by **somatic cell nuclear transfer**: the nucleus of a body cell is placed into an egg whose nucleus was removed. In 1996, **Dolly the sheep** became the first mammal cloned from an adult cell.",
+   "**Therapeutic cloning** aims to create embryonic stem cells genetically matched to a patient, to grow tissues for transplant without rejection.",
+   "Uses include preserving endangered species and copying valuable farm animals. Concerns include low success rates, health problems in clones, loss of genetic diversity and ethical questions about human cloning, which is banned or restricted in many countries."
+  ],
+  "pontos": [
+   "Clones are genetically identical.",
+   "Dolly the sheep (1996) was cloned from an adult cell.",
+   "Nuclear transfer moves a body-cell nucleus into an egg.",
+   "Therapeutic cloning targets matched stem cells.",
+   "Cloning reduces genetic diversity."
+  ],
+  "prova": [
+   "Process diagrams of Dolly's cloning are common: identify which sheep Dolly is genetically identical to (the nucleus donor).",
+   "Evaluate trade-offs: cloning an endangered species saves individuals but does not restore genetic diversity."
+  ],
+  "questoes": [
+   "What is a clone? Give a natural example.",
+   "How was Dolly the sheep created?",
+   "Which sheep was Dolly genetically identical to?",
+   "Why can cloning be a problem for a species' survival?"
+  ],
+  "respostas": [
+   "A genetically identical copy; identical twins or a plant grown from a cutting.",
+   "The nucleus of an adult body cell was transferred into an egg without a nucleus, which developed in a surrogate mother.",
+   "The sheep that donated the body-cell nucleus.",
+   "Clones have no genetic variation, so a single disease or change could affect them all."
+  ],
+  "video": "uAOmyOGELAA",
+  "video_titulo": "How Dolly the Sheep Was Cloned (Understanding Animal Research)"
+ },
+ {
+  "tema": "Bioethics and Biosafety: Who Regulates GMOs?",
+  "codigo": "HS-ETS1-3 · HS-LS3-1",
+  "resumo": [
+   "**Bioethics** discusses the moral questions raised by biology and medicine: genetic testing, gene editing, cloning and GMOs. **Biosafety** is the set of rules that protect people and the environment from biological risks.",
+   "In the United States, GM organisms are regulated under the **Coordinated Framework** by three agencies: the **USDA** checks plant-pest risks to agriculture, the **EPA** regulates crops that make their own pesticides, and the **FDA** checks food and feed safety.",
+   "Since 2022, foods with detectable genetic material from engineering must carry a **\"bioengineered\"** disclosure (text, symbol or QR code) under the National Bioengineered Food Disclosure Standard.",
+   "Countries regulate differently: the European Union requires strict labeling, and Russia has banned growing GM crops since 2016. Comparing rules helps us see that scientific evidence, values and economics all shape decisions."
+  ],
+  "pontos": [
+   "Bioethics discusses moral questions in biology.",
+   "Biosafety rules protect people and the environment.",
+   "US regulators: USDA, EPA and FDA.",
+   "\"Bioengineered\" labels since 2022.",
+   "Countries regulate GMOs differently."
+  ],
+  "prova": [
+   "Expect a policy scenario: decide which agency would review a new GM crop that makes its own insecticide (EPA, along with USDA and FDA).",
+   "Argument items reward separating evidence (data) from values (opinions)."
+  ],
+  "questoes": [
+   "What is bioethics?",
+   "Which three US agencies regulate GMOs, and what does each check?",
+   "What does a \"bioengineered\" food label mean?",
+   "Why do different countries have different GMO rules?"
+  ],
+  "respostas": [
+   "The study of moral questions raised by advances in biology and medicine.",
+   "USDA (risks to agriculture), EPA (crops that make pesticides) and FDA (food and feed safety).",
+   "That the food contains detectable genetic material changed by genetic engineering.",
+   "Because decisions depend on scientific evidence and also on values, economics and politics."
+  ],
+  "video": "r541kxAdvI8",
+  "video_titulo": "GMOs: Government Regulation and Your Safety (FDA)"
+ },
+ {
+  "tema": "Mock Trial, Part 1: The Case of the GM Salmon",
+  "codigo": "HS-ETS1-3 · NGSS · Engaging in argument from evidence",
+  "resumo": [
+   "In a **mock trial**, students take roles to debate a real science issue. Some argue for, some against, and a jury judges which arguments are best supported by evidence.",
+   "The case: **AquAdvantage salmon**, an Atlantic salmon with a growth-hormone gene from Chinook salmon that reaches market size in about half the time. The FDA approved it in 2015, the first GM animal approved for food in the US. Fish are raised in land-based tanks, and all are sterile females.",
+   "**Roles**: the **prosecution** presents risks (escape into the wild, effects on wild salmon, consumer trust); the **defense** presents benefits (less pressure on wild fish, lower feed use, food security); **expert witnesses** bring data; the **jury** decides.",
+   "In this part, each group researches **reliable sources** (FDA documents, peer-reviewed studies, environmental groups) and prepares claims with evidence."
+  ],
+  "pontos": [
+   "A mock trial practices arguing from evidence.",
+   "AquAdvantage salmon was approved by the FDA in 2015.",
+   "Prosecution: risks; defense: benefits.",
+   "Witnesses bring data; the jury decides.",
+   "Use reliable sources."
+  ],
+  "prova": [
+   "Argumentation items ask you to evaluate competing claims. The strongest answer cites specific evidence and addresses the other side.",
+   "Use the CER structure for every argument you prepare."
+  ],
+  "questoes": [
+   "What is a mock trial?",
+   "What is special about AquAdvantage salmon?",
+   "What is the role of the prosecution and of the defense?",
+   "Why is it important to use reliable sources?"
+  ],
+  "respostas": [
+   "A role-play in which students debate a real issue, presenting evidence for and against, while a jury decides.",
+   "It carries a growth-hormone gene from another salmon species and grows faster; it was the first GM animal approved for food in the US.",
+   "The prosecution presents risks and negative impacts; the defense presents benefits.",
+   "Because arguments are only as strong as their evidence, and unreliable sources can mislead the jury."
+  ],
+  "video": "lXzkWDwnb4w",
+  "video_titulo": "How GMO Salmon Is Changing Our Food System (Freethink)"
+ },
+ {
+  "tema": "Mock Trial, Part 2: Arguments and Verdict",
+  "codigo": "HS-ETS1-3 · NGSS · Engaging in argument from evidence",
+  "resumo": [
+   "In the final stage, each side presents its case: the **prosecution** opens with risks, the **defense** with benefits, and **expert witnesses** answer questions with data.",
+   "The **jury** evaluates arguments using clear **criteria**: Is the claim supported by evidence? Is the source reliable? Did the speaker answer the other side's points?",
+   "The verdict is not about who spoke best but about whose **reasoning** was strongest. A good verdict can also propose **conditions**, such as stricter monitoring, labeling or containment rules.",
+   "Afterwards, the class reflects: How did my view change? Which evidence was most convincing? This practice connects genetics and biotechnology with **citizenship** and responsible decisions."
+  ],
+  "pontos": [
+   "Each side presents claims with evidence.",
+   "Witnesses provide data.",
+   "The jury uses clear criteria.",
+   "Verdicts can include conditions.",
+   "Reflection connects science to citizenship."
+  ],
+  "prova": [
+   "Expect an item with two student arguments: choose the stronger one and explain why, using evidence and reasoning as your criteria.",
+   "Proposing a compromise with conditions shows high-level reasoning."
+  ],
+  "questoes": [
+   "What did the prosecution and the defense present?",
+   "Which criteria should the jury use?",
+   "Why can a verdict include conditions?",
+   "What does this activity teach about science and citizenship?"
+  ],
+  "respostas": [
+   "The prosecution presented risks; the defense presented benefits.",
+   "Whether claims are supported by evidence, whether sources are reliable, and whether the other side's points were answered.",
+   "Because many issues are not simply right or wrong; conditions can reduce risks while keeping benefits.",
+   "That decisions about science affect society and should be based on evidence, respectful debate and critical thinking."
+  ],
+  "video": "5KKsLuRPsvU",
+  "video_titulo": "Claim, Evidence, Reasoning (Bozeman Science)"
+ }
+]

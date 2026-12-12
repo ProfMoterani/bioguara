@@ -1,0 +1,281 @@
+[
+ {
+  "tema": "Early Ideas About Evolution: Lamarck",
+  "codigo": "HS-LS4-1 · Nature of Science",
+  "resumo": [
+   "For centuries, many people believed species never changed (**fixism**). Fossils of extinct animals challenged this view.",
+   "In 1809, **Jean-Baptiste Lamarck** proposed that species change over time. His ideas: **use and disuse** (organs used often grow stronger; unused ones shrink) and **inheritance of acquired characteristics** (changes gained during life are passed on).",
+   "Lamarck's classic example: giraffes stretched their necks to reach leaves, and their offspring were born with longer necks.",
+   "Lamarck was right that species change, but genetics showed that traits acquired during life (like a bodybuilder's muscles) are **not** passed to offspring through DNA. His work still mattered because it put evolution on the scientific agenda."
+  ],
+  "pontos": [
+   "Fixism: species never change.",
+   "Lamarck: use and disuse.",
+   "Lamarck: inheritance of acquired characteristics.",
+   "Acquired traits are not inherited through DNA.",
+   "Lamarck helped start the scientific study of evolution."
+  ],
+  "prova": [
+   "A classic item compares Lamarck's and Darwin's explanations of the giraffe's neck. Lamarck: necks stretched and the change was inherited. Darwin: giraffes with longer necks survived and reproduced more.",
+   "Use genetics as evidence against acquired inheritance."
+  ],
+  "questoes": [
+   "What is fixism?",
+   "What were Lamarck's two main ideas?",
+   "How did Lamarck explain the giraffe's long neck?",
+   "Why is inheritance of acquired characteristics rejected today?"
+  ],
+  "respostas": [
+   "The idea that species never change over time.",
+   "Use and disuse, and the inheritance of acquired characteristics.",
+   "Giraffes stretched their necks to reach leaves, and the longer necks were passed to their offspring.",
+   "Because changes acquired during life do not alter the DNA in gametes, so they are not inherited."
+  ],
+  "video": "x73bsC7WIsE",
+  "video_titulo": "Theories of Evolution: Lamarck vs. Darwin (FuseSchool)"
+ },
+ {
+  "tema": "Natural Selection",
+  "codigo": "HS-LS4-2 · HS-LS4-4",
+  "resumo": [
+   "**Charles Darwin** (and, independently, **Alfred Russel Wallace**) proposed **evolution by natural selection**. Darwin's observations on the Galápagos Islands, such as finches with different beaks, were key evidence; he published *On the Origin of Species* in 1859.",
+   "Natural selection needs four conditions: **variation** among individuals, traits that are **inherited**, **more offspring** than the environment can support (competition), and **differential survival and reproduction**.",
+   "Individuals with traits better suited to the environment survive and reproduce more, so those traits become **more common** over generations. Individuals do not evolve; **populations** do.",
+   "Example today: **antibiotic resistance**. When antibiotics are overused, resistant bacteria survive and multiply, making infections harder to treat."
+  ],
+  "pontos": [
+   "Darwin and Wallace proposed natural selection.",
+   "Requires variation, inheritance, overproduction and selection.",
+   "Favorable traits become more common over generations.",
+   "Populations evolve, not individuals.",
+   "Antibiotic resistance is natural selection in action."
+  ],
+  "prova": [
+   "HS-LS4-2 asks you to explain evolution using the four factors. Name all four explicitly in your answer.",
+   "Graph items show the frequency of a trait over generations after an environmental change; explain the shift with natural selection."
+  ],
+  "questoes": [
+   "Who proposed the theory of natural selection?",
+   "What four conditions are needed for natural selection?",
+   "Why do we say populations evolve, not individuals?",
+   "Explain antibiotic resistance using natural selection."
+  ],
+  "respostas": [
+   "Charles Darwin and Alfred Russel Wallace.",
+   "Variation, inherited traits, more offspring than can survive, and differential survival and reproduction.",
+   "Because an individual's genes do not change; the frequency of traits changes in the population over generations.",
+   "Bacteria vary; antibiotics kill the susceptible ones; resistant bacteria survive, reproduce and become common."
+  ],
+  "video": "7VM9YxmULuo",
+  "video_titulo": "Natural Selection (Amoeba Sisters)"
+ },
+ {
+  "tema": "Reading Cladograms",
+  "codigo": "HS-LS4-1",
+  "resumo": [
+   "A **phylogenetic tree** shows how species are related through **common ancestors**. A **cladogram** is a simplified tree that shows relationships but not exact times.",
+   "Parts: the **root** is the oldest ancestor; each **node** (branching point) is a common ancestor; the **tips** are the groups being compared.",
+   "**Shared derived characteristics** (like hair, feathers or an amniotic egg) are marked along the branches. Groups that share a more recent common ancestor are **more closely related**.",
+   "A cladogram does not mean one living species is \"more evolved\" or that one living species turned into another. Humans and chimpanzees share a common ancestor; humans did not evolve from chimpanzees."
+  ],
+  "pontos": [
+   "Cladograms show relationships through common ancestors.",
+   "Nodes represent common ancestors.",
+   "Shared derived traits define groups.",
+   "A more recent common ancestor means a closer relationship.",
+   "No living species is more evolved than another."
+  ],
+  "prova": [
+   "HS-LS4-1 cladogram items ask which two species are most closely related. Find the most recent node they share.",
+   "You may build a cladogram from a table of traits: the trait shared by most groups goes nearest the root."
+  ],
+  "questoes": [
+   "What does a cladogram show?",
+   "What does a node represent?",
+   "How can you tell which two groups are most closely related?",
+   "Did humans evolve from chimpanzees? Explain."
+  ],
+  "respostas": [
+   "Hypothesized evolutionary relationships among groups, based on shared characteristics.",
+   "A common ancestor where two lineages split.",
+   "They share the most recent common ancestor (node).",
+   "No. Humans and chimpanzees share a common ancestor; both lineages evolved from it."
+  ],
+  "video": "cIQobFHFwcM",
+  "video_titulo": "Intro to Cladograms and Phylogenetic Trees (Amoeba Sisters)"
+ },
+ {
+  "tema": "Heredity, Evolution and Biodiversity",
+  "codigo": "HS-LS4-1 · HS-LS4-2",
+  "resumo": [
+   "**Heredity** passes traits from parents to offspring, keeping members of a species similar. **Genetic variation**, from **mutations** and **recombination** during sexual reproduction, makes them different.",
+   "The **modern synthesis** combines Darwin's natural selection with Mendel's genetics: evolution is a change in the **frequency of alleles** in a population over generations.",
+   "Besides natural selection, populations change through **genetic drift** (random changes, strongest in small populations), **gene flow** (migration) and **mutation**.",
+   "Over millions of years, these processes produced Earth's **biodiversity**: millions of species, all related through common ancestry."
+  ],
+  "pontos": [
+   "Heredity keeps similarity; variation creates difference.",
+   "Variation comes from mutation and recombination.",
+   "Evolution is a change in allele frequencies.",
+   "Mechanisms: selection, drift, gene flow, mutation.",
+   "Biodiversity results from evolution over long times."
+  ],
+  "prova": [
+   "Items may present a population scenario (an island bird population after a storm) and ask which mechanism changed it: a random loss suggests genetic drift; survival of the best adapted suggests natural selection.",
+   "Define evolution precisely: a change in allele frequencies over generations."
+  ],
+  "questoes": [
+   "What creates genetic variation?",
+   "What is the modern synthesis?",
+   "What is genetic drift?",
+   "How is evolution related to biodiversity?"
+  ],
+  "respostas": [
+   "Mutations and recombination during sexual reproduction.",
+   "The combination of Darwin's natural selection with Mendel's genetics, defining evolution as a change in allele frequencies.",
+   "Random changes in allele frequencies, strongest in small populations.",
+   "Evolution over long periods produced the variety of species on Earth."
+  ],
+  "video": "fI7IV3x-dGI",
+  "video_titulo": "Evolution (Amoeba Sisters)"
+ },
+ {
+  "tema": "Adaptation and Speciation",
+  "codigo": "HS-LS4-4 · HS-LS4-5",
+  "resumo": [
+   "An **adaptation** is an inherited trait that improves survival and reproduction in a given environment: the thick fur of polar bears, the camouflage of a stick insect, the deep roots of desert plants.",
+   "Adaptations are **not** produced on purpose or by need; they result from variation that already existed and was favored by natural selection.",
+   "**Speciation** is the formation of new species. A **species** is a group whose members can interbreed and produce fertile offspring.",
+   "In **allopatric speciation**, a population is split by a **geographic barrier** (a river, mountain or ocean). Each group evolves separately until they can no longer interbreed: **reproductive isolation**. The Kaibab and Abert's squirrels on opposite rims of the **Grand Canyon** are a classic example of populations diverging."
+  ],
+  "pontos": [
+   "Adaptations are inherited traits that aid survival.",
+   "Adaptations arise from existing variation, not need.",
+   "A species can interbreed and produce fertile offspring.",
+   "Geographic barriers can lead to new species.",
+   "Reproductive isolation completes speciation."
+  ],
+  "prova": [
+   "HS-LS4-5 asks how environmental changes can lead to new species or extinction. Use the sequence: separation → different selection pressures → divergence → reproductive isolation.",
+   "Avoid language like \"the animal developed fur because it needed it.\""
+  ],
+  "questoes": [
+   "What is an adaptation? Give an example.",
+   "Why is it wrong to say an animal developed a trait because it needed it?",
+   "What is a species?",
+   "How can a geographic barrier lead to new species?"
+  ],
+  "respostas": [
+   "An inherited trait that improves survival and reproduction, such as a polar bear's thick fur.",
+   "Because the trait came from existing variation favored by natural selection, not from the animal's need.",
+   "A group of organisms that can interbreed and produce fertile offspring.",
+   "Separated populations evolve differently until they can no longer interbreed."
+  ],
+  "video": "udZUaNKXbJA",
+  "video_titulo": "Speciation (Amoeba Sisters)"
+ },
+ {
+  "tema": "Convergent and Divergent Evolution",
+  "codigo": "HS-LS4-1",
+  "resumo": [
+   "In **divergent evolution**, species that share a common ancestor become **different** as they adapt to different environments. Darwin's finches evolved different beaks for seeds, insects or cactus.",
+   "Divergence produces **homologous structures**: same basic structure, different functions. The arm of a human, the wing of a bat, the flipper of a whale and the leg of a cat share the same bones.",
+   "In **convergent evolution**, unrelated species become **similar** because they face similar environments. Sharks (fish) and dolphins (mammals) both have streamlined bodies and fins.",
+   "Convergence produces **analogous structures**: same function, different origin, like the wings of birds and insects."
+  ],
+  "pontos": [
+   "Divergent evolution: related species become different.",
+   "Homologous structures share an origin.",
+   "Convergent evolution: unrelated species become similar.",
+   "Analogous structures share a function but not an origin."
+  ],
+  "prova": [
+   "Classification items list structure pairs; label each as homologous (evidence of common ancestry) or analogous (evidence of similar environments).",
+   "Explain why analogous structures are not evidence of close relationship."
+  ],
+  "questoes": [
+   "What is divergent evolution? Give an example.",
+   "What are homologous structures?",
+   "What is convergent evolution? Give an example.",
+   "Why are bird and insect wings analogous, not homologous?"
+  ],
+  "respostas": [
+   "Related species becoming different as they adapt to different environments, like Darwin's finches.",
+   "Structures with the same basic plan and origin but different functions, like a human arm and a bat wing.",
+   "Unrelated species becoming similar in similar environments, like sharks and dolphins.",
+   "They do the same job but evolved separately, from different structures."
+  ],
+  "video": "9YQ-T9d-EA8",
+  "video_titulo": "Patterns of Evolution: Divergent, Convergent and Parallel (Sketchy)"
+ },
+ {
+  "tema": "Evidence for Evolution: Fossils and DNA",
+  "codigo": "HS-LS4-1",
+  "resumo": [
+   "**Fossils** are preserved remains or traces of past life. Deeper rock layers are generally older, so the fossil record shows how life changed over time.",
+   "**Transitional fossils** show intermediate features. ***Tiktaalik*** (fish with leg-like fins) links fish and land animals; fossils like ***Ambulocetus*** show how whales evolved from land mammals.",
+   "**Comparative anatomy** (homologous structures, **vestigial structures** like the human tailbone) and **embryology** (similar early embryos) also show common ancestry.",
+   "**Molecular evidence** is the strongest: the more similar the DNA or protein sequences, the more closely related the species. Human and chimpanzee DNA are about **98–99%** identical."
+  ],
+  "pontos": [
+   "The fossil record shows change over time.",
+   "Transitional fossils show intermediate features.",
+   "Vestigial structures are evidence of ancestry.",
+   "DNA similarity measures relatedness.",
+   "Multiple lines of evidence support evolution."
+  ],
+  "prova": [
+   "HS-LS4-1 asks you to communicate how multiple lines of evidence support common ancestry. A strong answer names at least three: fossils, anatomy, DNA.",
+   "Data tables of amino-acid differences are common: fewer differences mean a closer relationship."
+  ],
+  "questoes": [
+   "What are fossils, and what do they show?",
+   "What is a transitional fossil? Give an example.",
+   "What is a vestigial structure?",
+   "How does DNA show how closely species are related?"
+  ],
+  "respostas": [
+   "Preserved remains or traces of past life; they show how life changed over time.",
+   "A fossil with intermediate features between groups, such as Tiktaalik between fish and land animals.",
+   "A reduced structure with little or no function today, like the human tailbone, inherited from ancestors.",
+   "The more similar the DNA sequences of two species, the more recently they shared a common ancestor."
+  ],
+  "video": "lIEoO5KdPvg",
+  "video_titulo": "What Is the Evidence for Evolution? (Stated Clearly)"
+ },
+ {
+  "tema": "Evolution and the Origin of Biodiversity",
+  "codigo": "HS-LS4-5 · HS-LS2-7",
+  "resumo": [
+   "**Biodiversity** is the variety of life at three levels: **genetic diversity** (within a species), **species diversity** and **ecosystem diversity**.",
+   "Evolution creates biodiversity through speciation, and **extinction** removes species. Five **mass extinctions** have occurred; the last, 66 million years ago, ended the non-bird dinosaurs and opened space for mammals.",
+   "After a mass extinction or the colonization of new habitats, a group can split rapidly into many species: **adaptive radiation**, as with Darwin's finches or Hawaiian honeycreepers.",
+   "Scientists warn that today's species loss, driven by human activity, may be a **sixth mass extinction**. Biodiversity hotspots, from the Amazon and Brazil's Atlantic Forest to the California Floristic Province, are conservation priorities."
+  ],
+  "pontos": [
+   "Biodiversity: genetic, species and ecosystem levels.",
+   "Speciation adds species; extinction removes them.",
+   "Five mass extinctions in Earth's history.",
+   "Adaptive radiation creates many species quickly.",
+   "Human activity drives today's species loss."
+  ],
+  "prova": [
+   "HS-LS4-5 asks you to evaluate how environmental change can lead to extinction or new species. Use a specific example and evidence.",
+   "Graphs of species counts over geologic time show sudden drops (mass extinctions) followed by recoveries."
+  ],
+  "questoes": [
+   "What are the three levels of biodiversity?",
+   "What is a mass extinction? Give an example.",
+   "What is adaptive radiation?",
+   "Why do scientists talk about a sixth mass extinction?"
+  ],
+  "respostas": [
+   "Genetic diversity, species diversity and ecosystem diversity.",
+   "A short period when a large share of species disappears, like the extinction 66 million years ago that ended the non-bird dinosaurs.",
+   "The rapid splitting of one group into many species adapted to different niches.",
+   "Because species are disappearing very fast today due to human activity, such as habitat loss."
+  ],
+  "video": "HyLtHsl_qtQ",
+  "video_titulo": "Every Mass Extinction Explained in 9 Minutes"
+ }
+]

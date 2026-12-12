@@ -1,0 +1,212 @@
+[
+ {
+  "tema": "The Cell: The Basic Unit of Life",
+  "codigo": "HS-LS1-1 · HS-LS1-2",
+  "resumo": [
+   "**Cell theory** states that all living things are made of cells, the cell is the basic unit of structure and function, and all cells come from existing cells.",
+   "**Prokaryotic cells** (bacteria and archaea) have no nucleus: their DNA floats in the cytoplasm. **Eukaryotic cells** (animals, plants, fungi, protists) keep their DNA inside a **nucleus** and have membrane-bound **organelles**.",
+   "Key parts: the **cell membrane** controls what enters and leaves; the **cytoplasm** holds the organelles; **mitochondria** release energy from food (cellular respiration); **ribosomes** build proteins. Plant cells also have a **cell wall**, **chloroplasts** (photosynthesis) and a large **vacuole**.",
+   "Cells are organized into **tissues**, tissues into **organs**, and organs into **organ systems** that work together, like the circulatory and respiratory systems delivering oxygen to every cell."
+  ],
+  "pontos": [
+   "All living things are made of cells.",
+   "Prokaryotes have no nucleus; eukaryotes do.",
+   "Mitochondria release energy; ribosomes make proteins.",
+   "Plant cells have a cell wall, chloroplasts and a large vacuole.",
+   "Cells → tissues → organs → organ systems."
+  ],
+  "prova": [
+   "HS-LS1-2 asks you to model how body systems interact. Expect a diagram of the respiratory and circulatory systems and a question about how oxygen gets to a muscle cell.",
+   "Comparison tables of plant and animal cells are common; know which structures belong to each and what they do."
+  ],
+  "questoes": [
+   "What are the three ideas of cell theory?",
+   "How are prokaryotic cells different from eukaryotic cells?",
+   "Which structures are found in plant cells but not in animal cells?",
+   "Describe the levels of organization from cell to organ system."
+  ],
+  "respostas": [
+   "All living things are made of cells; the cell is the basic unit of life; all cells come from existing cells.",
+   "Prokaryotic cells have no nucleus or membrane-bound organelles; eukaryotic cells have a nucleus and organelles.",
+   "Cell wall, chloroplasts and a large central vacuole.",
+   "Cells form tissues, tissues form organs, and organs work together in organ systems."
+  ],
+  "video": "8IlzKri08kk",
+  "video_titulo": "Introduction to Cells: The Grand Cell Tour (Amoeba Sisters)"
+ },
+ {
+  "tema": "What Is DNA?",
+  "codigo": "HS-LS1-1 · HS-LS3-1",
+  "resumo": [
+   "**DNA (deoxyribonucleic acid)** stores the genetic instructions of every living thing. In eukaryotic cells it is found mainly in the nucleus.",
+   "DNA is built from **nucleotides**, each made of a **phosphate**, a sugar called **deoxyribose** and a **nitrogen base**: adenine (A), thymine (T), cytosine (C) or guanine (G).",
+   "The molecule is a **double helix**, like a twisted ladder. The sides are sugar and phosphate; the rungs are base pairs that always match: **A with T** and **C with G**.",
+   "The order of the bases is a code. Because of base pairing, each strand can serve as a template to copy the other, which is how DNA is **replicated** before a cell divides. The structure was described in 1953 by Watson and Crick, using X-ray images made by **Rosalind Franklin**."
+  ],
+  "pontos": [
+   "DNA stores genetic information.",
+   "Nucleotide = phosphate + deoxyribose + base.",
+   "DNA is a double helix.",
+   "Base pairs: A–T and C–G.",
+   "Rosalind Franklin's X-ray images revealed the helix."
+  ],
+  "prova": [
+   "Base-pairing items are common: given one strand (ATG CCA), write the complementary strand (TAC GGT).",
+   "You may be asked to explain how DNA's structure lets it be copied accurately; mention complementary base pairing."
+  ],
+  "questoes": [
+   "What is the function of DNA?",
+   "What are the three parts of a nucleotide?",
+   "Which bases pair together in DNA?",
+   "Write the complementary strand of A T G C C A."
+  ],
+  "respostas": [
+   "To store the genetic instructions of a living thing.",
+   "A phosphate group, a deoxyribose sugar and a nitrogen base.",
+   "Adenine with thymine, and cytosine with guanine.",
+   "T A C G G T."
+  ],
+  "video": "8kK2zwjRV0M",
+  "video_titulo": "DNA Structure and Replication (Crash Course Biology #10)"
+ },
+ {
+  "tema": "Genes and Chromosomes",
+  "codigo": "HS-LS3-1",
+  "resumo": [
+   "A **gene** is a segment of DNA with the instructions for one product, usually a protein. Genes influence traits such as eye color and blood type.",
+   "In the nucleus, DNA is wrapped around proteins and coiled into **chromosomes**. Before division, each chromosome is copied into two identical **sister chromatids** joined at the centromere.",
+   "Human body cells have **46 chromosomes in 23 pairs** (they are **diploid**, 2n). One chromosome of each pair comes from the mother and one from the father. Sex cells (eggs and sperm) have **23** (they are **haploid**, n).",
+   "The 23rd pair are the **sex chromosomes**: XX in most females and XY in most males. A **karyotype** is a picture of a person's chromosomes arranged in pairs."
+  ],
+  "pontos": [
+   "A gene is a DNA segment that codes for a product.",
+   "Chromosomes are coiled DNA and proteins.",
+   "Human body cells: 46 chromosomes (23 pairs).",
+   "Sex cells have 23 chromosomes.",
+   "Sex chromosomes: XX or XY."
+  ],
+  "prova": [
+   "HS-LS3-1 asks how DNA, genes and chromosomes relate to traits. A good answer moves from DNA → gene → protein → trait.",
+   "Karyotype items ask you to count chromosomes or identify the sex chromosomes."
+  ],
+  "questoes": [
+   "What is a gene?",
+   "How are DNA, genes and chromosomes related?",
+   "How many chromosomes are in a human body cell and in a sex cell?",
+   "What is a karyotype?"
+  ],
+  "respostas": [
+   "A segment of DNA with the instructions for a product, usually a protein.",
+   "Chromosomes are made of coiled DNA, and genes are segments of that DNA.",
+   "46 in a body cell (23 pairs) and 23 in a sex cell.",
+   "A picture of an individual's chromosomes arranged in pairs."
+  ],
+  "video": "8m6hHRlKwxY",
+  "video_titulo": "DNA, Chromosomes, Genes, and Traits (Amoeba Sisters)"
+ },
+ {
+  "tema": "From DNA to Protein",
+  "codigo": "HS-LS1-1",
+  "resumo": [
+   "Genes work by telling the cell which **proteins** to make. Proteins build structures and do most of the cell's jobs: enzymes, hormones like insulin, antibodies and muscle fibers are all proteins.",
+   "**Transcription** happens in the nucleus: a gene's DNA is copied into a messenger RNA (**mRNA**). RNA uses **uracil (U)** instead of thymine.",
+   "**Translation** happens at the **ribosomes**: the mRNA is read three bases at a time. Each three-base **codon** stands for one **amino acid**, and transfer RNA brings the right amino acid. The chain of amino acids folds into a protein.",
+   "A change in the DNA sequence (a **mutation**) can change the protein. In **sickle cell disease**, one base change alters hemoglobin, making red blood cells curve into a sickle shape."
+  ],
+  "pontos": [
+   "Genes code for proteins.",
+   "Transcription: DNA → mRNA (in the nucleus).",
+   "Translation: mRNA → protein (at ribosomes).",
+   "A codon of three bases codes for one amino acid.",
+   "Mutations can change proteins and traits."
+  ],
+  "prova": [
+   "HS-LS1-1 asks you to explain how DNA determines protein structure. Use the sequence: DNA → mRNA → amino acid chain → folded protein → function.",
+   "Codon-chart items give an mRNA sequence and ask for the amino acids; read three bases at a time from the start."
+  ],
+  "questoes": [
+   "Why are proteins important to cells?",
+   "What happens during transcription?",
+   "What happens during translation?",
+   "How can one change in DNA cause sickle cell disease?"
+  ],
+  "respostas": [
+   "They build structures and do most cell jobs, as enzymes, hormones, antibodies and more.",
+   "The DNA of a gene is copied into a messenger RNA molecule in the nucleus.",
+   "Ribosomes read the mRNA codons and join the matching amino acids into a protein.",
+   "One base change alters an amino acid in hemoglobin, changing its shape and making red blood cells sickle-shaped."
+  ],
+  "video": "oefAI2x2CQM",
+  "video_titulo": "Protein Synthesis: Transcription and Translation (Amoeba Sisters)"
+ },
+ {
+  "tema": "Cell Division: Mitosis",
+  "codigo": "HS-LS1-4",
+  "resumo": [
+   "**Mitosis** is the division of a cell's nucleus into two nuclei with **identical** chromosomes. It is followed by **cytokinesis**, which splits the cytoplasm. One diploid cell becomes **two identical diploid cells**.",
+   "Mitosis allows **growth**, **repair** of tissues (healing a cut) and **asexual reproduction** in some organisms.",
+   "Before mitosis, during **interphase**, the cell grows and **copies its DNA**. The phases are: **prophase** (chromosomes condense), **metaphase** (they line up in the middle), **anaphase** (sister chromatids are pulled apart) and **telophase** (two new nuclei form).",
+   "The **cell cycle** is tightly controlled. When control fails, cells divide without stopping and can form a tumor: this is **cancer**."
+  ],
+  "pontos": [
+   "Mitosis makes two identical cells.",
+   "Purpose: growth, repair and asexual reproduction.",
+   "DNA is copied in interphase.",
+   "Phases: prophase, metaphase, anaphase, telophase.",
+   "Uncontrolled division can cause cancer."
+  ],
+  "prova": [
+   "HS-LS1-4 asks you to model how mitosis produces and maintains complex organisms. Microscope images of onion root tips are common: identify the phase from the chromosome positions.",
+   "Explain why skin cells and liver cells are genetically identical: they come from the same fertilized egg by mitosis."
+  ],
+  "questoes": [
+   "What is the result of mitosis?",
+   "Why is mitosis important for the body?",
+   "What happens to the DNA during interphase?",
+   "Why can a failure in cell-cycle control lead to cancer?"
+  ],
+  "respostas": [
+   "Two cells with chromosomes identical to the parent cell.",
+   "It allows growth, repair of tissues and replacement of old cells.",
+   "It is copied, so each new cell will receive a complete set.",
+   "Cells keep dividing without stopping and can form tumors."
+  ],
+  "video": "ShEzlXZPpPM",
+  "video_titulo": "Mitosis (Amoeba Sisters)"
+ },
+ {
+  "tema": "Lab: Extracting DNA from Strawberries",
+  "codigo": "NGSS · Planning and carrying out investigations · HS-LS1-1",
+  "resumo": [
+   "In this lab you see DNA with your own eyes. Strawberries are a good choice because each cell has many copies of its chromosomes (they are octoploid), so they release a lot of DNA.",
+   "Steps: 1) mash the strawberry in a bag to break the cells; 2) add a solution of **dish soap and salt**: the soap dissolves the cell and nuclear **membranes** (made of lipids), and the salt helps separate DNA from proteins and clump it; 3) **filter** the mixture through a coffee filter; 4) slowly pour **cold rubbing alcohol** on top.",
+   "DNA does not dissolve in cold alcohol, so it **precipitates** as white, stringy threads at the boundary between the layers. You can wind them on a stick.",
+   "What you see is millions of DNA molecules clumped together, not a single double helix. The same basic steps are used in forensic and medical labs."
+  ],
+  "pontos": [
+   "Mashing breaks open the cells.",
+   "Soap dissolves membranes.",
+   "Salt helps separate DNA from proteins.",
+   "Cold alcohol makes DNA precipitate.",
+   "The white threads are many DNA molecules together."
+  ],
+  "prova": [
+   "Lab-based items ask for the purpose of each step. Connect each reagent to the structure it acts on: soap → membranes, salt → proteins, alcohol → DNA precipitation.",
+   "You may be asked to design a control or predict what happens if a step is skipped (no soap: little DNA released)."
+  ],
+  "questoes": [
+   "Why do we mash the strawberry?",
+   "What is the role of the dish soap?",
+   "Why does DNA appear when cold alcohol is added?",
+   "Are we seeing a single DNA molecule? Explain."
+  ],
+  "respostas": [
+   "To break the cell walls and release the contents of the cells.",
+   "It dissolves the lipid membranes of the cell and the nucleus, releasing the DNA.",
+   "DNA does not dissolve in cold alcohol, so it precipitates and becomes visible.",
+   "No. The threads are millions of DNA molecules clumped together."
+  ],
+  "video": "W1DVEtzrl9g",
+  "video_titulo": "Strawberry DNA Extraction (Science Buddies)"
+ }
+]

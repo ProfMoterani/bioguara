@@ -97,7 +97,8 @@
      "arquivo": "biology-unit-1.html",
      "titulo": "Unit 1 · Cells: Structure & Function",
      "codigos": "HS-LS1-1 · HS-LS1-2 · HS-LS1-4",
-     "descricao": "Cells and organelles, DNA and proteins, body systems, and mitosis."
+     "descricao": "Cells, DNA, genes and chromosomes, protein synthesis and mitosis, with a DNA extraction lab.",
+     "aulas": "biology-unit-1.json"
     },
     {
      "ordem": 2,
@@ -106,8 +107,9 @@
      "icone": "🧬",
      "arquivo": "biology-unit-2.html",
      "titulo": "Unit 2 · Inheritance & Variation",
-     "codigos": "HS-LS3-1 · HS-LS3-2 · HS-LS3-3 · HS-ETS1",
-     "descricao": "Meiosis, Mendelian genetics, pedigrees and biotechnology."
+     "codigos": "HS-LS3-1 · HS-LS3-2 · HS-LS3-3 · HS-ETS1-3",
+     "descricao": "Meiosis, Mendelian genetics, pedigrees, genetic variation and biotechnology, with a mock trial on GM salmon.",
+     "aulas": "biology-unit-2.json"
     },
     {
      "ordem": 3,
@@ -116,8 +118,9 @@
      "icone": "🦎",
      "arquivo": "biology-unit-3.html",
      "titulo": "Unit 3 · Evolution",
-     "codigos": "HS-LS4-1 · HS-LS4-2 · HS-LS4-3 · HS-LS4-4 · HS-LS4-5",
-     "descricao": "Evidence for evolution, natural selection, adaptation and biodiversity."
+     "codigos": "HS-LS4-1 · HS-LS4-2 · HS-LS4-4 · HS-LS4-5",
+     "descricao": "Lamarck and Darwin, natural selection, cladograms, speciation, evidence for evolution and biodiversity.",
+     "aulas": "biology-unit-3.json"
     },
     {
      "ordem": 4,
@@ -126,8 +129,9 @@
      "icone": "🌎",
      "arquivo": "biology-unit-4.html",
      "titulo": "Unit 4 · Ecosystems & Sustainability",
-     "codigos": "HS-LS2-7 · HS-ESS3-3 · HS-ESS3-4",
-     "descricao": "Human impact on ecosystems, biodiversity loss and sustainable solutions."
+     "codigos": "HS-LS2-7 · HS-ESS3-4 · HS-ETS1-1 · HS-ETS1-2",
+     "descricao": "Threats to biodiversity, protected areas, watersheds and water quality, sustainable development, waste and community action.",
+     "aulas": "biology-unit-4.json"
     }
    ],
    "equivalente": {

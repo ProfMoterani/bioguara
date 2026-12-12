@@ -1,0 +1,562 @@
+[
+ {
+  "tema": "Human Impact on Biodiversity",
+  "codigo": "HS-LS2-7 · HS-LS4-6",
+  "resumo": [
+   "Biodiversity keeps ecosystems stable and gives us food, medicine, clean water, pollination and climate regulation (**ecosystem services**).",
+   "The main human threats are summarized as **HIPPO**: **H**abitat loss (the biggest), **I**nvasive species, **P**ollution, human **P**opulation growth and **O**verharvesting. **Climate change** adds pressure on all of them.",
+   "US examples: **zebra mussels** clogging the Great Lakes, **Burmese pythons** in the Everglades, and the collapse of the **passenger pigeon**, which went from billions of birds to extinct in 1914 because of overhunting.",
+   "Solutions include protecting habitats, controlling invasive species, reducing pollution and laws like the **Endangered Species Act (1973)**, which helped the bald eagle and the gray wolf recover."
+  ],
+  "pontos": [
+   "Biodiversity provides ecosystem services.",
+   "HIPPO: habitat loss, invasive species, pollution, population, overharvesting.",
+   "Habitat loss is the biggest threat.",
+   "The Endangered Species Act protects at-risk species.",
+   "Recovery is possible with action."
+  ],
+  "prova": [
+   "HS-LS2-7 asks you to design, evaluate and refine a solution to reduce human impact on biodiversity. Name the threat, propose a solution and state a way to measure success.",
+   "Data items may show a population graph before and after protection; describe the trend with numbers."
+  ],
+  "questoes": [
+   "What are ecosystem services? Give two examples.",
+   "What does HIPPO stand for?",
+   "Give one example of an invasive species in the US and its impact.",
+   "How did the Endangered Species Act help biodiversity?"
+  ],
+  "respostas": [
+   "Benefits nature provides to people, such as pollination and clean water.",
+   "Habitat loss, invasive species, pollution, human population growth and overharvesting.",
+   "Burmese pythons in the Everglades eat native mammals and birds (or zebra mussels clog the Great Lakes).",
+   "It protected species and habitats, helping the bald eagle and gray wolf recover."
+  ],
+  "video": "705DHheuG6w",
+  "video_titulo": "Conservation Ecology: Threats to Biodiversity (Professor Dave Explains)"
+ },
+ {
+  "tema": "Protected Areas: Parks and Wildlife Refuges",
+  "codigo": "HS-LS2-7",
+  "resumo": [
+   "**Protected areas** conserve ecosystems, species and natural resources. **Yellowstone**, created in 1872, was the world's first national park.",
+   "In the US, different agencies manage different kinds of land: the **National Park Service** (national parks, focused on preservation and visitors), the **Fish and Wildlife Service** (National Wildlife Refuges, focused on wildlife habitat), the **Forest Service** (national forests, with multiple uses like logging and recreation) and the **Bureau of Land Management**.",
+   "Protected areas range from strict preservation (**wilderness areas**, where roads and vehicles are banned) to **sustainable use**, where people can harvest resources under rules.",
+   "Protected areas also protect water sources and support local economies through tourism. They work best when they are connected by **wildlife corridors** and include local and Indigenous communities in management."
+  ],
+  "pontos": [
+   "Yellowstone (1872) was the first national park.",
+   "Several agencies manage US protected lands.",
+   "Wilderness areas are the strictest protection.",
+   "Some areas allow sustainable use.",
+   "Corridors connect habitats."
+  ],
+  "prova": [
+   "Scenario items ask which type of protection fits a goal: protecting a rare species (strict preservation) versus keeping a community's fishing (sustainable use).",
+   "Explain why connected habitats protect species better than isolated fragments."
+  ],
+  "questoes": [
+   "Why are protected areas important?",
+   "What is the difference between a national park and a national forest?",
+   "What is a wilderness area?",
+   "Why are wildlife corridors useful?"
+  ],
+  "respostas": [
+   "They conserve ecosystems, species and resources such as water.",
+   "National parks focus on preservation and visitors; national forests allow multiple uses like logging and recreation.",
+   "The strictest kind of protected land, where roads and motor vehicles are not allowed.",
+   "They connect habitat fragments so animals can move, find mates and keep genetic diversity."
+  ],
+  "video": "OvaPDiO7J_g",
+  "video_titulo": "What Is a National Wildlife Refuge (U.S. Fish and Wildlife Service)"
+ },
+ {
+  "tema": "Role-Play Challenge, Part 1: A New Protected Area",
+  "codigo": "HS-LS2-7 · HS-ETS1-3",
+  "resumo": [
+   "In this role-play, each group represents a group with a stake in creating a new protected area and must defend its proposals with evidence and respect.",
+   "The situation: about **12,000 acres** of forest with rivers, springs, high biodiversity and endangered species. A rural community nearby depends on fishing, small farms and gathering resources. The area also faces logging, farm expansion and soil erosion.",
+   "Stakeholders: **federal agency scientists**, the **rural community**, **farmers and ranchers**, **environmental organizations**, a **Tribal nation** with historic ties to the land, and **local government**.",
+   "Each group lists its interests, its concerns and the **evidence** that supports its proposals (maps, species data, economic needs). The goal is a fair solution, not winning."
+  ],
+  "pontos": [
+   "Each group represents a stakeholder.",
+   "The area has high biodiversity and local communities.",
+   "Proposals must use evidence.",
+   "Interests and concerns must be stated clearly.",
+   "The goal is a fair, shared solution."
+  ],
+  "prova": [
+   "HS-ETS1-3 asks you to evaluate solutions with trade-offs and social and environmental impacts. Practice listing who benefits and who bears the costs.",
+   "Argument items reward respectful use of other perspectives."
+  ],
+  "questoes": [
+   "What is the goal of this role-play?",
+   "Which stakeholders are involved?",
+   "Why must each proposal be supported by evidence?",
+   "Why is a fair solution better than one group winning?"
+  ],
+  "respostas": [
+   "To decide, through evidence-based discussion, how to create a protected area that balances different needs.",
+   "Federal scientists, the rural community, farmers and ranchers, environmental groups, a Tribal nation and local government.",
+   "So that decisions are based on facts about the land, species and people, not just opinions.",
+   "Because lasting conservation needs the support of the people who live with the decisions."
+  ],
+  "video": "X3nxFnUCIO0",
+  "video_titulo": "Every Type of US National Park, Explained"
+ },
+ {
+  "tema": "Role-Play Challenge, Part 2: Building a Management Plan",
+  "codigo": "HS-LS2-7 · HS-ETS1-3",
+  "resumo": [
+   "Groups present their proposals and negotiate to build a single **management plan**. The goal is not a winner but collective decisions that balance protection, sustainable use and social needs.",
+   "A management plan starts with a **description of the area**: biodiversity, rivers, springs, soils, land-use history and the communities that live there.",
+   "Then it defines **zones**: a core zone of strict protection, sustainable-use zones for fishing or gathering, a recovery zone to restore damaged land, and visitor areas.",
+   "It also sets **rules**, **responsibilities**, a budget, and **indicators** to monitor results (water quality, species counts, community income), so the plan can be adjusted over time."
+  ],
+  "pontos": [
+   "A management plan organizes use and protection.",
+   "It starts with a description of the area.",
+   "Zones divide the area by purpose.",
+   "Indicators measure whether the plan works.",
+   "Plans are adjusted over time."
+  ],
+  "prova": [
+   "Design items ask you to refine a solution based on data. Propose an indicator and explain how you would use it to adjust the plan.",
+   "Show trade-offs: a bigger core zone protects more species but limits local uses."
+  ],
+  "questoes": [
+   "What is a management plan?",
+   "Why does the plan start with a description of the area?",
+   "What are zones, and why are they used?",
+   "Why are indicators important?"
+  ],
+  "respostas": [
+   "A document that organizes the use, protection and administration of a protected area.",
+   "To know the resources, problems and people before deciding what to do.",
+   "Parts of the area with different purposes (strict protection, sustainable use, recovery, visitors), to balance goals.",
+   "They show whether the plan is working, so it can be adjusted."
+  ],
+  "video": "4omWmRpga5E",
+  "video_titulo": "Nature Stewardship Beyond Protected Areas: Dixie Community Rangelands (IUCN)"
+ },
+ {
+  "tema": "Watersheds: Know Your Watershed",
+  "codigo": "HS-ESS3-3 · HS-LS2-7",
+  "resumo": [
+   "A **watershed** is all the land that drains into the same river, lake or ocean. Rain that falls anywhere in it flows downhill through streams (**tributaries**) to the main river.",
+   "The **Mississippi River watershed** drains about 40% of the continental US, from parts of 31 states. What happens upstream, like fertilizer runoff in Iowa, affects water far downstream, as in the **Gulf of Mexico \"dead zone.\"**",
+   "**Divides** (high ridges) separate watersheds. The **Continental Divide** separates rivers flowing to the Pacific from those flowing to the Atlantic and the Gulf.",
+   "You can find **your own watershed** with the EPA's \"How's My Waterway\" tool by entering your ZIP code. Protecting a watershed means protecting the water people drink."
+  ],
+  "pontos": [
+   "A watershed drains to the same body of water.",
+   "Tributaries feed the main river.",
+   "Upstream actions affect downstream water.",
+   "Divides separate watersheds.",
+   "You can look up your watershed with EPA tools."
+  ],
+  "prova": [
+   "Map items ask you to trace how a pollutant moves through a watershed. Follow the flow downhill and downstream.",
+   "Explain the Gulf dead zone with a chain: fertilizer runoff → algae bloom → decomposition uses oxygen → fish die."
+  ],
+  "questoes": [
+   "What is a watershed?",
+   "What is a tributary?",
+   "How can farming in Iowa affect the Gulf of Mexico?",
+   "What does a divide do?"
+  ],
+  "respostas": [
+   "All the land that drains into the same river, lake or ocean.",
+   "A stream or river that flows into a larger river.",
+   "Fertilizer runoff flows down the Mississippi and causes algae blooms and a low-oxygen dead zone in the Gulf.",
+   "It separates watersheds, sending water to different rivers or oceans."
+  ],
+  "video": "gVdq4pWUiQM",
+  "video_titulo": "What Is a Watershed? (NYSDEC)"
+ },
+ {
+  "tema": "Water Pollution: Causes and Impacts",
+  "codigo": "HS-ESS3-4 · HS-LS2-7",
+  "resumo": [
+   "**Point-source pollution** comes from a single, identifiable place, like a factory pipe or a sewage plant. **Nonpoint-source pollution** comes from many scattered places, like runoff from farms, lawns and streets; it is the leading cause of water pollution in the US.",
+   "Excess **nutrients** (nitrogen and phosphorus from fertilizer and sewage) cause **eutrophication**: algae blooms, then decomposition that uses up oxygen, killing fish.",
+   "Other pollutants: **sediment** from erosion, **pathogens** from untreated sewage, **toxic chemicals** and heavy metals, **microplastics** and **thermal pollution** (warm water from power plants).",
+   "The **Clean Water Act (1972)** regulates discharges into US waters. It was passed partly after the Cuyahoga River in Ohio caught fire in 1969 because of oil and chemical waste."
+  ],
+  "pontos": [
+   "Point sources have one origin; nonpoint sources are scattered.",
+   "Nutrients cause eutrophication and dead zones.",
+   "Pollutants include sediment, pathogens, chemicals and microplastics.",
+   "The Clean Water Act (1972) regulates discharges.",
+   "The Cuyahoga River fire helped spark action."
+  ],
+  "prova": [
+   "Classification items: label each source as point or nonpoint.",
+   "Data items show dissolved oxygen downstream of a farm or plant; explain the drop using eutrophication."
+  ],
+  "questoes": [
+   "What is the difference between point and nonpoint-source pollution?",
+   "What is eutrophication?",
+   "Name three types of water pollutants.",
+   "What does the Clean Water Act do?"
+  ],
+  "respostas": [
+   "Point sources come from one identifiable place; nonpoint sources come from many scattered places.",
+   "Excess nutrients cause algae blooms; their decomposition uses up oxygen, killing aquatic life.",
+   "Nutrients, sediment and pathogens (also toxic chemicals, microplastics, heat).",
+   "It regulates discharges of pollutants into US waters and sets water quality standards."
+  ],
+  "video": "AxaWXWd2pw4",
+  "video_titulo": "Eutrophication and Dead Zones (Khan Academy)"
+ },
+ {
+  "tema": "Drinking Water Treatment and Public Health",
+  "codigo": "HS-ESS3-4",
+  "resumo": [
+   "Most Americans get drinking water from a **public water system** that treats water from rivers, lakes or groundwater.",
+   "Steps: **coagulation** (chemicals make particles clump), **sedimentation** (clumps settle), **filtration** (sand and gravel remove smaller particles) and **disinfection** (chlorine or UV kills microbes). Fluoride may be added for dental health.",
+   "**Wastewater treatment plants** clean sewage before returning it to rivers, removing solids, organic matter and nutrients.",
+   "The **Safe Drinking Water Act (1974)** sets limits for contaminants. The **Flint, Michigan** crisis (2014) showed what can go wrong: a change in water source corroded old pipes and released **lead**, harming children's health. Access to safe water is a matter of **public health and justice**."
+  ],
+  "pontos": [
+   "Treatment: coagulation, sedimentation, filtration, disinfection.",
+   "Wastewater plants clean sewage.",
+   "The Safe Drinking Water Act sets contaminant limits.",
+   "The Flint crisis exposed lead from old pipes.",
+   "Safe water is a public health issue."
+  ],
+  "prova": [
+   "Process-ordering items ask you to put the treatment steps in order and state each step's purpose.",
+   "Case items about Flint ask you to identify the cause (corrosive water, lead pipes) and propose solutions (corrosion control, pipe replacement, testing)."
+  ],
+  "questoes": [
+   "What are the main steps of drinking water treatment?",
+   "Why is disinfection necessary?",
+   "What does the Safe Drinking Water Act do?",
+   "What caused the Flint water crisis?"
+  ],
+  "respostas": [
+   "Coagulation, sedimentation, filtration and disinfection.",
+   "To kill bacteria, viruses and other microbes that cause disease.",
+   "It sets limits for contaminants in public drinking water.",
+   "A new water source corroded old pipes, releasing lead into the water."
+  ],
+  "video": "68muAPCMCus",
+  "video_titulo": "Drinking Water Treatment Animation (Beaver Water District)"
+ },
+ {
+  "tema": "Challenge: Managing a Watershed, Part 1",
+  "codigo": "HS-ESS3-4 · HS-ETS1-1",
+  "resumo": [
+   "**Water resource management** protects, controls and uses water sustainably. Because streams and reservoirs are connected in a watershed, a problem in one place travels **downstream**.",
+   "In this challenge, a fictional watershed has four problems: **nutrient and manure runoff** in the rural area, declining quality in the **reservoir** that supplies drinking water, possible **industrial pollution**, and **sewage and trash** in the city.",
+   "Each team takes one problem and identifies its **causes**, **consequences** (for health, ecosystems and the economy) and possible **solutions**.",
+   "Teams also map what comes from **upstream**: the city's problems may start on the farms above it."
+  ],
+  "pontos": [
+   "Water management protects and uses water sustainably.",
+   "Problems travel downstream.",
+   "Four problems: rural, reservoir, industrial, urban.",
+   "Each team analyzes causes, consequences and solutions.",
+   "Upstream sources matter."
+  ],
+  "prova": [
+   "HS-ETS1-1 asks you to define a problem with criteria and constraints. Practice writing: \"The solution must reduce nitrogen by 30% (criterion) without costing farmers more than... (constraint).\"",
+   "Cause-and-effect chains earn credit when every link is explicit."
+  ],
+  "questoes": [
+   "What is water resource management?",
+   "Why do problems travel through a watershed?",
+   "What are the four problems in this watershed?",
+   "Why must teams look upstream?"
+  ],
+  "respostas": [
+   "Actions to protect, control and use water sustainably.",
+   "Because water flows downstream, carrying sediments, nutrients and pollutants.",
+   "Rural nutrient runoff, reservoir quality, industrial pollution and urban sewage and trash.",
+   "Because some problems are caused by activities upstream, not where they appear."
+  ],
+  "video": "YQd8FUELp7w",
+  "video_titulo": "The Gulf of Mexico's Dead Zone, Explained (Grist)"
+ },
+ {
+  "tema": "Challenge: Managing a Watershed, Part 2",
+  "codigo": "HS-ESS3-4 · HS-ETS1-3",
+  "resumo": [
+   "Teams present their analysis to a **watershed council** and build an **intervention plan** for the whole watershed.",
+   "Each team explains the likely source of its problem, the consequences, the impacts arriving from upstream and the proposed actions, such as **buffer strips** of plants along streams, upgraded sewage treatment, industrial permits and monitoring, and green infrastructure in the city (rain gardens, permeable pavement).",
+   "Solutions cannot treat each area separately, because water carries sediment, nutrients and pollutants through the system. The council **prioritizes** actions by impact, cost and time.",
+   "The plan includes **monitoring** (water tests at several points) to check results and adjust actions."
+  ],
+  "pontos": [
+   "The council combines all teams' analyses.",
+   "Solutions include buffer strips and green infrastructure.",
+   "The watershed must be managed as a whole.",
+   "Actions are prioritized by impact, cost and time.",
+   "Monitoring checks results."
+  ],
+  "prova": [
+   "HS-ESS3-4 asks you to evaluate a solution that reduces human impact. Compare two solutions using data (cost per kilogram of nitrogen removed, for example).",
+   "Explain why upstream solutions are often cheaper than downstream cleanup."
+  ],
+  "questoes": [
+   "What is the goal of the intervention plan?",
+   "What is a buffer strip, and how does it help?",
+   "Why can't each area be treated separately?",
+   "Why is monitoring part of the plan?"
+  ],
+  "respostas": [
+   "To solve the watershed's problems together, considering how they are connected.",
+   "A strip of plants along a stream that traps sediment and absorbs nutrients before they reach the water.",
+   "Because water carries pollution from one area to another downstream.",
+   "To check whether actions are working and adjust them."
+  ],
+  "video": "LeBXKQSnWc4",
+  "video_titulo": "Green Infrastructure Explained in 8 Minutes"
+ },
+ {
+  "tema": "The UN Sustainable Development Goals",
+  "codigo": "HS-ESS3-4 · HS-LS2-7",
+  "resumo": [
+   "**Sustainable development** meets the needs of the present without compromising the ability of future generations to meet their own needs. It balances **environmental**, **social** and **economic** dimensions.",
+   "In 2015, the United Nations adopted **17 Sustainable Development Goals (SDGs)** for 2030, including no poverty, zero hunger, clean water and sanitation, affordable clean energy, climate action, life below water and life on land.",
+   "The goals are **connected**: clean water (SDG 6) improves health (SDG 3) and lets more children attend school (SDG 4).",
+   "Governments, companies, schools and individuals all have roles. Progress is tracked with **indicators**, such as the share of people with safe drinking water."
+  ],
+  "pontos": [
+   "Sustainability balances environment, society and economy.",
+   "17 SDGs adopted by the UN in 2015 for 2030.",
+   "The goals are interconnected.",
+   "Everyone has a role.",
+   "Indicators track progress."
+  ],
+  "prova": [
+   "Items may ask you to connect a local problem to an SDG and propose an action. Name the goal number and explain the link.",
+   "Explain an interconnection between two goals with a cause-and-effect sentence."
+  ],
+  "questoes": [
+   "What is sustainable development?",
+   "What are the SDGs?",
+   "Give an example of how two SDGs are connected.",
+   "How is progress toward the SDGs measured?"
+  ],
+  "respostas": [
+   "Development that meets present needs without compromising future generations' ability to meet theirs.",
+   "Seventeen global goals adopted by the UN in 2015 to be reached by 2030.",
+   "Clean water (SDG 6) improves health (SDG 3), which helps children attend school (SDG 4).",
+   "With indicators, such as the share of people with safe drinking water."
+  ],
+  "video": "M-iJM02m_Hg",
+  "video_titulo": "UN Sustainable Development Goals: Overview (UNICEF)"
+ },
+ {
+  "tema": "Ecological Footprint and Sustainable Consumption",
+  "codigo": "HS-ESS3-4 · HS-ESS3-6",
+  "resumo": [
+   "Your **ecological footprint** estimates the land and water area needed to produce what you consume and absorb your waste. It is measured in **global hectares**.",
+   "**Earth Overshoot Day** marks the date when humanity uses up what Earth can regenerate in a year; in recent years it has fallen in late July or early August.",
+   "If everyone lived like the average American, we would need about **five Earths**. Footprints vary widely between countries, mostly because of energy use, diet and consumption.",
+   "Ways to reduce your footprint: eat more plant-based meals, waste less food, use public transportation, bike or walk, save energy, buy less and repair more. The **carbon footprint** is the part that measures greenhouse gas emissions."
+  ],
+  "pontos": [
+   "The ecological footprint measures our demand on nature.",
+   "Earth Overshoot Day marks when yearly resources run out.",
+   "The US footprint is among the highest per person.",
+   "Diet, transportation and energy matter most.",
+   "The carbon footprint measures greenhouse gas emissions."
+  ],
+  "prova": [
+   "Data items compare footprints by country or by activity; describe the pattern and suggest the change with the biggest effect.",
+   "Calculations may ask for the number of Earths: footprint per person ÷ biocapacity per person."
+  ],
+  "questoes": [
+   "What is an ecological footprint?",
+   "What is Earth Overshoot Day?",
+   "Which choices have the biggest effect on a person's footprint?",
+   "What is a carbon footprint?"
+  ],
+  "respostas": [
+   "An estimate of the land and water area needed to produce what a person consumes and absorb their waste.",
+   "The date each year when humanity has used up what Earth can regenerate in that year.",
+   "Diet, transportation and energy use.",
+   "The amount of greenhouse gases released by a person's or group's activities."
+  ],
+  "video": "g_aguo7V0Q4",
+  "video_titulo": "Ecological Footprint: How Many Planets Do We Need? (Sustainability Illustrated)"
+ },
+ {
+  "tema": "The Circular Economy",
+  "codigo": "HS-ESS3-4 · HS-ETS1-3",
+  "resumo": [
+   "The **linear economy** follows \"take, make, waste\": we extract resources, make products, use them and throw them away.",
+   "The **circular economy** keeps materials in use as long as possible: products are designed to last, be **repaired**, **reused**, **remanufactured** and finally **recycled**, so waste becomes a resource.",
+   "Examples: companies that take back and refurbish phones, clothing repair programs, rental and sharing services, and turning food scraps into compost or biogas.",
+   "The circular economy reduces resource extraction, pollution and greenhouse gas emissions, and can create local jobs. It depends on **design**: a product glued together is hard to repair; one held by screws is easy."
+  ],
+  "pontos": [
+   "Linear economy: take, make, waste.",
+   "Circular economy: keep materials in use.",
+   "Repair, reuse, remanufacture, recycle.",
+   "Design decides whether products can circulate.",
+   "Benefits: less extraction, pollution and emissions."
+  ],
+  "prova": [
+   "Design items ask you to redesign a product for a circular economy. Describe changes for durability, repair and recycling, and name a trade-off (cost, weight).",
+   "Compare linear and circular systems with a flow diagram."
+  ],
+  "questoes": [
+   "How does the linear economy work?",
+   "What is the circular economy?",
+   "Give two examples of circular economy practices.",
+   "Why is product design important in a circular economy?"
+  ],
+  "respostas": [
+   "Resources are extracted, made into products, used and thrown away.",
+   "An economy that keeps materials in use through repair, reuse, remanufacturing and recycling.",
+   "Refurbishing phones and composting food scraps (also rental, sharing or clothing repair).",
+   "Because products must be designed to be repaired, taken apart and recycled."
+  ],
+  "video": "zCRKvDyyHmI",
+  "video_titulo": "Explaining the Circular Economy (Ellen MacArthur Foundation)"
+ },
+ {
+  "tema": "Managing Solid Waste",
+  "codigo": "HS-ESS3-4",
+  "resumo": [
+   "Americans generate about **4.9 pounds (2.2 kg) of trash per person per day**. Most goes to **landfills**; some is recycled, composted or burned for energy.",
+   "The **EPA waste management hierarchy**, from most to least preferred: **source reduction and reuse**, **recycling and composting**, **energy recovery**, and **treatment and disposal** in landfills.",
+   "**Extended producer responsibility (EPR)** makes companies responsible for their products after use. Several states have EPR laws for packaging, electronics or paint.",
+   "**Bottle bills** in ten states, such as Michigan and Oregon, put a deposit (often 5 or 10 cents) on drink containers that is returned when they are brought back, and they achieve much higher return rates than states without them."
+  ],
+  "pontos": [
+   "Most US trash goes to landfills.",
+   "EPA hierarchy: reduce and reuse first, landfill last.",
+   "Extended producer responsibility shifts costs to producers.",
+   "Bottle bills use deposits to increase returns.",
+   "Reducing waste is better than managing it."
+  ],
+  "prova": [
+   "Ranking items ask you to order options using the EPA hierarchy and explain why reduction comes first.",
+   "Data items compare container return rates in states with and without bottle bills; use the numbers as evidence."
+  ],
+  "questoes": [
+   "Where does most trash in the US go?",
+   "What is the EPA waste management hierarchy?",
+   "What is extended producer responsibility?",
+   "How does a bottle bill work?"
+  ],
+  "respostas": [
+   "To landfills.",
+   "A ranking of waste options: source reduction and reuse, recycling and composting, energy recovery, then disposal.",
+   "A policy that makes producers responsible for their products after consumers use them.",
+   "A deposit is added to drink containers and returned when they are brought back for recycling."
+  ],
+  "video": "21nj7WbndBs",
+  "video_titulo": "The Waste Hierarchy"
+ },
+ {
+  "tema": "Recycling and Composting",
+  "codigo": "HS-ESS3-4",
+  "resumo": [
+   "**Recycling** turns used materials into new products. Aluminum can be recycled endlessly and saves about **95%** of the energy needed to make new aluminum.",
+   "Many cities use **single-stream** recycling (everything in one bin), sorted later at a materials recovery facility. **Contamination**, like food or plastic bags in the bin, can send whole loads to the landfill.",
+   "Plastics are the hardest: the number in the triangle shows the resin type, but not every type is accepted. Only a small share of plastic ever made has been recycled.",
+   "**Composting** turns food scraps and yard waste into fertile soil. Food waste is a large share of landfill material and releases **methane**, a powerful greenhouse gas, as it rots without oxygen."
+  ],
+  "pontos": [
+   "Recycling turns used materials into new products.",
+   "Aluminum recycling saves about 95% of the energy.",
+   "Contamination can ruin a recycling load.",
+   "Plastics are hard to recycle.",
+   "Composting keeps food waste out of landfills."
+  ],
+  "prova": [
+   "Items may ask why recycling is lower on the EPA hierarchy than reduction, or why contamination matters. Use energy and cost as evidence.",
+   "Explain the methane connection between landfills and climate change."
+  ],
+  "questoes": [
+   "Why is recycling aluminum so beneficial?",
+   "What is contamination in recycling, and why is it a problem?",
+   "Why are plastics hard to recycle?",
+   "Why is composting food waste better than sending it to a landfill?"
+  ],
+  "respostas": [
+   "It can be recycled endlessly and saves about 95% of the energy needed to make new aluminum.",
+   "Non-recyclable items or food in the bin; it can make whole loads unusable.",
+   "There are many types of plastic, not all are accepted, and quality drops with each cycle.",
+   "In landfills it rots without oxygen and releases methane; composting turns it into useful soil."
+  ],
+  "video": "_EF4LXLxquM",
+  "video_titulo": "Confused About Recycling? It's Not Your Fault (TED-Ed)"
+ },
+ {
+  "tema": "Investigating Environmental Problems at School",
+  "codigo": "HS-ETS1-1 · NGSS · Asking questions and defining problems",
+  "resumo": [
+   "Environmental problems also happen close to us: at school, in the neighborhood and on the way between home and school. Examples: litter, wasted water or energy, no recycling bins, polluted streams, loss of green space and clogged storm drains.",
+   "Before proposing a solution, **investigate the problem**: where it happens, how it shows up, what causes it, what consequences it has and who is involved.",
+   "Consequences can be **environmental** (pollution, biodiversity loss), **social** (health, quality of life) and **economic** (costs of cleanup or repair).",
+   "Collect **evidence**: photos, counts (how many plastic bottles in a week?), interviews and measurements. Good data help convince decision makers."
+  ],
+  "pontos": [
+   "Environmental problems happen close to us.",
+   "Investigate before proposing solutions.",
+   "Identify causes, consequences and people involved.",
+   "Consequences: environmental, social and economic.",
+   "Collect evidence with photos, counts and interviews."
+  ],
+  "prova": [
+   "HS-ETS1-1 asks you to define a problem precisely. Practice turning \"there's trash everywhere\" into a measurable problem: \"About 200 plastic bottles are thrown on the school grounds each week.\"",
+   "Name the kind of data you would collect and why."
+  ],
+  "questoes": [
+   "Give two examples of environmental problems at school.",
+   "What should you investigate before proposing a solution?",
+   "What types of consequences can a problem have?",
+   "Why is collecting data important?"
+  ],
+  "respostas": [
+   "Litter and wasted energy (also wasted water, no recycling, clogged drains).",
+   "Where it happens, how it shows up, its causes, its consequences and who is involved.",
+   "Environmental, social and economic.",
+   "Data make the problem measurable and help convince decision makers."
+  ],
+  "video": "H9Qn_CPXiEM",
+  "video_titulo": "Students Use School Project to Help the Environment (WDIV)"
+ },
+ {
+  "tema": "Taking Action: A Sustainability Plan for Your Community",
+  "codigo": "HS-ETS1-2 · HS-ESS3-4",
+  "resumo": [
+   "Now turn your investigation into action. An **action plan** organizes what will be done to solve a problem.",
+   "A good plan has a clear **goal**, the **actions** needed, the **people responsible**, **partners**, **resources**, a **timeline** and a way to **measure results**.",
+   "Actions must address **causes**, not just consequences. Picking up litter helps for a day, but adding bins, starting a recycling program and running a campaign prevent new litter.",
+   "Break a big problem into smaller steps (HS-ETS1-2), start with what is possible, and share results with the school community. Small, well-planned actions can grow into lasting change."
+  ],
+  "pontos": [
+   "An action plan turns investigation into action.",
+   "Goal, actions, people, partners, resources, timeline, measurement.",
+   "Address causes, not just consequences.",
+   "Break big problems into smaller steps.",
+   "Share results with the community."
+  ],
+  "prova": [
+   "HS-ETS1-2 asks you to design a solution by breaking a complex problem into smaller problems. Show the steps of your plan in order.",
+   "State how you will know the plan worked: a measurable indicator and a target."
+  ],
+  "questoes": [
+   "What is an action plan?",
+   "What parts should a good action plan include?",
+   "Why should actions address causes and not only consequences?",
+   "How can you measure whether your plan worked?"
+  ],
+  "respostas": [
+   "A plan that organizes what will be done to solve a problem.",
+   "A goal, actions, responsible people, partners, resources, a timeline and a way to measure results.",
+   "Because treating only consequences lets the problem come back; addressing causes prevents it.",
+   "Compare an indicator before and after, such as the number of bottles found on the grounds each week."
+  ],
+  "video": "p97IAlXqm3A",
+  "video_titulo": "Climate Action Project (Koen Timmers, TEDx)"
+ }
+]
