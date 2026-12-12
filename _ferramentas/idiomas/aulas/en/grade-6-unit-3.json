@@ -1,0 +1,614 @@
+[
+ {
+  "tema": "Cell Theory: The Cell as the Basic Unit of Life",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "All living things are made of **cells**. Some organisms, like bacteria, are just **one cell** (unicellular); others, like humans, have **trillions** (multicellular).",
+   "**Cell theory** has three ideas: all living things are made of cells; the cell is the basic unit of structure and function; all cells come from existing cells.",
+   "Cell theory was built over 200 years by many scientists, including Robert Hooke, Anton van Leeuwenhoek, Matthias Schleiden, Theodor Schwann and Rudolf Virchow."
+  ],
+  "pontos": [
+   "All living things are made of cells.",
+   "Unicellular: one cell; multicellular: many cells.",
+   "Cells are the basic unit of life.",
+   "Cells come from existing cells.",
+   "Many scientists built cell theory."
+  ],
+  "prova": [
+   "MS-LS1-1 asks you to provide evidence that living things are made of cells. Use microscope observations of different organisms.",
+   "Classify organisms as unicellular or multicellular."
+  ],
+  "questoes": [
+   "What are the three ideas of cell theory?",
+   "What is the difference between unicellular and multicellular organisms?",
+   "Give an example of a unicellular organism.",
+   "Name two scientists who helped build cell theory."
+  ],
+  "respostas": [
+   "All living things are made of cells; the cell is the basic unit of life; all cells come from existing cells.",
+   "Unicellular organisms have one cell; multicellular organisms have many.",
+   "A bacterium (or an amoeba).",
+   "Robert Hooke and Rudolf Virchow (also Leeuwenhoek, Schleiden, Schwann)."
+  ],
+  "video": "4OpBylwH9DU",
+  "video_titulo": "The Wacky History of Cell Theory (TED-Ed)"
+ },
+ {
+  "tema": "The History of the Microscope",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "Cells are too small to see with the naked eye, so their discovery depended on the **microscope**.",
+   "In 1665, **Robert Hooke** looked at cork through a simple microscope and saw tiny boxes he called **cells**. Around 1674, **Anton van Leeuwenhoek** made powerful lenses and was the first to see living microorganisms, which he called \"animalcules.\"",
+   "Modern **light microscopes** magnify up to about 1,000 times; **electron microscopes** magnify more than 100,000 times and reveal viruses and the inside of cells."
+  ],
+  "pontos": [
+   "Cells are too small to see without magnification.",
+   "Hooke named cells in 1665.",
+   "Leeuwenhoek saw living microorganisms.",
+   "Light microscopes magnify up to about 1,000×.",
+   "Electron microscopes show much smaller details."
+  ],
+  "prova": [
+   "Items may ask how new technology changed scientific knowledge. The microscope is a classic example.",
+   "Know the parts of a light microscope: eyepiece, objective lenses, stage, light source, focus knobs."
+  ],
+  "questoes": [
+   "Why was the microscope important for biology?",
+   "What did Robert Hooke observe?",
+   "What did Leeuwenhoek discover?",
+   "How is an electron microscope different from a light microscope?"
+  ],
+  "respostas": [
+   "It allowed scientists to see cells and microorganisms for the first time.",
+   "Tiny boxes in cork, which he called cells.",
+   "Living microorganisms.",
+   "It magnifies much more and can show viruses and tiny structures inside cells."
+  ],
+  "video": "YlETYpbQaqY",
+  "video_titulo": "The Gadget That Changed How We See the World (BBC Earth Science)"
+ },
+ {
+  "tema": "Introduction to Cell Structure",
+  "codigo": "MS-LS1-2",
+  "resumo": [
+   "Most cells share three basic parts. The **cell membrane** surrounds the cell and controls what enters and leaves. The **cytoplasm** is the jelly-like material inside, where many processes happen.",
+   "The **genetic material (DNA)** carries the instructions for the cell. In many cells it is inside a **nucleus**.",
+   "Inside the cytoplasm are **organelles**, tiny structures with specific jobs, like small organs. For example, **mitochondria** release energy from food and **ribosomes** make proteins."
+  ],
+  "pontos": [
+   "Membrane controls what enters and leaves.",
+   "Cytoplasm is jelly-like.",
+   "DNA carries the cell's instructions.",
+   "Organelles have specific jobs.",
+   "Mitochondria release energy; ribosomes make proteins."
+  ],
+  "prova": [
+   "MS-LS1-2 asks you to model how parts of a cell work together. Use an analogy, like a school or a factory, and explain each match.",
+   "Label a cell diagram."
+  ],
+  "questoes": [
+   "What does the cell membrane do?",
+   "What is the cytoplasm?",
+   "What is the function of DNA?",
+   "What are organelles?"
+  ],
+  "respostas": [
+   "It controls what enters and leaves the cell.",
+   "The jelly-like material inside the cell.",
+   "It carries the instructions for the cell.",
+   "Tiny structures inside the cell with specific jobs."
+  ],
+  "video": "URUJD5NEXC8",
+  "video_titulo": "Cell Structure (Nucleus Medical Media)"
+ },
+ {
+  "tema": "Prokaryotes and Eukaryotes",
+  "codigo": "MS-LS1-1 · MS-LS1-2",
+  "resumo": [
+   "Cells come in two main types. **Prokaryotic cells** have **no nucleus**: their DNA floats in the cytoplasm. Bacteria are prokaryotes. They are small and simple.",
+   "**Eukaryotic cells** have a **nucleus** and many membrane-bound organelles. Plants, animals, fungi and protists are made of eukaryotic cells.",
+   "Prokaryotes were the first life on Earth, about 3.5 billion years ago. Eukaryotes appeared later and are usually much larger."
+  ],
+  "pontos": [
+   "Prokaryotes: no nucleus.",
+   "Eukaryotes: have a nucleus.",
+   "Bacteria are prokaryotes.",
+   "Plants, animals, fungi and protists are eukaryotes.",
+   "Prokaryotes appeared first."
+  ],
+  "prova": [
+   "Comparison tables: which features belong to prokaryotes, eukaryotes or both (membrane, cytoplasm, DNA, ribosomes are in both).",
+   "Classify an organism by its cell type."
+  ],
+  "questoes": [
+   "What is the main difference between prokaryotic and eukaryotic cells?",
+   "Give an example of a prokaryote.",
+   "Which groups of organisms are eukaryotes?",
+   "Which type of cell appeared first on Earth?"
+  ],
+  "respostas": [
+   "Prokaryotic cells have no nucleus; eukaryotic cells do.",
+   "A bacterium.",
+   "Plants, animals, fungi and protists.",
+   "Prokaryotic cells."
+  ],
+  "video": "RQ-SMCmWB1s",
+  "video_titulo": "Prokaryotic vs. Eukaryotic Cells (RicochetScience)"
+ },
+ {
+  "tema": "The Animal Cell",
+  "codigo": "MS-LS1-2",
+  "resumo": [
+   "Animal cells are eukaryotic. Their main parts are the **cell membrane**, **cytoplasm** and **nucleus**.",
+   "Important organelles: **mitochondria** (energy), **ribosomes** (proteins), **endoplasmic reticulum** (transport), **Golgi apparatus** (packaging and shipping), **lysosomes** (digesting waste) and small **vacuoles**.",
+   "Animal cells have **no cell wall**, so they can have many shapes: nerve cells are long, red blood cells are disc-shaped, and muscle cells are long and stretchy."
+  ],
+  "pontos": [
+   "Animal cells have a membrane, cytoplasm and nucleus.",
+   "Mitochondria release energy.",
+   "Golgi apparatus packages materials.",
+   "Lysosomes digest waste.",
+   "No cell wall, so shapes vary."
+  ],
+  "prova": [
+   "Analogy items: compare an animal cell to a city (nucleus = city hall, mitochondria = power plant, membrane = city border).",
+   "Identify organelles in a diagram."
+  ],
+  "questoes": [
+   "What does the nucleus do?",
+   "Which organelle releases energy?",
+   "What do lysosomes do?",
+   "Why can animal cells have many shapes?"
+  ],
+  "respostas": [
+   "It controls the cell and holds the DNA.",
+   "The mitochondrion.",
+   "They break down waste and worn-out parts.",
+   "Because they have no rigid cell wall."
+  ],
+  "video": "8o8c3unt1wk",
+  "video_titulo": "All About Animal Cells (Twinkl)"
+ },
+ {
+  "tema": "The Plant Cell",
+  "codigo": "MS-LS1-2",
+  "resumo": [
+   "Plant cells have the same basic parts as animal cells, plus three special structures.",
+   "The **cell wall**, made of cellulose, surrounds the membrane and gives the cell support and a box-like shape. **Chloroplasts** contain chlorophyll and carry out **photosynthesis**, making food from sunlight. A large **central vacuole** stores water and keeps the plant firm.",
+   "When a plant does not get enough water, its vacuoles shrink and the plant **wilts**."
+  ],
+  "pontos": [
+   "Plant cells have a cell wall.",
+   "Chloroplasts do photosynthesis.",
+   "A large central vacuole stores water.",
+   "Plant cells are box-shaped.",
+   "Wilting happens when vacuoles lose water."
+  ],
+  "prova": [
+   "Venn diagrams comparing plant and animal cells are very common.",
+   "Explain why a wilted plant recovers after watering."
+  ],
+  "questoes": [
+   "Which three structures do plant cells have that animal cells do not?",
+   "What do chloroplasts do?",
+   "What is the function of the cell wall?",
+   "Why does a plant wilt without water?"
+  ],
+  "respostas": [
+   "Cell wall, chloroplasts and a large central vacuole.",
+   "They carry out photosynthesis.",
+   "It supports and protects the cell.",
+   "Its vacuoles lose water and shrink."
+  ],
+  "video": "eontly-Pn8g",
+  "video_titulo": "All About Plant Cells (Twinkl)"
+ },
+ {
+  "tema": "Project: Build a Cell Model (Part 1)",
+  "codigo": "MS-LS1-2 · NGSS · Developing and using models",
+  "resumo": [
+   "In this project, you build a 3D model of a plant or animal cell using everyday materials.",
+   "Plan first: choose the cell type, list the organelles and pick materials for each one (for example, a plastic bag for the membrane, gelatin for the cytoplasm, a ball for the nucleus, beans for mitochondria).",
+   "Make a **key** that names each part and explains its function. Remember: if you build a plant cell, include the cell wall, chloroplasts and a large vacuole."
+  ],
+  "pontos": [
+   "A model represents a real cell.",
+   "Plan the parts and materials first.",
+   "Each material represents an organelle.",
+   "Make a key with names and functions.",
+   "Plant models need extra structures."
+  ],
+  "prova": [
+   "Modeling items ask what each part of a model represents and what the model cannot show.",
+   "Justify your material choices by shape or function."
+  ],
+  "questoes": [
+   "Why do scientists build models?",
+   "What could represent the cell membrane in your model?",
+   "Why do you need a key?",
+   "What extra parts must a plant cell model have?"
+  ],
+  "respostas": [
+   "To represent things that are hard to see or understand directly.",
+   "A plastic bag (or another flexible material).",
+   "To name each part and explain its function.",
+   "A cell wall, chloroplasts and a large central vacuole."
+  ],
+  "video": "9ycM1nsnaas",
+  "video_titulo": "Cardboard Animal Cell Model DIY"
+ },
+ {
+  "tema": "Project: Build a Cell Model (Part 2)",
+  "codigo": "MS-LS1-2 · NGSS · Developing and using models",
+  "resumo": [
+   "Finish your model and present it. Explain each organelle and how the parts **work together**: the nucleus gives instructions, ribosomes build proteins, the Golgi packages them and the membrane controls what leaves.",
+   "Every model has **limitations**. Real cells are microscopic, their organelles move, and the cytoplasm is constantly active.",
+   "Give and receive feedback: Is the model accurate? Is the key clear? What would you improve?"
+  ],
+  "pontos": [
+   "Explain how parts work together.",
+   "Every model has limitations.",
+   "Real cells are microscopic and active.",
+   "Give and receive feedback.",
+   "Revise your model if needed."
+  ],
+  "prova": [
+   "Explain a limitation of a given model.",
+   "Describe how two organelles work together."
+  ],
+  "questoes": [
+   "How do the nucleus and ribosomes work together?",
+   "What is one limitation of your model?",
+   "Why is feedback useful?",
+   "How could you improve your model?"
+  ],
+  "respostas": [
+   "The nucleus holds instructions, and ribosomes use them to build proteins.",
+   "It is much larger than a real cell and does not move.",
+   "It helps find errors and make the model more accurate.",
+   "By making the sizes more realistic or adding missing organelles."
+  ],
+  "video": "eG7v_5VtHt4",
+  "video_titulo": "Cell City"
+ },
+ {
+  "tema": "Bacteria",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "**Bacteria** are unicellular prokaryotes found almost everywhere: in soil, water, air and inside our bodies.",
+   "Most bacteria are **helpful**. They **decompose** dead matter, recycle nutrients, help us digest food, make yogurt and cheese, and fix nitrogen for plants.",
+   "Some bacteria cause disease, such as strep throat and some food poisoning. **Antibiotics** can treat bacterial infections, but overuse leads to **antibiotic resistance**."
+  ],
+  "pontos": [
+   "Bacteria are unicellular prokaryotes.",
+   "Most bacteria are helpful.",
+   "They decompose and recycle nutrients.",
+   "Some cause diseases.",
+   "Antibiotics treat bacterial infections."
+  ],
+  "prova": [
+   "Items may ask you to argue whether bacteria are mostly helpful or harmful, using evidence.",
+   "Know that antibiotics do not work on viruses."
+  ],
+  "questoes": [
+   "What are bacteria?",
+   "Name two ways bacteria help people.",
+   "Name a disease caused by bacteria.",
+   "Why should antibiotics be used carefully?"
+  ],
+  "respostas": [
+   "Unicellular organisms without a nucleus.",
+   "They help digest food and are used to make yogurt (they also decompose dead matter).",
+   "Strep throat (or some food poisoning).",
+   "Overuse can make bacteria resistant, so the medicines stop working."
+  ],
+  "video": "qDluMg9lqn8",
+  "video_titulo": "Good Germs vs. Bad Germs (Atrium Health)"
+ },
+ {
+  "tema": "Fungi",
+  "codigo": "MS-LS1-1 · MS-LS2-3",
+  "resumo": [
+   "**Fungi** are eukaryotes that include **mushrooms**, **molds** and **yeasts**. They cannot make their own food; they **absorb nutrients** from what they grow on.",
+   "Many fungi are **decomposers**, breaking down dead plants and animals and returning nutrients to the soil. Their bodies are made of threadlike **hyphae**; they reproduce with **spores**.",
+   "Fungi are used to make bread and medicines (penicillin comes from a mold). Some cause problems, like athlete's foot or crop diseases, and some mushrooms are deadly poisonous."
+  ],
+  "pontos": [
+   "Fungi include mushrooms, molds and yeasts.",
+   "They absorb nutrients.",
+   "Many are decomposers.",
+   "They reproduce with spores.",
+   "Penicillin comes from a mold."
+  ],
+  "prova": [
+   "MS-LS2-3 asks you to model how matter cycles in ecosystems. Include fungi as decomposers.",
+   "Explain why fungi are not plants (no photosynthesis)."
+  ],
+  "questoes": [
+   "What are three types of fungi?",
+   "How do fungi get food?",
+   "Why are fungi important in ecosystems?",
+   "Name one useful and one harmful fungus."
+  ],
+  "respostas": [
+   "Mushrooms, molds and yeasts.",
+   "They absorb nutrients from what they grow on.",
+   "They decompose dead matter and return nutrients to the soil.",
+   "Useful: yeast for bread or the mold that makes penicillin; harmful: athlete's foot."
+  ],
+  "video": "2fooP2ienR0",
+  "video_titulo": "Fungi: Why Mushrooms Are Awesome (SciShow Kids)"
+ },
+ {
+  "tema": "Protists",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "**Protists** are mostly unicellular eukaryotes that live in water or moist places.",
+   "**Animal-like protists** (protozoa) like the **amoeba** and **paramecium** hunt for food. **Plant-like protists** like **algae** make food by photosynthesis and produce much of Earth's oxygen. **Fungus-like protists** include slime molds.",
+   "Some protozoa cause diseases. **Malaria**, spread by mosquitoes, and **giardiasis**, from contaminated water, are caused by protists."
+  ],
+  "pontos": [
+   "Protists are mostly unicellular eukaryotes.",
+   "Amoebas and paramecia are animal-like protists.",
+   "Algae produce much of Earth's oxygen.",
+   "Malaria is caused by a protist.",
+   "Contaminated water can spread protists."
+  ],
+  "prova": [
+   "Classification items: identify an organism as a protist from its description.",
+   "Connect water safety with protist diseases."
+  ],
+  "questoes": [
+   "What are protists?",
+   "Give an example of an animal-like protist.",
+   "Why are algae important?",
+   "Name a disease caused by a protist."
+  ],
+  "respostas": [
+   "Mostly unicellular eukaryotes that live in water or moist places.",
+   "An amoeba (or a paramecium).",
+   "They make food by photosynthesis and produce much of Earth's oxygen.",
+   "Malaria (or giardiasis)."
+  ],
+  "video": "zK7Ckmxxqds",
+  "video_titulo": "Protists and Fungi (Amoeba Sisters)"
+ },
+ {
+  "tema": "Viruses",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "**Viruses** are tiny particles made of **genetic material** inside a **protein coat**. They are much smaller than bacteria.",
+   "Viruses are **not made of cells** and cannot reproduce on their own. They must enter a **host cell** and use it to make copies of themselves, often damaging the cell. That is why many scientists do not consider them living things.",
+   "Viruses cause colds, flu, measles and COVID-19. Antibiotics do not work on viruses; **vaccines** help prevent many viral diseases."
+  ],
+  "pontos": [
+   "Viruses are genetic material in a protein coat.",
+   "Viruses are not cells.",
+   "They reproduce only inside host cells.",
+   "Antibiotics do not kill viruses.",
+   "Vaccines prevent many viral diseases."
+  ],
+  "prova": [
+   "Argument items: are viruses alive? Use evidence (they have genetic material but no cells and cannot reproduce alone).",
+   "Know which diseases are viral versus bacterial."
+  ],
+  "questoes": [
+   "What are viruses made of?",
+   "Why do many scientists say viruses are not alive?",
+   "Why don't antibiotics work on viruses?",
+   "How can we prevent viral diseases?"
+  ],
+  "respostas": [
+   "Genetic material inside a protein coat.",
+   "They are not made of cells and cannot reproduce without a host cell.",
+   "Antibiotics target bacterial structures that viruses do not have.",
+   "With vaccines (and hygiene, like handwashing)."
+  ],
+  "video": "0sYXv3jWpHg",
+  "video_titulo": "What's a Virus? (National Science Foundation)"
+ },
+ {
+  "tema": "Diseases Caused by Microorganisms",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Microorganisms that cause disease are called **pathogens**. They spread through air, water, food, insects and direct contact.",
+   "Examples: **bacteria** cause strep throat and tuberculosis; **fungi** cause athlete's foot and ringworm; **protists** cause malaria and giardiasis; **viruses** cause flu and measles.",
+   "Prevention: wash your hands, cook food well, drink safe water, cover coughs, prevent mosquito bites and get vaccinated."
+  ],
+  "pontos": [
+   "Pathogens cause disease.",
+   "They spread through air, water, food, insects and contact.",
+   "Bacteria, fungi, protists and viruses can be pathogens.",
+   "Handwashing prevents many diseases.",
+   "Vaccines protect against some pathogens."
+  ],
+  "prova": [
+   "Matching items: pathogen type and disease.",
+   "Explain how a disease spreads and propose one prevention method."
+  ],
+  "questoes": [
+   "What is a pathogen?",
+   "How can pathogens spread?",
+   "Name a disease caused by a fungus.",
+   "Name three ways to prevent infectious diseases."
+  ],
+  "respostas": [
+   "A microorganism that causes disease.",
+   "Through air, water, food, insects and direct contact.",
+   "Athlete's foot (or ringworm).",
+   "Washing hands, drinking safe water and getting vaccinated."
+  ],
+  "video": "yxonJTWhBJQ",
+  "video_titulo": "How Do Germs Spread? (TED-Ed)"
+ },
+ {
+  "tema": "Sanitation and Public Health",
+  "codigo": "MS-LS1-3 · MS-ESS3-3",
+  "resumo": [
+   "**Sanitation** means providing clean drinking water, collecting and treating **sewage**, and managing trash.",
+   "Before modern sanitation, diseases like **cholera** spread through dirty water. In 1854, **John Snow** traced a cholera outbreak in London to a contaminated water pump, a founding moment of public health.",
+   "Today, water treatment plants and sewers protect millions of people. Still, about 2 billion people worldwide lack safe drinking water, and crises like the one in **Flint, Michigan**, show that safe water must be protected everywhere."
+  ],
+  "pontos": [
+   "Sanitation: clean water, sewage treatment, trash.",
+   "Dirty water spreads diseases like cholera.",
+   "John Snow linked cholera to a water pump.",
+   "Water treatment protects public health.",
+   "Safe water is still a global challenge."
+  ],
+  "prova": [
+   "Data items: compare disease rates before and after a city built a sewer system.",
+   "Propose a solution to a sanitation problem and explain how it reduces disease."
+  ],
+  "questoes": [
+   "What is sanitation?",
+   "How did John Snow help public health?",
+   "Why does sewage treatment prevent disease?",
+   "Give an example of a water crisis in the US."
+  ],
+  "respostas": [
+   "Providing clean water, treating sewage and managing trash.",
+   "He showed that cholera spread through a contaminated water pump.",
+   "It removes pathogens before the water returns to rivers.",
+   "The Flint, Michigan, water crisis."
+  ],
+  "video": "VJ86D_DtyWg",
+  "video_titulo": "The 1850s Map That Changed How We Fight Outbreaks (Vox)"
+ },
+ {
+  "tema": "Levels of Organization",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "In multicellular organisms, life is organized in levels: **cells → tissues → organs → organ systems → organism**.",
+   "A **tissue** is a group of similar cells doing the same job (muscle tissue). An **organ** is made of different tissues working together (the heart). An **organ system** is a group of organs with a shared job (the circulatory system).",
+   "The levels continue beyond the organism: **population**, **community**, **ecosystem** and **biosphere**."
+  ],
+  "pontos": [
+   "Cells form tissues.",
+   "Tissues form organs.",
+   "Organs form organ systems.",
+   "Organ systems form an organism.",
+   "Organisms form populations, communities and ecosystems."
+  ],
+  "prova": [
+   "MS-LS1-3 asks you to argue that the body is a system of interacting subsystems. Use the levels to structure your answer.",
+   "Ordering items: put the levels from smallest to largest."
+  ],
+  "questoes": [
+   "List the levels of organization from cell to organism.",
+   "What is a tissue?",
+   "What is an organ? Give an example.",
+   "What comes after organism in the levels of organization?"
+  ],
+  "respostas": [
+   "Cell, tissue, organ, organ system, organism.",
+   "A group of similar cells doing the same job.",
+   "A structure made of different tissues working together, such as the heart.",
+   "Population, community, ecosystem and biosphere."
+  ],
+  "video": "EtWknf1gzKo",
+  "video_titulo": "Biological Levels: The World Tour (Amoeba Sisters)"
+ },
+ {
+  "tema": "Tissues and Organs",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The human body has four main types of **tissue**. **Epithelial tissue** covers surfaces (skin, lining of organs). **Connective tissue** supports and connects (bone, blood, fat). **Muscle tissue** moves the body. **Nervous tissue** sends signals.",
+   "**Organs** combine several tissues. The **stomach** has muscle tissue to churn food, epithelial tissue that releases digestive juices and nervous tissue that controls it.",
+   "Plants also have tissues and organs: roots, stems, leaves and flowers."
+  ],
+  "pontos": [
+   "Four tissues: epithelial, connective, muscle, nervous.",
+   "Blood and bone are connective tissues.",
+   "Organs combine several tissues.",
+   "The stomach uses several tissues together.",
+   "Plants have organs too."
+  ],
+  "prova": [
+   "Classification items: match a tissue to its function.",
+   "Explain how different tissues work together in one organ."
+  ],
+  "questoes": [
+   "Name the four main types of tissue.",
+   "What does connective tissue do? Give an example.",
+   "Which tissues are in the stomach and what do they do?",
+   "Name two plant organs."
+  ],
+  "respostas": [
+   "Epithelial, connective, muscle and nervous tissue.",
+   "It supports and connects body parts, like bone or blood.",
+   "Muscle tissue churns food, epithelial tissue releases digestive juices and nervous tissue controls the stomach.",
+   "Roots and leaves (also stems and flowers)."
+  ],
+  "video": "5j8j7BhCCEg",
+  "video_titulo": "Body Tissues: the 4 Types (Amoeba Sisters)"
+ },
+ {
+  "tema": "Review: Cell Biology",
+  "codigo": "MS-LS1-1 · MS-LS1-2",
+  "resumo": [
+   "Let's review. All living things are made of **cells**, the basic unit of life. Cells were discovered thanks to the **microscope**.",
+   "**Prokaryotes** (bacteria) have no nucleus; **eukaryotes** (plants, animals, fungi, protists) do. All cells have a **membrane**, **cytoplasm**, **DNA** and **ribosomes**.",
+   "Plant cells add a **cell wall**, **chloroplasts** and a large **vacuole**. Viruses are not cells and need a host to reproduce."
+  ],
+  "pontos": [
+   "Cells are the basic unit of life.",
+   "Prokaryotes lack a nucleus.",
+   "All cells have a membrane, cytoplasm, DNA and ribosomes.",
+   "Plant cells have a wall, chloroplasts and a large vacuole.",
+   "Viruses are not cells."
+  ],
+  "prova": [
+   "Mixed review items combine cell theory, cell types and organelle functions. Practice explaining, not just naming.",
+   "Use a Venn diagram to compare plant, animal and bacterial cells."
+  ],
+  "questoes": [
+   "What parts do all cells have?",
+   "How are plant cells different from animal cells?",
+   "How are bacteria different from plant and animal cells?",
+   "Why are viruses not considered cells?"
+  ],
+  "respostas": [
+   "A membrane, cytoplasm, DNA and ribosomes.",
+   "Plant cells have a cell wall, chloroplasts and a large central vacuole.",
+   "Bacteria have no nucleus and no membrane-bound organelles.",
+   "They have no cytoplasm or organelles and cannot reproduce on their own."
+  ],
+  "video": "ex0x-w00Uy4",
+  "video_titulo": "What Are Cells? (National Science Foundation)"
+ },
+ {
+  "tema": "Review: Environment and Health",
+  "codigo": "MS-LS1-3 · MS-ESS3-3",
+  "resumo": [
+   "Microorganisms are everywhere. Most are helpful: they **decompose**, make food and medicines and keep ecosystems working.",
+   "Some are **pathogens**. Diseases spread through **air, water, food, insects and contact**, so hygiene, safe water, **sanitation** and **vaccines** are key to public health.",
+   "A healthy environment and healthy people are connected: polluted water and poor sanitation increase disease, and protecting ecosystems protects health."
+  ],
+  "pontos": [
+   "Most microorganisms are helpful.",
+   "Pathogens spread in several ways.",
+   "Hygiene and sanitation prevent disease.",
+   "Vaccines protect against some diseases.",
+   "Environment and health are connected."
+  ],
+  "prova": [
+   "Case items describe a disease outbreak; identify the pathogen type, how it spread and a prevention measure.",
+   "Connect an environmental problem to a health problem."
+  ],
+  "questoes": [
+   "Why are most microorganisms helpful?",
+   "How do diseases spread?",
+   "Why is sanitation important for health?",
+   "Give an example of how the environment affects health."
+  ],
+  "respostas": [
+   "They decompose matter, help make food and medicines and keep ecosystems working.",
+   "Through air, water, food, insects and direct contact.",
+   "Clean water and sewage treatment stop pathogens from spreading.",
+   "Polluted water can spread diseases such as cholera."
+  ],
+  "video": "VzPD009qTN4",
+  "video_titulo": "How Bacteria Rule Over Your Body: The Microbiome (Kurzgesagt)"
+ }
+]

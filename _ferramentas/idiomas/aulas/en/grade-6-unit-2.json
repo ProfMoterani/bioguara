@@ -1,0 +1,710 @@
+[
+ {
+  "tema": "Layers of the Earth",
+  "codigo": "MS-ESS2-1 · MS-ESS2-3",
+  "resumo": [
+   "Earth is made of layers. The **crust** is the thin, rocky outer layer we live on. Below it is the **mantle**, the thickest layer, made of hot rock that flows very slowly.",
+   "At the center is the **core**: a liquid **outer core** of iron and nickel and a solid **inner core**, as hot as the Sun's surface.",
+   "Scientists cannot drill to the core. They learned about the layers by studying how **seismic waves** from earthquakes travel through Earth and change speed or direction."
+  ],
+  "pontos": [
+   "Crust: thin outer layer.",
+   "Mantle: thickest layer, slowly flowing rock.",
+   "Outer core liquid; inner core solid.",
+   "Seismic waves reveal Earth's layers."
+  ],
+  "prova": [
+   "Diagram items ask you to label layers and compare thickness, temperature or state.",
+   "Explain how we know about the interior without visiting it: seismic waves."
+  ],
+  "questoes": [
+   "What are the main layers of the Earth?",
+   "Which layer is the thickest?",
+   "What is the core made of?",
+   "How do scientists study Earth's interior?"
+  ],
+  "respostas": [
+   "Crust, mantle, outer core and inner core.",
+   "The mantle.",
+   "Mostly iron and nickel.",
+   "By studying how seismic waves from earthquakes travel through Earth."
+  ],
+  "video": "ZGoZz4H7IK0",
+  "video_titulo": "Earth's Layers (Khan Academy)"
+ },
+ {
+  "tema": "The Atmosphere",
+  "codigo": "MS-ESS2-6 · MS-ESS3-5",
+  "resumo": [
+   "The **atmosphere** is the layer of gases around Earth: about **78% nitrogen**, **21% oxygen** and small amounts of argon, carbon dioxide and water vapor.",
+   "It has layers. The **troposphere** is where we live and weather happens; the **stratosphere** contains the **ozone layer**, which absorbs harmful ultraviolet rays. Above are the mesosphere and the thermosphere.",
+   "The atmosphere gives us oxygen, keeps Earth warm through the **greenhouse effect**, burns up most meteors and protects us from radiation."
+  ],
+  "pontos": [
+   "Air: 78% nitrogen, 21% oxygen.",
+   "Troposphere: weather.",
+   "Stratosphere: ozone layer.",
+   "The atmosphere keeps Earth warm.",
+   "It protects us from radiation and meteors."
+  ],
+  "prova": [
+   "Pie-chart items show the composition of air. Know that nitrogen, not oxygen, is the most common gas.",
+   "Explain one way the atmosphere makes life possible."
+  ],
+  "questoes": [
+   "What gases make up most of the air?",
+   "In which layer does weather happen?",
+   "What does the ozone layer do?",
+   "Name two ways the atmosphere protects life."
+  ],
+  "respostas": [
+   "Nitrogen (78%) and oxygen (21%).",
+   "The troposphere.",
+   "It absorbs harmful ultraviolet rays from the Sun.",
+   "It blocks ultraviolet rays and burns up meteors (it also keeps Earth warm)."
+  ],
+  "video": "5sg9sCOXFIk",
+  "video_titulo": "Layers of the Atmosphere (The Dr. Binocs Show)"
+ },
+ {
+  "tema": "The Hydrosphere: Earth's Water",
+  "codigo": "MS-ESS2-4 · MS-ESS3-1",
+  "resumo": [
+   "The **hydrosphere** is all of Earth's water. About **97%** is salt water in the oceans; only about **3%** is fresh water.",
+   "Most fresh water is frozen in **glaciers and ice caps** or stored underground as **groundwater**. Less than 1% is easy to reach in lakes and rivers.",
+   "Fresh water is a limited resource. The **Great Lakes** hold about one-fifth of the world's fresh surface water, and many US cities depend on **aquifers** such as the Ogallala."
+  ],
+  "pontos": [
+   "97% of Earth's water is salty.",
+   "About 3% is fresh water.",
+   "Most fresh water is ice or groundwater.",
+   "Less than 1% is easy to use.",
+   "Fresh water is limited."
+  ],
+  "prova": [
+   "Graph items show how Earth's water is distributed; use the numbers to argue why conserving water matters.",
+   "Know the difference between surface water and groundwater."
+  ],
+  "questoes": [
+   "What is the hydrosphere?",
+   "What percent of Earth's water is fresh?",
+   "Where is most fresh water found?",
+   "Why is it important to save water?"
+  ],
+  "respostas": [
+   "All the water on Earth.",
+   "About 3%.",
+   "Frozen in glaciers and ice caps, and underground.",
+   "Because very little fresh water is easy to use, and many people depend on it."
+  ],
+  "video": "4HSFKwho7MQ",
+  "video_titulo": "Show Me the Water (NASA Goddard)"
+ },
+ {
+  "tema": "States of Matter",
+  "codigo": "MS-PS1-4",
+  "resumo": [
+   "Matter is made of tiny **particles** that are always moving. How close they are and how fast they move determines the **state of matter**.",
+   "In a **solid**, particles are packed tightly and vibrate in place, so solids keep their shape. In a **liquid**, particles are close but slide past each other, so liquids take the shape of their container. In a **gas**, particles are far apart and move fast, so gases fill any container.",
+   "Adding or removing **thermal energy** changes the state: melting, freezing, evaporation, condensation."
+  ],
+  "pontos": [
+   "Matter is made of moving particles.",
+   "Solids: fixed shape.",
+   "Liquids: fixed volume, no fixed shape.",
+   "Gases: no fixed shape or volume.",
+   "Thermal energy changes states."
+  ],
+  "prova": [
+   "MS-PS1-4 asks you to model how particles move when energy is added. Draw particles closer and slower for solids, farther and faster for gases.",
+   "Name each change of state."
+  ],
+  "questoes": [
+   "How do particles move in a solid?",
+   "Why does a liquid take the shape of its container?",
+   "Why does a gas fill its container?",
+   "What happens to particles when thermal energy is added?"
+  ],
+  "respostas": [
+   "They vibrate in place, packed tightly together.",
+   "Its particles can slide past each other.",
+   "Its particles are far apart and move fast in all directions.",
+   "They move faster and may spread farther apart."
+  ],
+  "video": "wclY8F-UoTE",
+  "video_titulo": "3 States of Matter (Free School)"
+ },
+ {
+  "tema": "The Water Cycle",
+  "codigo": "MS-ESS2-4",
+  "resumo": [
+   "The **water cycle** is the continuous movement of water on, above and below Earth's surface. It is driven by **energy from the Sun** and by **gravity**.",
+   "**Evaporation**: the Sun heats water, which becomes vapor. **Transpiration**: plants release water vapor. **Condensation**: vapor cools and forms clouds. **Precipitation**: water falls as rain or snow.",
+   "Water then flows as **runoff** to rivers and oceans or **infiltrates** the ground, becoming groundwater."
+  ],
+  "pontos": [
+   "The Sun and gravity drive the water cycle.",
+   "Evaporation and transpiration add vapor to the air.",
+   "Condensation forms clouds.",
+   "Precipitation brings water back down.",
+   "Runoff and infiltration move water on and under land."
+  ],
+  "prova": [
+   "MS-ESS2-4 asks you to model the water cycle, including the roles of sunlight and gravity. Label energy sources in your diagram.",
+   "Match each process to its description."
+  ],
+  "questoes": [
+   "What drives the water cycle?",
+   "What is the difference between evaporation and condensation?",
+   "What is transpiration?",
+   "What happens to precipitation after it falls?"
+  ],
+  "respostas": [
+   "Energy from the Sun and gravity.",
+   "Evaporation turns liquid water into vapor; condensation turns vapor into liquid droplets.",
+   "Plants releasing water vapor through their leaves.",
+   "It runs off into rivers and oceans or infiltrates the ground."
+  ],
+  "video": "r2dnUvP1JgM",
+  "video_titulo": "The Water Cycle (Khan Academy)"
+ },
+ {
+  "tema": "Water Pollution",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "**Water pollution** happens when harmful substances enter rivers, lakes, oceans or groundwater.",
+   "Sources include untreated **sewage**, **fertilizer** and **pesticide** runoff from farms, industrial waste, oil spills and **plastic** trash.",
+   "Polluted water harms fish and wildlife and can make people sick. Solutions include sewage treatment, using less fertilizer, recycling and keeping trash out of storm drains, which often flow straight to rivers."
+  ],
+  "pontos": [
+   "Pollution harms water sources.",
+   "Sources: sewage, runoff, industry, oil, plastic.",
+   "Polluted water harms wildlife and people.",
+   "Storm drains often flow directly to rivers.",
+   "Treatment and prevention protect water."
+  ],
+  "prova": [
+   "MS-ESS3-3 asks you to design a method to reduce human impact. Propose a solution for one pollution source and explain how you would measure its success.",
+   "Data items: compare water quality upstream and downstream of a town."
+  ],
+  "questoes": [
+   "What is water pollution?",
+   "Name three sources of water pollution.",
+   "How does water pollution affect living things?",
+   "What can you do to reduce water pollution?"
+  ],
+  "respostas": [
+   "Harmful substances entering bodies of water.",
+   "Sewage, fertilizer runoff and plastic trash (also oil and industrial waste).",
+   "It harms fish and wildlife and can make people sick.",
+   "Keep trash out of storm drains, recycle and use less fertilizer."
+  ],
+  "video": "A3rLfrIUzY4",
+  "video_titulo": "Water Pollution (Learn Bright)"
+ },
+ {
+  "tema": "The Biosphere",
+  "codigo": "MS-LS2-1 · MS-ESS2-1",
+  "resumo": [
+   "The **biosphere** is the part of Earth where life exists, from deep in the oceans to high in the atmosphere.",
+   "Earth's systems are connected: the **geosphere** (rock), **hydrosphere** (water), **atmosphere** (air) and **biosphere** (life) constantly interact.",
+   "Example: plants (biosphere) take carbon dioxide from the air (atmosphere), water from the soil (hydrosphere and geosphere), and release oxygen."
+  ],
+  "pontos": [
+   "The biosphere includes all life.",
+   "Earth has four spheres.",
+   "The spheres interact.",
+   "Plants connect all four spheres."
+  ],
+  "prova": [
+   "Systems items describe an event, like a volcanic eruption, and ask how it affects each sphere.",
+   "Show at least one interaction between two spheres."
+  ],
+  "questoes": [
+   "What is the biosphere?",
+   "Name Earth's four spheres.",
+   "Give an example of an interaction between spheres.",
+   "How does a plant connect the spheres?"
+  ],
+  "respostas": [
+   "The part of Earth where living things exist.",
+   "Geosphere, hydrosphere, atmosphere and biosphere.",
+   "Rain (hydrosphere) erodes rock (geosphere).",
+   "It takes carbon dioxide from the air and water from the soil and releases oxygen."
+  ],
+  "video": "9JFr8_BDsiU",
+  "video_titulo": "Four Spheres of the Earth (Peekaboo Kidz)"
+ },
+ {
+  "tema": "Project: A Cartoon About Our Planet",
+  "codigo": "MS-ESS3-3 · NGSS · Communicating information",
+  "resumo": [
+   "An **editorial cartoon** is a drawing, often with a few words, that uses humor or irony to share an opinion and make people think.",
+   "In this project, you create a cartoon about Earth's spheres and how to protect them. Possible themes: the importance of the atmosphere, water pollution, soil erosion, plastic in the ocean.",
+   "A good science cartoon is **accurate**: the message must be based on real facts. Plan your idea, sketch it, add a short caption and share it with the class."
+  ],
+  "pontos": [
+   "Cartoons use humor to make a point.",
+   "The message must be scientifically accurate.",
+   "Choose one sphere and one problem.",
+   "Plan, sketch, caption, share."
+  ],
+  "prova": [
+   "Communication items ask you to evaluate whether a message is supported by evidence.",
+   "Practice explaining the science behind an image in one or two sentences."
+  ],
+  "questoes": [
+   "What is an editorial cartoon?",
+   "Why must a science cartoon be accurate?",
+   "Give one possible theme for your cartoon.",
+   "How can a cartoon help protect the environment?"
+  ],
+  "respostas": [
+   "A drawing that uses humor or irony to express an opinion.",
+   "So that it spreads correct information, not misinformation.",
+   "Plastic pollution in the ocean (or another sphere problem).",
+   "By making people think about a problem and how to solve it."
+  ],
+  "video": "0C7T4_tXEbI",
+  "video_titulo": "Editorial Cartoons Explained"
+ },
+ {
+  "tema": "The Lithosphere: Types of Rocks",
+  "codigo": "MS-ESS2-1",
+  "resumo": [
+   "The **lithosphere** is the rigid outer layer of Earth: the crust and the upper mantle. It is made of **rocks**.",
+   "**Igneous rocks** form when magma or lava cools (granite, basalt). **Sedimentary rocks** form when layers of sediment are pressed together (sandstone, limestone); they often contain fossils. **Metamorphic rocks** form when heat and pressure change existing rocks (marble, slate).",
+   "In the **rock cycle**, any rock can become another type over long periods of time, driven by Earth's internal heat and by the Sun's energy (through weathering and erosion)."
+  ],
+  "pontos": [
+   "Igneous: cooled magma or lava.",
+   "Sedimentary: pressed layers, may have fossils.",
+   "Metamorphic: changed by heat and pressure.",
+   "The rock cycle connects all rock types.",
+   "Internal heat and the Sun drive the cycle."
+  ],
+  "prova": [
+   "MS-ESS2-1 asks you to model the rock cycle and the energy that drives it. Label both energy sources.",
+   "Identification items: match a rock to how it formed."
+  ],
+  "questoes": [
+   "How do igneous rocks form?",
+   "Which type of rock often contains fossils? Why?",
+   "How do metamorphic rocks form?",
+   "What drives the rock cycle?"
+  ],
+  "respostas": [
+   "When magma or lava cools and hardens.",
+   "Sedimentary rock, because organisms are buried in layers of sediment.",
+   "When heat and pressure change existing rocks.",
+   "Earth's internal heat and the Sun's energy (through weathering and erosion)."
+  ],
+  "video": "rmH4W92eHVM",
+  "video_titulo": "The Rock Cycle (Khan Academy)"
+ },
+ {
+  "tema": "How Soil Forms",
+  "codigo": "MS-ESS2-1 · MS-ESS2-2",
+  "resumo": [
+   "**Soil** forms when rocks are broken down by **weathering** and mixed with **organic matter** from dead plants and animals. Forming a few centimeters of soil can take hundreds of years.",
+   "Weathering can be **physical** (ice, roots, wind) or **chemical** (water and acids changing minerals). Decomposers like bacteria, fungi and earthworms turn organic matter into **humus**.",
+   "Soil has layers called **horizons**: topsoil (rich in humus), subsoil, and the parent rock below. Soil is essential for growing food."
+  ],
+  "pontos": [
+   "Soil = weathered rock + organic matter.",
+   "Weathering can be physical or chemical.",
+   "Decomposers make humus.",
+   "Soil has horizons.",
+   "Soil forms very slowly."
+  ],
+  "prova": [
+   "Items may show a soil profile; identify the topsoil and explain why it is darker (humus).",
+   "Explain why soil is considered a nonrenewable resource on human time scales."
+  ],
+  "questoes": [
+   "How does soil form?",
+   "What is weathering?",
+   "What is humus?",
+   "Why should we protect soil?"
+  ],
+  "respostas": [
+   "Rocks are broken down by weathering and mixed with organic matter.",
+   "The breaking down of rocks by physical or chemical processes.",
+   "Dark, rich organic matter made by decomposers.",
+   "Because it forms very slowly and is essential for growing food."
+  ],
+  "video": "6Q3hGJNByi8",
+  "video_titulo": "How Is Soil Formed? (Discover Agriculture)"
+ },
+ {
+  "tema": "Fossils",
+  "codigo": "MS-LS4-1 · MS-ESS1-4",
+  "resumo": [
+   "A **fossil** is the preserved remains or trace of an organism that lived long ago.",
+   "Most fossils form when an organism is quickly buried in **sediment**. Over time, minerals replace the hard parts and the sediment becomes **sedimentary rock**. Other fossils include molds, casts, footprints and insects in amber.",
+   "Fossils show that life has changed over time, and their position in rock layers helps scientists date events. Dinosaur fossils are common in places like Montana and Utah."
+  ],
+  "pontos": [
+   "Fossils are remains or traces of past life.",
+   "Most form in sedimentary rock.",
+   "Footprints and amber insects are fossils too.",
+   "Fossils show life changed over time.",
+   "Rock layers help date fossils."
+  ],
+  "prova": [
+   "MS-LS4-1 asks you to analyze patterns in the fossil record. Use the law of superposition: deeper fossils are older.",
+   "Explain why soft-bodied organisms rarely become fossils."
+  ],
+  "questoes": [
+   "What is a fossil?",
+   "How do most fossils form?",
+   "Name two kinds of fossils besides bones.",
+   "What can fossils tell us?"
+  ],
+  "respostas": [
+   "Preserved remains or traces of an organism from long ago.",
+   "The organism is buried in sediment, and minerals replace its hard parts as the sediment turns to rock.",
+   "Footprints and insects in amber (also molds and casts).",
+   "That life has changed over time and how old rock layers are."
+  ],
+  "video": "bRuSmxJo_iA",
+  "video_titulo": "Fossils 101 (National Geographic)"
+ },
+ {
+  "tema": "Minerals and Ores",
+  "codigo": "MS-ESS3-1",
+  "resumo": [
+   "A **mineral** is a naturally occurring, inorganic solid with a definite chemical composition and crystal structure, like quartz, halite (salt) or feldspar.",
+   "Minerals are identified by properties: **color**, **streak**, **luster**, **hardness** (Mohs scale, from talc 1 to diamond 10) and **cleavage**.",
+   "An **ore** is a rock containing enough of a useful mineral to be mined for profit, such as iron ore or bauxite (aluminum). Mineral resources are unevenly distributed and **nonrenewable**."
+  ],
+  "pontos": [
+   "Minerals are natural, inorganic solids.",
+   "Properties: color, streak, luster, hardness, cleavage.",
+   "Mohs scale: talc 1 to diamond 10.",
+   "Ores are mined for useful minerals.",
+   "Mineral resources are nonrenewable."
+  ],
+  "prova": [
+   "MS-ESS3-1 asks how the uneven distribution of resources results from geologic processes. Give an example of a mineral found only in certain places.",
+   "Identification items use a properties table."
+  ],
+  "questoes": [
+   "What is a mineral?",
+   "What is the Mohs scale?",
+   "What is an ore?",
+   "Why are mineral resources called nonrenewable?"
+  ],
+  "respostas": [
+   "A natural, inorganic solid with a definite composition and crystal structure.",
+   "A scale of mineral hardness from 1 (talc) to 10 (diamond).",
+   "A rock with enough of a useful mineral to be mined for profit.",
+   "Because they form over millions of years, much slower than we use them."
+  ],
+  "video": "xZUgWzRpA-4",
+  "video_titulo": "The Mohs Scale of Hardness Explained (MooMooMath and Science)"
+ },
+ {
+  "tema": "Land Use and Human Impacts",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "People use land for farming, cities, roads, mining and forestry. These uses can cause **deforestation**, **erosion**, loss of habitat and soil pollution.",
+   "In the 1930s, the **Dust Bowl** in the US Great Plains showed what happens when plowing removes plants that hold soil: drought and wind blew away tons of topsoil.",
+   "Solutions include **contour plowing**, **cover crops**, terracing, planting trees as windbreaks and protecting natural areas."
+  ],
+  "pontos": [
+   "Land use can cause erosion and habitat loss.",
+   "The Dust Bowl was caused by poor soil practices and drought.",
+   "Plants hold soil in place.",
+   "Cover crops and contour plowing reduce erosion."
+  ],
+  "prova": [
+   "MS-ESS3-3 asks you to design a solution to a human impact. Use the Dust Bowl as a case study and propose a practice to prevent erosion.",
+   "Evaluate trade-offs between land uses."
+  ],
+  "questoes": [
+   "Name two ways people use land.",
+   "What caused the Dust Bowl?",
+   "How do plants protect soil?",
+   "Name two practices that reduce soil erosion."
+  ],
+  "respostas": [
+   "Farming and building cities (also roads, mining, forestry).",
+   "Plowing removed native grasses, and drought and wind blew away the dry topsoil.",
+   "Their roots hold the soil in place and their leaves reduce the impact of rain.",
+   "Cover crops and contour plowing (also windbreaks and terracing)."
+  ],
+  "video": "n-rBhbkvtm0",
+  "video_titulo": "History Brief: the Dust Bowl"
+ },
+ {
+  "tema": "Lab: Plants and Soil Erosion",
+  "codigo": "MS-ESS2-2 · NGSS · Planning and carrying out investigations",
+  "resumo": [
+   "In this lab, you test how plants affect soil erosion. Set up three containers: **1)** bare soil, **2)** soil covered with dry leaves, **3)** soil with growing plants.",
+   "Tilt each container, pour the same amount of water with a watering can and collect the runoff. Before starting, write a **hypothesis**.",
+   "Compare the amount and color of the runoff. Muddy water means more soil was carried away. You will likely see the most erosion in the bare soil and the least with living plants."
+  ],
+  "pontos": [
+   "Three setups: bare, leaves, plants.",
+   "Keep the water amount and tilt the same.",
+   "Write a hypothesis first.",
+   "Muddy runoff means more erosion.",
+   "Plants reduce erosion most."
+  ],
+  "prova": [
+   "Investigation items ask for the independent variable (soil cover), the dependent variable (amount of soil in runoff) and controlled variables (water amount, tilt).",
+   "Write a conclusion that answers the question using your data."
+  ],
+  "questoes": [
+   "What is the independent variable in this lab?",
+   "Which variables must be kept the same?",
+   "Which container had the muddiest runoff? Why?",
+   "What does this lab show about protecting soil?"
+  ],
+  "respostas": [
+   "The type of soil cover.",
+   "The amount of water, the tilt and the amount of soil.",
+   "The bare soil, because nothing held the soil in place.",
+   "That plant cover reduces erosion and protects soil."
+  ],
+  "video": "3uL5D2WS0P8",
+  "video_titulo": "Soil Erosion Demonstration"
+ },
+ {
+  "tema": "Pure Substances: Elements and Compounds",
+  "codigo": "MS-PS1-1",
+  "resumo": [
+   "A **pure substance** has only one kind of matter and fixed properties.",
+   "An **element** is made of only one kind of **atom**: oxygen (O), gold (Au), carbon (C). Elements are listed on the **periodic table**.",
+   "A **compound** is made of two or more elements **chemically bonded** in a fixed ratio: water (H₂O), carbon dioxide (CO₂), table salt (NaCl). A compound has different properties from its elements: sodium is a reactive metal and chlorine is a poisonous gas, but together they make salt."
+  ],
+  "pontos": [
+   "Pure substances have fixed properties.",
+   "Elements have one kind of atom.",
+   "Compounds are elements chemically bonded.",
+   "Compounds have new properties.",
+   "Formulas show the atoms in a compound."
+  ],
+  "prova": [
+   "MS-PS1-1 asks you to model atoms and molecules. Draw H₂O as one oxygen atom bonded to two hydrogen atoms.",
+   "Classification items: element, compound or mixture?"
+  ],
+  "questoes": [
+   "What is a pure substance?",
+   "What is an element? Give an example.",
+   "What is a compound? Give an example.",
+   "Why does salt have different properties from sodium and chlorine?"
+  ],
+  "respostas": [
+   "Matter made of only one kind of substance, with fixed properties.",
+   "A substance made of only one kind of atom, such as oxygen.",
+   "A substance of two or more elements chemically bonded, such as water.",
+   "Because when elements bond, a new substance with new properties forms."
+  ],
+  "video": "avgFqlNML5o",
+  "video_titulo": "Elements and Compounds (makemegenius)"
+ },
+ {
+  "tema": "Mixtures: Homogeneous and Heterogeneous",
+  "codigo": "MS-PS1-2",
+  "resumo": [
+   "A **mixture** contains two or more substances that are **not chemically bonded**, so each keeps its own properties.",
+   "In a **homogeneous mixture** (also called a **solution**), the parts are evenly mixed and look the same throughout: salt water, air, vinegar.",
+   "In a **heterogeneous mixture**, you can see the different parts: trail mix, sand and water, salad. Mixtures can be separated by physical methods."
+  ],
+  "pontos": [
+   "Mixtures are not chemically bonded.",
+   "Each part keeps its properties.",
+   "Homogeneous: looks the same throughout.",
+   "Heterogeneous: parts are visible.",
+   "Mixtures can be physically separated."
+  ],
+  "prova": [
+   "Classification items are common: is it homogeneous or heterogeneous?",
+   "Explain the difference between a mixture and a compound."
+  ],
+  "questoes": [
+   "What is a mixture?",
+   "What is a homogeneous mixture? Give an example.",
+   "What is a heterogeneous mixture? Give an example.",
+   "How is a mixture different from a compound?"
+  ],
+  "respostas": [
+   "Two or more substances combined without chemical bonding.",
+   "A mixture that looks the same throughout, such as salt water.",
+   "A mixture with visible parts, such as sand and water.",
+   "In a mixture the substances keep their properties and can be separated physically; a compound is chemically bonded."
+  ],
+  "video": "vhynYO2pvK4",
+  "video_titulo": "Homogeneous vs. Heterogeneous Mixtures"
+ },
+ {
+  "tema": "Physical and Chemical Changes",
+  "codigo": "MS-PS1-2",
+  "resumo": [
+   "In a **physical change**, the form or state changes but the substance stays the same: melting ice, cutting paper, dissolving sugar.",
+   "In a **chemical change** (chemical reaction), new substances form: burning wood, rusting iron, baking a cake, digesting food.",
+   "Signs of a chemical change: **gas bubbles**, **color change**, **temperature change**, **light**, a **new smell** or a **precipitate** (a solid forming in a liquid)."
+  ],
+  "pontos": [
+   "Physical change: same substance.",
+   "Chemical change: new substances.",
+   "Signs: gas, color, temperature, light, smell, precipitate.",
+   "Melting is physical; burning is chemical."
+  ],
+  "prova": [
+   "MS-PS1-2 asks you to analyze properties before and after an interaction to decide if a reaction happened. Use data such as density, melting point or color.",
+   "Classification items list everyday changes."
+  ],
+  "questoes": [
+   "What is a physical change? Give an example.",
+   "What is a chemical change? Give an example.",
+   "Name four signs of a chemical change.",
+   "Is dissolving sugar in water a physical or chemical change? Why?"
+  ],
+  "respostas": [
+   "A change in form or state without forming new substances, such as melting ice.",
+   "A change that forms new substances, such as burning wood.",
+   "Gas bubbles, color change, temperature change and a precipitate (also light or smell).",
+   "Physical, because the sugar is still sugar and can be recovered by evaporating the water."
+  ],
+  "video": "x49BtB5dOwg",
+  "video_titulo": "Physical and Chemical Changes (Free School)"
+ },
+ {
+  "tema": "Separating Homogeneous Mixtures",
+  "codigo": "MS-PS1-2",
+  "resumo": [
+   "Homogeneous mixtures need methods that use differences in **properties** like boiling point.",
+   "**Evaporation**: heat salt water until the water evaporates, leaving the salt. **Distillation**: boil the mixture and **condense** the vapor to collect the liquid that boils first, as when making distilled water.",
+   "**Chromatography** separates the colors in ink as they travel up paper at different speeds. Water treatment and desalination plants use some of these methods."
+  ],
+  "pontos": [
+   "Methods use differences in properties.",
+   "Evaporation recovers a dissolved solid.",
+   "Distillation separates liquids by boiling point.",
+   "Chromatography separates inks and dyes."
+  ],
+  "prova": [
+   "Choose the best method for a given mixture and justify it with a property.",
+   "Lab diagrams of distillation: label the flask, condenser and collected liquid."
+  ],
+  "questoes": [
+   "How can you get salt back from salt water?",
+   "What is distillation?",
+   "What does chromatography separate?",
+   "Which property does distillation use?"
+  ],
+  "respostas": [
+   "By evaporating the water.",
+   "Boiling a mixture and condensing the vapor to collect a liquid.",
+   "The different colored substances in inks or dyes.",
+   "Boiling point."
+  ],
+  "video": "q8Ent5CXhfY",
+  "video_titulo": "How Do We Separate the Seemingly Inseparable? (TED-Ed)"
+ },
+ {
+  "tema": "Separating Heterogeneous Mixtures",
+  "codigo": "MS-PS1-2",
+  "resumo": [
+   "Heterogeneous mixtures can often be separated by simple physical methods.",
+   "**Filtration** separates solids from liquids (sand from water) using a filter. **Decanting** pours off a liquid after a solid settles. **Magnetic separation** pulls out iron. **Sifting** separates particles by size.",
+   "Recycling centers use these methods: magnets pull out steel cans, screens sort materials by size, and air jets separate light items like paper."
+  ],
+  "pontos": [
+   "Filtration separates solids from liquids.",
+   "Decanting uses settling.",
+   "Magnets separate iron and steel.",
+   "Sifting separates by size.",
+   "Recycling centers use these methods."
+  ],
+  "prova": [
+   "Design items: propose a sequence of steps to separate a mixture of iron filings, sand and salt (magnet, then dissolve salt, filter, evaporate).",
+   "Name the property each step uses."
+  ],
+  "questoes": [
+   "How does filtration work?",
+   "What is decanting?",
+   "How could you separate iron filings from sand?",
+   "How do recycling centers use separation methods?"
+  ],
+  "respostas": [
+   "A filter lets the liquid through but traps the solid.",
+   "Pouring off a liquid after the solid has settled.",
+   "With a magnet.",
+   "They use magnets for steel, screens for size and air to separate light materials."
+  ],
+  "video": "BihdNtS4BzE",
+  "video_titulo": "Separating Mixtures: Filtration"
+ },
+ {
+  "tema": "Synthetic Materials",
+  "codigo": "MS-PS1-3",
+  "resumo": [
+   "**Natural resources** come directly from nature: wood, sand, limestone, wool, petroleum and ores.",
+   "**Synthetic materials** do not exist in nature in the form we use them; they are made through **chemical reactions** from natural resources. Examples: plastics and nylon from petroleum, medicines, synthetic rubber, fuels.",
+   "Synthetic materials have changed our lives, but many, like plastics, last for hundreds of years and pollute oceans. Scientists are developing **biodegradable** materials."
+  ],
+  "pontos": [
+   "Natural resources come from nature.",
+   "Synthetic materials are made by chemical reactions.",
+   "Plastics and nylon come from petroleum.",
+   "Synthetic materials affect society and the environment.",
+   "Biodegradable alternatives are being developed."
+  ],
+  "prova": [
+   "MS-PS1-3 asks you to gather information on how synthetic materials come from natural resources and impact society. Trace one material from its source to its use and impact.",
+   "Evaluate pros and cons of a synthetic material."
+  ],
+  "questoes": [
+   "What is a natural resource?",
+   "What is a synthetic material? Give two examples.",
+   "Where do most plastics come from?",
+   "Why are biodegradable materials being developed?"
+  ],
+  "respostas": [
+   "A material that comes directly from nature.",
+   "A material made by chemical reactions that does not exist in nature in that form, such as plastic and nylon.",
+   "From petroleum.",
+   "Because many synthetic materials last a very long time and pollute the environment."
+  ],
+  "video": "2Vt2DnUKsDU",
+  "video_titulo": "Natural and Synthetic Materials (Miacademy)"
+ },
+ {
+  "tema": "Simulation: States of Matter (PhET)",
+  "codigo": "MS-PS1-4 · NGSS · Developing and using models",
+  "resumo": [
+   "In the free **PhET States of Matter: Basics** simulation (phet.colorado.edu), atoms and molecules appear as small balls.",
+   "Choose water, neon or oxygen and observe each state: in a **solid**, particles vibrate in place; in a **liquid**, they slide past each other; in a **gas**, they move fast and spread out.",
+   "Use the heater to add **thermal energy** and watch the temperature and particle motion increase. Record your observations in a table and explain the changes of state."
+  ],
+  "pontos": [
+   "The simulation shows particles as balls.",
+   "Solids vibrate; liquids slide; gases spread.",
+   "Adding energy speeds up particles.",
+   "Temperature measures average particle motion.",
+   "Record observations in a table."
+  ],
+  "prova": [
+   "MS-PS1-4 model items: predict what happens to particle motion and temperature when energy is added or removed.",
+   "Explain the difference between heat and temperature."
+  ],
+  "questoes": [
+   "How are particles shown in the simulation?",
+   "What happens to particles when you add heat?",
+   "How do particles behave in a liquid?",
+   "What does temperature measure?"
+  ],
+  "respostas": [
+   "As small balls.",
+   "They move faster and spread apart.",
+   "They stay close but slide past each other.",
+   "The average motion (kinetic energy) of the particles."
+  ],
+  "video": "aQvZ9PBwo_A",
+  "video_titulo": "PhET States of Matter: Basics (Tutorial)"
+ }
+]

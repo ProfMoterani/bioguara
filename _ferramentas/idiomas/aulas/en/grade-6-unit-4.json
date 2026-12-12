@@ -1,0 +1,614 @@
+[
+ {
+  "tema": "From Organs to Body Systems",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The human body is a **system of interacting subsystems**. Organs work together in **organ systems**: digestive, respiratory, circulatory, nervous, skeletal, muscular, endocrine, immune and others.",
+   "Systems depend on each other. When you run, your **muscular** and **skeletal** systems move you, the **respiratory** system takes in more oxygen, the **circulatory** system delivers it faster, and the **nervous** system coordinates everything.",
+   "Keeping the body stable (temperature, water, sugar levels) is called **homeostasis**."
+  ],
+  "pontos": [
+   "Organ systems work together.",
+   "Systems depend on each other.",
+   "Running uses many systems at once.",
+   "The nervous system coordinates.",
+   "Homeostasis keeps the body stable."
+  ],
+  "prova": [
+   "MS-LS1-3 asks you to argue with evidence that the body is a system of interacting subsystems. Use an example like exercise and name at least three systems.",
+   "Match each system to its main job."
+  ],
+  "questoes": [
+   "What is an organ system?",
+   "Give an example of two systems working together.",
+   "What is homeostasis?",
+   "Which systems work together when you run?"
+  ],
+  "respostas": [
+   "A group of organs that work together to do a job.",
+   "The respiratory system takes in oxygen and the circulatory system carries it to the cells.",
+   "Keeping conditions inside the body stable.",
+   "Muscular, skeletal, respiratory, circulatory and nervous systems."
+  ],
+  "video": "0JDCViWGn-0",
+  "video_titulo": "Human Body Systems Overview (Amoeba Sisters)"
+ },
+ {
+  "tema": "The Nervous System",
+  "codigo": "MS-LS1-8 · MS-LS1-3",
+  "resumo": [
+   "The **nervous system** is the body's control and communication network. It receives information, processes it and sends responses.",
+   "It has two parts: the **central nervous system** (brain and spinal cord) and the **peripheral nervous system** (nerves that connect the rest of the body).",
+   "Some responses are fast and automatic: **reflexes**, like pulling your hand from a hot pan, are controlled by the spinal cord before the brain even notices."
+  ],
+  "pontos": [
+   "The nervous system controls and communicates.",
+   "Central: brain and spinal cord.",
+   "Peripheral: nerves.",
+   "Reflexes are fast and automatic.",
+   "The spinal cord controls many reflexes."
+  ],
+  "prova": [
+   "MS-LS1-8 asks how sensory receptors send messages to the brain for immediate behavior or storage as memories. Trace the path: receptor → nerve → brain → response.",
+   "Explain why reflexes are faster than voluntary actions."
+  ],
+  "questoes": [
+   "What does the nervous system do?",
+   "What are the two main parts of the nervous system?",
+   "What is a reflex? Give an example.",
+   "Why are reflexes so fast?"
+  ],
+  "respostas": [
+   "It receives information, processes it and controls the body's responses.",
+   "The central nervous system and the peripheral nervous system.",
+   "An automatic response, like pulling your hand away from something hot.",
+   "The signal goes to the spinal cord and back without waiting for the brain."
+  ],
+  "video": "483eonLwznc",
+  "video_titulo": "The Nervous System (Happy Learning)"
+ },
+ {
+  "tema": "The Neuron",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "The **neuron** (nerve cell) is the basic unit of the nervous system. It sends messages as **electrical and chemical signals**.",
+   "A neuron has **dendrites** that receive signals, a **cell body** with the nucleus, and a long **axon** that sends signals on. Many axons are covered by **myelin**, which speeds up signals.",
+   "Neurons communicate across tiny gaps called **synapses** using chemicals called **neurotransmitters**. Signals can travel faster than 100 meters per second."
+  ],
+  "pontos": [
+   "Neurons send electrical and chemical signals.",
+   "Dendrites receive; axons send.",
+   "Myelin speeds up signals.",
+   "Neurons connect at synapses.",
+   "Neurotransmitters carry signals across synapses."
+  ],
+  "prova": [
+   "Diagram items: label a neuron and trace the direction of the signal.",
+   "Explain how a message travels from one neuron to the next."
+  ],
+  "questoes": [
+   "What is a neuron?",
+   "What do dendrites and axons do?",
+   "What is a synapse?",
+   "What does myelin do?"
+  ],
+  "respostas": [
+   "A nerve cell that sends signals.",
+   "Dendrites receive signals; the axon sends them on.",
+   "The tiny gap between two neurons.",
+   "It speeds up the signal along the axon."
+  ],
+  "video": "HUuUUJktL6E",
+  "video_titulo": "What Are Neurons and How Do They Work? (Science ABC)"
+ },
+ {
+  "tema": "The Central Nervous System",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "The **central nervous system** is the **brain** and **spinal cord**, protected by the skull and the vertebrae.",
+   "The **cerebrum** handles thinking, memory, language and voluntary movement; the **cerebellum** controls balance and coordination; the **brainstem** controls automatic functions like breathing and heart rate.",
+   "The **spinal cord** carries messages between the brain and the body. Injuries to it can cause paralysis, which is why **helmets** and seat belts matter."
+  ],
+  "pontos": [
+   "CNS: brain and spinal cord.",
+   "Cerebrum: thinking and memory.",
+   "Cerebellum: balance and coordination.",
+   "Brainstem: breathing and heartbeat.",
+   "The spinal cord carries messages."
+  ],
+  "prova": [
+   "Matching items: brain part and function.",
+   "Explain why a brainstem injury is so dangerous."
+  ],
+  "questoes": [
+   "What protects the brain and spinal cord?",
+   "What does the cerebrum do?",
+   "Which part of the brain controls balance?",
+   "What does the brainstem control?"
+  ],
+  "respostas": [
+   "The skull and the vertebrae.",
+   "Thinking, memory, language and voluntary movement.",
+   "The cerebellum.",
+   "Automatic functions like breathing and heart rate."
+  ],
+  "video": "rVDZYQOoeHw",
+  "video_titulo": "The Brain for Kids (Learn Bright)"
+ },
+ {
+  "tema": "The Peripheral Nervous System",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "The **peripheral nervous system** is made of all the **nerves** outside the brain and spinal cord.",
+   "**Sensory neurons** carry information from receptors (in skin, eyes, ears) to the CNS. **Motor neurons** carry commands from the CNS to muscles and glands.",
+   "The **somatic** part controls voluntary movements, like writing. The **autonomic** part controls involuntary actions, like digestion and heart rate, including the **fight-or-flight** response."
+  ],
+  "pontos": [
+   "PNS: nerves outside the CNS.",
+   "Sensory neurons carry information in.",
+   "Motor neurons carry commands out.",
+   "Somatic: voluntary movement.",
+   "Autonomic: involuntary actions."
+  ],
+  "prova": [
+   "Pathway items: put sensory neuron, CNS and motor neuron in order for a response.",
+   "Classify actions as somatic or autonomic."
+  ],
+  "questoes": [
+   "What makes up the peripheral nervous system?",
+   "What do sensory neurons do?",
+   "What do motor neurons do?",
+   "Is your heartbeat controlled by the somatic or autonomic system?"
+  ],
+  "respostas": [
+   "All the nerves outside the brain and spinal cord.",
+   "They carry information from receptors to the brain and spinal cord.",
+   "They carry commands from the CNS to muscles and glands.",
+   "The autonomic system."
+  ],
+  "video": "QY9NTVh-Awo",
+  "video_titulo": "Peripheral Nervous System (Crash Course Anatomy & Physiology)"
+ },
+ {
+  "tema": "The Sense of Sight",
+  "codigo": "MS-LS1-8 · MS-PS4-2",
+  "resumo": [
+   "We see when **light** enters the eye. It passes through the **cornea** and the **pupil**; the **iris** changes the pupil's size.",
+   "The **lens** focuses light onto the **retina**, where cells called **rods** (dim light) and **cones** (color) turn light into nerve signals. The **optic nerve** sends the signals to the brain.",
+   "The image on the retina is upside down; the brain flips it. **Nearsightedness** and **farsightedness** are corrected with glasses or contact lenses."
+  ],
+  "pontos": [
+   "Light enters through the cornea and pupil.",
+   "The iris controls the pupil.",
+   "The lens focuses light on the retina.",
+   "Rods see dim light; cones see color.",
+   "The optic nerve carries signals to the brain."
+  ],
+  "prova": [
+   "Pathway items: order the parts that light passes through.",
+   "MS-PS4-2: explain how the lens bends (refracts) light."
+  ],
+  "questoes": [
+   "What does the iris do?",
+   "What is the function of the lens?",
+   "How are rods different from cones?",
+   "Which nerve carries visual signals to the brain?"
+  ],
+  "respostas": [
+   "It changes the size of the pupil to control how much light enters.",
+   "It focuses light onto the retina.",
+   "Rods work in dim light; cones detect color.",
+   "The optic nerve."
+  ],
+  "video": "syaQgmxb5i0",
+  "video_titulo": "How Your Eyes Work (Nemours KidsHealth)"
+ },
+ {
+  "tema": "Simulation: How the Eye Works",
+  "codigo": "MS-LS1-8 · MS-PS4-2 · NGSS · Developing and using models",
+  "resumo": [
+   "In this lesson, you use a free online simulation, such as **PhET Geometric Optics**, to model how a lens forms an image.",
+   "Move the object and the lens and watch where the image forms. A **converging lens**, like the eye's lens, bends light rays so they meet at a **focal point**.",
+   "Compare with the eye: if the image forms in front of the retina, the person is **nearsighted**; behind it, **farsighted**. Glasses add a lens to move the image onto the retina."
+  ],
+  "pontos": [
+   "Simulations model how lenses work.",
+   "Converging lenses bring rays together.",
+   "The eye's lens is a converging lens.",
+   "Nearsighted: image in front of the retina.",
+   "Glasses move the image onto the retina."
+  ],
+  "prova": [
+   "Model items: predict where an image forms when the object moves.",
+   "Explain how glasses correct vision."
+  ],
+  "questoes": [
+   "What does a converging lens do?",
+   "What is a focal point?",
+   "Where does the image form in nearsighted eyes?",
+   "How do glasses help?"
+  ],
+  "respostas": [
+   "It bends light rays so they come together.",
+   "The point where light rays meet after passing through a lens.",
+   "In front of the retina.",
+   "They add a lens that moves the image onto the retina."
+  ],
+  "video": "TY1giZgddAs",
+  "video_titulo": "The Visual System: How Your Eyes Work (National Eye Institute)"
+ },
+ {
+  "tema": "Taste and Smell",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "**Taste** and **smell** are **chemical senses**: they detect molecules.",
+   "**Taste buds** on the tongue detect five basic tastes: sweet, salty, sour, bitter and **umami** (savory). **Smell receptors** in the nose detect thousands of different odor molecules.",
+   "Much of what we call \"flavor\" comes from **smell**. That is why food tastes bland when you have a stuffy nose. Smell also warns us of danger, like smoke or spoiled food."
+  ],
+  "pontos": [
+   "Taste and smell detect chemicals.",
+   "Five basic tastes, including umami.",
+   "The nose detects thousands of odors.",
+   "Flavor depends mostly on smell.",
+   "Smell warns of danger."
+  ],
+  "prova": [
+   "Investigation items: design a test to show that smell affects taste (holding your nose while tasting).",
+   "Identify variables in a taste experiment."
+  ],
+  "questoes": [
+   "Why are taste and smell called chemical senses?",
+   "Name the five basic tastes.",
+   "Why does food taste bland when you have a cold?",
+   "How does smell protect us?"
+  ],
+  "respostas": [
+   "Because they detect molecules.",
+   "Sweet, salty, sour, bitter and umami.",
+   "Because flavor depends mostly on smell, and a stuffy nose blocks it.",
+   "It warns us of danger, like smoke or spoiled food."
+  ],
+  "video": "3NFTa9kTVRU",
+  "video_titulo": "How Your Sense of Smell Helps You Savor Flavor (TED)"
+ },
+ {
+  "tema": "The Sense of Touch",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "The **skin** is the largest organ and contains many **receptors** for touch, pressure, vibration, heat, cold and **pain**.",
+   "Receptors are not evenly spread: fingertips and lips have many, so they are very sensitive; the back has few.",
+   "**Pain** protects us by warning of injury. **Braille**, a writing system of raised dots, lets people who are blind read with their fingertips."
+  ],
+  "pontos": [
+   "The skin is the largest organ.",
+   "Receptors detect touch, pressure, temperature and pain.",
+   "Fingertips have many receptors.",
+   "Pain warns of injury.",
+   "Braille uses touch for reading."
+  ],
+  "prova": [
+   "Data items: a two-point test shows how sensitive different body parts are; explain the results with receptor density.",
+   "Explain why pain is useful."
+  ],
+  "questoes": [
+   "What can skin receptors detect?",
+   "Why are fingertips so sensitive?",
+   "Why is pain useful?",
+   "What is Braille?"
+  ],
+  "respostas": [
+   "Touch, pressure, vibration, heat, cold and pain.",
+   "They have many receptors close together.",
+   "It warns us of injury so we can protect ourselves.",
+   "A writing system of raised dots read with the fingertips."
+  ],
+  "video": "mWeTqNdSQlE",
+  "video_titulo": "The Sense of Touch (Smile and Learn)"
+ },
+ {
+  "tema": "Hearing and Balance",
+  "codigo": "MS-LS1-8 · MS-PS4-2",
+  "resumo": [
+   "**Sound waves** enter the **outer ear** and make the **eardrum** vibrate. Three tiny bones in the **middle ear** (hammer, anvil and stirrup) pass the vibrations along.",
+   "In the **inner ear**, the **cochlea** turns vibrations into nerve signals that travel to the brain.",
+   "The inner ear also has the **semicircular canals**, which help with **balance**. Loud noises over 85 decibels can damage hearing, so turn the volume down on earbuds."
+  ],
+  "pontos": [
+   "Sound makes the eardrum vibrate.",
+   "Three middle-ear bones pass on vibrations.",
+   "The cochlea makes nerve signals.",
+   "Semicircular canals control balance.",
+   "Loud noise damages hearing."
+  ],
+  "prova": [
+   "Pathway items: order the parts sound passes through.",
+   "Explain why spinning makes you dizzy (fluid in the semicircular canals keeps moving)."
+  ],
+  "questoes": [
+   "What does the eardrum do?",
+   "What does the cochlea do?",
+   "Which part of the ear helps with balance?",
+   "How can you protect your hearing?"
+  ],
+  "respostas": [
+   "It vibrates when sound waves hit it.",
+   "It turns vibrations into nerve signals.",
+   "The semicircular canals.",
+   "Keep volume low and avoid long exposure to loud noise."
+  ],
+  "video": "RiVx5Lih_44",
+  "video_titulo": "How the Ears Work (Nemours KidsHealth)"
+ },
+ {
+  "tema": "The Skeletal System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The adult **skeleton** has **206 bones**. It supports the body, protects organs (the skull protects the brain, the ribs protect the heart and lungs) and works with muscles to allow movement.",
+   "Bones are living tissue. **Bone marrow** makes blood cells, and bones store **calcium**.",
+   "Bones meet at **joints**: hinge joints (knee, elbow), ball-and-socket joints (shoulder, hip) and fixed joints (skull). Calcium, vitamin D and exercise keep bones strong."
+  ],
+  "pontos": [
+   "Adults have 206 bones.",
+   "The skeleton supports and protects.",
+   "Bone marrow makes blood cells.",
+   "Joints allow movement.",
+   "Calcium, vitamin D and exercise build strong bones."
+  ],
+  "prova": [
+   "Matching items: joint type and example.",
+   "Explain how the skeletal and muscular systems interact."
+  ],
+  "questoes": [
+   "What are three jobs of the skeleton?",
+   "What does bone marrow do?",
+   "Give an example of a ball-and-socket joint.",
+   "How can you keep your bones healthy?"
+  ],
+  "respostas": [
+   "Support, protection of organs and movement (also making blood cells and storing calcium).",
+   "It makes blood cells.",
+   "The shoulder (or the hip).",
+   "Eat foods with calcium and vitamin D and exercise."
+  ],
+  "video": "vRuh9aBwUdM",
+  "video_titulo": "Your Super Skeleton! (SciShow Kids)"
+ },
+ {
+  "tema": "The Muscular System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The body has more than **600 muscles**. There are three types: **skeletal muscle** (moves bones, voluntary), **smooth muscle** (in organ walls like the stomach, involuntary) and **cardiac muscle** (the heart, involuntary).",
+   "Skeletal muscles are attached to bones by **tendons**. Muscles can only **pull**, so they work in **pairs**: the biceps bends your arm, the triceps straightens it.",
+   "Muscles need oxygen and food energy. Exercise makes them stronger and more efficient."
+  ],
+  "pontos": [
+   "Three muscle types: skeletal, smooth, cardiac.",
+   "Skeletal muscle is voluntary.",
+   "Tendons attach muscles to bones.",
+   "Muscles only pull, so they work in pairs.",
+   "Exercise strengthens muscles."
+  ],
+  "prova": [
+   "Model items: show how the biceps and triceps move the arm.",
+   "Classify muscles as voluntary or involuntary."
+  ],
+  "questoes": [
+   "What are the three types of muscle?",
+   "What do tendons do?",
+   "Why do muscles work in pairs?",
+   "Which muscle type is in the heart?"
+  ],
+  "respostas": [
+   "Skeletal, smooth and cardiac muscle.",
+   "They attach muscles to bones.",
+   "Because muscles can only pull, not push.",
+   "Cardiac muscle."
+  ],
+  "video": "OSsntU6sTWI",
+  "video_titulo": "Muscular System for Kids (Learn Bright)"
+ },
+ {
+  "tema": "Engineering: A Bionic Hand for Accessibility",
+  "codigo": "MS-ETS1-1 · MS-ETS1-2 · MS-LS1-3",
+  "resumo": [
+   "**Assistive technology** helps people with disabilities live more independently. Engineers have created **prosthetic hands**, some controlled by signals from the user's muscles.",
+   "In this project, you design a simple hand model using cardboard, straws and string. The strings act like **tendons**, and pulling them bends the fingers like **muscles**.",
+   "Start by defining the problem: **criteria** (the hand must grip a cup) and **constraints** (only cheap materials, finished in two classes)."
+  ],
+  "pontos": [
+   "Assistive technology increases independence.",
+   "Prosthetic hands can use muscle signals.",
+   "Strings model tendons.",
+   "Pulling models muscle contraction.",
+   "Define criteria and constraints."
+  ],
+  "prova": [
+   "MS-ETS1-1 asks you to define a design problem with criteria and constraints. Write them clearly and specifically.",
+   "Explain how your model represents the real hand."
+  ],
+  "questoes": [
+   "What is assistive technology?",
+   "What do the strings represent in the model?",
+   "What is a criterion in this design?",
+   "What is a constraint in this design?"
+  ],
+  "respostas": [
+   "Technology that helps people with disabilities do everyday tasks.",
+   "Tendons.",
+   "The hand must be able to grip an object, like a cup.",
+   "Only low-cost materials may be used (or the time limit)."
+  ],
+  "video": "HY30wUZUfFA",
+  "video_titulo": "Kid Engineer: 3D-Printed Hand (Design Squad)"
+ },
+ {
+  "tema": "Engineering: Testing the Bionic Hand",
+  "codigo": "MS-ETS1-3 · MS-ETS1-4",
+  "resumo": [
+   "Now test your hand model. Can it grip a cup, a pencil and a ball? Record the results in a table.",
+   "Compare designs from different groups: which features worked best? Combine the best ideas and **redesign**. This is the **engineering design cycle**: define, design, test, improve.",
+   "Reflect: real prosthetics must also be comfortable, durable and affordable. 3D printing has made low-cost prosthetic hands available to many children."
+  ],
+  "pontos": [
+   "Test the design with clear criteria.",
+   "Record results in a table.",
+   "Compare and combine the best ideas.",
+   "Engineering is a cycle.",
+   "Real prosthetics must be comfortable and affordable."
+  ],
+  "prova": [
+   "MS-ETS1-3 asks you to analyze test data to find the best features of several designs.",
+   "Explain why engineers test and redesign."
+  ],
+  "questoes": [
+   "How did you test your model?",
+   "Why compare designs from different groups?",
+   "What are the steps of the engineering design cycle?",
+   "What makes a real prosthetic hand useful?"
+  ],
+  "respostas": [
+   "By trying to grip different objects and recording the results.",
+   "To find the best features and combine them.",
+   "Define the problem, design, test and improve.",
+   "It must work well and be comfortable, durable and affordable."
+  ],
+  "video": "FY5TOevYAh8",
+  "video_titulo": "3D-Printed Bionic Hands Are Changing Kids' Lives (Freethink)"
+ },
+ {
+  "tema": "How Drugs Affect the Body",
+  "codigo": "MS-LS1-8 · MS-LS1-3",
+  "resumo": [
+   "A **drug** is any substance that changes how the body or mind works. Medicines help when used correctly; other drugs harm health.",
+   "Many drugs act on the **nervous system** by changing how **neurotransmitters** work at synapses. **Stimulants** (like nicotine and caffeine) speed it up; **depressants** (like alcohol) slow it down.",
+   "The teenage brain is still developing until about age 25, so drugs can cause lasting harm and **addiction**. **Vaping** delivers nicotine, which is highly addictive."
+  ],
+  "pontos": [
+   "Drugs change how the body works.",
+   "Many drugs affect neurotransmitters.",
+   "Stimulants speed up; depressants slow down.",
+   "The teen brain is still developing.",
+   "Nicotine in vapes is highly addictive."
+  ],
+  "prova": [
+   "Items may ask you to explain how a drug affects communication between neurons.",
+   "Use evidence from data (for example, reaction-time tests) to explain a drug's effects."
+  ],
+  "questoes": [
+   "What is a drug?",
+   "How do many drugs affect the nervous system?",
+   "What is the difference between stimulants and depressants?",
+   "Why are drugs especially harmful to teenagers?"
+  ],
+  "respostas": [
+   "A substance that changes how the body or mind works.",
+   "They change how neurotransmitters work at synapses.",
+   "Stimulants speed up the nervous system; depressants slow it down.",
+   "Because the teen brain is still developing and is more easily harmed and addicted."
+  ],
+  "video": "8qK0hxuXOC8",
+  "video_titulo": "How Do Drugs Affect the Brain? (TED-Ed)"
+ },
+ {
+  "tema": "Saying No: Preventing Drug Use",
+  "codigo": "MS-LS1-8 · Health",
+  "resumo": [
+   "Many young people are pressured to try vaping, alcohol or other drugs. Knowing the facts and having a plan helps you make healthy choices.",
+   "**Refusal skills**: say no clearly, give a reason, suggest something else to do, or walk away. Real friends respect your choice.",
+   "If you or a friend need help, talk to a trusted adult, school counselor or doctor. In the US, the free, confidential **SAMHSA helpline** (1-800-662-4357) offers support."
+  ],
+  "pontos": [
+   "Peer pressure is common.",
+   "Know the facts and have a plan.",
+   "Use refusal skills.",
+   "Real friends respect your choices.",
+   "Ask trusted adults for help."
+  ],
+  "prova": [
+   "Health-related items may ask you to propose a campaign; base it on scientific evidence about the brain.",
+   "Communicating information is also a science practice."
+  ],
+  "questoes": [
+   "What is peer pressure?",
+   "Name two refusal skills.",
+   "Who can you ask for help?",
+   "How can scientific facts help people make healthy choices?"
+  ],
+  "respostas": [
+   "Pressure from friends or classmates to do something.",
+   "Say no clearly and walk away (also give a reason or suggest another activity).",
+   "A trusted adult, a school counselor or a doctor.",
+   "They show the real effects of drugs on the body and brain."
+  ],
+  "video": "bQ56zwfGdco",
+  "video_titulo": "Refusal Skills (Addiction Policy Forum)"
+ },
+ {
+  "tema": "Review: The Nervous System",
+  "codigo": "MS-LS1-8",
+  "resumo": [
+   "The **nervous system** has a central part (brain and spinal cord) and a peripheral part (nerves). Its unit is the **neuron**.",
+   "Information flows from **receptors** in the sense organs, through **sensory neurons**, to the **brain**, which sends commands through **motor neurons** to muscles. **Reflexes** use the spinal cord for fast responses.",
+   "The senses (sight, hearing, touch, taste, smell) and balance depend on specialized receptors. Drugs can disrupt this communication."
+  ],
+  "pontos": [
+   "CNS and PNS.",
+   "Neurons send signals.",
+   "Receptor → sensory neuron → brain → motor neuron → muscle.",
+   "Reflexes are fast.",
+   "Drugs disrupt communication."
+  ],
+  "prova": [
+   "Combined items ask you to trace a stimulus-response pathway, like catching a ball.",
+   "Practice explaining memory: the brain stores information for later responses."
+  ],
+  "questoes": [
+   "What are the two parts of the nervous system?",
+   "Trace the path of a signal when you catch a ball.",
+   "What makes reflexes faster?",
+   "How do drugs affect the nervous system?"
+  ],
+  "respostas": [
+   "The central nervous system and the peripheral nervous system.",
+   "Eyes detect the ball → sensory neurons → brain → motor neurons → arm muscles.",
+   "They are processed by the spinal cord, not the brain.",
+   "They change how neurons communicate."
+  ],
+  "video": "Nn2RHLWST-k",
+  "video_titulo": "What Is a Reflex Arc? (FuseSchool)"
+ },
+ {
+  "tema": "Review: The Musculoskeletal System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **skeletal system** supports and protects the body, makes blood cells and stores calcium. The **muscular system** moves the body.",
+   "**Tendons** connect muscles to bones; **ligaments** connect bones at joints. Skeletal muscles work in **pairs** because they can only pull.",
+   "The two systems work with the **nervous system** (which sends commands) and the **circulatory system** (which brings oxygen). Exercise, good nutrition and safety gear keep them healthy."
+  ],
+  "pontos": [
+   "Skeleton supports and protects.",
+   "Muscles move the body.",
+   "Tendons: muscle to bone; ligaments: bone to bone.",
+   "Muscles work in pairs.",
+   "Many systems interact during movement."
+  ],
+  "prova": [
+   "Argument items: use the example of lifting a backpack to show how several systems interact.",
+   "Know the difference between tendons and ligaments."
+  ],
+  "questoes": [
+   "What do tendons and ligaments connect?",
+   "Why do muscles work in pairs?",
+   "Which systems work together when you lift a backpack?",
+   "How can you keep your bones and muscles healthy?"
+  ],
+  "respostas": [
+   "Tendons connect muscles to bones; ligaments connect bones to bones.",
+   "Because muscles can only pull.",
+   "Skeletal, muscular, nervous and circulatory systems.",
+   "Exercise, eat well (calcium, protein, vitamin D) and use safety gear."
+  ],
+  "video": "ynVRDsDC-84",
+  "video_titulo": "The Musculoskeletal System (Happy Learning)"
+ }
+]

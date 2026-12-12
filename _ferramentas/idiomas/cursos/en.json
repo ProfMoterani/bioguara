@@ -28,7 +28,8 @@
      "arquivo": "grade-6-unit-1.html",
      "titulo": "Unit 1 · Earth, Sun & Moon",
      "codigos": "ESS1.A · ESS1.B · ESS1.C · MS-ESS1-1 · MS-ESS1-2 · MS-ESS1-4",
-     "descricao": "The solar system, Earth's history and geologic time, gravity, Earth's motions, seasons, Moon phases and eclipses."
+     "descricao": "The solar system, Earth's history and geologic time, gravity, Earth's motions, seasons, Moon phases and eclipses.",
+     "aulas": "grade-6-unit-1.json"
     },
     {
      "ordem": 2,
@@ -38,7 +39,8 @@
      "arquivo": "grade-6-unit-2.html",
      "titulo": "Unit 2 · Earth's Systems & Properties of Matter",
      "codigos": "ESS2.A · ESS2.C · PS1.A · PS1.B · MS-ESS2-1 · MS-ESS2-4 · MS-PS1-1 · MS-PS1-2 · MS-PS1-3",
-     "descricao": "Layers of the Earth, atmosphere, the water cycle, rocks and soil, pure substances and mixtures, physical and chemical changes, synthetic materials."
+     "descricao": "Layers of the Earth, atmosphere, the water cycle, rocks and soil, pure substances and mixtures, physical and chemical changes, synthetic materials.",
+     "aulas": "grade-6-unit-2.json"
     },
     {
      "ordem": 3,
@@ -48,7 +50,8 @@
      "arquivo": "grade-6-unit-3.html",
      "titulo": "Unit 3 · Cells & Microorganisms",
      "codigos": "LS1.A · MS-LS1-1 · MS-LS1-2 · MS-LS1-3",
-     "descricao": "Cell theory, microscopes, animal and plant cells, bacteria, fungi, protists, viruses, sanitation and levels of organization."
+     "descricao": "Cell theory, microscopes, animal and plant cells, bacteria, fungi, protists, viruses, sanitation and levels of organization.",
+     "aulas": "grade-6-unit-3.json"
     },
     {
      "ordem": 4,
@@ -58,7 +61,8 @@
      "arquivo": "grade-6-unit-4.html",
      "titulo": "Unit 4 · Body Systems & the Senses",
      "codigos": "LS1.A · LS1.D · MS-LS1-3 · MS-LS1-8",
-     "descricao": "The nervous system, neurons, the senses, the skeletal and muscular systems, assistive technology and the effects of drugs."
+     "descricao": "The nervous system, neurons, the senses, the skeletal and muscular systems, assistive technology and the effects of drugs.",
+     "aulas": "grade-6-unit-4.json"
     }
    ],
    "nivel": "ms",
