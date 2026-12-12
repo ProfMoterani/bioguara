@@ -1,0 +1,453 @@
+[
+ {
+  "tema": "From Aristotle to Galileo: How We Learned About Motion",
+  "codigo": "NGSS · Nature of Science · HS-PS2-1",
+  "resumo": [
+   "Ideas about motion have changed over time. In ancient Greece, **Aristotle** explained motion with the idea of \"natural places\": a falling rock was in **natural motion**, returning to the ground, while a thrown rock was in **violent motion**, pushed away from its place.",
+   "**Ptolemy** built a mathematical **geocentric** model, with Earth at the center and the Sun, Moon and planets moving around it. In the 1300s, **Jean Buridan** proposed **impetus**: a thrown object receives an inner \"push\" that keeps it moving for a while.",
+   "**Galileo Galilei** showed that moving objects slow down because of **friction** and **air resistance**. Without these forces, an object could keep moving forever. His experiments also challenged Aristotle's claim that heavy objects always fall faster than light ones.",
+   "The story shows how science works: ideas are tested with evidence, and they are revised or replaced when new observations and better tools appear."
+  ],
+  "pontos": [
+   "Aristotle separated motion into natural and violent motion.",
+   "Ptolemy's geocentric model placed Earth at the center.",
+   "Buridan proposed impetus to explain why thrown objects keep moving.",
+   "Galileo showed the role of friction and air resistance.",
+   "Scientific ideas change when new evidence appears."
+  ],
+  "prova": [
+   "State tests often give a short reading about how an idea changed and ask you to identify the **evidence** that led to the change. Separate what was **observed** (a ball rolls farther on a smoother surface) from the **explanation** (less friction acts on it).",
+   "Practice a claim-evidence-reasoning (CER) answer: \"Galileo's idea was better supported than Aristotle's (claim) because balls rolled farther as surfaces got smoother (evidence), which shows friction, not a lack of push, is what stops motion (reasoning).\""
+  ],
+  "questoes": [
+   "How did Aristotle explain the difference between natural and violent motion?",
+   "What did Jean Buridan mean by impetus?",
+   "How did Galileo change our understanding of why objects keep moving?",
+   "What does the history of motion show about how scientific knowledge is built?"
+  ],
+  "respostas": [
+   "Natural motion was an object returning to its natural place, like a rock falling; violent motion was an object being pushed away from that place, like a rock thrown upward.",
+   "An inner push that a thrown object receives and that keeps it moving for some time.",
+   "He showed that motion slows because of friction and air resistance, and that without these forces an object would keep moving.",
+   "Ideas are tested with evidence and revised when new observations and tools appear."
+  ],
+  "video": "U6p9HHBpb-Y",
+  "video_titulo": "Aristotle, Galileo and Newton (Derek Owens)"
+ },
+ {
+  "tema": "Motion, Frames of Reference and Newton's First Law",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "An object is in **motion** when its position changes over time compared with something else. That \"something else\" is the **frame of reference**. A student sitting on a school bus is at rest relative to the bus but moving relative to the road.",
+   "Because motion depends on the frame of reference, it is **relative**. Scientists always state the reference point when they describe motion.",
+   "The path an object follows is its **trajectory**. When an object is small compared with the distances in a problem, we can treat it as a **point**: a plane flying from New York to Los Angeles, for example.",
+   "**Newton's first law (the law of inertia)**: an object at rest stays at rest, and an object in motion keeps moving in a straight line at constant speed, unless an **unbalanced force** acts on it. That is why passengers lurch forward when a car brakes suddenly, and why seat belts matter."
+  ],
+  "pontos": [
+   "Motion is a change in position compared with a frame of reference.",
+   "Motion and rest are relative.",
+   "The trajectory is the path an object follows.",
+   "Inertia is the tendency of an object to keep its state of motion.",
+   "Only an unbalanced force changes an object's motion."
+  ],
+  "prova": [
+   "Expect a phenomenon such as a crash-test video or a passenger on a braking bus. Explain it using inertia: the body keeps moving forward because no unbalanced force has acted on it yet; the seat belt supplies that force.",
+   "Questions may show two observers (one on a train, one on the platform) and ask who sees the ball moving. Always name the frame of reference in your answer."
+  ],
+  "questoes": [
+   "What is a frame of reference?",
+   "Why can the same object be at rest for one observer and moving for another?",
+   "When can an object be treated as a point? Give an example.",
+   "State Newton's first law and give an everyday example."
+  ],
+  "respostas": [
+   "The object or point we use to compare positions when we describe motion.",
+   "Because motion is relative: it depends on which object positions are compared with.",
+   "When its size is small compared with the distances in the problem, such as a plane flying across the country.",
+   "An object stays at rest or keeps moving in a straight line at constant speed unless an unbalanced force acts on it. Example: passengers lurch forward when a car brakes."
+  ],
+  "video": "wD7C4V9smG4",
+  "video_titulo": "Relative Motion and Inertial Reference Frames (Professor Dave Explains)"
+ },
+ {
+  "tema": "Distance and Displacement",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Position** tells where an object is compared with a chosen origin on a number line or coordinate system.",
+   "**Distance** is the total length of the path traveled. It is a **scalar**, so it has size only and is never negative. Walking 5 m forward and 5 m back is a distance of 10 m.",
+   "**Displacement** is the change in position, from start to finish: **Δx = x_final − x_initial**. It is a **vector**, so it has size and direction and can be negative.",
+   "Distance and displacement can be very different. A runner who completes one lap of a 400 m track covers 400 m of distance but has a displacement of zero, because she ends where she started."
+  ],
+  "pontos": [
+   "Position depends on the chosen origin.",
+   "Distance is the total path length and is never negative.",
+   "Displacement is the change in position and has a direction.",
+   "Δx = x_final − x_initial.",
+   "Returning to the start gives zero displacement."
+  ],
+  "prova": [
+   "Many items show a map or a track and ask for both distance and displacement. Add up every segment for distance; draw a straight arrow from start to finish for displacement.",
+   "Watch the sign: moving in the negative direction gives a negative displacement, but distance stays positive."
+  ],
+  "questoes": [
+   "What does an object's position tell us?",
+   "How is distance different from displacement?",
+   "A student walks 20 m east and then 20 m west. What are the distance and displacement?",
+   "An object moves from x = 5 m to x = 18 m. What is its displacement?"
+  ],
+  "respostas": [
+   "Where the object is compared with a chosen origin.",
+   "Distance is the total path length (a scalar); displacement is the straight-line change in position from start to finish, with a direction (a vector).",
+   "Distance 40 m; displacement 0, because the student ends at the starting point.",
+   "Δx = 18 m − 5 m = 13 m (in the positive direction)."
+  ],
+  "video": "9z-EIcdJ9VY",
+  "video_titulo": "What Are Distance and Displacement? (GPB Physics in Motion)"
+ },
+ {
+  "tema": "Speed, Velocity and Motion Graphs",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Speed** tells how fast an object moves: **speed = distance ÷ time**. **Velocity** is speed in a given direction, so it is a vector. Two cars at 60 km/h going opposite ways have the same speed but different velocities.",
+   "The SI unit is **meters per second (m/s)**. In the United States, road speeds are given in **miles per hour (mph)**: 1 m/s ≈ 2.24 mph, and 60 mph ≈ 27 m/s.",
+   "**Instantaneous speed** is the speed at one moment, the number on a speedometer. **Average speed** describes a whole trip.",
+   "On a **position-time graph**, a straight line means constant velocity, and the **slope** of the line is the velocity: a steeper line means a faster object. A flat line means the object is at rest."
+  ],
+  "pontos": [
+   "Speed = distance ÷ time; velocity adds a direction.",
+   "SI unit: m/s; 1 m/s ≈ 2.24 mph.",
+   "A speedometer shows instantaneous speed.",
+   "On a position-time graph, slope = velocity.",
+   "A flat position-time line means the object is at rest."
+  ],
+  "prova": [
+   "State tests rely heavily on graphs. Read the axes first, then the slope. Compare two lines: the steeper one belongs to the faster object.",
+   "Show your units in every calculation. If distance is in kilometers and time in minutes, convert before dividing."
+  ],
+  "questoes": [
+   "What is the difference between speed and velocity?",
+   "What does a speedometer show?",
+   "A car travels 120 km in 2 h. What is its average speed in km/h and in m/s?",
+   "What does a steep straight line on a position-time graph mean?"
+  ],
+  "respostas": [
+   "Speed tells only how fast; velocity tells how fast and in which direction.",
+   "The instantaneous speed, the speed at that moment.",
+   "120 km ÷ 2 h = 60 km/h ≈ 16.7 m/s (60 ÷ 3.6).",
+   "The object moves at a constant, high velocity: the slope is large."
+  ],
+  "video": "bqf8m7xNvLg",
+  "video_titulo": "Position, Velocity and Acceleration: Graphical Analysis (Professor Dave Explains)"
+ },
+ {
+  "tema": "Average Speed on a Trip",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "When a trip has several parts, **average speed = total distance ÷ total time**.",
+   "You usually cannot just average the speeds. Example: 60 km at 60 km/h (1 h) and another 60 km at 30 km/h (2 h). The average speed is 120 km ÷ 3 h = 40 km/h, not 45 km/h, because the car spent more time going slowly.",
+   "On a **velocity-time graph**, the **area under the line** equals the distance traveled. For constant velocity the area is a rectangle: distance = velocity × time.",
+   "Before calculating, convert all quantities to the same units and check whether the answer makes sense: a walking student does not move at 100 km/h."
+  ],
+  "pontos": [
+   "Average speed = total distance ÷ total time.",
+   "Averaging the speeds usually gives the wrong answer.",
+   "Area under a velocity-time graph = distance.",
+   "Convert units before calculating.",
+   "Check that the answer is reasonable."
+  ],
+  "prova": [
+   "Multi-step items often give a table of trip segments. Write the distance and time for each segment, add them, then divide.",
+   "If a velocity-time graph is given, find distance as the area: a rectangle for constant speed, a triangle or trapezoid when the speed changes."
+  ],
+  "questoes": [
+   "Why can't you always find average speed by averaging the speeds of each part?",
+   "A bus travels 150 km in 3 h. What is its average speed?",
+   "What should you do if speeds are given in different units?",
+   "How can you find distance from a velocity-time graph?"
+  ],
+  "respostas": [
+   "Because the object may spend different amounts of time at each speed; average speed must be total distance divided by total time.",
+   "150 km ÷ 3 h = 50 km/h.",
+   "Convert them to the same unit (for example, all to m/s) before comparing or calculating.",
+   "Find the area under the line for the time interval."
+  ],
+  "video": "K9rZQJuOgDk",
+  "video_titulo": "Average Speed (FuseSchool)"
+ },
+ {
+  "tema": "Acceleration and Newton's Second Law",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Acceleration** is the rate at which velocity changes: **a = (v_final − v_initial) ÷ t**. Its SI unit is **m/s²**.",
+   "Speeding up, slowing down and changing direction are all acceleration. When an object slows down, its acceleration points opposite to its motion.",
+   "Velocity changes only when there is a **net force** (the sum of all forces). **Newton's second law**: **F_net = m × a**. Force is measured in **newtons (N)**: 1 N = 1 kg·m/s².",
+   "For the same mass, a bigger net force gives a bigger acceleration. For the same force, a bigger mass gives a smaller acceleration: an empty shopping cart is easier to speed up than a full one."
+  ],
+  "pontos": [
+   "Acceleration = change in velocity ÷ time.",
+   "Unit of acceleration: m/s².",
+   "A net force causes acceleration.",
+   "Newton's second law: F = m × a.",
+   "1 N = 1 kg·m/s²."
+  ],
+  "prova": [
+   "HS-PS2-1 asks you to analyze data showing that F = ma. A common item gives a table of force, mass and acceleration and asks which relationship the data support. Check whether a doubles when F doubles (direct) and halves when m doubles (inverse).",
+   "On a velocity-time graph, acceleration is the slope."
+  ],
+  "questoes": [
+   "What is acceleration?",
+   "A car's velocity increases from 10 m/s to 30 m/s in 5 s. Find its acceleration.",
+   "How does acceleration depend on net force and on mass?",
+   "A net force of 10 N acts on a 2 kg object. Find its acceleration."
+  ],
+  "respostas": [
+   "The rate at which an object's velocity changes: change in velocity divided by time.",
+   "a = (30 − 10) ÷ 5 = 4 m/s².",
+   "Acceleration is directly proportional to net force and inversely proportional to mass.",
+   "a = F ÷ m = 10 N ÷ 2 kg = 5 m/s²."
+  ],
+  "video": "tYpldYtZ3vA",
+  "video_titulo": "Newton's Second Law of Motion (Tadashi Science)"
+ },
+ {
+  "tema": "Newton's Third Law and Common Forces",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Newton's third law**: when one object exerts a force on a second object, the second object exerts a force of **equal size and opposite direction** on the first. These forces act on **different objects**, so they do not cancel. When you walk, you push the floor backward and the floor pushes you forward.",
+   "**Weight (gravitational force)**: W = m × g, where g ≈ 9.8 m/s² (often rounded to 10 m/s²).",
+   "**Normal force** is the push of a surface on an object resting on it. **Friction** opposes sliding. **Tension** is the pull of a rope or cable. **Elastic force** in a spring follows Hooke's law: F = k × Δx.",
+   "Newton's laws explain braking, collisions, sports and rockets: a rocket pushes exhaust gases backward, and the gases push the rocket forward."
+  ],
+  "pontos": [
+   "Action and reaction forces are equal in size and opposite in direction.",
+   "Action and reaction act on different objects and never cancel.",
+   "Weight = m × g.",
+   "Friction opposes sliding; normal force comes from a surface.",
+   "Hooke's law: F = k × Δx."
+  ],
+  "prova": [
+   "A classic item: a truck and a small car collide. Which feels the larger force? Answer: the forces are equal (third law); the car has the larger acceleration because its mass is smaller (second law).",
+   "Free-body diagrams are common. Draw each force as an arrow starting on the object, label it, and add them to find the net force."
+  ],
+  "questoes": [
+   "Can an object accelerate while slowing down? Explain.",
+   "What is a net force?",
+   "Why don't action and reaction forces cancel each other?",
+   "Give an everyday example of Newton's third law."
+  ],
+  "respostas": [
+   "Yes. Acceleration is any change in velocity; when slowing down, the acceleration points opposite to the motion.",
+   "The sum of all forces acting on an object, taking their directions into account.",
+   "Because they act on different objects; only forces on the same object can cancel.",
+   "When you walk, you push the floor backward and the floor pushes you forward; a rocket pushes gas backward and moves forward."
+  ],
+  "video": "y61_VPKH2B4",
+  "video_titulo": "Newton's Third Law of Motion: Action and Reaction (Professor Dave Explains)"
+ },
+ {
+  "tema": "Free Fall",
+  "codigo": "HS-PS2-1 · HS-PS2-4",
+  "resumo": [
+   "**Free fall** is motion under the influence of gravity alone, with no air resistance. In a vacuum tube, a feather and a coin fall together; Apollo 15 astronaut David Scott showed the same thing with a hammer and a feather on the Moon.",
+   "Near Earth's surface, all objects in free fall have the same acceleration: **g ≈ 9.8 m/s²**. It does not depend on mass.",
+   "For an object dropped from rest, after time t: **velocity v = g × t** and **distance fallen d = ½ g t²**.",
+   "In air, light objects with a large surface area, like a sheet of paper or a skydiver with an open parachute, fall more slowly because of **air resistance**. A crumpled sheet falls almost like a rock."
+  ],
+  "pontos": [
+   "Free fall is motion under gravity alone.",
+   "g ≈ 9.8 m/s² for every object near Earth's surface.",
+   "From rest: v = g t and d = ½ g t².",
+   "Air resistance slows light objects with a large area."
+  ],
+  "prova": [
+   "A typical item shows data from a drop experiment (time and distance) and asks whether mass affected the fall. Look for equal times for different masses.",
+   "Use g = 9.8 m/s² unless the item says 10 m/s²."
+  ],
+  "questoes": [
+   "What is free fall?",
+   "Does the acceleration of a falling object depend on its mass?",
+   "A rock is dropped from rest. What is its velocity after 3 s (g = 10 m/s²)?",
+   "Why does a sheet of paper fall more slowly than a rock in air?"
+  ],
+  "respostas": [
+   "Motion of an object under the influence of gravity alone, without air resistance.",
+   "No. Near Earth's surface all objects fall with the same acceleration, g ≈ 9.8 m/s².",
+   "v = g t = 10 × 3 = 30 m/s.",
+   "Because air resistance on the light, wide sheet is large compared with its weight."
+  ],
+  "video": "Gucr_OfzQ6M",
+  "video_titulo": "Analyzing the Apollo 15 Feather and Hammer Drop (Flipping Physics)"
+ },
+ {
+  "tema": "Momentum and Its Conservation",
+  "codigo": "HS-PS2-2",
+  "resumo": [
+   "**Momentum** is mass times velocity: **p = m × v**. It is a vector with the same direction as the velocity. Its SI unit is **kg·m/s**. A slow truck can have more momentum than a fast bicycle.",
+   "A **closed system** is a group of objects that interact only with each other. **Conservation of momentum**: in a closed system, the total momentum stays the same in any interaction.",
+   "Example: two identical carts on a track. A moving cart hits a cart at rest and they stick together. The combined speed is half the original: m × v = 2m × u, so u = v ÷ 2.",
+   "Momentum conservation explains **recoil** and **rocket propulsion**: a rocket throws gas backward at high speed and gains momentum forward, even in empty space."
+  ],
+  "pontos": [
+   "Momentum p = m × v; unit kg·m/s.",
+   "Momentum is a vector.",
+   "In a closed system, total momentum is conserved.",
+   "Rockets and recoil are explained by conservation of momentum."
+  ],
+  "prova": [
+   "HS-PS2-2 asks you to use math to show that total momentum is conserved. Make a before/after table: mass, velocity and momentum of each object. Add the momenta before and after; the totals must match.",
+   "Give objects moving in opposite directions opposite signs."
+  ],
+  "questoes": [
+   "What is momentum, and what is its unit?",
+   "State the law of conservation of momentum.",
+   "A 2 kg cart moving at 3 m/s hits and sticks to an identical cart at rest. What is their speed together?",
+   "How can a rocket speed up in space, where there is nothing to push against?"
+  ],
+  "respostas": [
+   "The product of mass and velocity (p = m v), measured in kg·m/s.",
+   "In a closed system, the total momentum of the objects stays the same during any interaction between them.",
+   "2 × 3 = (2 + 2) × u, so u = 6 ÷ 4 = 1.5 m/s.",
+   "It pushes exhaust gas backward; by conservation of momentum, the rocket gains equal momentum forward."
+  ],
+  "video": "Y-QOfc2XqOk",
+  "video_titulo": "Collisions: Crash Course Physics #10"
+ },
+ {
+  "tema": "Engineering Safer Collisions",
+  "codigo": "HS-PS2-3 · HS-ETS1-2",
+  "resumo": [
+   "In a collision, an object's momentum changes. The force involved depends on **how quickly** that change happens: **F × Δt = Δp**. The product F × Δt is called **impulse**.",
+   "If the collision time **Δt** is made longer, the same change in momentum requires a **smaller force**. That is the idea behind airbags, seat belts that stretch slightly, crumple zones in cars, bike helmets and padded gym mats.",
+   "A **crumple zone** is the front or back of a car designed to fold during a crash. It extends the stopping time and absorbs energy, so the passenger compartment stays intact and the people inside feel a smaller force.",
+   "Engineers follow a design cycle: define the problem and its **criteria and constraints** (cost, mass, safety), propose solutions, test them (for example, egg-drop or cart-crash tests) and improve the best design."
+  ],
+  "pontos": [
+   "Impulse = F × Δt = change in momentum.",
+   "Longer collision time means smaller force.",
+   "Airbags, helmets and crumple zones increase stopping time.",
+   "Designs are judged against criteria and constraints."
+  ],
+  "prova": [
+   "HS-PS2-3 is an engineering standard. Expect a design task: compare two helmet or bumper designs using test data and choose the better one, citing force or stopping time as evidence.",
+   "In written answers, name the trade-offs: a softer bumper reduces force but may cost more or take up more space."
+  ],
+  "questoes": [
+   "What is impulse?",
+   "Why does an airbag reduce the force on a passenger?",
+   "What is a crumple zone?",
+   "What are criteria and constraints in an engineering design?"
+  ],
+  "respostas": [
+   "The product of force and the time it acts, equal to the change in momentum (F × Δt = Δp).",
+   "It increases the time over which the passenger stops, so the same change in momentum happens with a smaller force.",
+   "A part of a car designed to fold in a crash, increasing stopping time and absorbing energy.",
+   "Criteria are what the design must achieve (for example, reduce force below a limit); constraints are the limits it must respect (cost, mass, size)."
+  ],
+  "video": "v9ML4GA47Rg",
+  "video_titulo": "The Physics of Car Crashes (minutephysics)"
+ },
+ {
+  "tema": "Gravity: Newton's Law of Universal Gravitation",
+  "codigo": "HS-PS2-4",
+  "resumo": [
+   "Every object with mass attracts every other object with mass. **Newton's law of universal gravitation**: **F = G × m₁ × m₂ ÷ r²**, where r is the distance between the centers of the objects and G is the gravitational constant.",
+   "The force grows with the **masses** and weakens with the **square of the distance**: doubling the distance makes the force four times smaller.",
+   "Gravity holds the Moon in orbit around Earth and Earth in orbit around the Sun. The same force that makes an apple fall keeps the Moon moving in a curved path.",
+   "Gravity between everyday objects is tiny because G is very small; it becomes important only when at least one object is enormous, like a planet or a star."
+  ],
+  "pontos": [
+   "All masses attract each other.",
+   "F = G m₁ m₂ ÷ r².",
+   "Doubling the distance makes the force 4 times smaller.",
+   "Gravity keeps moons and planets in orbit."
+  ],
+  "prova": [
+   "HS-PS2-4 asks you to use the mathematical model to predict forces. Typical item: \"If the distance between two objects triples, what happens to the force?\" Answer: it becomes 9 times smaller.",
+   "You may also compare weight on different planets: weight depends on the planet's mass and radius, while the object's mass stays the same."
+  ],
+  "questoes": [
+   "What does Newton's law of universal gravitation state?",
+   "What happens to the gravitational force if the distance between two objects doubles?",
+   "Why don't we notice the gravitational pull between two people?",
+   "What keeps the Moon in orbit around Earth?"
+  ],
+  "respostas": [
+   "Every two objects with mass attract each other with a force proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+   "It becomes four times smaller.",
+   "Because their masses are small and G is very small, so the force is tiny.",
+   "Earth's gravity, which pulls the Moon toward Earth and bends its path into an orbit."
+  ],
+  "video": "kxkFaBG6a-A",
+  "video_titulo": "Newton's Law of Universal Gravitation (Professor Dave Explains)"
+ },
+ {
+  "tema": "Work, Power and Energy",
+  "codigo": "HS-PS3-1 · HS-PS3-2",
+  "resumo": [
+   "**Work** is done when a force moves an object: **W = F × d** (force along the direction of motion). Its unit is the **joule (J)**. **Power** is how fast work is done: **P = W ÷ t**, measured in **watts (W)**.",
+   "**Kinetic energy** is energy of motion: **KE = ½ m v²**. **Gravitational potential energy** of an object raised to height h: **PE = m g h**.",
+   "**Conservation of energy**: without friction, the total mechanical energy stays constant. A roller coaster turns potential energy into kinetic energy on the way down and back on the way up.",
+   "With friction, mechanical energy is not lost; it becomes **thermal energy** (things warm up). The total energy of a closed system is always conserved."
+  ],
+  "pontos": [
+   "Work W = F × d, in joules.",
+   "Power P = W ÷ t, in watts.",
+   "KE = ½ m v²; PE = m g h.",
+   "Without friction, mechanical energy is conserved.",
+   "Friction turns mechanical energy into thermal energy."
+  ],
+  "prova": [
+   "HS-PS3-1 asks you to calculate energy changes. Common item: find the speed at the bottom of a drop. Set m g h equal to ½ m v²; mass cancels.",
+   "Energy bar charts (\"LOL diagrams\") are common: show how energy is split between kinetic, potential and thermal at each point."
+  ],
+  "questoes": [
+   "When is work done on an object? Write the formula.",
+   "How is kinetic energy different from potential energy?",
+   "A 0.5 kg ball falls from 5 m with no air resistance. What is its speed at the ground (g = 10 m/s²)?",
+   "Where does a car's kinetic energy go when it brakes?"
+  ],
+  "respostas": [
+   "When a force moves the object in the direction of the force; W = F × d.",
+   "Kinetic energy is energy of motion (½ m v²); gravitational potential energy depends on height (m g h).",
+   "m g h = ½ m v², so v = √(2 g h) = √(2 × 10 × 5) = 10 m/s.",
+   "It is not destroyed: friction turns it into thermal energy in the brakes, tires and road."
+  ],
+  "video": "OpxGp2P48kI",
+  "video_titulo": "STEMonstrations: Kinetic and Potential Energy (NASA)"
+ },
+ {
+  "tema": "Lab: Measuring Speed and Acceleration",
+  "codigo": "NGSS · Planning and carrying out investigations · HS-PS2-1",
+  "resumo": [
+   "In this lab, you measure motion yourself. Roll a toy car or ball down a ramp and use tape marks, a stopwatch or a phone video to record **position and time**.",
+   "Steps: 1) mark equal distances along the floor; 2) record the time at each mark; 3) make a data table; 4) calculate the average speed for each interval; 5) graph position versus time and velocity versus time.",
+   "If the velocity-time graph is a rising straight line, the object has **constant acceleration**: find it from the slope, **a = Δv ÷ Δt**.",
+   "Repeat each trial at least three times and use the average to reduce **random error**. Name the **independent variable** (for example, ramp height), the **dependent variable** (acceleration) and the **controlled variables** (same car, same surface)."
+  ],
+  "pontos": [
+   "Record position and time carefully in a table.",
+   "Average speed for each interval = Δx ÷ Δt.",
+   "Slope of a velocity-time graph = acceleration.",
+   "Repeat trials and average them.",
+   "Identify independent, dependent and controlled variables."
+  ],
+  "prova": [
+   "Investigation items ask you to plan an experiment: state a testable question, the variables, the procedure and the data you will collect.",
+   "You may also be asked to find a source of error in a student's procedure (for example, reaction time with a stopwatch) and propose an improvement (a phone video or motion sensor)."
+  ],
+  "questoes": [
+   "A cyclist covers 36 km in 2 h. What is the average speed in km/h and in m/s?",
+   "Why should each trial be repeated several times?",
+   "In a ramp experiment testing ramp height, what are the independent and dependent variables?",
+   "A cart's speed goes from 5 m/s to 25 m/s in 4 s. What is its acceleration?"
+  ],
+  "respostas": [
+   "36 km ÷ 2 h = 18 km/h = 5 m/s.",
+   "To reduce the effect of random errors and make the results more reliable.",
+   "Independent: ramp height. Dependent: the car's acceleration (or speed).",
+   "a = (25 − 5) ÷ 4 = 5 m/s²."
+  ],
+  "video": "hX2pG5kopFU",
+  "video_titulo": "Acceleration Ramp Lab"
+ }
+]

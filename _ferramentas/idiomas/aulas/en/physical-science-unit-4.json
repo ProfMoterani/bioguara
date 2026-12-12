@@ -1,0 +1,419 @@
+[
+ {
+  "tema": "Geocentric and Heliocentric Models",
+  "codigo": "HS-ESS1-4 · Nature of Science",
+  "resumo": [
+   "For most of history, people placed Earth at the center of the universe. **Ptolemy's geocentric model** (2nd century) had the Sun, Moon and planets moving around Earth on circles within circles, and it predicted planet positions fairly well for centuries.",
+   "In 1543, **Copernicus** proposed a **heliocentric model**, with the Sun at the center and Earth as one of the planets. It explained the backward loops of planets (retrograde motion) more simply.",
+   "**Galileo's telescope** (1610) gave new evidence: moons orbiting Jupiter and the full set of phases of Venus, which the geocentric model could not explain. **Kepler** then showed that planets move in **ellipses**, not perfect circles.",
+   "Models changed because new **observations** and better **instruments** appeared. Scientific knowledge is reliable but open to revision."
+  ],
+  "pontos": [
+   "Geocentric model: Earth at the center (Ptolemy).",
+   "Heliocentric model: Sun at the center (Copernicus).",
+   "Galileo's telescope gave evidence for the heliocentric model.",
+   "Kepler showed that orbits are ellipses.",
+   "Models change with new evidence."
+  ],
+  "prova": [
+   "Expect a CER item: \"Which observation supports the heliocentric model?\" Strong answers cite the phases of Venus or Jupiter's moons and explain why the geocentric model could not account for them.",
+   "Separate observations (what Galileo saw) from models (how the observations are explained)."
+  ],
+  "questoes": [
+   "What did Ptolemy's geocentric model propose?",
+   "What did Copernicus change?",
+   "Which of Galileo's observations supported the heliocentric model?",
+   "What does this history show about scientific models?"
+  ],
+  "respostas": [
+   "That Earth sits at the center, with the Sun, Moon and planets moving around it.",
+   "He placed the Sun at the center, with Earth as one of the planets moving around it.",
+   "The moons orbiting Jupiter and the complete set of phases of Venus.",
+   "That models are revised when new observations and instruments provide better evidence."
+  ],
+  "video": "khIzr6610cQ",
+  "video_titulo": "How We Figured Out That Earth Goes Around the Sun (SciShow Space)"
+ },
+ {
+  "tema": "How the Solar System Formed",
+  "codigo": "HS-ESS1-6",
+  "resumo": [
+   "About **4.6 billion years ago**, the solar system formed from a huge cloud of gas and dust called a **nebula**. Gravity made the cloud collapse and spin, flattening it into a disk.",
+   "Most of the material gathered at the center and became hot and dense enough to start **nuclear fusion**: the **Sun** was born.",
+   "In the disk, dust and rock stuck together into **planetesimals**, which grew into planets. Near the Sun it was too hot for ice, so rocky planets formed; farther out, ice and gas built the giant planets.",
+   "Evidence for this model includes the planets orbiting in nearly the same plane and direction, the ages of meteorites, and disks of dust seen around young stars today."
+  ],
+  "pontos": [
+   "The solar system formed from a nebula about 4.6 billion years ago.",
+   "Gravity collapsed the cloud into a spinning disk.",
+   "The Sun formed at the center; planets formed in the disk.",
+   "Rocky planets near the Sun, gas and ice giants farther out."
+  ],
+  "prova": [
+   "HS-ESS1-6 uses evidence from ancient Earth materials and meteorites. Expect an item asking how scientists know the age of the solar system: radiometric dating of meteorites.",
+   "Explain the pattern of rocky inner planets and giant outer planets using temperature in the early disk."
+  ],
+  "questoes": [
+   "What is a nebula?",
+   "How did the Sun form?",
+   "Why are the inner planets rocky and the outer planets giant?",
+   "Give one piece of evidence for the nebula model."
+  ],
+  "respostas": [
+   "A huge cloud of gas and dust in space.",
+   "Gravity pulled most of the nebula's material to the center until it was hot and dense enough for nuclear fusion.",
+   "Near the young Sun it was too hot for ice, so only rock and metal formed planets; farther out, ice and gas built larger planets.",
+   "The planets orbit in nearly the same plane and direction (or meteorites are about 4.6 billion years old, or disks are seen around young stars)."
+  ],
+  "video": "yXq1i3HlumA",
+  "video_titulo": "Simulating Solar System Formation (California Academy of Sciences)"
+ },
+ {
+  "tema": "The Planets of the Solar System",
+  "codigo": "HS-ESS1-4",
+  "resumo": [
+   "The solar system has eight planets. The **terrestrial planets**, Mercury, Venus, Earth and Mars, are small, rocky and dense. The **giant planets**, Jupiter and Saturn (gas giants) and Uranus and Neptune (ice giants), are large, mostly gas or ice, and have many moons and rings.",
+   "**Venus** is the hottest planet because of a runaway greenhouse effect. **Mars** has polar ice caps and signs of ancient rivers. **Jupiter** is the largest planet, with a giant storm, the Great Red Spot.",
+   "Between Mars and Jupiter lies the **asteroid belt**. Beyond Neptune is the **Kuiper Belt**, home of **dwarf planets** like Pluto.",
+   "The farther a planet is from the Sun, the longer its year: Mercury orbits in 88 days, Neptune in about 165 Earth years."
+  ],
+  "pontos": [
+   "Terrestrial planets: Mercury, Venus, Earth, Mars.",
+   "Giant planets: Jupiter, Saturn, Uranus, Neptune.",
+   "Asteroid belt between Mars and Jupiter.",
+   "Pluto is a dwarf planet in the Kuiper Belt.",
+   "Farther planets have longer years."
+  ],
+  "prova": [
+   "Data-table items give planet distances, sizes and orbital periods. Look for patterns: period increases with distance; giants have low density.",
+   "Explain why Venus is hotter than Mercury using its thick carbon dioxide atmosphere."
+  ],
+  "questoes": [
+   "How are terrestrial planets different from giant planets?",
+   "Why is Venus hotter than Mercury?",
+   "Where is the asteroid belt?",
+   "How does a planet's distance from the Sun affect the length of its year?"
+  ],
+  "respostas": [
+   "Terrestrial planets are small, rocky and dense; giant planets are large, made mostly of gas or ice, with many moons and rings.",
+   "Its thick carbon dioxide atmosphere traps heat (a runaway greenhouse effect).",
+   "Between the orbits of Mars and Jupiter.",
+   "The farther the planet, the longer it takes to orbit the Sun, so the longer its year."
+  ],
+  "video": "libKVRa01L8",
+  "video_titulo": "Solar System 101 (National Geographic)"
+ },
+ {
+  "tema": "The Life Cycle of Stars",
+  "codigo": "HS-ESS1-1 · HS-ESS1-3 · HS-PS1-8",
+  "resumo": [
+   "Stars are born in **nebulae**. Gravity pulls gas together until the core is hot enough for **nuclear fusion**: hydrogen nuclei fuse into helium and release enormous energy (E = mc²). This energy reaches Earth as sunlight.",
+   "A star spends most of its life on the **main sequence**, balancing gravity pulling in against the pressure of fusion pushing out. A star's **mass** decides its life story.",
+   "A **Sun-like star** swells into a **red giant**, sheds its outer layers as a planetary nebula, and leaves a **white dwarf**. A **massive star** becomes a red supergiant and explodes as a **supernova**, leaving a **neutron star** or a **black hole**.",
+   "Fusion in stars creates elements: up to iron in the cores of massive stars, and heavier elements in supernovae and neutron-star collisions. The atoms in our bodies were made in stars."
+  ],
+  "pontos": [
+   "Stars shine by nuclear fusion of hydrogen into helium.",
+   "Mass determines how a star lives and dies.",
+   "Sun-like stars end as white dwarfs.",
+   "Massive stars explode as supernovae.",
+   "Elements heavier than helium are made in stars."
+  ],
+  "prova": [
+   "HS-ESS1-1 asks you to model how fusion in the Sun's core produces energy that reaches Earth. Draw the chain: fusion in the core → energy carried outward → light travels to Earth.",
+   "HS-ESS1-3 asks how stars produce elements. A typical item asks where the iron in your blood came from: the core of a massive star that exploded."
+  ],
+  "questoes": [
+   "What process makes stars shine?",
+   "What determines how a star will end its life?",
+   "What happens to a star like the Sun at the end of its life?",
+   "Why do scientists say we are made of star stuff?"
+  ],
+  "respostas": [
+   "Nuclear fusion, mainly of hydrogen into helium, in the star's core.",
+   "Its mass.",
+   "It becomes a red giant, sheds its outer layers and leaves a white dwarf.",
+   "Because the elements in our bodies, such as carbon, oxygen and iron, were made by fusion in stars and spread by stellar explosions."
+  ],
+  "video": "BG-ukUB_sQU",
+  "video_titulo": "Lifecycle of a Star (FuseSchool)"
+ },
+ {
+  "tema": "Observing the Sky",
+  "codigo": "HS-ESS1-4 · Nature of Science",
+  "resumo": [
+   "**Astronomy** studies objects and events beyond Earth's atmosphere. People have used the sky to tell time, navigate, plan farming and organize calendars.",
+   "**Telescopes** collect more light than our eyes and reveal faint, distant objects. Space telescopes such as **Hubble** and **James Webb** avoid the blurring and absorption caused by Earth's atmosphere. **Space probes** travel to other worlds and collect data up close.",
+   "**Constellations** are patterns of stars defined by cultures. The stars in a constellation look close together from Earth, but they can be at very different distances in space.",
+   "An **asterism** is a recognizable star pattern that is not an official constellation, such as the **Big Dipper**, part of the constellation Ursa Major."
+  ],
+  "pontos": [
+   "Astronomy studies objects beyond Earth's atmosphere.",
+   "Telescopes collect more light; space telescopes avoid the atmosphere.",
+   "Probes collect data up close.",
+   "Constellation stars can be at very different distances.",
+   "The Big Dipper is an asterism."
+  ],
+  "prova": [
+   "Expect an item comparing ground-based and space telescopes. Cite the atmosphere's effects (blurring, absorption of infrared and UV) as the reason to send telescopes to space.",
+   "Explain why constellations are a matter of perspective, using distance as evidence."
+  ],
+  "questoes": [
+   "What does astronomy study?",
+   "How is a telescope different from a space probe?",
+   "Why does a constellation depend on the observer's point of view?",
+   "What is an asterism?"
+  ],
+  "respostas": [
+   "Objects and events in the universe beyond Earth's atmosphere.",
+   "A telescope observes from a distance by collecting light; a probe travels to the object and collects data up close.",
+   "Its stars only look close together from Earth; in space they can be at very different distances.",
+   "A recognizable star pattern that is not an official constellation, like the Big Dipper."
+  ],
+  "video": "tnbSIbsF4t4",
+  "video_titulo": "The James Webb Space Telescope Explained in 9 Minutes"
+ },
+ {
+  "tema": "Indigenous Sky Knowledge",
+  "codigo": "NGSS · Science as a human endeavor",
+  "resumo": [
+   "**Ethnoastronomy** studies how different cultures understand the sky. Many Indigenous peoples of North America used careful sky observation to mark seasons, plan planting and hunting, and pass on stories between generations.",
+   "For several Plains nations, the **Pleiades** (a star cluster) and the stars of the Big Dipper carry stories and seasonal meanings. The Lakota star knowledge links sky patterns to places on Earth and to ceremonies through the year.",
+   "Ancestral Puebloan sites, such as structures at **Chaco Canyon** in New Mexico, are aligned with the Sun and Moon, marking solstices and equinoxes.",
+   "Indigenous constellations do not need to match the official Western ones. Brazil's Indigenous peoples, for example, see an **Emu** in the dark clouds of the Milky Way. Different readings of the sky meet each society's needs and show that science is a human, cultural activity."
+  ],
+  "pontos": [
+   "Ethnoastronomy studies the sky knowledge of different cultures.",
+   "Sky observation guided seasons, planting and ceremonies.",
+   "Chaco Canyon structures align with solar and lunar events.",
+   "Different cultures recognize different constellations."
+  ],
+  "prova": [
+   "Items about the nature of science may ask how observations by different cultures contribute to knowledge. Mention long-term, careful, repeated observation.",
+   "Be respectful and specific: name the people and the knowledge rather than generalizing."
+  ],
+  "questoes": [
+   "What is ethnoastronomy?",
+   "Name two activities that Indigenous peoples organized by watching the sky.",
+   "What does the alignment of structures at Chaco Canyon show?",
+   "Why can different cultures recognize different constellations?"
+  ],
+  "respostas": [
+   "The study of the astronomical knowledge and practices of different cultures.",
+   "Marking seasons and planning planting or hunting (also ceremonies and calendars).",
+   "That its builders observed the Sun and Moon carefully enough to mark solstices and equinoxes.",
+   "Because constellations are patterns chosen by people, and each culture connects stars according to its own stories and needs."
+  ],
+  "video": "gYWyIISAMGs",
+  "video_titulo": "Navajo: Story of the Stars (NASA Astrobiology)"
+ },
+ {
+  "tema": "Lab: Exploring the Sky with a Virtual Planetarium",
+  "codigo": "NGSS · Developing and using models · HS-ESS1-4",
+  "resumo": [
+   "**Virtual planetariums** such as **Stellarium** (free online at stellarium-web.org) simulate the sky from any place, date and time, even when clouds or light pollution hide the real sky.",
+   "Try this: set your city and tonight's date, find the Big Dipper and the planets, then move the clock forward a few hours and watch the sky turn. Change the date by six months and notice which constellations appear.",
+   "The sky changes with time because Earth **rotates** on its axis (daily motion) and **orbits** the Sun (seasonal changes). It changes with place because observers at different **latitudes** see different parts of the sky.",
+   "**Light pollution** from cities washes out faint stars. Stellarium can also show the sky cultures of different peoples, so you can compare constellations."
+  ],
+  "pontos": [
+   "Virtual planetariums simulate the sky for any place and time.",
+   "Earth's rotation makes the sky turn each night.",
+   "Earth's orbit changes the visible constellations through the year.",
+   "Latitude changes which part of the sky you can see.",
+   "Light pollution hides faint stars."
+  ],
+  "prova": [
+   "Model-based items ask you to predict the sky: \"Where will this constellation be in three hours?\" Use Earth's rotation: stars rise in the east and set in the west, turning about 15° per hour.",
+   "Explain why Orion is a winter constellation in the Northern Hemisphere, using Earth's position in its orbit."
+  ],
+  "questoes": [
+   "What is a virtual planetarium used for?",
+   "Why does changing the date or the place change the sky shown?",
+   "How does light pollution affect sky observation?",
+   "How can a virtual planetarium help compare the constellations of different cultures?"
+  ],
+  "respostas": [
+   "To simulate the sky from any place, date and time and to study stars, planets and constellations.",
+   "Earth rotates and orbits the Sun, changing what is visible over time; observers at different latitudes see different parts of the sky.",
+   "Artificial light brightens the sky and hides faint stars.",
+   "It can show the sky patterns of different peoples side by side over the same stars."
+  ],
+  "video": "q79pfO1zbbc",
+  "video_titulo": "How to Use Stellarium Web (Cernan Earth and Space Center)"
+ },
+ {
+  "tema": "Gravity, Orbits and Kepler's Laws",
+  "codigo": "HS-ESS1-4 · HS-PS2-4",
+  "resumo": [
+   "**Gravity** is the attraction between masses. It depends on the masses and weakens with distance (F = G m₁ m₂ ÷ r²). It keeps the Moon around Earth, the planets around the Sun and the Sun in the Milky Way.",
+   "An **orbit** is a balance between moving forward and falling: a satellite is always falling toward Earth but moves sideways fast enough to keep missing it.",
+   "**Kepler's laws**: (1) planets orbit in **ellipses**, with the Sun at one focus; (2) a planet moves **faster when closer** to the Sun; (3) planets farther from the Sun take **longer** to orbit (T² ∝ a³).",
+   "**Weight** depends on gravity, but **mass** does not: an astronaut has the same mass on the Moon, but weighs about one-sixth as much."
+  ],
+  "pontos": [
+   "Gravity depends on mass and distance.",
+   "An orbit is continuous falling around a body.",
+   "Orbits are ellipses (Kepler's first law).",
+   "Planets move faster near the Sun (second law).",
+   "Mass stays the same; weight changes with gravity."
+  ],
+  "prova": [
+   "HS-ESS1-4 asks you to use math to predict orbital motion. Typical item: a table of distance and period for planets or satellites; show that T² ÷ a³ is nearly constant.",
+   "Mass versus weight is a frequent distractor. Mass is measured in kilograms; weight is a force in newtons."
+  ],
+  "questoes": [
+   "What does the strength of gravity depend on?",
+   "Why doesn't a satellite fall to Earth?",
+   "State Kepler's second law.",
+   "How do an astronaut's mass and weight change on the Moon?"
+  ],
+  "respostas": [
+   "On the masses of the objects and the distance between them.",
+   "It is falling, but it moves sideways fast enough that Earth's surface curves away beneath it.",
+   "A planet moves faster when it is closer to the Sun and slower when farther away.",
+   "Mass stays the same; weight becomes about one-sixth because the Moon's gravity is weaker."
+  ],
+  "video": "AKbfR5KHUm4",
+  "video_titulo": "Kepler's Laws of Planetary Motion (Encyclopaedia Britannica)"
+ },
+ {
+  "tema": "Motions of Earth and the Moon",
+  "codigo": "HS-ESS1-4",
+  "resumo": [
+   "Earth **rotates** on its axis once about every 24 hours, causing **day and night** and the apparent motion of the Sun and stars across the sky.",
+   "Earth **revolves** around the Sun once a year. Because Earth's axis is **tilted about 23.5°**, the hemisphere tilted toward the Sun gets more direct sunlight and longer days: that causes the **seasons**, not changes in distance.",
+   "The Moon orbits Earth about every **27 days** and shows **phases** (new, crescent, quarter, gibbous, full) as we see different amounts of its sunlit half. The full cycle of phases takes about **29.5 days**.",
+   "**Eclipses** happen when the Sun, Earth and Moon line up: a **solar eclipse** when the Moon blocks the Sun, a **lunar eclipse** when Earth's shadow falls on the Moon. **Tides** are caused mainly by the Moon's gravity."
+  ],
+  "pontos": [
+   "Rotation causes day and night.",
+   "Axial tilt causes the seasons.",
+   "Moon phases repeat about every 29.5 days.",
+   "Eclipses occur when Sun, Earth and Moon align.",
+   "The Moon's gravity causes tides."
+  ],
+  "prova": [
+   "A classic misconception item: \"Summer happens because Earth is closer to the Sun.\" Refute it with evidence: Earth is actually closest to the Sun in January, during the Northern Hemisphere's winter.",
+   "Diagram items show Sun-Earth-Moon positions; identify the phase or type of eclipse."
+  ],
+  "questoes": [
+   "What causes day and night?",
+   "What causes the seasons?",
+   "Why does the Moon show phases?",
+   "What is the difference between a solar and a lunar eclipse?"
+  ],
+  "respostas": [
+   "Earth's rotation on its axis.",
+   "The tilt of Earth's axis, which changes how directly sunlight hits each hemisphere during the year.",
+   "As the Moon orbits Earth, we see different amounts of its sunlit half.",
+   "In a solar eclipse the Moon blocks the Sun; in a lunar eclipse Earth's shadow covers the Moon."
+  ],
+  "video": "DD_8Jm5pTLk",
+  "video_titulo": "Reasons for the seasons (TED-Ed)"
+ },
+ {
+  "tema": "Evidence for the Big Bang",
+  "codigo": "HS-ESS1-2",
+  "resumo": [
+   "The **Big Bang theory** says the universe began about **13.8 billion years ago** in a very hot, dense state and has been **expanding** and cooling ever since.",
+   "**Redshift**: light from distant galaxies is stretched to longer, redder wavelengths. In 1929, **Edwin Hubble** found that the farther a galaxy is, the faster it moves away. Galaxies are moving apart because space itself is expanding.",
+   "**Cosmic microwave background (CMB)**: a faint glow of microwaves coming from every direction, discovered in 1965. It is the leftover heat of the early universe, as the Big Bang predicted.",
+   "**Composition of the universe**: the observed amounts of hydrogen and helium (about 75% and 25% by mass in the oldest stars) match the predictions for elements formed in the first minutes after the Big Bang."
+  ],
+  "pontos": [
+   "The universe began about 13.8 billion years ago and is expanding.",
+   "Redshift shows galaxies moving away.",
+   "The cosmic microwave background is leftover heat from the early universe.",
+   "Hydrogen and helium amounts match Big Bang predictions."
+  ],
+  "prova": [
+   "HS-ESS1-2 asks you to construct an explanation of the Big Bang from evidence. Name all three lines of evidence: redshift, the CMB and the abundance of light elements.",
+   "Spectra items show absorption lines shifted toward red; conclude that the source is moving away."
+  ],
+  "questoes": [
+   "What does the Big Bang theory state?",
+   "What is redshift, and what does it show?",
+   "What is the cosmic microwave background?",
+   "How do the amounts of hydrogen and helium support the Big Bang?"
+  ],
+  "respostas": [
+   "That the universe began about 13.8 billion years ago in a hot, dense state and has been expanding and cooling since.",
+   "The stretching of light from distant galaxies to redder wavelengths; it shows galaxies are moving away as the universe expands.",
+   "Faint microwave radiation from every direction, the leftover heat of the early universe.",
+   "The observed amounts match what the theory predicts for elements formed in the first minutes of the universe."
+  ],
+  "video": "zmrbjp-GDfk",
+  "video_titulo": "Evidence for Big Bang Cosmology (Professor Dave Explains)"
+ },
+ {
+  "tema": "Is There Life Beyond Earth?",
+  "codigo": "HS-ESS1-4 · Nature of Science",
+  "resumo": [
+   "Earth is the only place where life is confirmed. To look for life elsewhere, scientists search for conditions that support **life as we know it**: liquid water, a suitable temperature, an energy source, a protective atmosphere, shielding from radiation and enough gravity to hold an atmosphere.",
+   "The **habitable zone** is the range of distances from a star where a planet could keep liquid water on its surface. Being in the zone does not guarantee life.",
+   "**Mars** shows evidence of ancient rivers and lakes; NASA's Perseverance rover collects rock samples in an old lake bed. **Europa** (Jupiter) and **Enceladus** (Saturn) probably have liquid oceans under their ice.",
+   "Thousands of **exoplanets** have been found, some in habitable zones. **Astrobiology** combines biology, chemistry, geology and astronomy to study the origin and possibility of life in the universe."
+  ],
+  "pontos": [
+   "Life is confirmed only on Earth.",
+   "Liquid water is a key condition for life as we know it.",
+   "The habitable zone allows liquid surface water.",
+   "Mars, Europa and Enceladus are prime targets.",
+   "Astrobiology is an interdisciplinary science."
+  ],
+  "prova": [
+   "Argument items ask which world is the best target for a mission. Build a claim with evidence (water, energy, chemistry) and acknowledge limits.",
+   "Distinguish evidence of past water from evidence of life: finding water is not finding life."
+  ],
+  "questoes": [
+   "Which conditions support life as we know it?",
+   "What is the habitable zone?",
+   "Why doesn't being in the habitable zone guarantee life?",
+   "Why are Mars, Europa and Enceladus studied?"
+  ],
+  "respostas": [
+   "Liquid water, a suitable temperature, an energy source, a suitable atmosphere, protection from radiation and enough gravity.",
+   "The range of distances from a star where a planet could keep liquid water on its surface.",
+   "Other conditions are also needed, such as an atmosphere, protection from radiation and the right chemistry.",
+   "Mars shows signs of past liquid water, and Europa and Enceladus probably have liquid oceans under their ice."
+  ],
+  "video": "Q7iJ_u9IV1M",
+  "video_titulo": "The Search for Life Beyond Earth (Bloomberg Originals)"
+ },
+ {
+  "tema": "Space Exploration",
+  "codigo": "HS-ESS1-4 · HS-ETS1-1",
+  "resumo": [
+   "The space age began in **1957** with the Soviet satellite **Sputnik 1**. In 1961 **Yuri Gagarin** became the first human in space, and in 1963 **Valentina Tereshkova** became the first woman. In **1969**, NASA's **Apollo 11** landed Neil Armstrong and Buzz Aldrin on the Moon.",
+   "The **International Space Station (ISS)** is an orbiting laboratory, built by the US, Russia, Europe, Japan and Canada, where scientists study microgravity and its effects on the human body.",
+   "Robotic missions explore other worlds, especially Mars. NASA's **Artemis** program aims to return astronauts to the Moon as a step toward Mars.",
+   "Space research gave us **GPS**, satellite communication, weather satellites, better materials and Earth observation. Long missions face big challenges: distance, radiation, temperature, water, energy and the effects of microgravity on bones and muscles."
+  ],
+  "pontos": [
+   "Sputnik 1 (1957) started the space age.",
+   "Gagarin (1961) and Tereshkova (1963) were firsts in space.",
+   "Apollo 11 landed on the Moon in 1969.",
+   "The ISS is an international orbiting lab.",
+   "Space research led to GPS and satellite technology."
+  ],
+  "prova": [
+   "HS-ETS1-1 asks you to define a major global challenge with criteria and constraints. Example: design a habitat for a Mars mission; criteria (protect from radiation, supply water) and constraints (launch mass, cost).",
+   "Timeline items may ask you to order the milestones."
+  ],
+  "questoes": [
+   "Name four milestones of space exploration.",
+   "Why is the ISS important for science?",
+   "Name three everyday technologies linked to space research.",
+   "What are the main challenges of a long human mission to Mars?"
+  ],
+  "respostas": [
+   "Sputnik 1 (1957), Gagarin's flight (1961), Tereshkova's flight (1963) and the Apollo 11 Moon landing (1969).",
+   "It is an orbiting laboratory for research on microgravity, technology and the human body in space.",
+   "GPS, satellite communication and weather satellites (also new materials).",
+   "Distance, radiation, extreme temperatures, water and energy supply, and the effects of microgravity on the body."
+  ],
+  "video": "xvaEvCNZymo",
+  "video_titulo": "The Space Race 1955–1975 (Simple History)"
+ }
+]

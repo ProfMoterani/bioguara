@@ -1,0 +1,342 @@
+[
+ {
+  "tema": "Mechanical and Electromagnetic Waves",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "A **wave** carries **energy** from one place to another without carrying matter along. The particles of the medium only vibrate around their positions while the energy moves on.",
+   "**Mechanical waves** need a **medium** (a solid, liquid or gas) to travel: sound, ocean waves and seismic waves are examples. That is why there is no sound in space, where there is no air.",
+   "**Electromagnetic (EM) waves** do not need a medium and can travel through a vacuum: sunlight, radio waves, microwaves, X-rays and gamma rays. In a vacuum, all EM waves travel at the speed of light, about 300,000 km/s.",
+   "**Visible light** is a small part of the EM spectrum. White sunlight is a mixture of colors. In a rainbow, raindrops bend each color by a different amount because each color has a different wavelength, so the colors always appear in the same order: red, orange, yellow, green, blue, indigo, violet."
+  ],
+  "pontos": [
+   "Waves carry energy, not matter.",
+   "Mechanical waves need a medium.",
+   "Electromagnetic waves can travel through a vacuum.",
+   "Visible light is part of the electromagnetic spectrum."
+  ],
+  "prova": [
+   "Expect a phenomenon such as \"astronauts on a spacewalk can see an explosion but cannot hear it.\" Explain with the type of wave: light is electromagnetic and crosses the vacuum; sound is mechanical and needs a medium.",
+   "Classification items are common: sort a list of waves (sound, radio, X-ray, earthquake, light) into mechanical and electromagnetic."
+  ],
+  "questoes": [
+   "What is the difference between mechanical and electromagnetic waves?",
+   "Why can't we hear sound in space, while we can see light from stars?",
+   "Give two examples of mechanical waves and two of electromagnetic waves.",
+   "Why do rainbow colors always appear in the same order?"
+  ],
+  "respostas": [
+   "Mechanical waves need a medium to travel; electromagnetic waves can also travel through a vacuum.",
+   "Sound is a mechanical wave and needs a medium, and space is nearly empty; starlight is electromagnetic and crosses the vacuum.",
+   "Mechanical: sound, ocean waves (or seismic waves). Electromagnetic: visible light, radio waves (or microwaves, X-rays).",
+   "Each color has a different wavelength and is bent by a different amount in the raindrops, so the colors separate in a fixed order."
+  ],
+  "video": "btNvr8KAQyM",
+  "video_titulo": "Mechanical Waves vs. Electromagnetic Waves (MooMooMath and Science)"
+ },
+ {
+  "tema": "Wave Properties: Amplitude and Wavelength",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "Waves can be **transverse**, when the medium vibrates perpendicular to the direction the wave travels (a wave on a rope), or **longitudinal**, when it vibrates along the same direction (sound).",
+   "The highest point of a transverse wave is the **crest** and the lowest is the **trough**. The **amplitude** is the height from the rest position to a crest; a bigger amplitude means more energy (a louder sound, a brighter light).",
+   "The **wavelength (λ)** is the distance between two neighboring crests or two neighboring troughs.",
+   "**Frequency** is how many vibrations happen each second, and the **period** is the time for one vibration. Glasses filled with different amounts of water ring at different frequencies: more water makes a slower vibration and a lower pitch."
+  ],
+  "pontos": [
+   "Transverse: vibration perpendicular to travel; longitudinal: parallel.",
+   "Amplitude is related to the energy of the wave.",
+   "Wavelength is the distance between neighboring crests or troughs.",
+   "Frequency counts vibrations per second."
+  ],
+  "prova": [
+   "Diagram items show a wave on a grid and ask you to measure amplitude and wavelength. Measure amplitude from the center line, not from trough to crest.",
+   "You may be asked to compare two waves drawn side by side: the one with taller crests carries more energy; the one with crests closer together has a shorter wavelength."
+  ],
+  "questoes": [
+   "What is amplitude, and what does it tell us about a wave?",
+   "What is wavelength, and how can you find it on a diagram?",
+   "How is frequency different from period?",
+   "Why do glasses with different amounts of water make different sounds?"
+  ],
+  "respostas": [
+   "The height of the wave from its rest position; a larger amplitude means more energy.",
+   "The distance between two neighboring crests (or troughs), measured along the wave.",
+   "Frequency is the number of vibrations per second; period is the time for one vibration.",
+   "The amount of water changes how fast the glass vibrates: more water gives a lower frequency and a lower pitch."
+  ],
+  "video": "-_xZZt99MzY",
+  "video_titulo": "Amplitude, Period, Frequency and Wavelength (Khan Academy)"
+ },
+ {
+  "tema": "Frequency, Period and Wave Speed",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "**Frequency (f)** is the number of waves passing a point each second, measured in **hertz (Hz)**. For sound, a higher frequency is heard as a higher pitch.",
+   "**Period (T)** is the time for one complete wave, in seconds. Frequency and period are inverses: **T = 1 ÷ f**.",
+   "**Wave speed** depends on wavelength and frequency: **v = λ × f**. If 100 waves pass in 20 s, f = 100 ÷ 20 = 5 Hz and T = 0.2 s.",
+   "The speed of a wave is set by the **medium**. Sound travels about 343 m/s in air, about 1,500 m/s in water and even faster in steel. In a given medium, a higher frequency means a shorter wavelength."
+  ],
+  "pontos": [
+   "Frequency is measured in hertz.",
+   "Period T = 1 ÷ f.",
+   "Wave speed v = λ × f.",
+   "The medium sets the wave speed."
+  ],
+  "prova": [
+   "HS-PS4-1 asks you to use v = λf to describe relationships. A typical item gives a table of frequencies and wavelengths in one medium and asks what pattern the data show: as f goes up, λ goes down, and their product stays constant.",
+   "Show the formula, substitute with units, and box the answer."
+  ],
+  "questoes": [
+   "What is frequency, and what is its unit?",
+   "How are frequency and period related?",
+   "What do you need to know to calculate the speed of a wave?",
+   "100 waves pass a point in 20 s. What are the frequency and the period?"
+  ],
+  "respostas": [
+   "The number of waves passing a point each second, measured in hertz (Hz).",
+   "They are inverses: T = 1 ÷ f. A high frequency means a short period.",
+   "Its wavelength and its frequency (v = λ × f).",
+   "f = 100 ÷ 20 = 5 Hz; T = 1 ÷ 5 = 0.2 s."
+  ],
+  "video": "MJIpBrBK2Yc",
+  "video_titulo": "The Wave Speed Equation (Arbor Scientific)"
+ },
+ {
+  "tema": "Reflection, Refraction and Diffraction",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "Waves change direction when they meet objects or new materials. Everything we see depends on how light reaches our eyes.",
+   "**Reflection**: the wave bounces back into the same medium. Mirrors form images by reflection, and echoes are reflected sound.",
+   "**Refraction**: the wave passes into a new medium, such as from air into water, and its **speed changes**, which can bend its direction. A straw in a glass of water looks broken because of refraction.",
+   "**Diffraction**: the wave spreads out as it passes through an opening or around an obstacle. That is why you can hear someone talking behind a door: sound waves bend around it."
+  ],
+  "pontos": [
+   "Reflection: the wave bounces back into the same medium.",
+   "Refraction: the wave enters a new medium and changes speed and direction.",
+   "Diffraction: the wave spreads around obstacles or through openings.",
+   "All three change the path of a wave."
+  ],
+  "prova": [
+   "Match-the-phenomenon items are common: a mirror image (reflection), a pencil that looks bent in water (refraction), sound heard around a corner (diffraction).",
+   "When explaining refraction, always mention the change in speed, not just the bending."
+  ],
+  "questoes": [
+   "What is refraction, and which wave property changes?",
+   "What happens to light during reflection? Give an everyday example.",
+   "What is diffraction, and why can we hear someone behind a door?",
+   "Compare reflection, refraction and diffraction."
+  ],
+  "respostas": [
+   "The wave passes into a new medium; its speed changes and its direction can bend.",
+   "It bounces back into the same medium and changes direction, as in a mirror.",
+   "The spreading of a wave around an obstacle or through an opening; sound waves bend around the door.",
+   "Reflection sends the wave back; refraction bends it as it enters a new medium with a different speed; diffraction spreads it around obstacles."
+  ],
+  "video": "BL2MtP7j-xk",
+  "video_titulo": "Wave Behaviour (FuseSchool)"
+ },
+ {
+  "tema": "Sound Waves",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "**Sound** is a **mechanical, longitudinal wave**: it needs a medium, and the particles vibrate in the same direction the sound travels. It cannot travel through a vacuum.",
+   "As sound moves, it forms **compressions** (particles pushed close together) and **rarefactions** (particles spread apart).",
+   "**Loudness** depends on amplitude and is measured in **decibels (dB)**. Long exposure to sounds above about 85 dB can damage hearing. **Pitch** depends on frequency: low frequency gives a low (deep) sound, high frequency a high (shrill) one.",
+   "Humans hear roughly **20 Hz to 20,000 Hz**. Below 20 Hz is **infrasound** (elephants use it to communicate); above 20,000 Hz is **ultrasound** (bats and dolphins use it for echolocation, and doctors use it for imaging)."
+  ],
+  "pontos": [
+   "Sound is a mechanical, longitudinal wave.",
+   "Sound forms compressions and rarefactions.",
+   "Amplitude sets loudness; frequency sets pitch.",
+   "Human hearing: about 20 Hz to 20,000 Hz."
+  ],
+  "prova": [
+   "Items often show two sound waves on an oscilloscope screen. Taller waves are louder; waves packed closer together have a higher pitch.",
+   "Health contexts appear too: explain why hearing protection is needed at concerts using amplitude and energy."
+  ],
+  "questoes": [
+   "Why is sound a mechanical wave, and how does it travel?",
+   "How are amplitude and loudness related?",
+   "How is frequency related to high and low sounds?",
+   "What is the difference between infrasound and ultrasound?"
+  ],
+  "respostas": [
+   "It needs a medium; particles vibrate back and forth along the direction of travel, forming compressions and rarefactions.",
+   "A larger amplitude carries more energy and produces a louder sound.",
+   "Low frequency gives a low (deep) sound; high frequency gives a high (shrill) sound.",
+   "Infrasound is below 20 Hz and ultrasound is above 20,000 Hz; both are outside the range of human hearing."
+  ],
+  "video": "TsQL-sXZOLc",
+  "video_titulo": "Sound: Wavelength, Frequency and Amplitude (Science Sauce)"
+ },
+ {
+  "tema": "Light and Color",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "Light is energy that travels as electromagnetic waves. The part we can see is **visible light**, made of many colors. Shorter wavelengths look violet and blue; longer wavelengths look orange and red.",
+   "Color is not \"inside\" an object. Objects **absorb** some colors of light and **reflect** others; the color we see is the reflected light. A green leaf reflects mostly green light and absorbs the rest.",
+   "The **primary colors of light** are **red, green and blue (RGB)**. Mixed together they make white light; this is how phone and TV screens create every color.",
+   "**Luminous sources** make their own light (the Sun, a light bulb). **Illuminated objects** only reflect light (the Moon, a book). We see the Moon because it reflects sunlight."
+  ],
+  "pontos": [
+   "Visible light is part of the electromagnetic spectrum.",
+   "We see the color of the light an object reflects.",
+   "Primary colors of light: red, green, blue.",
+   "Luminous sources make light; illuminated objects reflect it."
+  ],
+  "prova": [
+   "A classic item: what color does a red apple look under pure blue light? Answer: nearly black, because there is no red light for it to reflect.",
+   "Screens and stage lighting are common contexts for RGB mixing: red + green = yellow, red + blue = magenta, green + blue = cyan."
+  ],
+  "questoes": [
+   "How do we see the color of an object?",
+   "Why do objects have different colors? Give an example.",
+   "What are the primary colors of light, and what happens when they are mixed?",
+   "Why can we see the Moon even though it does not make its own light?"
+  ],
+  "respostas": [
+   "Light hits the object; it absorbs some colors and reflects others, and the reflected light reaches our eyes.",
+   "Each material absorbs and reflects different colors; a banana reflects mostly yellow light.",
+   "Red, green and blue; mixed together in equal amounts they make white light.",
+   "Because it reflects sunlight toward Earth; it is an illuminated object."
+  ],
+  "video": "DOsro2kGjGc",
+  "video_titulo": "Light Absorption, Reflection, and Transmission (Bozeman Science)"
+ },
+ {
+  "tema": "The Electromagnetic Spectrum and Ionizing Radiation",
+  "codigo": "HS-PS4-4",
+  "resumo": [
+   "The **electromagnetic spectrum**, from lowest to highest frequency: radio waves, microwaves, infrared, visible light, ultraviolet (UV), X-rays and gamma rays. Higher frequency means more energy per photon.",
+   "**Ionizing radiation** (high-energy UV, X-rays and gamma rays) carries enough energy to knock electrons out of atoms. **Non-ionizing radiation** (radio, microwaves, visible light) does not.",
+   "When ionizing radiation hits **DNA**, it can break chemical bonds and change the bases, causing **mutations**. Too much exposure can kill cells, damage tissues and lead to cancer. Sunburn and skin cancer are linked to UV radiation.",
+   "Natural sources include the Sun and radioactive minerals; artificial sources include X-ray machines. Protection uses **time, distance and shielding** (less time, more distance, lead aprons, sunscreen)."
+  ],
+  "pontos": [
+   "EM spectrum: radio → microwave → infrared → visible → UV → X-ray → gamma.",
+   "Higher frequency means more energy.",
+   "Ionizing radiation can damage DNA and cause mutations.",
+   "Protection: limit time, increase distance, use shielding."
+  ],
+  "prova": [
+   "HS-PS4-4 asks you to evaluate claims about the effects of radiation on matter. Example: \"Cell phone signals cause DNA mutations.\" Evaluate it with evidence: radio waves are non-ionizing and too low in energy to break DNA bonds.",
+   "Rank items on the spectrum by frequency, wavelength or energy; remember that wavelength goes the opposite way."
+  ],
+  "questoes": [
+   "List the regions of the electromagnetic spectrum from lowest to highest energy.",
+   "What is ionizing radiation, and how can it affect DNA?",
+   "What health problems can too much ionizing radiation cause?",
+   "Name three ways to protect yourself from radiation."
+  ],
+  "respostas": [
+   "Radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays.",
+   "Radiation with enough energy to knock electrons out of atoms; it can break bonds in DNA and cause mutations.",
+   "Cell death, tissue damage, burns and cancer.",
+   "Limit exposure time, increase distance from the source, and use shielding such as lead aprons or sunscreen."
+  ],
+  "video": "zI2vRwFKnHQ",
+  "video_titulo": "Is radiation dangerous? (TED-Ed)"
+ },
+ {
+  "tema": "Radiation in Medicine",
+  "codigo": "HS-PS4-4 · HS-PS4-5",
+  "resumo": [
+   "**Medical physics** applies physics to health. Imaging lets doctors see inside the body without surgery.",
+   "**X-rays** pass through soft tissue but are absorbed by bone. A **CT scan** takes X-rays from many angles, and a computer builds images in \"slices.\" **Ultrasound** uses high-frequency sound echoes, and **MRI** uses magnetic fields and radio waves; neither uses ionizing radiation.",
+   "**Nuclear medicine** gives the patient a small amount of a radioactive substance that collects in an organ; a camera detects the radiation and shows how the organ works.",
+   "**Radiation therapy** uses higher doses of ionizing radiation aimed at a tumor to destroy cancer cells. Because radiation has risks, doctors use the smallest useful dose and protect the rest of the body."
+  ],
+  "pontos": [
+   "Medical imaging shows the inside of the body without surgery.",
+   "X-rays and CT use ionizing radiation; ultrasound and MRI do not.",
+   "Nuclear medicine tracks radioactive tracers in organs.",
+   "Radiation therapy destroys cancer cells with targeted doses."
+  ],
+  "prova": [
+   "Benefit-risk items are common: a patient must choose between imaging methods. Weigh the information each gives against its radiation dose, and cite evidence.",
+   "Explain why a pregnant patient might get an ultrasound instead of an X-ray: ultrasound uses non-ionizing sound waves."
+  ],
+  "questoes": [
+   "What is medical imaging? Give two examples.",
+   "How is radiation used differently in imaging and in radiation therapy?",
+   "How does a CT scan work?",
+   "What are the benefits and the risks of using radiation in medicine?"
+  ],
+  "respostas": [
+   "Techniques that show organs and tissues without surgery, such as X-rays, CT scans, ultrasound and MRI.",
+   "Imaging uses small doses to make pictures for diagnosis; therapy uses higher, targeted doses to destroy cancer cells.",
+   "X-rays pass through the body from many angles, and a computer combines them into cross-section images.",
+   "Benefits: accurate diagnosis and cancer treatment. Risks: ionizing radiation can damage healthy cells, so doses are kept low and the body is shielded."
+  ],
+  "video": "0d_P5kXkAvE",
+  "video_titulo": "Diagnostic Imaging Explained: X-Ray, CT, Ultrasound, MRI (Physio Explain)"
+ },
+ {
+  "tema": "How Waves Carry Information: Analog and Digital",
+  "codigo": "HS-PS4-2 · HS-PS4-5",
+  "resumo": [
+   "Waves carry information as well as energy. Radio, Wi-Fi, cell phones and fiber-optic cables all send messages by changing a wave.",
+   "An **analog signal** varies smoothly and continuously, like the groove of a vinyl record. A **digital signal** uses only two values, 0 and 1 (bits), like the data on a phone.",
+   "Digital signals are more **reliable**: noise can blur an analog signal for good, but a digital receiver only needs to tell 0 from 1, and errors can be detected and corrected. Digital data are also easy to **store**, **copy** and **encrypt**.",
+   "Technologies use different parts of the spectrum: radio waves for broadcasting and cell phones, microwaves for Wi-Fi and satellites, and infrared or visible light pulses in fiber-optic cables, which carry most internet traffic."
+  ],
+  "pontos": [
+   "Waves can carry information.",
+   "Analog signals vary continuously; digital signals use 0s and 1s.",
+   "Digital signals resist noise and are easy to store and copy.",
+   "Fiber optics carry data as pulses of light."
+  ],
+  "prova": [
+   "HS-PS4-2 asks you to evaluate the advantages of digital signals. Use the words reliability, storage, copying and security in your answer.",
+   "HS-PS4-5 asks how a technology uses waves. Pick one device (a phone, a barcode scanner, a GPS receiver) and explain which wave it uses and what information it carries."
+  ],
+  "questoes": [
+   "What is the difference between an analog and a digital signal?",
+   "Why are digital signals more resistant to noise?",
+   "Give two advantages of storing information digitally.",
+   "How does a fiber-optic cable carry information?"
+  ],
+  "respostas": [
+   "An analog signal varies continuously; a digital signal has only two values, 0 and 1.",
+   "The receiver only needs to tell 0 from 1, and errors can be detected and corrected.",
+   "Digital data can be copied without losing quality and can be stored compactly and encrypted.",
+   "It sends pulses of light (on and off, 1 and 0) that travel along a glass fiber by reflection."
+  ],
+  "video": "PEYdn56pdcQ",
+  "video_titulo": "Analog vs. digital signals (Khan Academy)"
+ },
+ {
+  "tema": "Is Light a Wave or a Particle?",
+  "codigo": "HS-PS4-3",
+  "resumo": [
+   "For centuries scientists argued about light. **Newton** thought light was made of particles; **Huygens** thought it was a wave.",
+   "In 1801, **Thomas Young's double-slit experiment** showed light making bright and dark bands, an **interference** pattern that only waves produce. This was strong evidence for the wave model.",
+   "In 1905, **Einstein** explained the **photoelectric effect**: light shining on a metal knocks out electrons only if its frequency is high enough, no matter how bright it is. This only makes sense if light comes in packets of energy called **photons**.",
+   "Today scientists use both models: light behaves as a **wave** when it travels and interferes, and as a **particle** when it interacts with matter. Choosing the model that fits the phenomenon is a key scientific skill."
+  ],
+  "pontos": [
+   "Interference in the double-slit experiment supports the wave model.",
+   "The photoelectric effect supports the particle (photon) model.",
+   "Photon energy depends on frequency.",
+   "Light is described with both models."
+  ],
+  "prova": [
+   "HS-PS4-3 asks you to evaluate evidence for each model. Make a two-column table: evidence for waves (interference, diffraction) and evidence for particles (photoelectric effect).",
+   "A common distractor: \"brighter red light will eject electrons.\" It will not if red light's frequency is below the threshold; brightness adds more photons, not more energy per photon."
+  ],
+  "questoes": [
+   "What did Young's double-slit experiment show about light?",
+   "What is the photoelectric effect?",
+   "Why can't brighter red light free electrons if dim blue light can?",
+   "Why do scientists use two models for light?"
+  ],
+  "respostas": [
+   "It produced an interference pattern of bright and dark bands, which is evidence that light behaves as a wave.",
+   "Light shining on a metal can knock electrons out of it, but only above a certain frequency.",
+   "Each photon of red light has too little energy; brightness adds more photons, not more energy per photon.",
+   "Because some phenomena are explained only by the wave model and others only by the particle model."
+  ],
+  "video": "MFPKwu5vugg",
+  "video_titulo": "Wave-Particle Duality and the Photoelectric Effect (Professor Dave Explains)"
+ }
+]

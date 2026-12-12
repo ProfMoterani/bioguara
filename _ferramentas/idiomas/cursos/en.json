@@ -37,9 +37,10 @@
      "chip": "Unit 2",
      "icone": "🚀",
      "arquivo": "physical-science-unit-2.html",
-     "titulo": "Unit 2 · Forces & Motion",
-     "codigos": "HS-PS2-1 · HS-PS2-2 · HS-PS2-3 · HS-PS2-4",
-     "descricao": "Motion, Newton's laws, momentum and collisions, and gravity."
+     "titulo": "Unit 2 · Forces, Motion & Energy",
+     "codigos": "HS-PS2-1 · HS-PS2-2 · HS-PS2-3 · HS-PS2-4 · HS-PS3-1",
+     "descricao": "Motion, Newton's laws, momentum and safer collisions, gravity, and energy.",
+     "aulas": "physical-science-unit-2.json"
     },
     {
      "ordem": 3,
@@ -49,7 +50,8 @@
      "arquivo": "physical-science-unit-3.html",
      "titulo": "Unit 3 · Waves & Electromagnetic Radiation",
      "codigos": "HS-PS4-1 · HS-PS4-2 · HS-PS4-3 · HS-PS4-4 · HS-PS4-5",
-     "descricao": "Mechanical and electromagnetic waves, sound, light and color, radiation and health, and how waves carry information."
+     "descricao": "Mechanical and electromagnetic waves, sound, light and color, radiation and health, and how waves carry information.",
+     "aulas": "physical-science-unit-3.json"
     },
     {
      "ordem": 4,
@@ -58,8 +60,9 @@
      "icone": "🔭",
      "arquivo": "physical-science-unit-4.html",
      "titulo": "Unit 4 · Space Systems",
-     "codigos": "HS-ESS1-1 · HS-ESS1-2 · HS-ESS1-3 · HS-ESS1-4",
-     "descricao": "The Sun and the stars, the solar system, orbits and the evidence for the Big Bang."
+     "codigos": "HS-ESS1-1 · HS-ESS1-2 · HS-ESS1-3 · HS-ESS1-4 · HS-ESS1-6",
+     "descricao": "Models of the solar system, the planets, the life of stars, orbits, the seasons, the Big Bang and space exploration.",
+     "aulas": "physical-science-unit-4.json"
     }
    ],
    "equivalente": {
