@@ -98,8 +98,14 @@ def seletor(L, equivalentes):
 def topo(L, ativo, equivalentes):
     t = TEXTOS[L]
     menu = [('index.html', '🏠', t['menu_inicio'], 'inicio')]
-    for c in CURSOS[L]['cursos']:
-        menu.append((c['arquivo'], c.get('icone', '📘'), c['menu'], c['arquivo']))
+    niveis = CURSOS[L].get('niveis')
+    if niveis:
+        for n in niveis:
+            menu.append((n['arquivo'], n.get('icone', '📘'), n['menu'], n['arquivo']))
+        ativo = NIVEL_DO_CURSO.get((L, ativo), ativo)
+    else:
+        for c in CURSOS[L]['cursos']:
+            menu.append((c['arquivo'], c.get('icone', '📘'), c['menu'], c['arquivo']))
     menu.append(('ferramentas-estudo.html', '🛠️', t['menu_ferramentas'], 'ferramentas'))
     menu.append(('index.html#about', 'ℹ️', t['menu_sobre'], 'sobre'))
     nav = ''.join(
@@ -223,7 +229,9 @@ def pagina_curso(L, curso):
         blocos.append(f'<h2 class="section-title">{esc(sec["titulo"])}</h2>' +
                       (f'<p class="section-lead">{inline(sec["descricao"])}</p>' if sec.get('descricao') else '') +
                       f'<section class="subject-grid unit-grid">{"".join(cards)}</section>')
-    corpo = f'''<main class="page-wrap"><div class="breadcrumb">{esc(t['menu_inicio'])} › {esc(curso['titulo'])}</div>
+    nv = nivel_de(L, curso)
+    trilha = f"{esc(t['menu_inicio'])} › " + (f'<a href="{nv["arquivo"]}">{esc(nv["menu"])}</a> › ' if nv else '') + esc(curso['titulo'])
+    corpo = f'''<main class="page-wrap"><div class="breadcrumb">{trilha}</div>
 <h1 class="page-title">{esc(curso['titulo'])}</h1>
 <div class="intro-alert">{inline(curso['intro'])}</div>
 {''.join(blocos)}
@@ -233,12 +241,52 @@ def pagina_curso(L, curso):
     pagina(L, curso['arquivo'], f'{curso["titulo"]} – Bioguará', curso['descricao_meta'], curso['arquivo'], corpo, eq)
 
 
+NIVEL_DO_CURSO = {}
+
+
+def nivel_de(L, curso):
+    for n in CURSOS[L].get('niveis', []):
+        if curso.get('nivel') == n['id']:
+            return n
+    return None
+
+
+def cartoes_cursos(L, cursos):
+    t = TEXTOS[L]
+    return ''.join(
+        f'<a class="subject-card" data-search="{esc(c["titulo"])}" href="{c["arquivo"]}"><div class="subject-icon">{c.get("icone", "📘")}</div>'
+        f'<div><h3>{esc(c["titulo"])}</h3><p>{inline(c["chamada"])}</p><span class="btn">{esc(t["acessar"])}</span></div></a>'
+        for c in cursos)
+
+
+def pagina_nivel(L, nivel):
+    t = TEXTOS[L]
+    cursos = [c for c in CURSOS[L]['cursos'] if c.get('nivel') == nivel['id']]
+    corpo = f'''<main class="page-wrap"><div class="breadcrumb">{esc(t['menu_inicio'])} › {esc(nivel['menu'])}</div>
+<h1 class="page-title">{esc(nivel['titulo'])}</h1>
+<div class="intro-alert">{inline(nivel['intro'])}</div>
+<section class="subject-grid home-class-grid">{cartoes_cursos(L, cursos)}</section>
+</main>'''
+    pagina(L, nivel['arquivo'], f'{nivel["titulo"]} – Bioguará', nivel['descricao_meta'], nivel['arquivo'], corpo, nivel.get('equivalentes'))
+
+
 def pagina_inicial(L):
     t = TEXTOS[L]
+    if CURSOS[L].get('niveis'):
+        cursos = ''
+        for n in CURSOS[L]['niveis']:
+            cs = [c for c in CURSOS[L]['cursos'] if c.get('nivel') == n['id']]
+            cursos += f'<h3 class="level-title"><a href="{n["arquivo"]}">{n.get("icone", "")} {esc(n["titulo"])}</a></h3><section class="subject-grid home-class-grid">{cartoes_cursos(L, cs)}</section>'
+        return pagina_inicial_corpo(L, cursos, sem_grade=True)
     cursos = ''.join(
         f'<a class="subject-card" data-search="{esc(c["titulo"])}" href="{c["arquivo"]}"><div class="subject-icon">{c.get("icone", "📘")}</div>'
         f'<div><h3>{esc(c["titulo"])}</h3><p>{inline(c["chamada"])}</p><span class="btn">{esc(t["acessar"])}</span></div></a>'
         for c in CURSOS[L]['cursos'])
+    return pagina_inicial_corpo(L, cursos)
+
+
+def pagina_inicial_corpo(L, cursos, sem_grade=False):
+    t = TEXTOS[L]
     ferr = ''.join(
         f'<a class="subject-card support-card" data-search="{esc(n)}" href="{h}"><div class="subject-icon">{i}</div><div><h3>{esc(n)}</h3><p>{esc(d)}</p><span class="btn">{esc(t["acessar"])}</span></div></a>'
         for h, i, n, d in t['ferramentas_lista'])
@@ -246,7 +294,7 @@ def pagina_inicial(L):
     corpo = f'''<main class="container">
 <h2 class="section-title">{esc(t['escolha_curso'])}</h2>
 <div class="paw">🐾</div>
-<section class="subject-grid home-class-grid">{cursos}</section>
+{cursos if sem_grade else f'<section class="subject-grid home-class-grid">{cursos}</section>'}
 <h2 class="section-title">{esc(t['menu_ferramentas'])}</h2>
 <section class="subject-grid student-support-grid">{ferr}</section>
 <section class="lesson-card" id="about"><div class="lesson-head"><span class="lesson-badge">🦊</span><h2>{esc(t['sobre_titulo'])}</h2></div><div class="lesson-section">
@@ -294,6 +342,12 @@ def main():
     global CURSOS
     CURSOS = {L: json.load(open(os.path.join(BASE, 'cursos', f'{L}.json'), encoding='utf-8')) for L in IDIOMAS}
     for L in IDIOMAS:
+        for c in CURSOS[L]['cursos']:
+            n = nivel_de(L, c)
+            if n:
+                NIVEL_DO_CURSO[(L, c['arquivo'])] = n['arquivo']
+        for n in CURSOS[L].get('niveis', []):
+            pagina_nivel(L, n)
         indice, respostas = [], {}
         for c in CURSOS[L]['cursos']:
             for g in c['grupos']:

@@ -5,7 +5,13 @@ import glob, os, re
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = 'https://www.profbioguara.com.br'
 EQUIV = {'index.html': ('en/index.html', 'ru/index.html'),
+         '6ano-ciencias.html': ('en/grade-6.html', 'ru/6-klass.html'),
+         '7ano-ciencias.html': ('en/grade-7.html', 'ru/7-klass.html'),
+         '8ano-ciencias.html': ('en/grade-8.html', 'ru/8-klass.html'),
          '9ano-ciencias.html': ('en/physical-science.html', 'ru/9-klass.html'),
+         '1ano-biologia.html': ('en/biology.html', 'ru/10-klass.html'),
+         '2ano-biologia.html': ('en/biology.html', 'ru/11-klass.html'),
+         '3ano-biologia.html': ('en/biology.html', 'ru/11-klass.html'),
          'ferramentas-estudo.html': ('en/ferramentas-estudo.html', 'ru/ferramentas-estudo.html'),
          'organizador-resumos.html': ('en/organizador-resumos.html', 'ru/organizador-resumos.html'),
          'flashcards-bioguara.html': ('en/flashcards-bioguara.html', 'ru/flashcards-bioguara.html'),

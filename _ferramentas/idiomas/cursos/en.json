@@ -1,6 +1,234 @@
 {
  "cursos": [
   {
+   "arquivo": "grade-6.html",
+   "menu": "Grade 6",
+   "titulo": "Grade 6 Science",
+   "icone": "🔭",
+   "disciplina": "Science",
+   "pt": "6ano-ciencias.html",
+   "chamada": "Integrated science for **6th grade**: Earth and space, Earth's systems and matter, cells and microorganisms, and body systems.",
+   "intro": "**Grade 6 Science · Middle School.** Integrated science for 6th grade, following the NGSS middle school integrated model, in which each grade combines physical, life, and Earth and space science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "Grade 6 integrated science lessons aligned with NGSS: the Earth-Sun-Moon system, Earth's systems, matter, cells, microorganisms and body systems.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Grade 6 Science",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS disciplinary core ideas and performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "🌍",
+     "arquivo": "grade-6-unit-1.html",
+     "titulo": "Unit 1 · Earth, Sun & Moon",
+     "codigos": "ESS1.A · ESS1.B · ESS1.C · MS-ESS1-1 · MS-ESS1-2 · MS-ESS1-4",
+     "descricao": "The solar system, Earth's history and geologic time, gravity, Earth's motions, seasons, Moon phases and eclipses."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🪨",
+     "arquivo": "grade-6-unit-2.html",
+     "titulo": "Unit 2 · Earth's Systems & Properties of Matter",
+     "codigos": "ESS2.A · ESS2.C · PS1.A · PS1.B · MS-ESS2-1 · MS-ESS2-4 · MS-PS1-1 · MS-PS1-2 · MS-PS1-3",
+     "descricao": "Layers of the Earth, atmosphere, the water cycle, rocks and soil, pure substances and mixtures, physical and chemical changes, synthetic materials."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🦠",
+     "arquivo": "grade-6-unit-3.html",
+     "titulo": "Unit 3 · Cells & Microorganisms",
+     "codigos": "LS1.A · MS-LS1-1 · MS-LS1-2 · MS-LS1-3",
+     "descricao": "Cell theory, microscopes, animal and plant cells, bacteria, fungi, protists, viruses, sanitation and levels of organization."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🧠",
+     "arquivo": "grade-6-unit-4.html",
+     "titulo": "Unit 4 · Body Systems & the Senses",
+     "codigos": "LS1.A · LS1.D · MS-LS1-3 · MS-LS1-8",
+     "descricao": "The nervous system, neurons, the senses, the skeletal and muscular systems, assistive technology and the effects of drugs."
+    }
+   ],
+   "nivel": "ms",
+   "equivalente": {
+    "ru": "6-klass.html"
+   }
+  },
+  {
+   "arquivo": "grade-7.html",
+   "menu": "Grade 7",
+   "titulo": "Grade 7 Science",
+   "icone": "🌋",
+   "disciplina": "Science",
+   "pt": "7ano-ciencias.html",
+   "chamada": "Integrated science for **7th grade**: plate tectonics, the atmosphere, machines and heat, climate, biodiversity, ecosystems and public health.",
+   "intro": "**Grade 7 Science · Middle School.** Integrated science for 7th grade, following the NGSS middle school integrated model, in which each grade combines physical, life, and Earth and space science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "Grade 7 integrated science lessons aligned with NGSS: plate tectonics, natural hazards, the atmosphere, machines, heat, climate change, biodiversity, ecosystems and public health.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Grade 7 Science",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS disciplinary core ideas and performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "🌋",
+     "arquivo": "grade-7-unit-1.html",
+     "titulo": "Unit 1 · Plate Tectonics & Natural Hazards",
+     "codigos": "ESS2.B · ESS3.B · MS-ESS2-2 · MS-ESS2-3 · MS-ESS3-2",
+     "descricao": "Plate tectonics, continental drift, volcanoes, earthquakes and tsunamis."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🌬️",
+     "arquivo": "grade-7-unit-2.html",
+     "titulo": "Unit 2 · Atmosphere, Machines & Heat",
+     "codigos": "ESS2.D · PS2.A · PS3.A · MS-ESS2-6 · MS-PS3-3 · MS-PS3-4",
+     "descricao": "Layers of the atmosphere, the ozone layer, air pressure, air quality, simple machines, heat and temperature."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🌡️",
+     "arquivo": "grade-7-unit-3.html",
+     "titulo": "Unit 3 · Climate Change & Sustainability",
+     "codigos": "ESS3.C · ESS3.D · MS-ESS3-3 · MS-ESS3-4 · MS-ESS3-5",
+     "descricao": "Fossil fuels, deforestation, the greenhouse effect, climate change, extreme weather and the Sustainable Development Goals."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🐾",
+     "arquivo": "grade-7-unit-4.html",
+     "titulo": "Unit 4 · Biodiversity & Ecosystems",
+     "codigos": "LS2.A · LS2.C · LS4.D · MS-LS2-1 · MS-LS2-4 · MS-LS2-5",
+     "descricao": "Microorganisms, invertebrates, vertebrates, plants, aquatic ecosystems, US biomes, protected areas and food production."
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "💉",
+     "arquivo": "grade-7-unit-5.html",
+     "titulo": "Unit 5 · Microbes, Immunity & Public Health",
+     "codigos": "LS1.A · MS-LS1-3",
+     "descricao": "Viruses and bacteria, epidemics and pandemics, the immune system, vaccines, sanitation and health indicators."
+    }
+   ],
+   "nivel": "ms",
+   "equivalente": {
+    "ru": "7-klass.html"
+   }
+  },
+  {
+   "arquivo": "grade-8.html",
+   "menu": "Grade 8",
+   "titulo": "Grade 8 Science",
+   "icone": "⚡",
+   "disciplina": "Science",
+   "pt": "8ano-ciencias.html",
+   "chamada": "Integrated science for **8th grade**: reproduction and health, nutrition and body systems, weather and climate, energy and electricity, heredity, forces and waves.",
+   "intro": "**Grade 8 Science · Middle School.** Integrated science for 8th grade, following the NGSS middle school integrated model, in which each grade combines physical, life, and Earth and space science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "Grade 8 integrated science lessons aligned with NGSS: reproduction, adolescent health, nutrition, body systems, weather and climate, energy, electricity, heredity, natural selection, forces and waves.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Grade 8 Science",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS disciplinary core ideas and performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "🌱",
+     "arquivo": "grade-8-unit-1.html",
+     "titulo": "Unit 1 · Growth, Reproduction & Adolescent Health",
+     "codigos": "LS1.B · LS3.B · MS-LS1-4 · MS-LS1-5 · MS-LS3-2",
+     "descricao": "Puberty, asexual and sexual reproduction, plant reproduction and pollinators, reproductive health, STIs and drug prevention."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🥗",
+     "arquivo": "grade-8-unit-2.html",
+     "titulo": "Unit 2 · Nutrition & Body Systems",
+     "codigos": "LS1.A · LS1.C · MS-LS1-3 · MS-LS1-7",
+     "descricao": "Nutrients, food labels, the digestive, respiratory, cardiovascular and immune systems, and chronic diseases."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "⛅",
+     "arquivo": "grade-8-unit-3.html",
+     "titulo": "Unit 3 · Earth–Moon System, Weather & Climate",
+     "codigos": "ESS1.A · ESS2.C · ESS2.D · MS-ESS1-1 · MS-ESS2-5 · MS-ESS2-6 · MS-ESS3-5",
+     "descricao": "Earth and Moon motions, Moon phases, eclipses, weather forecasting, atmospheric and ocean circulation, climate and El Niño."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🔌",
+     "arquivo": "grade-8-unit-4.html",
+     "titulo": "Unit 4 · Energy & Electricity",
+     "codigos": "PS2.B · PS3.A · PS3.B · MS-PS2-3 · MS-PS2-5 · MS-PS3-1 · MS-PS3-5",
+     "descricao": "Energy sources and transformations, magnetism, electric charge, current, circuits, electrical safety and saving energy."
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "🧬",
+     "arquivo": "grade-8-unit-5.html",
+     "titulo": "Unit 5 · Heredity & Natural Selection",
+     "codigos": "LS3.A · LS3.B · LS4.A · LS4.B · MS-LS3-1 · MS-LS4-1 · MS-LS4-4 · MS-LS4-5",
+     "descricao": "Genes and mutations, inheritance, the fossil record, natural and artificial selection and genetic engineering."
+    },
+    {
+     "ordem": 6,
+     "secao": "units",
+     "chip": "Unit 6",
+     "icone": "🌊",
+     "arquivo": "grade-8-unit-6.html",
+     "titulo": "Unit 6 · Forces, Motion & Waves",
+     "codigos": "PS2.A · PS4.A · PS4.B · MS-PS2-1 · MS-PS2-2 · MS-PS4-1 · MS-PS4-2 · MS-PS4-3",
+     "descricao": "Newton's laws, collisions, wave properties, light and sound, and digital signals."
+    }
+   ],
+   "nivel": "ms",
+   "equivalente": {
+    "ru": "8-klass.html"
+   }
+  },
+  {
    "arquivo": "physical-science.html",
    "menu": "Physical Science",
    "titulo": "Physical Science",
@@ -67,7 +295,8 @@
    ],
    "equivalente": {
     "ru": "9-klass.html"
-   }
+   },
+   "nivel": "hs"
   },
   {
    "arquivo": "biology.html",
@@ -76,8 +305,8 @@
    "icone": "🧬",
    "pt": "9ano-ciencias.html",
    "disciplina": "Biology",
-   "chamada": "The high school life science course, taken in **9th or 10th grade**: cells, heredity, evolution and ecosystems.",
-   "intro": "**Biology · High School.** A one-year course usually taken in 9th or 10th grade, aligned with the NGSS high school performance expectations in life science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "chamada": "The high school life science course, usually taken in **9th or 10th grade**: cells, heredity, evolution, ecosystems, energy, molecular genetics and the diversity of life.",
+   "intro": "**Biology · High School.** The NGSS high school life science course, organized by the four life science disciplinary core ideas: LS1 From Molecules to Organisms, LS2 Ecosystems, LS3 Heredity and LS4 Biological Evolution. It is usually taken in 9th or 10th grade; Units 1–4 come first, and Units 5–9 complete the high school life science standards. Each lesson has a summary, key points, assessment prep, questions and a video.",
    "descricao_meta": "High school Biology lessons aligned with NGSS: cells, inheritance and variation, evolution, and ecosystems and sustainability.",
    "grupo_rotulo": "Unit",
    "grupos_nome": "Units of Biology",
@@ -132,10 +361,307 @@
      "codigos": "HS-LS2-7 · HS-ESS3-4 · HS-ETS1-1 · HS-ETS1-2",
      "descricao": "Threats to biodiversity, protected areas, watersheds and water quality, sustainable development, waste and community action.",
      "aulas": "biology-unit-4.json"
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "🌿",
+     "arquivo": "biology-unit-5.html",
+     "titulo": "Unit 5 · Matter & Energy in Organisms and Ecosystems",
+     "codigos": "LS1.C · LS2.B · HS-LS1-5 · HS-LS1-7 · HS-LS2-3 · HS-LS2-4 · HS-LS2-5",
+     "descricao": "Food webs and energy flow, ecological succession, photosynthesis, cellular respiration and the carbon and nitrogen cycles."
+    },
+    {
+     "ordem": 6,
+     "secao": "units",
+     "chip": "Unit 6",
+     "icone": "🧬",
+     "arquivo": "biology-unit-6.html",
+     "titulo": "Unit 6 · Molecular Genetics & Advanced Inheritance",
+     "codigos": "LS1.A · LS3.A · LS3.B · HS-LS1-1 · HS-LS3-1 · HS-LS3-2 · HS-LS3-3",
+     "descricao": "DNA and RNA, protein synthesis, gene editing and gene therapy, sex-linked traits, chromosomal changes, population genetics and epigenetics."
+    },
+    {
+     "ordem": 7,
+     "secao": "units",
+     "chip": "Unit 7",
+     "icone": "🦋",
+     "arquivo": "biology-unit-7.html",
+     "titulo": "Unit 7 · Origin and Diversity of Life",
+     "codigos": "LS4.A · LS4.B · HS-LS4-1 · HS-LS4-2",
+     "descricao": "Origin of life, classification, viruses, bacteria, fungi, plants, animals and human evolution."
+    },
+    {
+     "ordem": 8,
+     "secao": "units",
+     "chip": "Unit 8",
+     "icone": "🫀",
+     "arquivo": "biology-unit-8.html",
+     "titulo": "Unit 8 · Body Systems, Homeostasis & Health",
+     "codigos": "LS1.A · HS-LS1-2 · HS-LS1-3",
+     "descricao": "Tissues and organ systems, homeostasis, immunity and vaccines, infectious disease, adolescent health and the effects of pollution on the body."
+    },
+    {
+     "ordem": 9,
+     "secao": "units",
+     "chip": "Unit 9",
+     "icone": "🔬",
+     "arquivo": "biology-unit-9.html",
+     "titulo": "Unit 9 · Biology, Technology & Society",
+     "codigos": "ETS1.B · HS-ETS1-3 · HS-LS3-1",
+     "descricao": "Biotechnology, stem cells, bioethics, bioinformatics and AI, and how to read a scientific study."
     }
    ],
    "equivalente": {
     "ru": "9-klass.html"
+   },
+   "nivel": "hs"
+  },
+  {
+   "arquivo": "chemistry.html",
+   "menu": "Chemistry",
+   "titulo": "Chemistry",
+   "icone": "⚗️",
+   "disciplina": "Chemistry",
+   "pt": "index.html",
+   "chamada": "The high school chemistry course, usually taken in **10th or 11th grade**: atoms, bonding, reactions, stoichiometry, gases, solutions, energy and rates.",
+   "intro": "**Chemistry · High School.** In the NGSS three-course model, chemistry gathers the physical science core ideas PS1 Matter and Its Interactions and parts of PS3 Energy. It is usually taken in 10th or 11th grade. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "High school Chemistry lessons aligned with NGSS: atomic structure, bonding, reactions, stoichiometry, gases, solutions, acids and bases, energy, rates and equilibrium.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Chemistry",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "⚛️",
+     "arquivo": "chemistry-unit-1.html",
+     "titulo": "Unit 1 · Atomic Structure & the Periodic Table",
+     "codigos": "PS1.A · PS1.C · HS-PS1-1 · HS-PS1-8",
+     "descricao": "Atomic models, subatomic particles, isotopes, electron configuration, periodic trends and nuclear chemistry."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🔗",
+     "arquivo": "chemistry-unit-2.html",
+     "titulo": "Unit 2 · Bonding & Molecular Structure",
+     "codigos": "PS1.A · PS2.B · HS-PS1-1 · HS-PS1-3 · HS-PS2-6",
+     "descricao": "Ionic, covalent and metallic bonds, Lewis structures, molecular shape, polarity and intermolecular forces."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🧪",
+     "arquivo": "chemistry-unit-3.html",
+     "titulo": "Unit 3 · Chemical Reactions & Stoichiometry",
+     "codigos": "PS1.B · HS-PS1-2 · HS-PS1-7",
+     "descricao": "Balancing equations, reaction types, the mole, molar mass, stoichiometry, limiting reactants and percent yield."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🎈",
+     "arquivo": "chemistry-unit-4.html",
+     "titulo": "Unit 4 · Gases, Solutions, Acids & Bases",
+     "codigos": "PS1.A · PS1.B · PS3.B · HS-PS1-3 · HS-PS3-4",
+     "descricao": "Kinetic molecular theory, gas laws, solutions and concentration, acids, bases, pH and neutralization."
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "🔥",
+     "arquivo": "chemistry-unit-5.html",
+     "titulo": "Unit 5 · Energy, Rates & Equilibrium",
+     "codigos": "PS1.B · PS3.A · HS-PS1-4 · HS-PS1-5 · HS-PS1-6",
+     "descricao": "Thermochemistry, reaction rates, catalysts, chemical equilibrium, redox and an introduction to organic chemistry."
+    }
+   ],
+   "equivalente": {
+    "ru": "10-klass.html"
+   },
+   "nivel": "hs"
+  },
+  {
+   "arquivo": "physics.html",
+   "menu": "Physics",
+   "titulo": "Physics",
+   "icone": "🧲",
+   "disciplina": "Physics",
+   "pt": "index.html",
+   "chamada": "The high school physics course, usually taken in **11th or 12th grade**: motion, forces, energy, waves, electricity, magnetism and modern physics.",
+   "intro": "**Physics · High School.** In the NGSS three-course model, physics gathers the physical science core ideas PS2 Motion and Stability, PS3 Energy and PS4 Waves. It is usually taken in 11th or 12th grade, with the algebra used in state tests and AP Physics 1. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "High school Physics lessons aligned with NGSS: kinematics, Newton's laws, energy and momentum, waves, electricity, magnetism, light and modern physics.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Physics",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "📈",
+     "arquivo": "physics-unit-1.html",
+     "titulo": "Unit 1 · Kinematics",
+     "codigos": "PS2.A · HS-PS2-1",
+     "descricao": "Vectors, displacement, velocity, acceleration, motion graphs, free fall and projectile motion."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🍎",
+     "arquivo": "physics-unit-2.html",
+     "titulo": "Unit 2 · Forces & Newton's Laws",
+     "codigos": "PS2.A · PS2.B · HS-PS2-1 · HS-PS2-4",
+     "descricao": "Newton's laws, friction, inclined planes, circular motion and universal gravitation."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "⚡",
+     "arquivo": "physics-unit-3.html",
+     "titulo": "Unit 3 · Energy & Momentum",
+     "codigos": "PS3.A · PS3.B · PS2.A · HS-PS3-1 · HS-PS3-2 · HS-PS2-2 · HS-PS2-3",
+     "descricao": "Work, kinetic and potential energy, power, conservation of energy, momentum, impulse and collisions."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🔌",
+     "arquivo": "physics-unit-4.html",
+     "titulo": "Unit 4 · Electricity & Magnetism",
+     "codigos": "PS2.B · PS3.A · HS-PS2-4 · HS-PS2-5 · HS-PS3-3 · HS-PS3-5",
+     "descricao": "Charge, Coulomb's law, electric fields, circuits and Ohm's law, magnetic fields, induction and generators."
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "💡",
+     "arquivo": "physics-unit-5.html",
+     "titulo": "Unit 5 · Waves, Light & Modern Physics",
+     "codigos": "PS4.A · PS4.B · PS1.C · HS-PS4-1 · HS-PS4-3 · HS-PS4-5 · HS-PS1-8",
+     "descricao": "Wave behavior, sound, optics, the photoelectric effect, atomic spectra, relativity and nuclear energy."
+    }
+   ],
+   "equivalente": {
+    "ru": "11-klass.html"
+   },
+   "nivel": "hs"
+  },
+  {
+   "arquivo": "earth-space-science.html",
+   "menu": "Earth & Space Science",
+   "titulo": "Earth & Space Science",
+   "icone": "🌎",
+   "disciplina": "Earth & Space Science",
+   "pt": "1ano-biologia.html",
+   "chamada": "The NGSS Earth and space science domain for **high school**: Earth's systems, climate, natural resources, hazards and human sustainability.",
+   "intro": "**Earth & Space Science · High School.** Organized by the NGSS Earth and space science core ideas ESS2 Earth's Systems and ESS3 Earth and Human Activity (ESS1 Space Systems is taught in Physical Science, Unit 4). Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "High school Earth and Space Science lessons aligned with NGSS ESS2 and ESS3: climate, energy and natural resources, natural hazards, pollution and sustainability.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Earth & Space Science",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS disciplinary core ideas and performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "🌡️",
+     "arquivo": "earth-space-science-unit-1.html",
+     "titulo": "Unit 1 · Weather, Climate & Climate Change",
+     "codigos": "ESS2.D · ESS3.D · HS-ESS2-4 · HS-ESS3-5 · HS-ESS3-6",
+     "descricao": "The greenhouse effect, global warming, climate models, extreme events and climate literacy."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "⚡",
+     "arquivo": "earth-space-science-unit-2.html",
+     "titulo": "Unit 2 · Natural Resources & Energy",
+     "codigos": "ESS3.A · HS-ESS3-1 · HS-ESS3-2",
+     "descricao": "Renewable and nonrenewable energy, the energy mix, mining, water and power crises, and clean energy."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🌪️",
+     "arquivo": "earth-space-science-unit-3.html",
+     "titulo": "Unit 3 · Natural Hazards & Human Impacts",
+     "codigos": "ESS3.B · ESS3.C · HS-ESS3-1 · HS-ESS3-3 · HS-ESS3-4",
+     "descricao": "Disaster risk reduction, pollution, monoculture, habitat loss, nutrient cycles and eutrophication."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "♻️",
+     "arquivo": "earth-space-science-unit-4.html",
+     "titulo": "Unit 4 · Sustainability & Global Solutions",
+     "codigos": "ESS3.C · HS-ESS3-4 · HS-LS2-7 · HS-ETS1-3",
+     "descricao": "Conservation and protected areas, urban green space, sustainable agriculture, One Health, microplastics and greenwashing."
+    }
+   ],
+   "equivalente": {
+    "ru": "11-klass.html"
+   },
+   "nivel": "hs"
+  }
+ ],
+ "niveis": [
+  {
+   "id": "ms",
+   "arquivo": "middle-school.html",
+   "menu": "Middle School",
+   "titulo": "Middle School · Grades 6–8",
+   "icone": "🎒",
+   "intro": "**Middle School.** Grades 6, 7 and 8 follow the NGSS middle school standards (MS-PS, MS-LS, MS-ESS, MS-ETS), taught as integrated science in each grade.",
+   "descricao_meta": "Bioguará middle school science, grades 6–8, aligned with NGSS.",
+   "equivalentes": {
+    "pt": "index.html",
+    "ru": "ru/osnovnaya-shkola.html"
+   }
+  },
+  {
+   "id": "hs",
+   "arquivo": "high-school.html",
+   "menu": "High School",
+   "titulo": "High School · Grades 9–12",
+   "icone": "🎓",
+   "intro": "**High School.** Courses follow the NGSS high school standards: Physical Science in 9th grade, then Biology, Chemistry and Physics (the NGSS three-course model), with Earth & Space Science covering the ESS2 and ESS3 core ideas.",
+   "descricao_meta": "Bioguará high school science, grades 9–12, aligned with NGSS: Physical Science, Biology, Chemistry, Physics and Earth & Space Science.",
+   "equivalentes": {
+    "pt": "index.html",
+    "ru": "ru/srednyaya-shkola.html"
    }
   }
  ]

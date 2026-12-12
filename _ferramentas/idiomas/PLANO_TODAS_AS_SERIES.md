@@ -1,0 +1,27 @@
+# Versões em inglês e russo — todas as séries
+
+Pedido do professor (12/12/2026): todas as séries do fundamental e do médio, organizadas pela estrutura dos programas nacionais de cada país; incluir Física e Química (que depois também entrarão em português).
+
+## Estrutura (já configurada em cursos/en.json e cursos/ru.json)
+
+EN (NGSS):
+- Middle School (modelo integrado do NGSS): grade-6 (4 unidades), grade-7 (5), grade-8 (6).
+- High School: physical-science (pronto, 4), biology (unidades 1–4 prontas; 5–9 a fazer), chemistry (5), physics (5), earth-space-science (4).
+
+RU (ФРП ООО/СОО, базовый уровень):
+- Основная школа: 5 класс (биология, 4 раздела), 6 класс (биология, 3), 7 класс (физика 4, биология 3), 8 класс (физика 2, химия 3, биология 4), 9 класс (pronto).
+- Средняя школа: 10 класс (физика 3, химия 2, биология 4), 11 класс (физика 3, химия 2, биология 3), com preparação para o ЕГЭ.
+
+## Fontes em português
+- 6º–8º ano: bimestre-N-6/7/8-ciencias.html → base de grade-6/7/8 e de partes de 5–8 класс.
+- Biologia 1ª–3ª série: bimestre-N-1/2/3-biologia.html → biology 5–9, earth-space-science, 10–11 класс биология.
+- Física e Química do médio: aulas novas.
+
+## Fluxo por unidade
+1. Escrever aulas em _ferramentas/idiomas/aulas/<lang>/<arquivo>.json (tema, codigo, resumo, pontos, prova, questoes[4], respostas[4]).
+2. Buscar vídeos no navegador (youtube.com, função ytsearch) e conferir com oEmbed + página watch; título original deve estar no idioma.
+3. TSV id<TAB>título → scratchpad/setv.py <lang> <json> <pagina.html> <tsv> (grava vídeos e a chave "aulas").
+4. python3 _ferramentas/idiomas/montar_idiomas.py, testar, commit, push.
+
+## Andamento
+(atualizar a cada unidade publicada)
