@@ -28,7 +28,8 @@
      "arquivo": "grade-9-unit-1.html",
      "titulo": "Unit 1 · Science Practices & Matter",
      "codigos": "HS-PS1-1 · HS-PS1-2 · HS-PS1-3 · HS-PS1-5 · HS-PS1-7",
-     "descricao": "How science works, atomic models, states of matter, the periodic table and chemical reactions."
+     "descricao": "How science works, atomic models, states of matter, the periodic table and chemical reactions.",
+     "aulas": "grade-9-unit-1.json"
     },
     {
      "ordem": 2,

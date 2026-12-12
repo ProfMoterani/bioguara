@@ -1,0 +1,626 @@
+[
+ {
+  "tema": "What Is Science?",
+  "codigo": "NGSS · Science & Engineering Practices",
+  "resumo": [
+   "**Science** is a way of building knowledge about the natural world through observation, investigation and **evidence**. Scientific ideas are not opinions: they are explanations that have been tested and that other people can check.",
+   "Scientific knowledge is **tentative**: it can change when new evidence appears. That is a strength, not a weakness. A classic example is the Hungarian doctor **Ignaz Semmelweis**. In the 1840s he noticed that many more mothers died in the hospital ward run by doctors than in the ward run by midwives. He proposed that doctors carried something from autopsies on their hands, required handwashing with a chlorine solution, and the death rate dropped sharply. The data changed medical practice, even though many doctors resisted at first.",
+   "A scientific investigation usually starts with a **question or problem**, proposes a **hypothesis**, collects **data** through tests or observations, and reaches a **conclusion based on evidence**.",
+   "Science and **technology** are related but different. Science tries to understand how the world works; technology (and engineering) applies that knowledge to solve practical problems, like a vaccine, a water filter or a smartphone."
+  ],
+  "pontos": [
+   "Science builds knowledge from observation, investigation and evidence.",
+   "Scientific ideas can be revised when new evidence appears.",
+   "An investigation moves from question to hypothesis, data and an evidence-based conclusion.",
+   "Semmelweis showed how data can change practice and save lives.",
+   "Technology applies scientific knowledge to solve problems."
+  ],
+  "prova": [
+   "NGSS-aligned state tests rarely ask you to define science. They describe a **phenomenon** (a hospital, a garden, a lab) and ask you to identify the question, the evidence and whether the conclusion is supported.",
+   "When you answer, use **claim – evidence – reasoning (CER)**: state your claim, point to the specific data that supports it, and explain why that data supports it. Watch for answer choices that sound right but are opinions or are not backed by the data given."
+  ],
+  "questoes": [
+   "What is science, and what does it rely on to produce knowledge?",
+   "What are the basic steps of a scientific investigation?",
+   "What does the story of Ignaz Semmelweis show about how science works?",
+   "What is the main difference between science and technology?"
+  ],
+  "respostas": [
+   "Science is a way of producing knowledge about the natural world. It relies on observation, investigation and evidence that can be tested and checked by others.",
+   "Ask a question or identify a problem, propose a hypothesis, collect data through tests or observations, analyze the data and reach a conclusion based on the evidence.",
+   "That data and testing can change accepted practices: comparing death rates and testing handwashing showed that it saved lives, even when many experts resisted the idea.",
+   "Science seeks to understand how the world works; technology applies scientific knowledge to solve practical problems."
+  ],
+  "video": "ba1YKP28RKY",
+  "video_titulo": "How Does Science Really Work? (Crash Course Scientific Thinking #3)"
+ },
+ {
+  "tema": "How Scientists Investigate",
+  "codigo": "NGSS · Planning and carrying out investigations",
+  "resumo": [
+   "For an explanation to be scientific it must be **testable** and **verifiable**: there must be a way to collect evidence that could support it or show it is wrong.",
+   "A typical investigation follows these steps: observe or identify a **problem**; write a **hypothesis**, a possible explanation that can be tested; design an **experiment** that changes one factor at a time (the **independent variable**) and measures the result (the **dependent variable**) while keeping everything else the same (**controlled variables**); **analyze** the data; and draw a **conclusion**.",
+   "A fair test usually includes a **control group**, which does not receive the change being tested, so the results can be compared. Repeating trials makes results more reliable.",
+   "Science is also **collective and ethical**. Results are shared, checked by other scientists (**peer review**) and repeated by other teams before they are accepted. Honest reporting of data, including results that do not support the hypothesis, is part of the process."
+  ],
+  "pontos": [
+   "Scientific explanations must be testable and verifiable.",
+   "A hypothesis is a possible explanation that can be tested.",
+   "A fair test changes one variable and controls the others.",
+   "Data must be analyzed before drawing a conclusion.",
+   "Peer review and repetition make science a collective effort."
+  ],
+  "prova": [
+   "Expect questions that describe an experiment and ask you to name the **independent, dependent and controlled variables**, or to say what is wrong with the design (for example, two factors changed at once, or no control group).",
+   "Another common task is to **propose an improvement** to an investigation: more trials, a larger sample, a control group or a way to measure more precisely. Justify the improvement by saying how it makes the evidence more reliable."
+  ],
+  "questoes": [
+   "What are the main steps of a scientific investigation?",
+   "What is a hypothesis?",
+   "Why must a scientific explanation be testable?",
+   "Why is science considered a collective effort?"
+  ],
+  "respostas": [
+   "Identify a problem, write a hypothesis, design and carry out an experiment, analyze the results and draw a conclusion based on the evidence.",
+   "A possible explanation for a problem or observation that can be tested with evidence.",
+   "Because only an explanation that can be tested can be supported or rejected by evidence; otherwise there is no way to check whether it is true.",
+   "Because results are shared, reviewed by other scientists and repeated by other teams before they are accepted, which makes conclusions more reliable."
+  ],
+  "video": "N6IAzlugWw0",
+  "video_titulo": "The scientific method (Khan Academy)"
+ },
+ {
+  "tema": "Finding Reliable Scientific Information",
+  "codigo": "NGSS · Obtaining, evaluating and communicating information",
+  "resumo": [
+   "Scientific information is produced with evidence, methods and review by experts. Knowing how to judge whether a source is reliable matters for real decisions, such as vaccination, food safety or medical treatments.",
+   "**Science misinformation** can mislead people, scare them or try to sell products that do not work. It often uses sensational headlines, emotional language and no clear source.",
+   "To evaluate a source, check **who wrote it**, the **institution** behind it, the **date**, whether it shows **data** and cites **studies**, and whether other reliable sources say the same. Professional fact-checkers use **lateral reading**: they open new tabs and look up what others say about the source before reading it closely.",
+   "An **argument from authority** is not enough. Even when a famous person or an expert claims something, ask for the evidence. In science, what counts is the data, not who is speaking."
+  ],
+  "pontos": [
+   "Reliable scientific information is based on evidence.",
+   "Misinformation can harm health and public decisions.",
+   "Check author, institution, date, data and cited studies.",
+   "Lateral reading: see what other sources say about a source.",
+   "Authority does not replace evidence."
+  ],
+  "prova": [
+   "Test items often show two short texts or headlines about the same topic and ask which one is more reliable and **why**. The best answer names concrete features: a cited study, an identified author, data, a recognized institution.",
+   "Be ready to explain why a claim like “a famous athlete says this supplement cures colds” is weak evidence, and what kind of evidence would be stronger (a controlled study with many participants)."
+  ],
+  "questoes": [
+   "Why is access to reliable scientific information important for society?",
+   "What is science misinformation, and why can it be dangerous?",
+   "Name two ways to check whether a piece of scientific information is reliable.",
+   "Why is an argument from authority not enough to prove that information is true?"
+  ],
+  "respostas": [
+   "Because people and governments use it to make decisions about health, the environment and technology; good information leads to better decisions.",
+   "It is false or misleading information presented as science. It can lead people to make harmful health decisions, cause fear or sell products that do not work.",
+   "Any two of: check the author and the institution, check the date, look for data and cited studies, compare with other reliable sources (lateral reading).",
+   "Because in science a claim must be supported by evidence; being famous or an expert does not make a statement true without data."
+  ],
+  "video": "Fm0MpfKIs5w",
+  "video_titulo": "Evaluating Sources & Fact Checking (Crash Course)"
+ },
+ {
+  "tema": "Misinformation and Climate Change",
+  "codigo": "NGSS · HS-ESS3-5 (evidence and claims)",
+  "resumo": [
+   "Not everything online is scientific or reliable. Climate change is one of the topics most targeted by misinformation, so it is a good case study.",
+   "Current **climate change** means long-lasting changes in Earth's climate, accelerated since the Industrial Revolution mainly by **burning fossil fuels**, **deforestation** and industrial activities, which add greenhouse gases such as carbon dioxide (CO₂) and methane to the atmosphere.",
+   "The evidence includes the rise in **global average temperature**, **sea-level rise**, shrinking **ice sheets and glaciers** and more frequent **extreme weather events**. Major scientific organizations, such as NASA, NOAA and the IPCC, agree that human activity is the main cause of recent warming.",
+   "Data, studies and recognized scientific institutions make a text more reliable. Headlines that promise a “secret the scientists are hiding” or that show no source should be checked before you believe or share them."
+  ],
+  "pontos": [
+   "Scientific information needs sources and evidence.",
+   "Current climate change is driven mainly by human activities.",
+   "Evidence: rising temperatures, sea-level rise, melting ice, extreme events.",
+   "There is a strong scientific consensus on the human role in warming.",
+   "Check sensational headlines without sources before sharing."
+  ],
+  "prova": [
+   "Expect a **graph** (for example, global temperature or CO₂ over time) and a claim to evaluate. Read the axes and units first, then decide whether the data supports, contradicts or does not address the claim.",
+   "In written responses, connect cause and effect explicitly: burning fossil fuels → more CO₂ → more heat trapped → higher average temperature. Mention at least one piece of evidence by name."
+  ],
+  "questoes": [
+   "According to science, what is the main cause of current climate change?",
+   "Name two pieces of scientific evidence that show Earth's climate is changing.",
+   "Why do scientific institutions and cited studies make a text more reliable?",
+   "Name two habits that help stop the spread of science misinformation."
+  ],
+  "respostas": [
+   "Human activities, mainly burning fossil fuels and deforestation, which increase greenhouse gases in the atmosphere.",
+   "Any two of: rising global average temperature, sea-level rise, melting ice sheets and glaciers, more extreme weather events.",
+   "Because their claims are based on data and methods that have been reviewed and can be checked by other scientists.",
+   "Any two of: check the source and author, look for data and studies, compare with reliable sources, avoid sharing sensational headlines without checking."
+  ],
+  "video": "hz6GULbowAk",
+  "video_titulo": "Why people fall for misinformation (TED-Ed)"
+ },
+ {
+  "tema": "Matter, Energy and the First Atomic Models",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "**Matter** is anything that has mass and takes up space. It is made of **atoms** and can exist as a solid, liquid, gas or plasma. **Energy** is the ability to cause change, such as light, heat or motion; it has no mass and does not take up space.",
+   "In ancient Greece, some philosophers thought everything was made of water, earth, air and fire. **Leucippus and Democritus** proposed instead that matter was made of tiny particles that could not be divided, which they called **atoms** (from the Greek for “uncuttable”). This was an idea, not yet tested by experiments.",
+   "In the early 1800s, **John Dalton** proposed the first scientific atomic model, based on experiments with gases and on the masses of substances that react. For Dalton, atoms were tiny solid spheres that could not be divided or destroyed, and atoms of the same element were identical.",
+   "Dalton also explained chemical reactions: atoms are not created or destroyed, they only **rearrange** to form new substances. This idea is still at the heart of chemistry today."
+  ],
+  "pontos": [
+   "Matter has mass and takes up space; energy causes change.",
+   "Democritus proposed indivisible particles called atoms.",
+   "Dalton's model: solid, indivisible spheres; same element, same atoms.",
+   "In chemical reactions, atoms rearrange; they are not created or destroyed."
+  ],
+  "prova": [
+   "Questions on atomic models usually give you a **description or a drawing** and ask which scientist or which model it matches, or what evidence led to the next model.",
+   "Remember that a model is a **representation** that explains the evidence available at the time. A test may ask what Dalton's model could not explain (for example, electric charge), which sets up the next lesson."
+  ],
+  "questoes": [
+   "What is matter, and what are its main states?",
+   "What was the main idea of the ancient Greek atomists about matter?",
+   "How did John Dalton describe the atom in his model?",
+   "According to Dalton, what happens to atoms during a chemical reaction?"
+  ],
+  "respostas": [
+   "Matter is anything that has mass and takes up space. Its main states are solid, liquid and gas; plasma is a fourth state.",
+   "That matter is made of tiny particles that cannot be divided, called atoms.",
+   "As tiny solid spheres that cannot be divided or destroyed, with all atoms of the same element being identical.",
+   "The atoms are not created or destroyed; they rearrange to form new substances."
+  ],
+  "video": "xazQRcSCRaY",
+  "video_titulo": "The 2,400-year search for the atom (TED-Ed)"
+ },
+ {
+  "tema": "How the Atomic Model Changed",
+  "codigo": "HS-PS1-1 · HS-PS1-8",
+  "resumo": [
+   "Scientific models change when new discoveries, instruments and experiments appear. The atomic model is a clear example.",
+   "In 1897 **J. J. Thomson** discovered the **electron**, a negatively charged particle much smaller than an atom. So atoms could be divided. His model is known as the “plum pudding”: a positive sphere with electrons scattered inside it.",
+   "In 1911 **Ernest Rutherford** fired alpha particles at a thin sheet of gold. Most passed straight through, but a few bounced back. He concluded that the atom is mostly **empty space**, with a tiny, dense, positive **nucleus** at the center and electrons around it.",
+   "**Niels Bohr** then proposed that electrons move only in specific **energy levels** (orbits). When an electron jumps to a higher level it absorbs energy; when it falls back it releases energy as **light** of a specific color. This explains the colors of fireworks and neon signs."
+  ],
+  "pontos": [
+   "Atomic models change when new evidence appears.",
+   "Thomson discovered the electron (plum pudding model).",
+   "Rutherford's gold foil experiment revealed a small, positive nucleus.",
+   "Bohr: electrons occupy energy levels and emit light when they drop to lower levels."
+  ],
+  "prova": [
+   "A frequent item describes the **gold foil experiment** and asks what conclusion follows from each result: most particles passing through (mostly empty space) and a few bouncing back (a small, dense, positive nucleus).",
+   "You may also see a **flame test** or emission spectrum: explain that each element emits specific colors because its electrons release specific amounts of energy when they return to lower levels."
+  ],
+  "questoes": [
+   "Why have atomic models changed over time?",
+   "What was Thomson's main discovery about the atom?",
+   "What did Rutherford discover about the structure of the atom?",
+   "What did Bohr's model explain about electrons?"
+  ],
+  "respostas": [
+   "Because new experiments and instruments produced evidence that earlier models could not explain.",
+   "He discovered the electron, a negatively charged particle, showing that the atom can be divided.",
+   "That the atom is mostly empty space, with a tiny, dense, positively charged nucleus at the center.",
+   "That electrons move in specific energy levels and release energy as light when they return to a lower level."
+  ],
+  "video": "-4Us5PTb4J8",
+  "video_titulo": "History of the Atom: Dalton, Thomson, Rutherford and Bohr (Socratica)"
+ },
+ {
+  "tema": "States of Matter and Phase Changes",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "Matter is made of atoms and molecules. How these particles are arranged and how much **energy** they have determine the **state** of matter.",
+   "In a **solid**, particles are packed close together and only vibrate, so solids have a fixed shape and volume. In a **liquid**, particles are close but slide past each other, so liquids have a fixed volume but take the shape of their container. In a **gas**, particles are far apart and move fast, with no fixed shape or volume. **Plasma** is a very high-energy gas with charged particles, found in stars and lightning.",
+   "**Phase changes** happen when particles gain or lose energy: **melting** (solid → liquid), **vaporization** (liquid → gas), **condensation** (gas → liquid), **freezing** (liquid → solid), **sublimation** (solid → gas, like dry ice) and **deposition** (gas → solid, like frost).",
+   "A foggy bathroom mirror after a hot shower is condensation: water vapor loses energy when it touches the cold glass and turns back into tiny liquid droplets."
+  ],
+  "pontos": [
+   "States of matter depend on particle energy and arrangement.",
+   "Solids: fixed shape and volume; particles vibrate in place.",
+   "Liquids: fixed volume, variable shape.",
+   "Gases: particles far apart, no fixed shape or volume.",
+   "Phase changes happen when particles gain or lose energy."
+  ],
+  "prova": [
+   "Test items often show **particle diagrams** and ask you to identify the state or the phase change between two diagrams. Look at spacing and arrangement of the particles.",
+   "For explanations, always link the change to **energy transfer**: melting and vaporization need energy added; freezing and condensation release energy to the surroundings."
+  ],
+  "questoes": [
+   "What are the main states of matter, and how are particles arranged in each?",
+   "What happens to particles when matter gains or loses energy?",
+   "What is the difference between melting, vaporization and freezing?",
+   "Why does a bathroom mirror fog up after a hot shower?"
+  ],
+  "respostas": [
+   "Solid: particles close together and vibrating in place. Liquid: particles close but sliding past each other. Gas: particles far apart and moving fast.",
+   "When they gain energy they move faster and spread apart, which can cause melting or vaporization; when they lose energy they slow down and come closer, which can cause condensation or freezing.",
+   "Melting is solid to liquid, vaporization is liquid to gas and freezing is liquid to solid.",
+   "Water vapor from the shower loses energy when it touches the cold mirror and condenses into tiny droplets of liquid water."
+  ],
+  "video": "Aeddl02frBE",
+  "video_titulo": "Phase changes (Khan Academy)"
+ },
+ {
+  "tema": "Melting Point and Boiling Point",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "The **melting point** is the temperature at which a substance changes from solid to liquid. Pure water melts at 0 °C (32 °F). The **boiling point** is the temperature at which a liquid turns into gas throughout the liquid. Pure water boils at 100 °C (212 °F) at sea level.",
+   "Below its melting point a substance is solid; between melting and boiling points it is liquid; above its boiling point it is a gas. Because each pure substance has its own values, melting and boiling points help **identify substances**.",
+   "**Pure substances** melt and boil at a **constant temperature**: on a heating curve, the temperature stays flat (a plateau) while the phase change happens, because the energy is used to break attractions between particles. **Mixtures** change state over a **range** of temperatures.",
+   "Some special mixtures behave partly like pure substances: **eutectic** mixtures (like some solders) melt at a constant temperature, and **azeotropic** mixtures (like 95% ethanol and water) boil at a constant temperature."
+  ],
+  "pontos": [
+   "Melting point: solid to liquid; boiling point: liquid to gas.",
+   "Pure substances have fixed melting and boiling points.",
+   "Heating curves of pure substances show flat plateaus during phase changes.",
+   "Mixtures change state over a range of temperatures.",
+   "Melting and boiling points help identify substances."
+  ],
+  "prova": [
+   "The classic item is a **heating curve**: identify the plateaus, say what is happening at each one and decide whether the sample is pure or a mixture.",
+   "Another common item gives a table of melting and boiling points and asks for the **state of each substance** at a given temperature. Compare the temperature with both values before you answer."
+  ],
+  "questoes": [
+   "What is the melting point, and what happens to particles during melting?",
+   "What is the boiling point, and how is it related to the energy of particles?",
+   "How do pure substances and mixtures differ during melting and boiling?",
+   "How do eutectic and azeotropic mixtures behave during a phase change?"
+  ],
+  "respostas": [
+   "The temperature at which a solid becomes a liquid; the particles gain energy and start moving more freely past each other.",
+   "The temperature at which a liquid becomes a gas; the particles gain enough energy to separate from each other and form vapor.",
+   "Pure substances melt and boil at a constant temperature; mixtures change state over a range of temperatures.",
+   "Eutectic mixtures melt at a constant temperature, and azeotropic mixtures boil at a constant temperature, even though they are mixtures."
+  ],
+  "video": "AW8v2Fx0Y8c",
+  "video_titulo": "Boiling point and melting point (MooMooMath and Science)"
+ },
+ {
+  "tema": "Lab: PhET States of Matter Simulation",
+  "codigo": "HS-PS1-3 · HS-PS3-2",
+  "resumo": [
+   "The free **PhET States of Matter** simulation (University of Colorado Boulder) shows molecules as moving particles, so you can see what happens at a scale too small to observe directly.",
+   "In the simulation, particles in a **solid** stay close and vibrate; in a **liquid** they stay close but move around; in a **gas** they spread out and move fast. Adding heat makes particles move faster; removing heat slows them down.",
+   "When you push the lid down and **reduce the volume** of a gas, the **pressure** rises, because particles collide with the walls more often. Raising the temperature at the same volume also raises the pressure.",
+   "Different substances (neon, argon, oxygen, water) melt and boil at different temperatures because their particles attract each other with different strengths. Stronger attractions mean higher melting and boiling points."
+  ],
+  "pontos": [
+   "Simulations help visualize events at the particle level.",
+   "Higher temperature means faster-moving particles.",
+   "Smaller volume means more collisions and higher pressure.",
+   "Stronger attractions between particles mean higher melting and boiling points."
+  ],
+  "prova": [
+   "Simulation-based items show screenshots or data tables from a simulation and ask you to **predict** what happens if one variable changes (temperature, volume or number of particles).",
+   "When you explain, describe what the **particles** are doing, not just the result: “pressure increases because particles hit the walls more often” is a complete explanation; “pressure increases” is not."
+  ],
+  "questoes": [
+   "How do molecules behave in solids, liquids and gases?",
+   "How do pure substances and mixtures differ in their melting and boiling temperatures?",
+   "What happens to pressure and particle motion when the volume of a gas decreases?",
+   "Why do different substances have different melting and boiling points?"
+  ],
+  "respostas": [
+   "In solids they stay close and vibrate; in liquids they stay close but move around each other; in gases they are far apart and move fast.",
+   "Pure substances have fixed melting and boiling points; mixtures change state over a range of temperatures.",
+   "The pressure increases because the particles collide with the walls more often; their speed stays the same if the temperature does not change.",
+   "Because their particles attract each other with different strengths; stronger attractions require more energy to separate the particles."
+  ],
+  "video": "D9lcuSkKq_Q",
+  "video_titulo": "States of Matter PhET Simulation (funsciencedemos)"
+ },
+ {
+  "tema": "The Periodic Table and the Structure of the Atom",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "The **periodic table** organizes the chemical elements mainly by increasing **atomic number**.",
+   "An atom has a **nucleus**, made of **protons** (positive) and **neutrons** (no charge), and an outer region where the **electrons** (negative) are found in energy levels, or shells.",
+   "The **atomic number (Z)** is the number of protons in the nucleus, and it identifies the element: every atom with 6 protons is carbon. The **mass number (A)** is the number of protons plus neutrons. In a neutral atom, the number of electrons equals the number of protons.",
+   "**Isotopes** are atoms of the same element (same Z) with different numbers of neutrons, so they have different masses. Carbon-12 and carbon-14 are isotopes of carbon. The rows of the periodic table are **periods** and the columns are **groups** (families), which gather elements with similar properties."
+  ],
+  "pontos": [
+   "The atomic number (Z) is the number of protons and identifies the element.",
+   "Mass number (A) = protons + neutrons.",
+   "Isotopes have the same Z but different numbers of neutrons.",
+   "Rows are periods; columns are groups with similar properties."
+  ],
+  "prova": [
+   "Be ready to read an element box from the periodic table and find the **number of protons, neutrons and electrons**. Neutrons = A − Z.",
+   "Items aligned with HS-PS1-1 ask you to use the table as a **model**: predict that elements in the same group behave alike because their atoms have the same number of outer electrons."
+  ],
+  "questoes": [
+   "Which particle determines the atomic number (Z) of an element?",
+   "How do we calculate the mass number (A) of an atom?",
+   "What are isotopes, and why do they have different masses?",
+   "How is the periodic table organized, and what are periods and groups?"
+  ],
+  "respostas": [
+   "The proton: Z is the number of protons in the nucleus.",
+   "By adding the number of protons and the number of neutrons in the nucleus.",
+   "Atoms of the same element (same number of protons) with different numbers of neutrons; the extra or missing neutrons change their mass.",
+   "By increasing atomic number. Periods are the horizontal rows and groups (families) are the vertical columns of elements with similar properties."
+  ],
+  "video": "0RRVV4Diomg",
+  "video_titulo": "The Periodic Table (Crash Course Chemistry #4)"
+ },
+ {
+  "tema": "Groups and Trends in the Periodic Table",
+  "codigo": "HS-PS1-1 · HS-PS1-2",
+  "resumo": [
+   "**Groups** are the columns of the periodic table. Elements in the same group have the same number of electrons in their outer shell (**valence electrons**), so they have similar chemical properties. For example, the alkali metals (group 1) all react strongly with water.",
+   "**Periods** are the rows, and the period number tells how many electron shells the atom has. **Hydrogen** is a special case: it sits in group 1 but is a nonmetal gas.",
+   "**Metals** (most of the table, on the left and center) are shiny, conduct heat and electricity well and are usually solid. **Nonmetals** (upper right) are poor conductors and can be solids or gases. The **noble gases** (group 18) have full outer shells and almost never react.",
+   "**Metallic character**, the tendency to lose electrons and form positive ions, increases **down a group** and decreases **from left to right** across a period. That is why cesium and francium are the most reactive metals and fluorine is the most reactive nonmetal."
+  ],
+  "pontos": [
+   "Groups are columns; periods are rows.",
+   "Same group means same number of valence electrons and similar properties.",
+   "Metals conduct heat and electricity; nonmetals are poor conductors.",
+   "Noble gases have full outer shells and rarely react.",
+   "Metallic character increases down a group and decreases left to right."
+  ],
+  "prova": [
+   "Trend questions give you the positions of two or three elements and ask which is **more reactive**, which loses electrons more easily or which has more shells. Locate them on the table first, then apply the trend.",
+   "For HS-PS1-2, you may be asked to **predict a product** of a simple reaction using the table: sodium (group 1) and chlorine (group 17) combine one to one, forming NaCl."
+  ],
+  "questoes": [
+   "What does the atomic number (Z) tell us about an element?",
+   "What is the difference between groups and periods in the periodic table?",
+   "What is metallic character, and how does it change across the periodic table?",
+   "Why do elements in the same group have similar chemical properties?"
+  ],
+  "respostas": [
+   "The number of protons in the nucleus of its atoms, which identifies the element.",
+   "Groups are columns of elements with similar properties; periods are rows, and the period number gives the number of electron shells.",
+   "It is the tendency of an atom to lose electrons and form positive ions. It increases down a group and decreases from left to right across a period.",
+   "Because they have the same number of valence electrons, which are the electrons involved in chemical reactions."
+  ],
+  "video": "hePb00CqvP0",
+  "video_titulo": "The Periodic Table: Atomic Radius, Ionization Energy, and Electronegativity (Professor Dave Explains)"
+ },
+ {
+  "tema": "Chemical Bonds: Ionic and Covalent",
+  "codigo": "HS-PS1-1 · HS-PS1-3",
+  "resumo": [
+   "Atoms bond to become more **stable**, usually by reaching a full outer shell of electrons, like the noble gases (the **octet rule**: eight outer electrons for most atoms).",
+   "In an **ionic bond**, a metal **transfers** electrons to a nonmetal. The metal becomes a positive ion (cation) and the nonmetal a negative ion (anion), and the opposite charges attract. Table salt, NaCl, is ionic: sodium gives one electron to chlorine. Ionic compounds form crystals, have high melting points and conduct electricity when dissolved in water.",
+   "In a **covalent bond**, two nonmetals **share** pairs of electrons. Water (H₂O), carbon dioxide (CO₂) and oxygen gas (O₂) are covalent. Covalent substances often have lower melting and boiling points and do not conduct electricity.",
+   "In **metals**, outer electrons move freely among the atoms (a “sea of electrons”), which explains why metals conduct electricity and can be shaped into wires and sheets."
+  ],
+  "pontos": [
+   "Atoms bond to reach a stable, full outer shell.",
+   "Ionic bond: electrons transferred from metal to nonmetal; ions attract.",
+   "Covalent bond: nonmetals share pairs of electrons.",
+   "Ionic compounds have high melting points and conduct when dissolved.",
+   "Metallic bonding explains why metals conduct electricity."
+  ],
+  "prova": [
+   "HS-PS1-3 items give you **bulk properties** (melting point, conductivity, solubility) of unknown substances and ask you to infer the type of bonding or the strength of attractions between particles.",
+   "Practice the reasoning: high melting point and conducts when dissolved → ionic; low melting point and does not conduct → covalent (molecular); conducts as a solid → metallic."
+  ],
+  "questoes": [
+   "Why do atoms form chemical bonds?",
+   "How is an ionic bond formed? Give an example.",
+   "How is a covalent bond different from an ionic bond?",
+   "A white solid melts at 801 °C and conducts electricity when dissolved in water. What type of bond does it most likely have? Explain."
+  ],
+  "respostas": [
+   "To become more stable, usually by completing their outer electron shell.",
+   "A metal transfers electrons to a nonmetal, forming positive and negative ions that attract each other. Example: sodium chloride (NaCl).",
+   "In a covalent bond, nonmetal atoms share pairs of electrons instead of transferring them, so no ions are formed.",
+   "Ionic: a high melting point and electrical conduction in solution are typical of ionic compounds, whose ions become free to move when dissolved."
+  ],
+  "video": "PoQjsnQmxok",
+  "video_titulo": "The Chemical Bond: Covalent vs. Ionic (Professor Dave Explains)"
+ },
+ {
+  "tema": "Elements, Compounds and Mixtures",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "A **pure substance** has a fixed composition and definite properties. Pure substances can be **elements** or **compounds**.",
+   "An **element** (in chemistry, also called a simple substance) is made of atoms of only one element, such as oxygen gas (O₂), nitrogen gas (N₂) or iron (Fe). A **compound** is made of atoms of two or more different elements chemically bonded, such as water (H₂O), carbon dioxide (CO₂) and sodium chloride (NaCl).",
+   "**Allotropes** are different forms of the same element: oxygen (O₂) and ozone (O₃), or carbon as graphite, diamond and graphene. They are made of the same atoms arranged differently, so their properties are very different.",
+   "A **mixture** is a physical combination of two or more substances without a chemical reaction. Each component keeps its own properties, and mixtures can be separated by physical methods such as filtering, evaporation or distillation."
+  ],
+  "pontos": [
+   "Elements contain one kind of atom; compounds contain two or more elements bonded together.",
+   "Allotropes are different forms of the same element (O₂ and O₃; graphite and diamond).",
+   "Mixtures combine substances without a chemical reaction.",
+   "In mixtures, each component keeps its properties and can be separated physically."
+  ],
+  "prova": [
+   "Particle diagram items are very common: you see circles of different colors and must classify each box as an element, a compound or a mixture. Same-color particles bonded together = element; different colors bonded together = compound; separate kinds of particles in the same box = mixture.",
+   "Also practice choosing a **separation method** for a mixture and justifying it with a property (particle size, boiling point, solubility)."
+  ],
+  "questoes": [
+   "What is the difference between an element and a compound?",
+   "What are allotropes? Give an example.",
+   "What characterizes a mixture?",
+   "Why do substances keep their properties in a mixture?"
+  ],
+  "respostas": [
+   "An element is made of atoms of only one element; a compound is made of atoms of two or more different elements chemically bonded.",
+   "Different forms of the same element, with atoms arranged differently. Examples: O₂ and O₃, or graphite and diamond (carbon).",
+   "Two or more substances combined physically, without a chemical reaction, that can be separated by physical methods.",
+   "Because no chemical reaction happens: the particles of each substance stay the same, so each keeps its own properties."
+  ],
+  "video": "dggHWvFJ8Xs",
+  "video_titulo": "Types of Matter: Elements, Compounds, and Mixtures (Professor Dave Explains)"
+ },
+ {
+  "tema": "Chemical Reactions: Reactants and Products",
+  "codigo": "HS-PS1-2 · HS-PS1-7",
+  "resumo": [
+   "Matter can go through **physical changes** or **chemical changes**. In a physical change the substance stays the same; only its state, shape or size changes, as when ice melts or glass breaks.",
+   "In a **chemical change**, also called a **chemical reaction**, new substances are formed. Frying an egg, iron rusting and wood burning are examples.",
+   "Signs that a reaction may have happened include a **color change**, **light** given off, **energy released or absorbed** (temperature change), **gas bubbles**, a **precipitate** (a solid forming in a liquid) or a new smell.",
+   "In a reaction, the **reactants** are the starting substances and the **products** are the new substances formed. A **chemical equation** shows this with formulas and an arrow: 2 H₂ + O₂ → 2 H₂O."
+  ],
+  "pontos": [
+   "Physical changes do not form new substances.",
+   "Chemical changes (reactions) form new substances.",
+   "Signs of a reaction: color change, light, temperature change, gas, precipitate.",
+   "Reactants are the starting substances; products are the new ones.",
+   "A chemical equation represents a reaction with formulas."
+  ],
+  "prova": [
+   "Items often describe several everyday events and ask which ones are chemical changes. Decide by asking: **was a new substance formed?** A change of state alone is physical.",
+   "You may also be asked to **identify reactants and products** in an equation or to read the coefficients: in 2 H₂ + O₂ → 2 H₂O, two molecules of hydrogen react with one of oxygen to form two of water."
+  ],
+  "questoes": [
+   "What is the difference between a physical change and a chemical change?",
+   "What are reactants and products in a chemical reaction?",
+   "Name two signs that a chemical reaction has happened.",
+   "What is a chemical equation used for?"
+  ],
+  "respostas": [
+   "In a physical change the substance stays the same (only state, shape or size change); in a chemical change new substances are formed.",
+   "Reactants are the substances present at the start; products are the new substances formed by the reaction.",
+   "Any two of: color change, light given off, temperature change, gas bubbles, a precipitate forming, a new smell.",
+   "To represent a chemical reaction, showing the reactants, the products and their proportions with chemical formulas."
+  ],
+  "video": "a9RJZqG9qJo",
+  "video_titulo": "Chemical reactions (Khan Academy)"
+ },
+ {
+  "tema": "Conservation of Mass",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "The **law of conservation of mass**, established by **Antoine Lavoisier** in the 1700s, states that the total mass of the reactants equals the total mass of the products. Matter is not created or destroyed in a chemical reaction; atoms are only rearranged.",
+   "To see this law, we need to distinguish **open** and **closed systems**. An open system exchanges matter with its surroundings: when paper burns in the open, gases escape and the ash weighs less than the paper. A closed system does not exchange matter, like a sealed bottle.",
+   "In a closed system the mass is always conserved: if a reaction starts with 10 g of reactants, it ends with 10 g of products.",
+   "This law is why chemical equations must be **balanced**: the number of atoms of each element must be the same on both sides. It also lets engineers calculate exactly how much raw material a process needs, reducing waste and pollution."
+  ],
+  "pontos": [
+   "Total mass of reactants = total mass of products.",
+   "Atoms are rearranged, not created or destroyed.",
+   "Open systems exchange matter with the surroundings; closed systems do not.",
+   "In a closed system, total mass stays the same.",
+   "Balanced equations have the same number of each atom on both sides."
+  ],
+  "prova": [
+   "HS-PS1-7 asks you to use **mathematical representations** to show that atoms and mass are conserved. Practice counting atoms on each side of an equation and calculating a missing mass.",
+   "A classic item: baking soda and vinegar react in an open cup and the scale shows less mass afterward. Explain that a gas (CO₂) escaped; in a sealed container, the mass would stay the same."
+  ],
+  "questoes": [
+   "In your own words, what does the law of conservation of mass state?",
+   "What is the difference between an open system and a closed system? Give an example of each.",
+   "Why does the mass sometimes seem to change during a chemical reaction?",
+   "A reaction starts with 25 g of reactants in a sealed container. What is the total mass of the products? Explain."
+  ],
+  "respostas": [
+   "In a chemical reaction the total mass of the reactants equals the total mass of the products, because atoms are only rearranged.",
+   "An open system exchanges matter with the surroundings (paper burning in the open air); a closed system does not (a reaction in a sealed bottle).",
+   "Because in an open system a gas can escape to the air or enter from it, so the scale measures only part of the matter.",
+   "25 g, because in a closed system no matter enters or leaves and the total mass is conserved."
+  ],
+  "video": "2S6e11NBwiw",
+  "video_titulo": "The law of conservation of mass (TED-Ed)"
+ },
+ {
+  "tema": "The Law of Definite Proportions",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "The **law of definite proportions** (or constant composition), proposed by **Joseph Proust** around 1800, states that a given compound always contains its elements in the **same proportion by mass**, no matter how much of it there is or where it came from.",
+   "Water from a glacier or from a lab always has 1 g of hydrogen for every 8 g of oxygen. If you want to make twice as much water, you need twice as much of each element.",
+   "A cooking recipe helps: to bake more cookies, you increase every ingredient in the same proportion. In chemistry, if the proportion changes, you may get a **different substance**: H₂O is water, but H₂O₂ is hydrogen peroxide.",
+   "This law is essential in making **medicines** and materials, because it guarantees that a product always has the same composition and the same properties."
+  ],
+  "pontos": [
+   "A compound always contains its elements in a fixed mass ratio.",
+   "The amount can change, but the proportion stays the same.",
+   "Changing the proportion can form a different substance.",
+   "Proust's law makes it possible to produce materials with consistent composition."
+  ],
+  "prova": [
+   "Proportion problems are common: if 8 g of A react with 4 g of B, how much B reacts with 16 g of A? Set up the ratio (8 : 4 = 16 : x) and solve.",
+   "Combine this with conservation of mass: the mass of product equals the sum of the masses that actually react. Any extra reactant is left over."
+  ],
+  "questoes": [
+   "In your own words, what does the law of definite proportions state?",
+   "Why does a cooking recipe help explain this law?",
+   "What can happen if the proportion of reactants changes?",
+   "In a reaction, 8 g of one substance react with 4 g of another. If we use 16 g of the first, how much of the second is needed? Explain."
+  ],
+  "respostas": [
+   "That a compound always contains its elements in the same proportion by mass, whatever the amount.",
+   "Because to make more of a recipe you must increase all the ingredients in the same proportion, just as reactants combine in a fixed ratio.",
+   "A different substance may form (for example, H₂O₂ instead of H₂O), or part of a reactant may be left over.",
+   "8 g, because the first quantity doubled (8 g → 16 g), so the second must also double to keep the same 2 : 1 ratio."
+  ],
+  "video": "IKbOoCrXXIk",
+  "video_titulo": "Law of definite proportions (Khan Academy)"
+ },
+ {
+  "tema": "Reaction Rates",
+  "codigo": "HS-PS1-5",
+  "resumo": [
+   "The **reaction rate** is how fast reactants turn into products. Some reactions are very fast (an explosion), others very slow (iron rusting).",
+   "Reactions happen when particles **collide** with enough energy and in the right orientation (**collision theory**). Anything that increases the number of effective collisions speeds up the reaction.",
+   "Four main factors affect the rate: higher **temperature** (particles move faster and collide harder); higher **concentration** (more particles in the same space); greater **surface area** (powdered sugar dissolves and reacts faster than a sugar cube); and a **catalyst**, a substance that speeds up a reaction without being used up, like the enzymes in your body.",
+   "Everyday examples: food lasts longer in the refrigerator because low temperature slows the reactions that spoil it, and a car's catalytic converter speeds up reactions that turn harmful exhaust gases into less harmful ones."
+  ],
+  "pontos": [
+   "Reaction rate is how fast reactants become products.",
+   "Reactions need effective collisions between particles.",
+   "Higher temperature and concentration increase the rate.",
+   "Greater surface area increases the rate.",
+   "Catalysts speed up reactions without being used up."
+  ],
+  "prova": [
+   "HS-PS1-5 asks you to **explain** rate changes using particles: always say how the change affects the **number or energy of collisions**.",
+   "Expect a graph of product formed over time for two conditions (for example, 20 °C and 40 °C). The steeper curve is the faster reaction; explain it with collisions."
+  ],
+  "questoes": [
+   "What is the rate of a chemical reaction?",
+   "According to collision theory, what is needed for a reaction to happen?",
+   "Why does a powdered tablet dissolve and react faster in water than a whole tablet?",
+   "Why does food last longer in the refrigerator?"
+  ],
+  "respostas": [
+   "How fast the reactants are converted into products.",
+   "Particles must collide with enough energy and in the right orientation.",
+   "Because powder has a much greater surface area, so more particles are exposed and there are more collisions with water.",
+   "Because the low temperature slows the particles and the reactions that spoil food, including those caused by microorganisms."
+  ],
+  "video": "jd6U5nQcqKc",
+  "video_titulo": "Factors Affecting Rate of Reaction + Collision Theory (GetToKnowScience)"
+ },
+ {
+  "tema": "Lab: Chemical Reactions and Limiting Reactants",
+  "codigo": "HS-PS1-7 · HS-ETS1-2",
+  "resumo": [
+   "In this lab lesson you observe reactions and the **mass laws**: Lavoisier's **conservation of mass** and Proust's **definite proportions**.",
+   "If you mix baking soda and vinegar in an open cup on a scale, the mass seems to drop: carbon dioxide gas escapes. In a sealed bag or a bottle with a balloon over the opening, the mass stays the same.",
+   "The PhET simulation **Reactants, Products and Leftovers** uses sandwiches as a model: bread and cheese are the reactants and the sandwich is the product. You can only make as many sandwiches as the ingredient that runs out first allows. That ingredient is the **limiting reactant**; what is left over is the **excess reactant**.",
+   "A **balanced equation** keeps the same number of atoms of each element before and after the reaction, which is conservation of mass written in symbols."
+  ],
+  "pontos": [
+   "Reactions follow the mass laws.",
+   "In open systems, gases can escape and the mass seems to drop.",
+   "The limiting reactant determines how much product forms.",
+   "Excess reactant is what is left over.",
+   "Balanced equations conserve atoms."
+  ],
+  "prova": [
+   "Lab-based items describe a procedure and a result (for example, a lower final mass) and ask for an **explanation** and an **improvement**: seal the container to trap the gas.",
+   "For limiting reactants, list what each reactant could make on its own; the smaller amount is the limit. Then the product amount, and the leftovers, follow from the ratio."
+  ],
+  "questoes": [
+   "Explain how the law of conservation of mass applies to chemical reactions.",
+   "Why does the mass sometimes seem to decrease during a reaction?",
+   "What is a limiting reactant, and how does it affect the amount of product?",
+   "What can happen if the reactants are not in the correct proportions? Explain."
+  ],
+  "respostas": [
+   "The total mass of the reactants equals the total mass of the products, because atoms are only rearranged during the reaction.",
+   "Because in an open container a gas produced by the reaction escapes into the air, so its mass is not measured.",
+   "It is the reactant that runs out first; it limits the amount of product that can form.",
+   "One reactant is used up first and the other is left over in excess, so less product forms than the excess reactant would allow."
+  ],
+  "video": "dodsvTfqWNc",
+  "video_titulo": "Limiting Reagents and Percent Yield (Professor Dave Explains)"
+ }
+]
