@@ -1,17 +1,17 @@
 {
  "cursos": [
   {
-   "arquivo": "grade-9.html",
-   "menu": "Grade 9",
-   "titulo": "Grade 9 Integrated Science",
-   "icone": "🧪",
+   "arquivo": "physical-science.html",
+   "menu": "Physical Science",
+   "titulo": "Physical Science",
+   "icone": "⚗️",
    "pt": "9ano-ciencias.html",
-   "disciplina": "Integrated Science",
-   "chamada": "Matter, waves, forces, cells, heredity, evolution and sustainability in five NGSS units.",
-   "intro": "**Grade 9 Integrated Science.** Five units aligned with the NGSS high school performance expectations, following the US K-12 science progression. Each lesson has a summary, key points, assessment prep, questions and a video.",
-   "descricao_meta": "Grade 9 integrated science lessons aligned with NGSS: matter, waves, forces and space, cells and heredity, evolution and sustainability.",
+   "disciplina": "Physical Science",
+   "chamada": "High school chemistry and physics in one course, usually taken in **9th grade**: matter, forces, waves and space.",
+   "intro": "**Physical Science · High School.** A one-year course usually taken in 9th grade (freshman year), aligned with the NGSS high school performance expectations in physical science and space science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "High school Physical Science lessons aligned with NGSS: matter and chemical reactions, forces and motion, waves and space systems.",
    "grupo_rotulo": "Unit",
-   "grupos_nome": "Units of Grade 9",
+   "grupos_nome": "Units of Physical Science",
    "secoes": [
     {
      "id": "units",
@@ -25,51 +25,106 @@
      "secao": "units",
      "chip": "Unit 1",
      "icone": "⚗️",
-     "arquivo": "grade-9-unit-1.html",
+     "arquivo": "physical-science-unit-1.html",
      "titulo": "Unit 1 · Science Practices & Matter",
      "codigos": "HS-PS1-1 · HS-PS1-2 · HS-PS1-3 · HS-PS1-5 · HS-PS1-7",
      "descricao": "How science works, atomic models, states of matter, the periodic table and chemical reactions.",
-     "aulas": "grade-9-unit-1.json"
+     "aulas": "physical-science-unit-1.json"
     },
     {
      "ordem": 2,
      "secao": "units",
      "chip": "Unit 2",
-     "icone": "🌊",
-     "arquivo": "grade-9-unit-2.html",
-     "titulo": "Unit 2 · Waves & Electromagnetic Radiation",
-     "codigos": "HS-PS4-1 · HS-PS4-2 · HS-PS4-3 · HS-PS4-4 · HS-PS4-5",
-     "descricao": "Mechanical and electromagnetic waves, sound, light and color, radiation and health, and how waves carry information."
+     "icone": "🚀",
+     "arquivo": "physical-science-unit-2.html",
+     "titulo": "Unit 2 · Forces & Motion",
+     "codigos": "HS-PS2-1 · HS-PS2-2 · HS-PS2-3 · HS-PS2-4",
+     "descricao": "Motion, Newton's laws, momentum and collisions, and gravity."
     },
     {
      "ordem": 3,
      "secao": "units",
      "chip": "Unit 3",
-     "icone": "🚀",
-     "arquivo": "grade-9-unit-3.html",
-     "titulo": "Unit 3 · Motion, Forces & the Universe",
-     "codigos": "HS-PS2-1 · HS-PS2-2 · HS-PS2-3 · HS-PS2-4 · HS-ESS1-1 to ESS1-4",
-     "descricao": "Motion, Newton's laws, momentum, gravity, the solar system, stars and evidence for the Big Bang."
+     "icone": "🌊",
+     "arquivo": "physical-science-unit-3.html",
+     "titulo": "Unit 3 · Waves & Electromagnetic Radiation",
+     "codigos": "HS-PS4-1 · HS-PS4-2 · HS-PS4-3 · HS-PS4-4 · HS-PS4-5",
+     "descricao": "Mechanical and electromagnetic waves, sound, light and color, radiation and health, and how waves carry information."
     },
     {
      "ordem": 4,
      "secao": "units",
      "chip": "Unit 4",
-     "icone": "🧬",
-     "arquivo": "grade-9-unit-4.html",
-     "titulo": "Unit 4 · Cells, Heredity & Biotechnology",
-     "codigos": "HS-LS1-1 · HS-LS1-4 · HS-LS3-1 · HS-LS3-2 · HS-LS3-3 · HS-ETS1",
-     "descricao": "Cells, DNA and proteins, mitosis and meiosis, Mendelian genetics, pedigrees and biotechnology."
+     "icone": "🔭",
+     "arquivo": "physical-science-unit-4.html",
+     "titulo": "Unit 4 · Space Systems",
+     "codigos": "HS-ESS1-1 · HS-ESS1-2 · HS-ESS1-3 · HS-ESS1-4",
+     "descricao": "The Sun and the stars, the solar system, orbits and the evidence for the Big Bang."
+    }
+   ],
+   "equivalente": {
+    "ru": "9-klass.html"
+   }
+  },
+  {
+   "arquivo": "biology.html",
+   "menu": "Biology",
+   "titulo": "Biology",
+   "icone": "🧬",
+   "pt": "9ano-ciencias.html",
+   "disciplina": "Biology",
+   "chamada": "The high school life science course, taken in **9th or 10th grade**: cells, heredity, evolution and ecosystems.",
+   "intro": "**Biology · High School.** A one-year course usually taken in 9th or 10th grade, aligned with the NGSS high school performance expectations in life science. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "High school Biology lessons aligned with NGSS: cells, inheritance and variation, evolution, and ecosystems and sustainability.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Biology",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "🧫",
+     "arquivo": "biology-unit-1.html",
+     "titulo": "Unit 1 · Cells: Structure & Function",
+     "codigos": "HS-LS1-1 · HS-LS1-2 · HS-LS1-4",
+     "descricao": "Cells and organelles, DNA and proteins, body systems, and mitosis."
     },
     {
-     "ordem": 5,
+     "ordem": 2,
      "secao": "units",
-     "chip": "Unit 5",
+     "chip": "Unit 2",
+     "icone": "🧬",
+     "arquivo": "biology-unit-2.html",
+     "titulo": "Unit 2 · Inheritance & Variation",
+     "codigos": "HS-LS3-1 · HS-LS3-2 · HS-LS3-3 · HS-ETS1",
+     "descricao": "Meiosis, Mendelian genetics, pedigrees and biotechnology."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🦎",
+     "arquivo": "biology-unit-3.html",
+     "titulo": "Unit 3 · Evolution",
+     "codigos": "HS-LS4-1 · HS-LS4-2 · HS-LS4-3 · HS-LS4-4 · HS-LS4-5",
+     "descricao": "Evidence for evolution, natural selection, adaptation and biodiversity."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
      "icone": "🌎",
-     "arquivo": "grade-9-unit-5.html",
-     "titulo": "Unit 5 · Evolution, Biodiversity & Sustainability",
-     "codigos": "HS-LS4-1 to LS4-5 · HS-LS2-7 · HS-ESS3-1 · HS-ESS3-3 · HS-ESS3-4",
-     "descricao": "Natural selection, evidence of evolution, biodiversity, watersheds, water quality, waste and sustainable action."
+     "arquivo": "biology-unit-4.html",
+     "titulo": "Unit 4 · Ecosystems & Sustainability",
+     "codigos": "HS-LS2-7 · HS-ESS3-3 · HS-ESS3-4",
+     "descricao": "Human impact on ecosystems, biodiversity loss and sustainable solutions."
     }
    ],
    "equivalente": {
