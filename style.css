@@ -2162,3 +2162,20 @@ main p,main li,main td{overflow-wrap:anywhere}
   .tabs.lesson-tabs .tab{flex:none}
 }
 .video-section .video-container{margin-top:6px}
+
+/* ===== Idiomas: seletor PT · EN · RU e páginas de curso em inglês e russo ===== */
+.lang-switch{display:flex;gap:4px;align-items:center;margin-left:6px}
+.lang-switch a,.lang-switch .lang-atual{font-weight:700;font-size:13px;padding:6px 9px;border-radius:8px;border:1px solid rgba(255,143,52,.55);color:#ffd5ac;line-height:1}
+.lang-switch a:hover,.lang-switch a:focus-visible{background:rgba(255,123,32,.18);color:#fff}
+.lang-switch .lang-atual{background:linear-gradient(180deg,#ff7b20,#e95b10);border-color:transparent;color:#fff}
+@media(max-width:650px){.lang-switch{margin-left:0}}
+.section-lead{max-width:900px;margin:-6px auto 18px;text-align:center;color:#5b2a0c}
+.unit-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.unit-card h3{font-size:19px;line-height:1.25}
+.unit-card .unit-codes{font-size:12.5px;font-weight:600;color:#9a3d0c;margin:6px 0 0}
+.unit-card .unit-count{font-size:13px;margin:4px 0 0}
+.unit-soon{opacity:.72;cursor:default}
+.unit-soon .btn.em-breve{background:#8a7a70;box-shadow:none}
+.lesson-head .lesson-code{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:#9a3d0c;background:#fff1e3;border:1px solid #f3c79c;border-radius:999px;padding:3px 10px}
+/* russo: a Poppins não tem cirílico; a Montserrat tem o mesmo desenho geométrico */
+html[lang="ru"] body, html[lang="ru"] body *:not(.bio):not(.guara):not(.brand-title){font-family:'Montserrat','Poppins',Arial,sans-serif}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summary Organizer – Bioguará</title>
+<meta name="description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<link rel="canonical" href="https://www.profbioguara.com.br/en/organizador-resumos.html">
+<link rel="alternate" hreflang="en" href="https://www.profbioguara.com.br/en/organizador-resumos.html"><link rel="alternate" hreflang="pt-BR" href="https://www.profbioguara.com.br/organizador-resumos.html"><link rel="alternate" hreflang="ru" href="https://www.profbioguara.com.br/ru/organizador-resumos.html"><link rel="alternate" hreflang="x-default" href="https://www.profbioguara.com.br/organizador-resumos.html">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2TPTF494FG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-2TPTF494FG');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="icon" type="image/png" href="../assets/favicon-48.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1a0904">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bioguará">
+<meta property="og:title" content="Summary Organizer – Bioguará">
+<meta property="og:description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<meta property="og:url" content="https://www.profbioguara.com.br/en/organizador-resumos.html">
+<meta property="og:image" content="https://www.profbioguara.com.br/assets/bioguara-compartilhar.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<div class="topbar"><div class="search-box">🔎 <input id="siteSearch" type="search" placeholder="Search the site..."></div>
+<a class="top-link" href="index.html">🏠 Home</a><a class="top-link" href="index.html#about">ℹ️ About</a><a class="top-link" href="mailto:moterani.lucas@gmail.com">✉️ Contact</a><nav class="lang-switch" aria-label="Language"><a href="../organizador-resumos.html" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><span class="lang-atual" aria-current="true" title="English">EN</span><a href="../ru/organizador-resumos.html" hreflang="ru" lang="ru" title="Русский">RU</a></nav></div>
+<section class="hero">
+<img class="hero-left-logo" src="../assets/logo-bioguara.webp" alt="Bioguará logo">
+<img class="hero-right-logo" src="../assets/logo-bioguara.webp" alt="" aria-hidden="true">
+<div class="hero-center"><div class="brand-title"><span class="bio">BIO</span><span class="guara">GUARÁ</span></div><div class="brand-sub">Science <span>•</span> Summaries <span>•</span> Questions</div><div class="quote"><b>“</b> Studying is building the future. <b>”</b></div></div>
+</section>
+<nav class="mainnav" aria-label="Main menu"><a href="index.html"><span aria-hidden="true">🏠</span>Home</a><a href="grade-9.html"><span aria-hidden="true">🧪</span>Grade 9</a><a class="active" aria-current="page" href="ferramentas-estudo.html"><span aria-hidden="true">🛠️</span>Study Tools</a><a href="index.html#about"><span aria-hidden="true">ℹ️</span>About</a></nav>
+<main class="page-wrap tool-page">
+  <div class="breadcrumb">Home › Study Tools › Summary Organizer</div>
+  <div class="page-actions top-return"><a class="return-button secondary" href="ferramentas-estudo.html">⬅ Back to Study Tools</a></div>
+<h1 class="page-title">Summary Organizer</h1>
+  <div class="intro-alert"><strong>Keep track of what you have studied.</strong> Check off reading, copying, questions and review for each lesson.</div>
+  
+<section class="tool-panel">
+  <div class="tool-form">
+    <label for="orgSubject">Subject</label><input id="orgSubject" type="text" placeholder="E.g. Biology, Chemistry">
+    <label for="orgLesson">Lesson or summary</label><input id="orgLesson" type="text" placeholder="E.g. Lesson 10 – Genetically modified organisms">
+    <button id="addLesson" class="timer-btn primary" type="button">➕ Add lesson</button>
+    <h3 class="tool-subtitle" style="margin-top:18px">Or add a whole unit</h3>
+    <label for="orgTurma">Course</label><select id="orgTurma"><option value="">Loading lessons…</option></select>
+    <label for="orgBim">Unit</label><select id="orgBim" disabled><option value="">Choose a course</option></select>
+    <button id="orgAddBim" class="timer-btn primary" type="button" disabled>📚 Add all lessons</button>
+  </div>
+  <div class="tool-note"><h3>Progress tracking</h3><p>Check off what you have read, copied, answered and reviewed. It keeps you on track before the test.</p></div>
+</section>
+<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📚</span><h2>My progress</h2></div><div class="lesson-section"><div id="orgList" class="org-list"></div><div class="page-actions"><button id="exportOrgTxt" class="return-button">⬇️ Download .txt</button><button id="printOrgPdf" class="return-button secondary">🦊 Make a PDF report</button><button id="clearOrg" class="return-button secondary">🗑️ Clear progress</button></div></div></section>
+
+</main>
+<footer class="feature-footer"><div class="feature"><div class="fi">📖</div><p>Clear, organized<br>summaries</p></div><div class="feature"><div class="fi">☑️</div><p>Questions to<br>lock in learning</p></div><div class="feature"><div class="fi">🎥</div><p>A video for<br>every lesson</p></div><div class="feature"><div class="fi">🎯</div><p>Study at home,<br>at your own pace!</p></div><div class="feature youtube-footer-link"><a href="https://www.youtube.com/@bioguara" target="_blank" rel="noopener noreferrer"><div class="fi">▶️</div><p>Bioguará channel<br>on YouTube</p></a></div><div class="signature"><img src="../assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Prof. Lucas Costa Moterani</div><div class="sig-sub">Bioguará – Science and Biology</div></div></div></footer>
+<script src="../bioguara-i18n.js"></script>
+<script src="../script.js"></script>
+<script src="../bioguara-recursos.js"></script>
+<script src="../bioguara-tools.js"></script>
+</body>
+</html>

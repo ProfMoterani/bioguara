@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bioguará Pomodoro – Bioguará</title>
+<meta name="description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<link rel="canonical" href="https://www.profbioguara.com.br/en/pomodoro-bioguara.html">
+<link rel="alternate" hreflang="en" href="https://www.profbioguara.com.br/en/pomodoro-bioguara.html"><link rel="alternate" hreflang="pt-BR" href="https://www.profbioguara.com.br/pomodoro-bioguara.html"><link rel="alternate" hreflang="ru" href="https://www.profbioguara.com.br/ru/pomodoro-bioguara.html"><link rel="alternate" hreflang="x-default" href="https://www.profbioguara.com.br/pomodoro-bioguara.html">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2TPTF494FG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-2TPTF494FG');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="icon" type="image/png" href="../assets/favicon-48.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1a0904">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bioguará">
+<meta property="og:title" content="Bioguará Pomodoro – Bioguará">
+<meta property="og:description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<meta property="og:url" content="https://www.profbioguara.com.br/en/pomodoro-bioguara.html">
+<meta property="og:image" content="https://www.profbioguara.com.br/assets/bioguara-compartilhar.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<div class="topbar"><div class="search-box">🔎 <input id="siteSearch" type="search" placeholder="Search the site..."></div>
+<a class="top-link" href="index.html">🏠 Home</a><a class="top-link" href="index.html#about">ℹ️ About</a><a class="top-link" href="mailto:moterani.lucas@gmail.com">✉️ Contact</a><nav class="lang-switch" aria-label="Language"><a href="../pomodoro-bioguara.html" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><span class="lang-atual" aria-current="true" title="English">EN</span><a href="../ru/pomodoro-bioguara.html" hreflang="ru" lang="ru" title="Русский">RU</a></nav></div>
+<section class="hero">
+<img class="hero-left-logo" src="../assets/logo-bioguara.webp" alt="Bioguará logo">
+<img class="hero-right-logo" src="../assets/logo-bioguara.webp" alt="" aria-hidden="true">
+<div class="hero-center"><div class="brand-title"><span class="bio">BIO</span><span class="guara">GUARÁ</span></div><div class="brand-sub">Science <span>•</span> Summaries <span>•</span> Questions</div><div class="quote"><b>“</b> Studying is building the future. <b>”</b></div></div>
+</section>
+<nav class="mainnav" aria-label="Main menu"><a href="index.html"><span aria-hidden="true">🏠</span>Home</a><a href="grade-9.html"><span aria-hidden="true">🧪</span>Grade 9</a><a class="active" aria-current="page" href="ferramentas-estudo.html"><span aria-hidden="true">🛠️</span>Study Tools</a><a href="index.html#about"><span aria-hidden="true">ℹ️</span>About</a></nav>
+<main class="page-wrap pomodoro-page">
+  <div class="breadcrumb">Home › Study Tools › Bioguará Pomodoro</div>
+<h1 class="page-title">Bioguará Pomodoro</h1>
+  <div class="intro-alert"><strong>Focus tool:</strong> choose a mode, press start and study without distractions until the cycle ends.</div>
+  <section class="pomodoro-card">
+    <div class="pomodoro-brand">
+      <img src="../assets/logo-bioguara.webp" alt="Bioguará logo">
+      <div>
+        <h2>🍅 Bioguará Pomodoro</h2>
+        <p>Focus, breaks, review and consistency.</p>
+      </div>
+    </div>
+    <div class="pomodoro-layout">
+      <div class="timer-ring" id="timerRing" style="--progress:0deg;">
+        <div class="timer-inner">
+          <div id="timerMode" class="timer-mode">Focus mode</div>
+          <div id="timerDisplay" class="timer-display">25:00</div>
+          <div id="timerStatus" class="timer-status">Ready to start</div>
+        </div>
+      </div>
+      <div class="timer-controls">
+        <h3>Choose a mode</h3>
+        <div class="mode-grid">
+          <button class="mode-btn active" data-minutes="25" data-label="Focus mode">📖 Focus<br><span>25 min</span></button>
+          <button class="mode-btn" data-minutes="15" data-label="Review mode">🔁 Review<br><span>15 min</span></button>
+          <button class="mode-btn" data-minutes="20" data-label="Questions mode">📝 Questions<br><span>20 min</span></button>
+          <button class="mode-btn" data-minutes="50" data-label="Deep focus mode">🔥 Deep focus<br><span>50 min</span></button>
+          <button class="mode-btn" data-minutes="5" data-label="Short break">☕ Break<br><span>5 min</span></button>
+        </div>
+        <div class="control-row">
+          <button id="startBtn" class="timer-btn primary">▶ Start</button>
+          <button id="pauseBtn" class="timer-btn">⏸ Pause</button>
+          <button id="resetBtn" class="timer-btn">↺ Reset</button>
+        </div>
+        <div class="study-task">
+          <label for="studyTask">What will you work on?</label>
+          <select id="studyTask">
+            <option>Read the summary</option>
+            <option>Copy the key points</option>
+            <option>Answer questions</option>
+            <option>Review without notes</option>
+            <option>Watch the lesson video</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="pomodoro-stats">
+      <div><strong id="cyclesDone">0</strong><span>cycles completed today</span></div>
+      <div><strong id="minutesDone">0</strong><span>focus minutes today</span></div>
+      <div><strong>🦊</strong><span>discipline builds the future</span></div>
+    </div>
+  </section>
+  <section class="lesson-card">
+    <div class="lesson-head"><span class="lesson-badge">How to use</span><h2>One simple rule</h2></div>
+    <div class="lesson-section">
+      <ol class="questions">
+        <li>Pick one task: read, copy, answer questions or review.</li>
+        <li>Choose a study mode.</li>
+        <li>Press start and stay focused until the end.</li>
+        <li>On your break, stand up, drink water and rest your eyes.</li>
+        <li>Then go back to the Bioguará Method and keep going.</li>
+      </ol>
+      <p><a class="return-button secondary" href="ferramentas-estudo.html">⬅ Back to Study Tools</a></p>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  const display = document.getElementById('timerDisplay');
+  const ring = document.getElementById('timerRing');
+  const modeText = document.getElementById('timerMode');
+  const statusText = document.getElementById('timerStatus');
+  const startBtn = document.getElementById('startBtn');
+  const pauseBtn = document.getElementById('pauseBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const modeBtns = document.querySelectorAll('.mode-btn');
+  const cyclesDone = document.getElementById('cyclesDone');
+  const minutesDone = document.getElementById('minutesDone');
+  const baseTitle = document.title;
+  let currentMinutes = 25;
+  let total = 25 * 60;
+  let remaining = total;
+  let endTime = null;      // hora exata do fim: a contagem não atrasa com a aba em segundo plano
+  let interval = null;
+  let wakeLock = null;
+  const todayKey = 'bioguaraPomodoro_' + new Date().toISOString().slice(0,10);
+  let stats = {cycles:0, minutes:0};
+  try { stats = JSON.parse(localStorage.getItem(todayKey) || '{"cycles":0,"minutes":0}'); } catch(e) {}
+  function updateStats(){
+    cyclesDone.textContent = stats.cycles;
+    minutesDone.textContent = stats.minutes;
+    try { localStorage.setItem(todayKey, JSON.stringify(stats)); } catch(e) {}
+  }
+  function format(s){
+    const m = Math.floor(s/60).toString().padStart(2,'0');
+    const sec = Math.floor(s%60).toString().padStart(2,'0');
+    return m + ':' + sec;
+  }
+  function render(){
+    display.textContent = format(remaining);
+    ring.style.setProperty('--progress', (360 - (remaining / total) * 360) + 'deg');
+    document.title = endTime ? '⏱ ' + format(remaining) + ' · ' + modeText.textContent : baseTitle;
+  }
+  function beep(){
+    try{
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      [0, 0.7, 1.4].forEach(function(t){
+        const osc = ctx.createOscillator(), gain = ctx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        osc.connect(gain); gain.connect(ctx.destination);
+        gain.gain.setValueAtTime(0.001, ctx.currentTime + t);
+        gain.gain.exponentialRampToValueAtTime(0.25, ctx.currentTime + t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + t + 0.5);
+        osc.start(ctx.currentTime + t); osc.stop(ctx.currentTime + t + 0.55);
+      });
+    }catch(e){}
+    if (navigator.vibrate) navigator.vibrate([300, 150, 300]);
+  }
+  async function keepScreenOn(on){
+    try{
+      if (on && 'wakeLock' in navigator && !wakeLock) {
+        wakeLock = await navigator.wakeLock.request('screen');
+        wakeLock.addEventListener('release', function(){ wakeLock = null; });
+      } else if (!on && wakeLock) { await wakeLock.release(); wakeLock = null; }
+    }catch(e){}
+  }
+  function notify(){
+    try{
+      if ('Notification' in window && Notification.permission === 'granted') {
+        new Notification('Bioguará Pomodoro', { body: modeText.textContent + ' cycle complete! Take a break.', icon: '../assets/favicon-48.png' });
+      }
+    }catch(e){}
+  }
+  function stopTimer(){ clearInterval(interval); interval = null; endTime = null; keepScreenOn(false); }
+  function tick(){
+    remaining = Math.max(0, Math.round((endTime - Date.now()) / 1000));
+    if (remaining <= 0) finish(); else render();
+  }
+  function finish(){
+    stopTimer();
+    remaining = 0;
+    render();
+    statusText.textContent = 'Cycle complete! Take a break.';
+    stats.cycles += 1;
+    if (!currentMinutes === 5) stats.minutes += currentMinutes;
+    updateStats();
+    beep();
+    notify();
+  }
+  startBtn.addEventListener('click', function(){
+    if (endTime) return;
+    if (remaining <= 0) remaining = total;
+    if ('Notification' in window && Notification.permission === 'default') { try { Notification.requestPermission(); } catch(e) {} }
+    endTime = Date.now() + remaining * 1000;
+    statusText.textContent = 'Studying. Stay focused.';
+    keepScreenOn(true);
+    interval = setInterval(tick, 500);
+    tick();
+  });
+  pauseBtn.addEventListener('click', function(){
+    if (!endTime) return;
+    remaining = Math.max(0, Math.round((endTime - Date.now()) / 1000));
+    stopTimer();
+    statusText.textContent = 'Paused. Resume when you are ready.';
+    render();
+  });
+  resetBtn.addEventListener('click', function(){
+    stopTimer();
+    remaining = total;
+    statusText.textContent = 'Ready to start';
+    render();
+  });
+  modeBtns.forEach(function(btn){ btn.addEventListener('click', function(){
+    modeBtns.forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    stopTimer();
+    currentMinutes = parseInt(btn.dataset.minutes, 10);
+    total = currentMinutes * 60;
+    remaining = total;
+    modeText.textContent = btn.dataset.label;
+    statusText.textContent = 'Ready to start';
+    render();
+  }); });
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden && endTime) { keepScreenOn(true); tick(); } });
+  updateStats();
+  render();
+})();
+</script>
+<footer class="feature-footer"><div class="feature"><div class="fi">📖</div><p>Clear, organized<br>summaries</p></div><div class="feature"><div class="fi">☑️</div><p>Questions to<br>lock in learning</p></div><div class="feature"><div class="fi">🎥</div><p>A video for<br>every lesson</p></div><div class="feature"><div class="fi">🎯</div><p>Study at home,<br>at your own pace!</p></div><div class="feature youtube-footer-link"><a href="https://www.youtube.com/@bioguara" target="_blank" rel="noopener noreferrer"><div class="fi">▶️</div><p>Bioguará channel<br>on YouTube</p></a></div><div class="signature"><img src="../assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Prof. Lucas Costa Moterani</div><div class="sig-sub">Bioguará – Science and Biology</div></div></div></footer>
+<script src="../bioguara-i18n.js"></script>
+<script src="../script.js"></script>
+<script src="../bioguara-recursos.js"></script>
+</body>
+</html>

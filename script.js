@@ -1,3 +1,4 @@
+if(!window.T){window.T=function(s,v){if(v)Object.keys(v).forEach(function(k){s=s.split('{'+k+'}').join(v[k]);});return s;};}
 /* =========================================================
    MENU RECOLHÍVEL NO CELULAR
    ========================================================= */
@@ -10,11 +11,11 @@
     var btn=document.createElement('button');
     btn.type='button'; btn.className='menu-toggle';
     btn.setAttribute('aria-controls', nav.id); btn.setAttribute('aria-expanded','false');
-    btn.innerHTML='<span aria-hidden="true">☰</span> Menu';
+    btn.innerHTML='<span aria-hidden="true">☰</span> '+T('Menu');
     btn.addEventListener('click', function(){
       var open=nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      btn.innerHTML = open ? '<span aria-hidden="true">✕</span> Fechar menu' : '<span aria-hidden="true">☰</span> Menu';
+      btn.innerHTML = open ? '<span aria-hidden="true">✕</span> '+T('Fechar menu') : '<span aria-hidden="true">☰</span> '+T('Menu');
     });
     nav.parentNode.insertBefore(btn, nav);
   }
@@ -99,37 +100,37 @@ if (searchInput) {
     wrapper.id = 'floatingPomodoroBioguara';
     wrapper.className = 'floating-pomodoro collapsed';
     wrapper.innerHTML = `
-      <button class="fp-toggle" type="button" aria-label="Abrir Pomodoro Bioguará">
+      <button class="fp-toggle" type="button" aria-label="${T('Abrir Pomodoro Bioguará')}">
         <span class="fp-emoji">🍅</span>
         <span class="fp-toggle-text">Pomodoro</span>
         <span class="fp-mini-time">25:00</span>
       </button>
 
-      <div class="fp-panel" aria-label="Pomodoro Bioguará">
+      <div class="fp-panel" aria-label="${T('Pomodoro Bioguará')}">
         <div class="fp-head">
           <div>
-            <strong>🍅 Pomodoro Bioguará</strong>
-            <span id="fpMode">Modo Foco</span>
+            <strong>🍅 ${T('Pomodoro Bioguará')}</strong>
+            <span id="fpMode">${T('Modo')} ${T('Foco')}</span>
           </div>
-          <button class="fp-close" type="button" aria-label="Fechar Pomodoro">×</button>
+          <button class="fp-close" type="button" aria-label="${T('Fechar Pomodoro')}">×</button>
         </div>
 
         <div class="fp-time" id="fpTime">25:00</div>
 
         <div class="fp-modes">
-          <button type="button" data-min="25" data-mode="Foco">Foco<br><span>25 min</span></button>
-          <button type="button" data-min="15" data-mode="Revisão">Revisão<br><span>15 min</span></button>
-          <button type="button" data-min="20" data-mode="Questões">Questões<br><span>20 min</span></button>
-          <button type="button" data-min="5" data-mode="Pausa">Pausa<br><span>5 min</span></button>
+          <button type="button" data-min="25" data-mode="Foco">${T('Foco')}<br><span>25 min</span></button>
+          <button type="button" data-min="15" data-mode="Revisão">${T('Revisão')}<br><span>15 min</span></button>
+          <button type="button" data-min="20" data-mode="Questões">${T('Questões')}<br><span>20 min</span></button>
+          <button type="button" data-min="5" data-mode="Pausa">${T('Pausa')}<br><span>5 min</span></button>
         </div>
 
         <div class="fp-actions">
-          <button type="button" id="fpStart">▶ Iniciar</button>
-          <button type="button" id="fpPause">⏸ Pausar</button>
-          <button type="button" id="fpReset">↺ Reiniciar</button>
+          <button type="button" id="fpStart">${T('▶ Iniciar')}</button>
+          <button type="button" id="fpPause">${T('⏸ Pausar')}</button>
+          <button type="button" id="fpReset">${T('↺ Reiniciar')}</button>
         </div>
 
-        <a class="fp-full-link" href="pomodoro-bioguara.html">Abrir versão completa</a>
+        <a class="fp-full-link" href="pomodoro-bioguara.html">${T('Abrir versão completa')}</a>
       </div>
     `;
     document.body.appendChild(wrapper);
@@ -165,20 +166,20 @@ if (searchInput) {
           finishedNotified = true;
           beep();
           root.classList.remove('collapsed');
-          alert('Pomodoro Bioguará: ciclo concluído! Faça uma pausa.');
+          alert(T('Pomodoro Bioguará: ciclo concluído! Faça uma pausa.'));
         }
       }
 
       const label = format(state.remaining);
       time.textContent = label;
       mini.textContent = label;
-      mode.textContent = 'Modo ' + state.mode;
+      mode.textContent = T('Modo') + ' ' + T(state.mode);
 
       modeBtns.forEach(btn => {
         btn.classList.toggle('active', Number(btn.dataset.min) === Number(state.minutes) && btn.dataset.mode === state.mode);
       });
 
-      startBtn.textContent = state.running ? 'Rodando...' : '▶ Iniciar';
+      startBtn.textContent = state.running ? T('Rodando...') : T('▶ Iniciar');
       saveState(state);
     }
 
@@ -294,11 +295,11 @@ if (searchInput) {
     var first = document.querySelector('.lesson-card');
     if (!links.length || !first || document.querySelector('.lesson-jump')) return;
     var box = document.createElement('div'); box.className = 'lesson-jump';
-    var label = document.createElement('label'); label.setAttribute('for','lessonJump'); label.textContent = 'Ir para a aula';
+    var label = document.createElement('label'); label.setAttribute('for','lessonJump'); label.textContent = T('Ir para a aula');
     var sel = document.createElement('select'); sel.id = 'lessonJump';
-    var opt0 = document.createElement('option'); opt0.value = ''; opt0.textContent = 'Escolha a aula…'; sel.appendChild(opt0);
+    var opt0 = document.createElement('option'); opt0.value = ''; opt0.textContent = T('Escolha a aula…'); sel.appendChild(opt0);
     links.forEach(function(a){
-      var o = document.createElement('option'); o.value = a.getAttribute('href'); o.textContent = 'Aula ' + a.textContent.trim(); sel.appendChild(o);
+      var o = document.createElement('option'); o.value = a.getAttribute('href'); o.textContent = T('Aula') + ' ' + a.textContent.trim(); sel.appendChild(o);
     });
     sel.addEventListener('change', function(){
       var t = sel.value && document.querySelector(sel.value);

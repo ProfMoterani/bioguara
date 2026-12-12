@@ -1,0 +1,1176 @@
+{
+ "en": {
+  "idioma": "Language",
+  "titulo_site": "Bioguará – Science lessons, summaries and practice questions",
+  "descricao_site": "Bioguará: science lessons by Prof. Lucas Costa Moterani, with summaries, key points, practice questions, videos and study tools, organized by the NGSS high school standards.",
+  "descricao_ferramentas": "Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.",
+  "buscar": "Search the site...",
+  "menu_inicio": "Home",
+  "menu_sobre": "About",
+  "menu_ferramentas": "Study Tools",
+  "menu_principal": "Main menu",
+  "contato": "Contact",
+  "logo": "Bioguará logo",
+  "sub": "Science <span>•</span> Summaries <span>•</span> Questions",
+  "frase": "Studying is building the future.",
+  "rodape": [
+   [
+    "📖",
+    "Clear, organized",
+    "summaries"
+   ],
+   [
+    "☑️",
+    "Questions to",
+    "lock in learning"
+   ],
+   [
+    "🎥",
+    "A video for",
+    "every lesson"
+   ],
+   [
+    "🎯",
+    "Study at home,",
+    "at your own pace!"
+   ]
+  ],
+  "canal": "Bioguará channel<br>on YouTube",
+  "assinatura": "Prof. Lucas Costa Moterani",
+  "assinatura_sub": "Bioguará – Science and Biology",
+  "aula": "Lesson",
+  "aulas_plural": "lessons",
+  "aba_resumo": "Lesson Summary",
+  "aba_prova": "Assessment Prep",
+  "aba_questoes": "Questions",
+  "aba_video": "Video",
+  "resumo": "Summary",
+  "pontos": "Key points",
+  "prova_titulo": "Assessment Prep",
+  "questoes_da_aula": "Questions for Lesson",
+  "video_da_aula": "Video for Lesson",
+  "video_em_breve": "Video for this lesson coming soon.",
+  "voltar_para": "Back to",
+  "voltar_topo": "Back to top",
+  "navegacao": "Navigation",
+  "pagina_inicial": "Home page",
+  "aulas_de": "Lessons in",
+  "acessar": "Open",
+  "em_breve": "Coming soon",
+  "escolha_curso": "Choose your course",
+  "sobre_titulo": "About Bioguará",
+  "sobre_texto": [
+   "Bioguará is the science website of **Prof. Lucas Costa Moterani**, a science and biology teacher in São Paulo, Brazil. It started as the study site for his students and now also serves students in the United States and Russia who learn with his method.",
+   "The English version follows the US K-12 progression and the **Next Generation Science Standards (NGSS)**. Each lesson shows the performance expectation it addresses, so teachers and students can match it to their own course."
+  ],
+  "metodo_titulo": "The Bioguará Method",
+  "metodo_passos": [
+   "**Read** the lesson summary carefully.",
+   "**Copy** the key points into your notebook in your own words.",
+   "**Answer** the questions without looking at the summary, then check.",
+   "**Watch** the lesson video to see the topic from another angle.",
+   "**Review** on spaced days (1, 3, 7, 15 and 30) with the study tools."
+  ],
+  "ferramentas_lista": [
+   [
+    "pomodoro-bioguara.html",
+    "🍅",
+    "Pomodoro Timer",
+    "Focus cycles for reading, questions and review."
+   ],
+   [
+    "revisao-espacada.html",
+    "🧠",
+    "Spaced Review",
+    "Schedule reviews at 1, 3, 7, 15 and 30 days."
+   ],
+   [
+    "flashcards-bioguara.html",
+    "🃏",
+    "Flashcards",
+    "Turn lesson questions into cards and quiz yourself."
+   ],
+   [
+    "organizador-resumos.html",
+    "📚",
+    "Summary Organizer",
+    "Track what you have read, copied, answered and reviewed."
+   ],
+   [
+    "planejador-estudos.html",
+    "📅",
+    "Study Planner",
+    "Build a realistic weekly study schedule."
+   ]
+  ],
+  "trocas_ferramentas": [
+   [
+    "Início › Ferramentas de Estudo › Organizador de Resumos",
+    "Home › Study Tools › Summary Organizer"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Flashcards",
+    "Home › Study Tools › Flashcards"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Revisão Espaçada",
+    "Home › Study Tools › Spaced Review"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Planejador de Estudos",
+    "Home › Study Tools › Study Planner"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Pomodoro Bioguará",
+    "Home › Study Tools › Bioguará Pomodoro"
+   ],
+   [
+    "Início › Ferramentas de Estudo",
+    "Home › Study Tools"
+   ],
+   [
+    "⬅ Voltar para Ferramentas de Estudo",
+    "⬅ Back to Study Tools"
+   ],
+   [
+    "<h1 class=\"page-title\">Ferramentas de Estudo</h1>",
+    "<h1 class=\"page-title\">Study Tools</h1>"
+   ],
+   [
+    "<strong>Ferramentas Bioguará:</strong> recursos práticos para estudar com foco, organização, revisão e acompanhamento do aprendizado.",
+    "<strong>Bioguará tools:</strong> practical resources to study with focus, organization, review and progress tracking."
+   ],
+   [
+    "<h3>Pomodoro<br>Bioguará</h3><p>Cronômetro para ciclos de foco, pausa, revisão e questões.</p>",
+    "<h3>Pomodoro<br>Timer</h3><p>A timer for focus, break, review and question cycles.</p>"
+   ],
+   [
+    "<h3>Revisão<br>Espaçada</h3><p>Cadastre aulas estudadas e veja quando revisar para lembrar por mais tempo.</p>",
+    "<h3>Spaced<br>Review</h3><p>Log the lessons you studied and see when to review them so you remember longer.</p>"
+   ],
+   [
+    "<h3>Planejador<br>de Estudos</h3><p>Monte um cronograma semanal realista com blocos de estudo.</p>",
+    "<h3>Study<br>Planner</h3><p>Build a realistic weekly schedule with study blocks.</p>"
+   ],
+   [
+    "<h3>Flashcards<br>Bioguará</h3><p>Crie cartões de pergunta e resposta para revisar ativamente.</p>",
+    "<h3>Bioguará<br>Flashcards</h3><p>Make question-and-answer cards for active review.</p>"
+   ],
+   [
+    "<h3>Organizador<br>de Resumos</h3><p>Marque aulas estudadas, revisadas e com questões concluídas.</p>",
+    "<h3>Summary<br>Organizer</h3><p>Check off lessons you studied, reviewed and answered.</p>"
+   ],
+   [
+    "<h2>Meus dados</h2>",
+    "<h2>My data</h2>"
+   ],
+   [
+    "<p>As ferramentas guardam tudo só neste navegador. Antes de trocar de celular ou limpar o navegador, baixe um arquivo com seus flashcards, revisões, notas e progresso. No aparelho novo, importe o arquivo.</p>",
+    "<p>The tools save everything only in this browser. Before you change phones or clear your browser, download a file with your flashcards, reviews and progress. On the new device, import the file.</p>"
+   ],
+   [
+    "⬇️ Exportar meus dados",
+    "⬇️ Export my data"
+   ],
+   [
+    "⬆️ Importar arquivo",
+    "⬆️ Import file"
+   ],
+   [
+    "<h1 class=\"page-title\">Organizador de Resumos</h1>",
+    "<h1 class=\"page-title\">Summary Organizer</h1>"
+   ],
+   [
+    "<strong>Controle o que você já estudou.</strong> Marque leitura, cópia, questões e revisão de cada aula.",
+    "<strong>Keep track of what you have studied.</strong> Check off reading, copying, questions and review for each lesson."
+   ],
+   [
+    "<label for=\"orgSubject\">Disciplina</label>",
+    "<label for=\"orgSubject\">Subject</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Ciências, Biologia\"",
+    "placeholder=\"E.g. Biology, Chemistry\""
+   ],
+   [
+    "<label for=\"orgLesson\">Aula ou resumo</label>",
+    "<label for=\"orgLesson\">Lesson or summary</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Aula 10 - Transgênicos\"",
+    "placeholder=\"E.g. Lesson 10 – Genetically modified organisms\""
+   ],
+   [
+    "➕ Adicionar aula",
+    "➕ Add lesson"
+   ],
+   [
+    "Ou adicione um bimestre inteiro",
+    "Or add a whole unit"
+   ],
+   [
+    "<label for=\"orgTurma\">Turma e disciplina</label>",
+    "<label for=\"orgTurma\">Course</label>"
+   ],
+   [
+    "<label for=\"orgBim\">Bimestre</label>",
+    "<label for=\"orgBim\">Unit</label>"
+   ],
+   [
+    "Carregando aulas…",
+    "Loading lessons…"
+   ],
+   [
+    "<option value=\"\">Escolha a turma</option>",
+    "<option value=\"\">Choose a course</option>"
+   ],
+   [
+    "<option value=\"\">Escolha o bimestre</option>",
+    "<option value=\"\">Choose a unit</option>"
+   ],
+   [
+    "📚 Adicionar todas as aulas",
+    "📚 Add all lessons"
+   ],
+   [
+    "<h3>Controle de progresso</h3><p>Marque o que já leu, copiou, respondeu e revisou. Isso ajuda a não se perder antes da prova.</p>",
+    "<h3>Progress tracking</h3><p>Check off what you have read, copied, answered and reviewed. It keeps you on track before the test.</p>"
+   ],
+   [
+    "<h2>Meu progresso</h2>",
+    "<h2>My progress</h2>"
+   ],
+   [
+    "⬇️ Baixar .txt",
+    "⬇️ Download .txt"
+   ],
+   [
+    "🦊 Gerar relatório em PDF",
+    "🦊 Make a PDF report"
+   ],
+   [
+    "🗑️ Limpar progresso",
+    "🗑️ Clear progress"
+   ],
+   [
+    "<h1 class=\"page-title\">Flashcards Bioguará</h1>",
+    "<h1 class=\"page-title\">Bioguará Flashcards</h1>"
+   ],
+   [
+    "<strong>Transforme conteúdo em perguntas.</strong> Flashcards ajudam na prática de recuperação, uma das técnicas mais fortes para lembrar melhor.",
+    "<strong>Turn content into questions.</strong> Flashcards build retrieval practice, one of the strongest techniques for remembering."
+   ],
+   [
+    "Criar a partir de uma aula do site",
+    "Make cards from a lesson on the site"
+   ],
+   [
+    "<label for=\"fcTurma\">Turma e disciplina</label>",
+    "<label for=\"fcTurma\">Course</label>"
+   ],
+   [
+    "<label for=\"fcBim\">Bimestre</label>",
+    "<label for=\"fcBim\">Unit</label>"
+   ],
+   [
+    "<label for=\"fcAula\">Aula</label>",
+    "<label for=\"fcAula\">Lesson</label>"
+   ],
+   [
+    "🃏 Criar flashcards desta aula",
+    "🃏 Make flashcards from this lesson"
+   ],
+   [
+    "Cada questão da aula vira um cartão. No verso aparecem os pontos principais para você conferir.",
+    "Each lesson question becomes a card. The back shows the answer so you can check yourself."
+   ],
+   [
+    "Criar um cartão próprio",
+    "Make your own card"
+   ],
+   [
+    "<label for=\"fcFront\">Pergunta</label>",
+    "<label for=\"fcFront\">Question</label>"
+   ],
+   [
+    "placeholder=\"Ex.: O que é bioacumulação?\"",
+    "placeholder=\"E.g. What is bioaccumulation?\""
+   ],
+   [
+    "<label for=\"fcBack\">Resposta</label>",
+    "<label for=\"fcBack\">Answer</label>"
+   ],
+   [
+    "placeholder=\"Escreva a resposta com suas palavras.\"",
+    "placeholder=\"Write the answer in your own words.\""
+   ],
+   [
+    "➕ Adicionar flashcard",
+    "➕ Add flashcard"
+   ],
+   [
+    "<h2>Modo estudo</h2>",
+    "<h2>Study mode</h2>"
+   ],
+   [
+    "🔄 Virar cartão",
+    "🔄 Flip card"
+   ],
+   [
+    "✗ Errei",
+    "✗ Got it wrong"
+   ],
+   [
+    "✓ Acertei",
+    "✓ Got it right"
+   ],
+   [
+    "Ao marcar “Errei”, o cartão volta para o fim da fila e a aula ganha revisões na Revisão Espaçada.",
+    "When you mark “Got it wrong”, the card goes to the back of the line and the lesson gets reviews in Spaced Review."
+   ],
+   [
+    "<h2>Meus flashcards</h2>",
+    "<h2>My flashcards</h2>"
+   ],
+   [
+    "🗑️ Limpar flashcards",
+    "🗑️ Clear flashcards"
+   ],
+   [
+    "<h1 class=\"page-title\">Revisão Espaçada Bioguará</h1>",
+    "<h1 class=\"page-title\">Bioguará Spaced Review</h1>"
+   ],
+   [
+    "<strong>Revisar no momento certo ajuda a lembrar por mais tempo.</strong> Cadastre o conteúdo estudado e acompanhe as próximas revisões.",
+    "<strong>Reviewing at the right time helps you remember longer.</strong> Log what you studied and follow your next reviews."
+   ],
+   [
+    "<label>Nome da aula ou conteúdo estudado</label>",
+    "<label>Lesson or topic you studied</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Aula 8 - Tipos de Poluição\"",
+    "placeholder=\"E.g. Lesson 8 – Types of pollution\""
+   ],
+   [
+    "<label>Data em que estudou</label>",
+    "<label>Date you studied it</label>"
+   ],
+   [
+    "➕ Criar revisões",
+    "➕ Create reviews"
+   ],
+   [
+    "<h3>Como funciona?</h3>",
+    "<h3>How does it work?</h3>"
+   ],
+   [
+    "<p>A ferramenta cria revisões em 1, 3, 7, 15 e 30 dias. O objetivo é combater o esquecimento e fortalecer a memória de longo prazo.</p>",
+    "<p>The tool creates reviews at 1, 3, 7, 15 and 30 days to fight forgetting and build long-term memory.</p>"
+   ],
+   [
+    "<h2>Minhas revisões</h2>",
+    "<h2>My reviews</h2>"
+   ],
+   [
+    "🗑️ Limpar revisões",
+    "🗑️ Clear reviews"
+   ],
+   [
+    "<h1 class=\"page-title\">Planejador de Estudos Bioguará</h1>",
+    "<h1 class=\"page-title\">Bioguará Study Planner</h1>"
+   ],
+   [
+    "<strong>Organize sua semana.</strong> Monte um cronograma simples para estudar sem depender apenas da véspera da prova.",
+    "<strong>Organize your week.</strong> Build a simple schedule so you are not studying only the night before the test."
+   ],
+   [
+    "<label>Quantos minutos por dia você consegue estudar?</label>",
+    "<label>How many minutes a day can you study?</label>"
+   ],
+   [
+    "<label for=\"planTurma\">Sua turma (opcional)</label>",
+    "<label for=\"planTurma\">Your course (optional)</label>"
+   ],
+   [
+    "<option value=\"\">Escolha para preencher as matérias</option>",
+    "<option value=\"\">Choose to fill in the subjects</option>"
+   ],
+   [
+    "<label>Quais matérias quer estudar? Separe por vírgula.</label>",
+    "<label>Which subjects do you want to study? Separate them with commas.</label>"
+   ],
+   [
+    "value=\"Ciências, Biologia, Revisão, Questões\"",
+    "value=\"Science, Biology, Review, Questions\""
+   ],
+   [
+    "<label>Quantos dias por semana?</label>",
+    "<label>How many days a week?</label>"
+   ],
+   [
+    "<option value=\"5\">5 dias</option>",
+    "<option value=\"5\">5 days</option>"
+   ],
+   [
+    "<option value=\"6\">6 dias</option>",
+    "<option value=\"6\">6 days</option>"
+   ],
+   [
+    "<option value=\"7\">7 dias</option>",
+    "<option value=\"7\">7 days</option>"
+   ],
+   [
+    "📅 Gerar cronograma",
+    "📅 Make schedule"
+   ],
+   [
+    "<h3>Dica Bioguará</h3>",
+    "<h3>Bioguará tip</h3>"
+   ],
+   [
+    "<p>Um cronograma realista é melhor do que um cronograma perfeito que você nunca consegue cumprir.</p>",
+    "<p>A realistic schedule beats a perfect one you never manage to follow.</p>"
+   ],
+   [
+    "<h2>Meu cronograma</h2>",
+    "<h2>My schedule</h2>"
+   ],
+   [
+    "<h1 class=\"page-title\">Pomodoro Bioguará</h1>",
+    "<h1 class=\"page-title\">Bioguará Pomodoro</h1>"
+   ],
+   [
+    "<strong>Ferramenta de foco:</strong> escolha um modo, clique em iniciar e estude sem distrações até o fim do ciclo.",
+    "<strong>Focus tool:</strong> choose a mode, press start and study without distractions until the cycle ends."
+   ],
+   [
+    "alt=\"Logo Bioguará\"",
+    "alt=\"Bioguará logo\""
+   ],
+   [
+    "<h2>🍅 Pomodoro Bioguará</h2>",
+    "<h2>🍅 Bioguará Pomodoro</h2>"
+   ],
+   [
+    "<p>Foco, pausa, revisão e constância.</p>",
+    "<p>Focus, breaks, review and consistency.</p>"
+   ],
+   [
+    "data-label=\"Modo Foco\">📖 Foco<br>",
+    "data-label=\"Focus mode\">📖 Focus<br>"
+   ],
+   [
+    "data-label=\"Modo Revisão\">🔁 Revisão<br>",
+    "data-label=\"Review mode\">🔁 Review<br>"
+   ],
+   [
+    "data-label=\"Modo Questões\">📝 Questões<br>",
+    "data-label=\"Questions mode\">📝 Questions<br>"
+   ],
+   [
+    "data-label=\"Modo Intensivo\">🔥 Intensivo<br>",
+    "data-label=\"Deep focus mode\">🔥 Deep focus<br>"
+   ],
+   [
+    "data-label=\"Pausa Curta\">☕ Pausa<br>",
+    "data-label=\"Short break\">☕ Break<br>"
+   ],
+   [
+    "<div id=\"timerMode\" class=\"timer-mode\">Modo Foco</div>",
+    "<div id=\"timerMode\" class=\"timer-mode\">Focus mode</div>"
+   ],
+   [
+    "<h3>Escolha o modo</h3>",
+    "<h3>Choose a mode</h3>"
+   ],
+   [
+    "id=\"startBtn\" class=\"timer-btn primary\">▶ Iniciar",
+    "id=\"startBtn\" class=\"timer-btn primary\">▶ Start"
+   ],
+   [
+    "id=\"pauseBtn\" class=\"timer-btn\">⏸ Pausar",
+    "id=\"pauseBtn\" class=\"timer-btn\">⏸ Pause"
+   ],
+   [
+    "id=\"resetBtn\" class=\"timer-btn\">↺ Reiniciar",
+    "id=\"resetBtn\" class=\"timer-btn\">↺ Reset"
+   ],
+   [
+    "<label for=\"studyTask\">Qual tarefa você fará?</label>",
+    "<label for=\"studyTask\">What will you work on?</label>"
+   ],
+   [
+    "<option>Ler o resumo</option>",
+    "<option>Read the summary</option>"
+   ],
+   [
+    "<option>Copiar o resumo</option>",
+    "<option>Copy the key points</option>"
+   ],
+   [
+    "<option>Responder questões</option>",
+    "<option>Answer questions</option>"
+   ],
+   [
+    "<option>Revisar sem olhar</option>",
+    "<option>Review without notes</option>"
+   ],
+   [
+    "<option>Assistir ao vídeo da aula</option>",
+    "<option>Watch the lesson video</option>"
+   ],
+   [
+    "<span>ciclos concluídos hoje</span>",
+    "<span>cycles completed today</span>"
+   ],
+   [
+    "<span>minutos de foco hoje</span>",
+    "<span>focus minutes today</span>"
+   ],
+   [
+    "<span>disciplina constrói futuro</span>",
+    "<span>discipline builds the future</span>"
+   ],
+   [
+    "<span class=\"lesson-badge\">Como usar</span><h2>Regra simples</h2>",
+    "<span class=\"lesson-badge\">How to use</span><h2>One simple rule</h2>"
+   ],
+   [
+    "<li>Escolha uma tarefa: ler, copiar, responder questões ou revisar.</li>",
+    "<li>Pick one task: read, copy, answer questions or review.</li>"
+   ],
+   [
+    "<li>Escolha o modo de estudo.</li>",
+    "<li>Choose a study mode.</li>"
+   ],
+   [
+    "<li>Clique em iniciar e mantenha o foco até o final.</li>",
+    "<li>Press start and stay focused until the end.</li>"
+   ],
+   [
+    "<li>Na pausa, levante, beba água e descanse os olhos.</li>",
+    "<li>On your break, stand up, drink water and rest your eyes.</li>"
+   ],
+   [
+    "<li>Depois volte ao Método Bioguará e continue o estudo.</li>",
+    "<li>Then go back to the Bioguará Method and keep going.</li>"
+   ],
+   [
+    "'Pronto para começar'",
+    "'Ready to start'"
+   ],
+   [
+    "Pronto para começar",
+    "Ready to start"
+   ],
+   [
+    "'Ciclo concluído! Faça uma pausa.'",
+    "'Cycle complete! Take a break.'"
+   ],
+   [
+    "'Estudo em andamento. Mantenha o foco.'",
+    "'Studying. Stay focused.'"
+   ],
+   [
+    "'Pausado. Retome quando estiver pronto.'",
+    "'Paused. Resume when you are ready.'"
+   ],
+   [
+    "new Notification('Pomodoro Bioguará', { body: 'Ciclo de ' + modeText.textContent + ' concluído! Faça uma pausa.'",
+    "new Notification('Bioguará Pomodoro', { body: modeText.textContent + ' cycle complete! Take a break.'"
+   ],
+   [
+    "modeText.textContent.toLowerCase().includes('pausa')",
+    "currentMinutes === 5"
+   ]
+  ]
+ },
+ "ru": {
+  "idioma": "Язык",
+  "titulo_site": "Bioguará — уроки естественных наук, конспекты и задания",
+  "descricao_site": "Bioguará: уроки физики, химии и биологии для 9 класса по методу профессора Лукаса Косты Мотерани — конспекты, главное, задания, видео и подготовка к ОГЭ.",
+  "descricao_ferramentas": "Бесплатные инструменты Bioguará для учёбы: таймер «Помидор», интервальные повторения, планировщик, карточки и органайзер конспектов.",
+  "buscar": "Поиск по сайту...",
+  "menu_inicio": "Главная",
+  "menu_sobre": "О сайте",
+  "menu_ferramentas": "Инструменты",
+  "menu_principal": "Главное меню",
+  "contato": "Контакты",
+  "logo": "Логотип Bioguará",
+  "sub": "Физика <span>•</span> Химия <span>•</span> Биология",
+  "frase": "Учиться — значит строить будущее.",
+  "rodape": [
+   [
+    "📖",
+    "Понятные",
+    "конспекты"
+   ],
+   [
+    "☑️",
+    "Задания для",
+    "закрепления"
+   ],
+   [
+    "🎥",
+    "Видео",
+    "к каждому уроку"
+   ],
+   [
+    "🎯",
+    "Учитесь дома",
+    "в своём темпе!"
+   ]
+  ],
+  "canal": "Канал Bioguará<br>на YouTube",
+  "assinatura": "Профессор Лукас Коста Мотерани",
+  "assinatura_sub": "Bioguará — естественные науки и биология",
+  "aula": "Урок",
+  "aulas_plural": "уроков",
+  "aba_resumo": "Конспект",
+  "aba_prova": "Подготовка к ОГЭ",
+  "aba_questoes": "Задания",
+  "aba_video": "Видеоурок",
+  "resumo": "Конспект",
+  "pontos": "Главное",
+  "prova_titulo": "Подготовка к ОГЭ",
+  "questoes_da_aula": "Задания к уроку",
+  "video_da_aula": "Видео к уроку",
+  "video_em_breve": "Видео к этому уроку скоро появится.",
+  "voltar_para": "Назад:",
+  "voltar_topo": "Наверх",
+  "navegacao": "Навигация",
+  "pagina_inicial": "Главная страница",
+  "aulas_de": "Уроки раздела",
+  "acessar": "Открыть",
+  "em_breve": "Скоро",
+  "escolha_curso": "Выберите класс",
+  "sobre_titulo": "О Bioguará",
+  "sobre_texto": [
+   "Bioguará — сайт **профессора Лукаса Косты Мотерани**, учителя естественных наук и биологии из Сан-Паулу (Бразилия). Сайт создавался для его учеников, а теперь им пользуются и школьники в России, которые учатся по его методу.",
+   "Русская версия построена по **федеральным рабочим программам (ФРП)** основного общего образования: физика, химия и биология идут отдельными предметами, как в российской школе, а задания готовят к **ОГЭ**."
+  ],
+  "metodo_titulo": "Метод Bioguará",
+  "metodo_passos": [
+   "**Прочитайте** конспект урока.",
+   "**Перепишите** главное в тетрадь своими словами.",
+   "**Ответьте** на задания, не подглядывая в конспект, а потом проверьте себя.",
+   "**Посмотрите** видео, чтобы увидеть тему с другой стороны.",
+   "**Повторяйте** через 1, 3, 7, 15 и 30 дней с помощью инструментов сайта."
+  ],
+  "ferramentas_lista": [
+   [
+    "pomodoro-bioguara.html",
+    "🍅",
+    "Таймер «Помидор»",
+    "Циклы работы для чтения, заданий и повторения."
+   ],
+   [
+    "revisao-espacada.html",
+    "🧠",
+    "Интервальные повторения",
+    "Повторения через 1, 3, 7, 15 и 30 дней."
+   ],
+   [
+    "flashcards-bioguara.html",
+    "🃏",
+    "Карточки",
+    "Превратите задания урока в карточки и проверьте себя."
+   ],
+   [
+    "organizador-resumos.html",
+    "📚",
+    "Органайзер конспектов",
+    "Отмечайте, что прочитано, записано, решено и повторено."
+   ],
+   [
+    "planejador-estudos.html",
+    "📅",
+    "Планировщик",
+    "Составьте реальное расписание занятий на неделю."
+   ]
+  ],
+  "trocas_ferramentas": [
+   [
+    "Início › Ferramentas de Estudo › Organizador de Resumos",
+    "Главная › Инструменты › Органайзер конспектов"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Flashcards",
+    "Главная › Инструменты › Карточки"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Revisão Espaçada",
+    "Главная › Инструменты › Интервальные повторения"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Planejador de Estudos",
+    "Главная › Инструменты › Планировщик"
+   ],
+   [
+    "Início › Ferramentas de Estudo › Pomodoro Bioguará",
+    "Главная › Инструменты › Помидор Bioguará"
+   ],
+   [
+    "Início › Ferramentas de Estudo",
+    "Главная › Инструменты"
+   ],
+   [
+    "⬅ Voltar para Ferramentas de Estudo",
+    "⬅ Назад к инструментам"
+   ],
+   [
+    "<h1 class=\"page-title\">Ferramentas de Estudo</h1>",
+    "<h1 class=\"page-title\">Инструменты для учёбы</h1>"
+   ],
+   [
+    "<strong>Ferramentas Bioguará:</strong> recursos práticos para estudar com foco, organização, revisão e acompanhamento do aprendizado.",
+    "<strong>Инструменты Bioguará:</strong> помогают сосредоточиться, планировать, повторять и следить за прогрессом."
+   ],
+   [
+    "<h3>Pomodoro<br>Bioguará</h3><p>Cronômetro para ciclos de foco, pausa, revisão e questões.</p>",
+    "<h3>Таймер<br>«Помидор»</h3><p>Циклы работы, перерыва, повторения и заданий.</p>"
+   ],
+   [
+    "<h3>Revisão<br>Espaçada</h3><p>Cadastre aulas estudadas e veja quando revisar para lembrar por mais tempo.</p>",
+    "<h3>Интервальные<br>повторения</h3><p>Записывайте пройденные уроки и смотрите, когда их повторить, чтобы помнить дольше.</p>"
+   ],
+   [
+    "<h3>Planejador<br>de Estudos</h3><p>Monte um cronograma semanal realista com blocos de estudo.</p>",
+    "<h3>Планировщик<br>учёбы</h3><p>Реальное расписание на неделю с блоками занятий.</p>"
+   ],
+   [
+    "<h3>Flashcards<br>Bioguará</h3><p>Crie cartões de pergunta e resposta para revisar ativamente.</p>",
+    "<h3>Карточки<br>Bioguará</h3><p>Карточки «вопрос — ответ» для активного повторения.</p>"
+   ],
+   [
+    "<h3>Organizador<br>de Resumos</h3><p>Marque aulas estudadas, revisadas e com questões concluídas.</p>",
+    "<h3>Органайзер<br>конспектов</h3><p>Отмечайте пройденные и повторённые уроки и решённые задания.</p>"
+   ],
+   [
+    "<h2>Meus dados</h2>",
+    "<h2>Мои данные</h2>"
+   ],
+   [
+    "<p>As ferramentas guardam tudo só neste navegador. Antes de trocar de celular ou limpar o navegador, baixe um arquivo com seus flashcards, revisões, notas e progresso. No aparelho novo, importe o arquivo.</p>",
+    "<p>Инструменты хранят всё только в этом браузере. Перед сменой телефона или очисткой браузера скачайте файл с карточками, повторениями и прогрессом, а на новом устройстве импортируйте его.</p>"
+   ],
+   [
+    "⬇️ Exportar meus dados",
+    "⬇️ Скачать мои данные"
+   ],
+   [
+    "⬆️ Importar arquivo",
+    "⬆️ Импортировать файл"
+   ],
+   [
+    "<h1 class=\"page-title\">Organizador de Resumos</h1>",
+    "<h1 class=\"page-title\">Органайзер конспектов</h1>"
+   ],
+   [
+    "<strong>Controle o que você já estudou.</strong> Marque leitura, cópia, questões e revisão de cada aula.",
+    "<strong>Следите за тем, что уже пройдено.</strong> Отмечайте чтение, конспект, задания и повторение по каждому уроку."
+   ],
+   [
+    "<label for=\"orgSubject\">Disciplina</label>",
+    "<label for=\"orgSubject\">Предмет</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Ciências, Biologia\"",
+    "placeholder=\"Например: физика, биология\""
+   ],
+   [
+    "<label for=\"orgLesson\">Aula ou resumo</label>",
+    "<label for=\"orgLesson\">Урок или конспект</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Aula 10 - Transgênicos\"",
+    "placeholder=\"Например: Урок 10 — Законы Ньютона\""
+   ],
+   [
+    "➕ Adicionar aula",
+    "➕ Добавить урок"
+   ],
+   [
+    "Ou adicione um bimestre inteiro",
+    "Или добавьте целый раздел"
+   ],
+   [
+    "<label for=\"orgTurma\">Turma e disciplina</label>",
+    "<label for=\"orgTurma\">Класс и предмет</label>"
+   ],
+   [
+    "<label for=\"orgBim\">Bimestre</label>",
+    "<label for=\"orgBim\">Раздел</label>"
+   ],
+   [
+    "Carregando aulas…",
+    "Загрузка уроков…"
+   ],
+   [
+    "<option value=\"\">Escolha a turma</option>",
+    "<option value=\"\">Выберите курс</option>"
+   ],
+   [
+    "<option value=\"\">Escolha o bimestre</option>",
+    "<option value=\"\">Выберите раздел</option>"
+   ],
+   [
+    "📚 Adicionar todas as aulas",
+    "📚 Добавить все уроки"
+   ],
+   [
+    "<h3>Controle de progresso</h3><p>Marque o que já leu, copiou, respondeu e revisou. Isso ajuda a não se perder antes da prova.</p>",
+    "<h3>Прогресс</h3><p>Отмечайте, что прочитано, записано, решено и повторено. Так легче не потеряться перед контрольной.</p>"
+   ],
+   [
+    "<h2>Meu progresso</h2>",
+    "<h2>Мой прогресс</h2>"
+   ],
+   [
+    "⬇️ Baixar .txt",
+    "⬇️ Скачать .txt"
+   ],
+   [
+    "🦊 Gerar relatório em PDF",
+    "🦊 Отчёт в PDF"
+   ],
+   [
+    "🗑️ Limpar progresso",
+    "🗑️ Очистить прогресс"
+   ],
+   [
+    "<h1 class=\"page-title\">Flashcards Bioguará</h1>",
+    "<h1 class=\"page-title\">Карточки Bioguará</h1>"
+   ],
+   [
+    "<strong>Transforme conteúdo em perguntas.</strong> Flashcards ajudam na prática de recuperação, uma das técnicas mais fortes para lembrar melhor.",
+    "<strong>Превратите материал в вопросы.</strong> Карточки тренируют припоминание — один из самых сильных способов запомнить."
+   ],
+   [
+    "Criar a partir de uma aula do site",
+    "Карточки по уроку с сайта"
+   ],
+   [
+    "<label for=\"fcTurma\">Turma e disciplina</label>",
+    "<label for=\"fcTurma\">Класс и предмет</label>"
+   ],
+   [
+    "<label for=\"fcBim\">Bimestre</label>",
+    "<label for=\"fcBim\">Раздел</label>"
+   ],
+   [
+    "<label for=\"fcAula\">Aula</label>",
+    "<label for=\"fcAula\">Урок</label>"
+   ],
+   [
+    "🃏 Criar flashcards desta aula",
+    "🃏 Сделать карточки по уроку"
+   ],
+   [
+    "Cada questão da aula vira um cartão. No verso aparecem os pontos principais para você conferir.",
+    "Каждое задание урока становится карточкой. На обороте — ответ для самопроверки."
+   ],
+   [
+    "Criar um cartão próprio",
+    "Своя карточка"
+   ],
+   [
+    "<label for=\"fcFront\">Pergunta</label>",
+    "<label for=\"fcFront\">Вопрос</label>"
+   ],
+   [
+    "placeholder=\"Ex.: O que é bioacumulação?\"",
+    "placeholder=\"Например: что такое импульс тела?\""
+   ],
+   [
+    "<label for=\"fcBack\">Resposta</label>",
+    "<label for=\"fcBack\">Ответ</label>"
+   ],
+   [
+    "placeholder=\"Escreva a resposta com suas palavras.\"",
+    "placeholder=\"Запишите ответ своими словами.\""
+   ],
+   [
+    "➕ Adicionar flashcard",
+    "➕ Добавить карточку"
+   ],
+   [
+    "<h2>Modo estudo</h2>",
+    "<h2>Режим тренировки</h2>"
+   ],
+   [
+    "🔄 Virar cartão",
+    "🔄 Перевернуть"
+   ],
+   [
+    "✗ Errei",
+    "✗ Ошибся"
+   ],
+   [
+    "✓ Acertei",
+    "✓ Верно"
+   ],
+   [
+    "Ao marcar “Errei”, o cartão volta para o fim da fila e a aula ganha revisões na Revisão Espaçada.",
+    "Если нажать «Ошибся», карточка уйдёт в конец очереди, а для урока будут назначены повторения."
+   ],
+   [
+    "<h2>Meus flashcards</h2>",
+    "<h2>Мои карточки</h2>"
+   ],
+   [
+    "🗑️ Limpar flashcards",
+    "🗑️ Удалить карточки"
+   ],
+   [
+    "<h1 class=\"page-title\">Revisão Espaçada Bioguará</h1>",
+    "<h1 class=\"page-title\">Интервальные повторения Bioguará</h1>"
+   ],
+   [
+    "<strong>Revisar no momento certo ajuda a lembrar por mais tempo.</strong> Cadastre o conteúdo estudado e acompanhe as próximas revisões.",
+    "<strong>Повторение в нужный момент помогает помнить дольше.</strong> Запишите пройденную тему и следите за следующими повторениями."
+   ],
+   [
+    "<label>Nome da aula ou conteúdo estudado</label>",
+    "<label>Урок или тема</label>"
+   ],
+   [
+    "placeholder=\"Ex.: Aula 8 - Tipos de Poluição\"",
+    "placeholder=\"Например: Урок 8 — Свободное падение\""
+   ],
+   [
+    "<label>Data em que estudou</label>",
+    "<label>Дата занятия</label>"
+   ],
+   [
+    "➕ Criar revisões",
+    "➕ Назначить повторения"
+   ],
+   [
+    "<h3>Como funciona?</h3>",
+    "<h3>Как это работает?</h3>"
+   ],
+   [
+    "<p>A ferramenta cria revisões em 1, 3, 7, 15 e 30 dias. O objetivo é combater o esquecimento e fortalecer a memória de longo prazo.</p>",
+    "<p>Инструмент назначает повторения через 1, 3, 7, 15 и 30 дней, чтобы бороться с забыванием и укреплять долговременную память.</p>"
+   ],
+   [
+    "<h2>Minhas revisões</h2>",
+    "<h2>Мои повторения</h2>"
+   ],
+   [
+    "🗑️ Limpar revisões",
+    "🗑️ Очистить повторения"
+   ],
+   [
+    "<h1 class=\"page-title\">Planejador de Estudos Bioguará</h1>",
+    "<h1 class=\"page-title\">Планировщик учёбы Bioguará</h1>"
+   ],
+   [
+    "<strong>Organize sua semana.</strong> Monte um cronograma simples para estudar sem depender apenas da véspera da prova.",
+    "<strong>Спланируйте неделю.</strong> Простое расписание поможет не учить всё в последний вечер."
+   ],
+   [
+    "<label>Quantos minutos por dia você consegue estudar?</label>",
+    "<label>Сколько минут в день вы можете заниматься?</label>"
+   ],
+   [
+    "<label for=\"planTurma\">Sua turma (opcional)</label>",
+    "<label for=\"planTurma\">Ваш класс (по желанию)</label>"
+   ],
+   [
+    "<option value=\"\">Escolha para preencher as matérias</option>",
+    "<option value=\"\">Выберите, чтобы заполнить предметы</option>"
+   ],
+   [
+    "<label>Quais matérias quer estudar? Separe por vírgula.</label>",
+    "<label>Какие предметы? Перечислите через запятую.</label>"
+   ],
+   [
+    "value=\"Ciências, Biologia, Revisão, Questões\"",
+    "value=\"Физика, Химия, Биология, Повторение\""
+   ],
+   [
+    "<label>Quantos dias por semana?</label>",
+    "<label>Сколько дней в неделю?</label>"
+   ],
+   [
+    "<option value=\"5\">5 dias</option>",
+    "<option value=\"5\">5 дней</option>"
+   ],
+   [
+    "<option value=\"6\">6 dias</option>",
+    "<option value=\"6\">6 дней</option>"
+   ],
+   [
+    "<option value=\"7\">7 dias</option>",
+    "<option value=\"7\">7 дней</option>"
+   ],
+   [
+    "📅 Gerar cronograma",
+    "📅 Составить расписание"
+   ],
+   [
+    "<h3>Dica Bioguará</h3>",
+    "<h3>Совет Bioguará</h3>"
+   ],
+   [
+    "<p>Um cronograma realista é melhor do que um cronograma perfeito que você nunca consegue cumprir.</p>",
+    "<p>Реальное расписание лучше идеального, которое никогда не получается выполнить.</p>"
+   ],
+   [
+    "<h2>Meu cronograma</h2>",
+    "<h2>Моё расписание</h2>"
+   ],
+   [
+    "<h1 class=\"page-title\">Pomodoro Bioguará</h1>",
+    "<h1 class=\"page-title\">Помидор Bioguará</h1>"
+   ],
+   [
+    "<strong>Ferramenta de foco:</strong> escolha um modo, clique em iniciar e estude sem distrações até o fim do ciclo.",
+    "<strong>Инструмент концентрации:</strong> выберите режим, нажмите «Старт» и занимайтесь без отвлечений до конца цикла."
+   ],
+   [
+    "alt=\"Logo Bioguará\"",
+    "alt=\"Логотип Bioguará\""
+   ],
+   [
+    "<h2>🍅 Pomodoro Bioguará</h2>",
+    "<h2>🍅 Помидор Bioguará</h2>"
+   ],
+   [
+    "<p>Foco, pausa, revisão e constância.</p>",
+    "<p>Фокус, перерыв, повторение и регулярность.</p>"
+   ],
+   [
+    "data-label=\"Modo Foco\">📖 Foco<br>",
+    "data-label=\"Режим «Фокус»\">📖 Фокус<br>"
+   ],
+   [
+    "data-label=\"Modo Revisão\">🔁 Revisão<br>",
+    "data-label=\"Режим «Повторение»\">🔁 Повторение<br>"
+   ],
+   [
+    "data-label=\"Modo Questões\">📝 Questões<br>",
+    "data-label=\"Режим «Задания»\">📝 Задания<br>"
+   ],
+   [
+    "data-label=\"Modo Intensivo\">🔥 Intensivo<br>",
+    "data-label=\"Интенсивный режим\">🔥 Интенсив<br>"
+   ],
+   [
+    "data-label=\"Pausa Curta\">☕ Pausa<br>",
+    "data-label=\"Короткий перерыв\">☕ Перерыв<br>"
+   ],
+   [
+    "<div id=\"timerMode\" class=\"timer-mode\">Modo Foco</div>",
+    "<div id=\"timerMode\" class=\"timer-mode\">Режим «Фокус»</div>"
+   ],
+   [
+    "<h3>Escolha o modo</h3>",
+    "<h3>Выберите режим</h3>"
+   ],
+   [
+    "id=\"startBtn\" class=\"timer-btn primary\">▶ Iniciar",
+    "id=\"startBtn\" class=\"timer-btn primary\">▶ Старт"
+   ],
+   [
+    "id=\"pauseBtn\" class=\"timer-btn\">⏸ Pausar",
+    "id=\"pauseBtn\" class=\"timer-btn\">⏸ Пауза"
+   ],
+   [
+    "id=\"resetBtn\" class=\"timer-btn\">↺ Reiniciar",
+    "id=\"resetBtn\" class=\"timer-btn\">↺ Сброс"
+   ],
+   [
+    "<label for=\"studyTask\">Qual tarefa você fará?</label>",
+    "<label for=\"studyTask\">Чем займётесь?</label>"
+   ],
+   [
+    "<option>Ler o resumo</option>",
+    "<option>Прочитать конспект</option>"
+   ],
+   [
+    "<option>Copiar o resumo</option>",
+    "<option>Записать главное</option>"
+   ],
+   [
+    "<option>Responder questões</option>",
+    "<option>Решить задания</option>"
+   ],
+   [
+    "<option>Revisar sem olhar</option>",
+    "<option>Повторить по памяти</option>"
+   ],
+   [
+    "<option>Assistir ao vídeo da aula</option>",
+    "<option>Посмотреть видеоурок</option>"
+   ],
+   [
+    "<span>ciclos concluídos hoje</span>",
+    "<span>циклов сегодня</span>"
+   ],
+   [
+    "<span>minutos de foco hoje</span>",
+    "<span>минут фокуса сегодня</span>"
+   ],
+   [
+    "<span>disciplina constrói futuro</span>",
+    "<span>дисциплина строит будущее</span>"
+   ],
+   [
+    "<span class=\"lesson-badge\">Como usar</span><h2>Regra simples</h2>",
+    "<span class=\"lesson-badge\">Как пользоваться</span><h2>Простое правило</h2>"
+   ],
+   [
+    "<li>Escolha uma tarefa: ler, copiar, responder questões ou revisar.</li>",
+    "<li>Выберите одно дело: прочитать, записать, решить задания или повторить.</li>"
+   ],
+   [
+    "<li>Escolha o modo de estudo.</li>",
+    "<li>Выберите режим.</li>"
+   ],
+   [
+    "<li>Clique em iniciar e mantenha o foco até o final.</li>",
+    "<li>Нажмите «Старт» и не отвлекайтесь до конца.</li>"
+   ],
+   [
+    "<li>Na pausa, levante, beba água e descanse os olhos.</li>",
+    "<li>В перерыве встаньте, выпейте воды и дайте отдых глазам.</li>"
+   ],
+   [
+    "<li>Depois volte ao Método Bioguará e continue o estudo.</li>",
+    "<li>Затем вернитесь к методу Bioguará и продолжайте.</li>"
+   ],
+   [
+    "'Pronto para começar'",
+    "'Можно начинать'"
+   ],
+   [
+    "Pronto para começar",
+    "Можно начинать"
+   ],
+   [
+    "'Ciclo concluído! Faça uma pausa.'",
+    "'Цикл завершён! Сделайте перерыв.'"
+   ],
+   [
+    "'Estudo em andamento. Mantenha o foco.'",
+    "'Идёт занятие. Не отвлекайтесь.'"
+   ],
+   [
+    "'Pausado. Retome quando estiver pronto.'",
+    "'Пауза. Продолжите, когда будете готовы.'"
+   ],
+   [
+    "new Notification('Pomodoro Bioguará', { body: 'Ciclo de ' + modeText.textContent + ' concluído! Faça uma pausa.'",
+    "new Notification('Помидор Bioguará', { body: modeText.textContent + ': цикл завершён! Сделайте перерыв.'"
+   ],
+   [
+    "modeText.textContent.toLowerCase().includes('pausa')",
+    "currentMinutes === 5"
+   ]
+  ]
+ }
+}

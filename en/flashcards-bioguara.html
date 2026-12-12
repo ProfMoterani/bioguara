@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bioguará Flashcards – Bioguará</title>
+<meta name="description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<link rel="canonical" href="https://www.profbioguara.com.br/en/flashcards-bioguara.html">
+<link rel="alternate" hreflang="en" href="https://www.profbioguara.com.br/en/flashcards-bioguara.html"><link rel="alternate" hreflang="pt-BR" href="https://www.profbioguara.com.br/flashcards-bioguara.html"><link rel="alternate" hreflang="ru" href="https://www.profbioguara.com.br/ru/flashcards-bioguara.html"><link rel="alternate" hreflang="x-default" href="https://www.profbioguara.com.br/flashcards-bioguara.html">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2TPTF494FG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-2TPTF494FG');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="icon" type="image/png" href="../assets/favicon-48.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1a0904">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bioguará">
+<meta property="og:title" content="Bioguará Flashcards – Bioguará">
+<meta property="og:description" content="Free Bioguará study tools: Pomodoro timer, spaced review, study planner, flashcards and summary organizer.">
+<meta property="og:url" content="https://www.profbioguara.com.br/en/flashcards-bioguara.html">
+<meta property="og:image" content="https://www.profbioguara.com.br/assets/bioguara-compartilhar.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<div class="topbar"><div class="search-box">🔎 <input id="siteSearch" type="search" placeholder="Search the site..."></div>
+<a class="top-link" href="index.html">🏠 Home</a><a class="top-link" href="index.html#about">ℹ️ About</a><a class="top-link" href="mailto:moterani.lucas@gmail.com">✉️ Contact</a><nav class="lang-switch" aria-label="Language"><a href="../flashcards-bioguara.html" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><span class="lang-atual" aria-current="true" title="English">EN</span><a href="../ru/flashcards-bioguara.html" hreflang="ru" lang="ru" title="Русский">RU</a></nav></div>
+<section class="hero">
+<img class="hero-left-logo" src="../assets/logo-bioguara.webp" alt="Bioguará logo">
+<img class="hero-right-logo" src="../assets/logo-bioguara.webp" alt="" aria-hidden="true">
+<div class="hero-center"><div class="brand-title"><span class="bio">BIO</span><span class="guara">GUARÁ</span></div><div class="brand-sub">Science <span>•</span> Summaries <span>•</span> Questions</div><div class="quote"><b>“</b> Studying is building the future. <b>”</b></div></div>
+</section>
+<nav class="mainnav" aria-label="Main menu"><a href="index.html"><span aria-hidden="true">🏠</span>Home</a><a href="grade-9.html"><span aria-hidden="true">🧪</span>Grade 9</a><a class="active" aria-current="page" href="ferramentas-estudo.html"><span aria-hidden="true">🛠️</span>Study Tools</a><a href="index.html#about"><span aria-hidden="true">ℹ️</span>About</a></nav>
+<main class="page-wrap tool-page">
+  <div class="breadcrumb">Home › Study Tools › Flashcards</div>
+  <div class="page-actions top-return"><a class="return-button secondary" href="ferramentas-estudo.html">⬅ Back to Study Tools</a></div>
+<h1 class="page-title">Bioguará Flashcards</h1>
+  <div class="intro-alert"><strong>Turn content into questions.</strong> Flashcards build retrieval practice, one of the strongest techniques for remembering.</div>
+  
+<section class="tool-panel">
+  <div class="tool-form">
+    <h3 class="tool-subtitle">Make cards from a lesson on the site</h3>
+    <label for="fcTurma">Course</label><select id="fcTurma"><option value="">Loading lessons…</option></select>
+    <label for="fcBim">Unit</label><select id="fcBim" disabled><option value="">Choose a course</option></select>
+    <label for="fcAula">Lesson</label><select id="fcAula" disabled><option value="">Choose a unit</option></select>
+    <button id="fcGerar" type="button" class="timer-btn primary" disabled>🃏 Make flashcards from this lesson</button>
+    <p class="tool-hint">Each lesson question becomes a card. The back shows the answer so you can check yourself.</p>
+  </div>
+  <div class="tool-form">
+    <h3 class="tool-subtitle">Make your own card</h3>
+    <label for="fcFront">Question</label><input id="fcFront" type="text" placeholder="E.g. What is bioaccumulation?">
+    <label for="fcBack">Answer</label><textarea id="fcBack" rows="4" placeholder="Write the answer in your own words."></textarea>
+    <button id="addCard" type="button" class="timer-btn primary">➕ Add flashcard</button>
+  </div>
+</section>
+<section class="lesson-card fc-study" id="fcStudy">
+  <div class="lesson-head"><span class="lesson-badge">🎯</span><h2>Study mode</h2></div>
+  <div class="lesson-section">
+    <p class="fc-progress" id="fcProgress"></p>
+    <div class="fc-stage" id="fcStage" tabindex="0" aria-live="polite"></div>
+    <div class="fc-controls" id="fcControls">
+      <button type="button" id="fcFlip" class="return-button secondary">🔄 Flip card</button>
+      <button type="button" id="fcWrong" class="fc-wrong">✗ Got it wrong</button>
+      <button type="button" id="fcRight" class="fc-right">✓ Got it right</button>
+    </div>
+    <p class="tool-hint">When you mark “Got it wrong”, the card goes to the back of the line and the lesson gets reviews in Spaced Review.</p>
+  </div>
+</section>
+<section class="lesson-card"><div class="lesson-head"><span class="lesson-badge">📝</span><h2>My flashcards</h2></div><div class="lesson-section"><div id="flashList" class="fc-list"></div><div class="page-actions"><button id="clearCards" type="button" class="return-button secondary">🗑️ Clear flashcards</button></div></div></section>
+
+</main>
+<footer class="feature-footer"><div class="feature"><div class="fi">📖</div><p>Clear, organized<br>summaries</p></div><div class="feature"><div class="fi">☑️</div><p>Questions to<br>lock in learning</p></div><div class="feature"><div class="fi">🎥</div><p>A video for<br>every lesson</p></div><div class="feature"><div class="fi">🎯</div><p>Study at home,<br>at your own pace!</p></div><div class="feature youtube-footer-link"><a href="https://www.youtube.com/@bioguara" target="_blank" rel="noopener noreferrer"><div class="fi">▶️</div><p>Bioguará channel<br>on YouTube</p></a></div><div class="signature"><img src="../assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Prof. Lucas Costa Moterani</div><div class="sig-sub">Bioguará – Science and Biology</div></div></div></footer>
+<script src="../bioguara-i18n.js"></script>
+<script src="../script.js"></script>
+<script src="../bioguara-recursos.js"></script>
+<script src="../ferramenta-flashcards.js"></script>
+</body>
+</html>

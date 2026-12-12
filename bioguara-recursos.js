@@ -1,3 +1,4 @@
+if(!window.T){window.T=function(s,v){if(v)Object.keys(v).forEach(function(k){s=s.split('{'+k+'}').join(v[k]);});return s;};}
 /* =========================================================
    RECURSOS BIOGUARÁ
    - Busca em todas as aulas do site (usa dados/aulas.json)
@@ -14,6 +15,9 @@
     organizador: 'bioguaraOrganizador',
     flashcards: 'bioguaraFlashcards'
   };
+  /* cada idioma guarda os próprios dados (ex.: bioguaraRevisoes_en) */
+  var LANG = window.BG_LANG || 'pt';
+  if (LANG !== 'pt') Object.keys(KEYS).forEach(function(k){ KEYS[k] += '_' + LANG; });
 
   function load(key, fallback){
     try { var v = JSON.parse(localStorage.getItem(key)); return v == null ? fallback : v; }
@@ -50,8 +54,9 @@
       .catch(function(){ carregando = null; return []; });
     return carregando;
   }
+  function grupoAula(a, longo){ return a.grupo || (a.bimestre + (longo ? 'º bimestre' : 'º bim')); }
   function nomeAula(a){
-    return a.turma + ' · ' + a.disciplina + ' · ' + a.bimestre + 'º bim · Aula ' +
+    return a.turma + ' · ' + a.disciplina + ' · ' + grupoAula(a) + ' · ' + T('Aula') + ' ' +
       String(a.aula).padStart(2,'0') + ' – ' + a.tema;
   }
 
@@ -75,7 +80,7 @@
     var base = data || hoje();
     var arr = load(KEYS.revisoes, []);
     if (arr.some(function(it){ return it.topic === nome && !it.done; })) return false;
-    [['Revisão 1',1],['Revisão 2',3],['Revisão 3',7],['Revisão 4',15],['Revisão 5',30]].forEach(function(p){
+    [[T('Revisão 1'),1],[T('Revisão 2'),3],[T('Revisão 3'),7],[T('Revisão 4'),15],[T('Revisão 5'),30]].forEach(function(p){
       arr.push({topic: nome, label: p[0], date: somaDias(base, p[1]), done: false});
     });
     save(KEYS.revisoes, arr);
@@ -105,8 +110,8 @@
     return (a.questoes || []).map(function(q, i){
       var r = lista[i];
       var verso = r ? r : (a.pontos && a.pontos.length
-        ? 'Confira com os pontos principais:\n• ' + a.pontos.join('\n• ')
-        : 'Confira a resposta no resumo da aula.');
+        ? T('Confira com os pontos principais:') + '\n• ' + a.pontos.join('\n• ')
+        : T('Confira a resposta no resumo da aula.'));
       return {f: q, b: verso, origem: nomeAula(a), url: a.url};
     });
   }
@@ -120,7 +125,7 @@
   }
 
   window.Bioguara = {
-    KEYS: KEYS, load: load, save: save, esc: esc, norm: norm, hoje: hoje, somaDias: somaDias,
+    KEYS: KEYS, grupoAula: grupoAula, load: load, save: save, esc: esc, norm: norm, hoje: hoje, somaDias: somaDias,
     carregarIndice: carregarIndice, carregarRespostas: carregarRespostas, nomeAula: nomeAula, toast: toast,
     agendarRevisao: agendarRevisao, adicionarOrganizador: adicionarOrganizador,
     cardsDaAula: cardsDaAula, adicionarFlashcards: adicionarFlashcards
@@ -137,7 +142,7 @@
     box.appendChild(lista);
     input.setAttribute('aria-controls', lista.id);
     input.setAttribute('autocomplete', 'off');
-    input.setAttribute('aria-label', 'Buscar aulas no site');
+    input.setAttribute('aria-label', T('Buscar aulas no site'));
 
     var timer = null;
     function render(termo){
@@ -154,14 +159,14 @@
         });
         achadas.sort(function(x, y){ return y.p - x.p; });
         if (!achadas.length){
-          lista.innerHTML = '<div class="bg-sr-empty">Nenhuma aula encontrada para “' + esc(termo) + '”.</div>';
+          lista.innerHTML = '<div class="bg-sr-empty">' + T('Nenhuma aula encontrada para “{t}”.', {t: esc(termo)}) + '</div>';
         } else {
           lista.innerHTML = achadas.slice(0, 8).map(function(r){
             var a = r.a;
             return '<a role="option" href="' + esc(a.url) + '"><strong>' + esc(a.tema) + '</strong><span>' +
-              esc(a.turma + ' · ' + a.disciplina + ' · ' + a.bimestre + 'º bimestre · Aula ' + String(a.aula).padStart(2,'0')) +
+              esc(a.turma + ' · ' + a.disciplina + ' · ' + grupoAula(a, true) + ' · ' + T('Aula') + ' ' + String(a.aula).padStart(2,'0')) +
               '</span></a>';
-          }).join('') + (achadas.length > 8 ? '<div class="bg-sr-more">+ ' + (achadas.length - 8) + ' aulas. Digite mais palavras para refinar.</div>' : '');
+          }).join('') + (achadas.length > 8 ? '<div class="bg-sr-more">' + T('+ {n} aulas. Digite mais palavras para refinar.', {n: achadas.length - 8}) + '</div>' : '');
         }
         lista.hidden = false;
       });
@@ -196,12 +201,12 @@
     var hojeISO = hoje();
     var pend = load(KEYS.revisoes, []).filter(function(it){ return !it.done && it.date <= hojeISO; }).length;
     var bar = document.createElement('nav');
-    bar.className = 'bg-toolbar'; bar.setAttribute('aria-label', 'Minhas ferramentas de estudo');
-    bar.innerHTML = '<strong>🧰 Minhas ferramentas</strong>' +
-      '<a href="organizador-resumos.html">📚 Organizador <span data-k="org">' + contar(KEYS.organizador) + '</span></a>' +
-      '<a href="flashcards-bioguara.html">🃏 Flashcards <span data-k="fc">' + contar(KEYS.flashcards) + '</span></a>' +
-      '<a href="revisao-espacada.html">📅 Revisões' + (pend ? ' <span class="due">' + pend + ' hoje</span>' : '') + '</a>' +
-      '<a href="simulador-provas.html">🎯 Simulador</a>';
+    bar.className = 'bg-toolbar'; bar.setAttribute('aria-label', T('Minhas ferramentas de estudo'));
+    bar.innerHTML = '<strong>' + T('🧰 Minhas ferramentas') + '</strong>' +
+      '<a href="organizador-resumos.html">' + T('📚 Organizador') + ' <span data-k="org">' + contar(KEYS.organizador) + '</span></a>' +
+      '<a href="flashcards-bioguara.html">' + T('🃏 Flashcards') + ' <span data-k="fc">' + contar(KEYS.flashcards) + '</span></a>' +
+      '<a href="revisao-espacada.html">' + T('📅 Revisões') + (pend ? ' <span class="due">' + T('{n} hoje', {n: pend}) + '</span>' : '') + '</a>' +
+      (LANG === 'pt' ? '<a href="simulador-provas.html">🎯 Simulador</a>' : '');
     var alvo = document.querySelector('.intro-alert');
     if (alvo) alvo.parentNode.insertBefore(bar, alvo.nextSibling); else primeira.parentNode.insertBefore(bar, primeira);
     window.addEventListener('storage', atualizarBarra);
@@ -224,9 +229,9 @@
       var bar = document.createElement('div');
       bar.className = 'bg-lesson-actions';
       bar.innerHTML =
-        '<button type="button" data-acao="revisao">📅 Agendar revisão</button>' +
-        '<button type="button" data-acao="organizador">📚 Adicionar ao organizador</button>' +
-        '<button type="button" data-acao="flashcards">🃏 Criar flashcards</button>';
+        '<button type="button" data-acao="revisao">' + T('📅 Agendar revisão') + '</button>' +
+        '<button type="button" data-acao="organizador">' + T('📚 Adicionar ao organizador') + '</button>' +
+        '<button type="button" data-acao="flashcards">' + T('🃏 Criar flashcards') + '</button>';
       head.parentNode.insertBefore(bar, head.nextSibling);
       bar.addEventListener('click', function(e){
         var btn = e.target.closest('button'); if (!btn) return;
@@ -235,15 +240,15 @@
           var aulas = res[0];
           setTimeout(atualizarBarra, 50);
           var a = aulas.filter(function(x){ return x.url === url; })[0];
-          if (!a){ toast('Não foi possível ler esta aula agora. Tente de novo em instantes.'); return; }
+          if (!a){ toast(T('Não foi possível ler esta aula agora. Tente de novo em instantes.')); return; }
           var nome = nomeAula(a);
           if (btn.dataset.acao === 'revisao'){
-            toast(agendarRevisao(nome) ? 'Revisões agendadas para 1, 3, 7, 15 e 30 dias.' : 'Esta aula já tem revisões agendadas.', {href:'revisao-espacada.html', label:'Abrir Revisão Espaçada →'});
+            toast(agendarRevisao(nome) ? T('Revisões agendadas para 1, 3, 7, 15 e 30 dias.') : T('Esta aula já tem revisões agendadas.'), {href:'revisao-espacada.html', label:T('Abrir Revisão Espaçada →')});
           } else if (btn.dataset.acao === 'organizador'){
-            toast(adicionarOrganizador(a.disciplina, nome, a.url) ? 'Aula adicionada ao Organizador de Resumos.' : 'Esta aula já está no organizador.', {href:'organizador-resumos.html', label:'Abrir Organizador →'});
+            toast(adicionarOrganizador(a.disciplina, nome, a.url) ? T('Aula adicionada ao Organizador de Resumos.') : T('Esta aula já está no organizador.'), {href:'organizador-resumos.html', label:T('Abrir Organizador →')});
           } else {
             var n = adicionarFlashcards(cardsDaAula(a));
-            toast(n ? n + ' flashcards criados com as questões da aula.' : 'Os flashcards desta aula já foram criados.', {href:'flashcards-bioguara.html', label:'Estudar os flashcards →'});
+            toast(n ? T('{n} flashcards criados com as questões da aula.', {n: n}) : T('Os flashcards desta aula já foram criados.'), {href:'flashcards-bioguara.html', label:T('Estudar os flashcards →')});
           }
         });
       });
@@ -262,12 +267,13 @@
     var selT = document.getElementById('orgTurma'), selB = document.getElementById('orgBim'), btn = document.getElementById('orgAddBim');
     if (!selT || !selB || !btn) return;
     carregarIndice().then(function(aulas){
-      preencherTurmas(selT, aulas, aulas.length ? 'Escolha a turma' : 'Não foi possível carregar as aulas');
+      preencherTurmas(selT, aulas, aulas.length ? T('Escolha a turma') : T('Não foi possível carregar as aulas'));
       function daTurma(){ return aulas.filter(function(a){ return a.turma + ' · ' + a.disciplina === selT.value; }); }
       selT.addEventListener('change', function(){
         var bims = []; daTurma().forEach(function(a){ if (bims.indexOf(a.bimestre) < 0) bims.push(a.bimestre); });
         bims.sort();
-        selB.innerHTML = '<option value="">Escolha o bimestre</option>' + bims.map(function(b){ return '<option value="' + b + '">' + b + 'º bimestre</option>'; }).join('');
+        var rot = {}; daTurma().forEach(function(a){ rot[a.bimestre] = grupoAula(a, true); });
+        selB.innerHTML = '<option value="">' + T('Escolha o bimestre') + '</option>' + bims.map(function(b){ return '<option value="' + b + '">' + esc(rot[b]) + '</option>'; }).join('');
         selB.disabled = !selT.value; btn.disabled = true;
       });
       selB.addEventListener('change', function(){ btn.disabled = !selB.value; });
@@ -277,7 +283,7 @@
           if (adicionarOrganizador(a.disciplina, nomeAula(a), a.url)) n++;
         });
         if (window.bgRenderOrganizador) window.bgRenderOrganizador();
-        toast(n ? n + ' aulas adicionadas ao organizador.' : 'Essas aulas já estavam no organizador.');
+        toast(n ? T('{n} aulas adicionadas ao organizador.', {n: n}) : T('Essas aulas já estavam no organizador.'));
       });
     });
   }
@@ -289,10 +295,10 @@
     carregarIndice().then(function(aulas){
       var turmas = {};
       aulas.forEach(function(a){ (turmas[a.turma] = turmas[a.turma] || []).indexOf(a.disciplina) < 0 && turmas[a.turma].push(a.disciplina); });
-      sel.innerHTML = '<option value="">Escolha para preencher as matérias</option>' + Object.keys(turmas).map(function(t){ return '<option>' + esc(t) + '</option>'; }).join('');
+      sel.innerHTML = '<option value="">' + T('Escolha para preencher as matérias') + '</option>' + Object.keys(turmas).map(function(t){ return '<option>' + esc(t) + '</option>'; }).join('');
       sel.addEventListener('change', function(){
         if (!sel.value) return;
-        campo.value = turmas[sel.value].concat(['Revisão', 'Questões']).join(', ');
+        campo.value = turmas[sel.value].concat([T('Revisão'), T('Questões')]).join(', ');
         var gerar = document.getElementById('generatePlan'); if (gerar) gerar.click();
       });
     });
@@ -313,7 +319,7 @@
       a.href = URL.createObjectURL(blob); a.download = 'meus-dados-bioguara-' + hoje() + '.json';
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
-      toast(Object.keys(dados).length ? 'Arquivo com seus dados baixado.' : 'Ainda não há dados salvos neste navegador.');
+      toast(Object.keys(dados).length ? T('Arquivo com seus dados baixado.') : T('Ainda não há dados salvos neste navegador.'));
     });
     imp.addEventListener('click', function(){ file.click(); });
     file.addEventListener('change', function(){
@@ -325,10 +331,10 @@
           if (!dados || typeof dados !== 'object') throw new Error('formato');
           var ks = Object.keys(dados).filter(function(k){ return /^bioguara/i.test(k) && k !== 'bioguaraProfessorLogado' && typeof dados[k] === 'string'; });
           if (!ks.length) throw new Error('vazio');
-          if (!confirm('Importar ' + ks.length + ' conjuntos de dados? Os dados atuais destas ferramentas neste navegador serão substituídos.')) return;
+          if (!confirm(T('Importar {n} conjuntos de dados? Os dados atuais destas ferramentas neste navegador serão substituídos.', {n: ks.length}))) return;
           ks.forEach(function(k){ localStorage.setItem(k, dados[k]); });
-          toast('Dados importados. As ferramentas já mostram o que você salvou.');
-        } catch(e){ toast('Este arquivo não é um arquivo de dados do Bioguará.'); }
+          toast(T('Dados importados. As ferramentas já mostram o que você salvou.'));
+        } catch(e){ toast(T('Este arquivo não é um arquivo de dados do Bioguará.')); }
         file.value = '';
       };
       r.readAsText(f);

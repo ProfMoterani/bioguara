@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Помидор Bioguará – Bioguará</title>
+<meta name="description" content="Бесплатные инструменты Bioguará для учёбы: таймер «Помидор», интервальные повторения, планировщик, карточки и органайзер конспектов.">
+<link rel="canonical" href="https://www.profbioguara.com.br/ru/pomodoro-bioguara.html">
+<link rel="alternate" hreflang="ru" href="https://www.profbioguara.com.br/ru/pomodoro-bioguara.html"><link rel="alternate" hreflang="pt-BR" href="https://www.profbioguara.com.br/pomodoro-bioguara.html"><link rel="alternate" hreflang="en" href="https://www.profbioguara.com.br/en/pomodoro-bioguara.html"><link rel="alternate" hreflang="x-default" href="https://www.profbioguara.com.br/pomodoro-bioguara.html">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2TPTF494FG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-2TPTF494FG');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="icon" type="image/png" href="../assets/favicon-48.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1a0904">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bioguará">
+<meta property="og:title" content="Помидор Bioguará – Bioguará">
+<meta property="og:description" content="Бесплатные инструменты Bioguará для учёбы: таймер «Помидор», интервальные повторения, планировщик, карточки и органайзер конспектов.">
+<meta property="og:url" content="https://www.profbioguara.com.br/ru/pomodoro-bioguara.html">
+<meta property="og:image" content="https://www.profbioguara.com.br/assets/bioguara-compartilhar.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<div class="topbar"><div class="search-box">🔎 <input id="siteSearch" type="search" placeholder="Поиск по сайту..."></div>
+<a class="top-link" href="index.html">🏠 Главная</a><a class="top-link" href="index.html#about">ℹ️ О сайте</a><a class="top-link" href="mailto:moterani.lucas@gmail.com">✉️ Контакты</a><nav class="lang-switch" aria-label="Язык"><a href="../pomodoro-bioguara.html" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><a href="../en/pomodoro-bioguara.html" hreflang="en" lang="en" title="English">EN</a><span class="lang-atual" aria-current="true" title="Русский">RU</span></nav></div>
+<section class="hero">
+<img class="hero-left-logo" src="../assets/logo-bioguara.webp" alt="Логотип Bioguará">
+<img class="hero-right-logo" src="../assets/logo-bioguara.webp" alt="" aria-hidden="true">
+<div class="hero-center"><div class="brand-title"><span class="bio">BIO</span><span class="guara">GUARÁ</span></div><div class="brand-sub">Физика <span>•</span> Химия <span>•</span> Биология</div><div class="quote"><b>“</b> Учиться — значит строить будущее. <b>”</b></div></div>
+</section>
+<nav class="mainnav" aria-label="Главное меню"><a href="index.html"><span aria-hidden="true">🏠</span>Главная</a><a href="9-klass.html"><span aria-hidden="true">🧪</span>9 класс</a><a class="active" aria-current="page" href="ferramentas-estudo.html"><span aria-hidden="true">🛠️</span>Инструменты</a><a href="index.html#about"><span aria-hidden="true">ℹ️</span>О сайте</a></nav>
+<main class="page-wrap pomodoro-page">
+  <div class="breadcrumb">Главная › Инструменты › Помидор Bioguará</div>
+<h1 class="page-title">Помидор Bioguará</h1>
+  <div class="intro-alert"><strong>Инструмент концентрации:</strong> выберите режим, нажмите «Старт» и занимайтесь без отвлечений до конца цикла.</div>
+  <section class="pomodoro-card">
+    <div class="pomodoro-brand">
+      <img src="../assets/logo-bioguara.webp" alt="Логотип Bioguará">
+      <div>
+        <h2>🍅 Помидор Bioguará</h2>
+        <p>Фокус, перерыв, повторение и регулярность.</p>
+      </div>
+    </div>
+    <div class="pomodoro-layout">
+      <div class="timer-ring" id="timerRing" style="--progress:0deg;">
+        <div class="timer-inner">
+          <div id="timerMode" class="timer-mode">Режим «Фокус»</div>
+          <div id="timerDisplay" class="timer-display">25:00</div>
+          <div id="timerStatus" class="timer-status">Можно начинать</div>
+        </div>
+      </div>
+      <div class="timer-controls">
+        <h3>Выберите режим</h3>
+        <div class="mode-grid">
+          <button class="mode-btn active" data-minutes="25" data-label="Режим «Фокус»">📖 Фокус<br><span>25 min</span></button>
+          <button class="mode-btn" data-minutes="15" data-label="Режим «Повторение»">🔁 Повторение<br><span>15 min</span></button>
+          <button class="mode-btn" data-minutes="20" data-label="Режим «Задания»">📝 Задания<br><span>20 min</span></button>
+          <button class="mode-btn" data-minutes="50" data-label="Интенсивный режим">🔥 Интенсив<br><span>50 min</span></button>
+          <button class="mode-btn" data-minutes="5" data-label="Короткий перерыв">☕ Перерыв<br><span>5 min</span></button>
+        </div>
+        <div class="control-row">
+          <button id="startBtn" class="timer-btn primary">▶ Старт</button>
+          <button id="pauseBtn" class="timer-btn">⏸ Пауза</button>
+          <button id="resetBtn" class="timer-btn">↺ Сброс</button>
+        </div>
+        <div class="study-task">
+          <label for="studyTask">Чем займётесь?</label>
+          <select id="studyTask">
+            <option>Прочитать конспект</option>
+            <option>Записать главное</option>
+            <option>Решить задания</option>
+            <option>Повторить по памяти</option>
+            <option>Посмотреть видеоурок</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="pomodoro-stats">
+      <div><strong id="cyclesDone">0</strong><span>циклов сегодня</span></div>
+      <div><strong id="minutesDone">0</strong><span>минут фокуса сегодня</span></div>
+      <div><strong>🦊</strong><span>дисциплина строит будущее</span></div>
+    </div>
+  </section>
+  <section class="lesson-card">
+    <div class="lesson-head"><span class="lesson-badge">Как пользоваться</span><h2>Простое правило</h2></div>
+    <div class="lesson-section">
+      <ol class="questions">
+        <li>Выберите одно дело: прочитать, записать, решить задания или повторить.</li>
+        <li>Выберите режим.</li>
+        <li>Нажмите «Старт» и не отвлекайтесь до конца.</li>
+        <li>В перерыве встаньте, выпейте воды и дайте отдых глазам.</li>
+        <li>Затем вернитесь к методу Bioguará и продолжайте.</li>
+      </ol>
+      <p><a class="return-button secondary" href="ferramentas-estudo.html">⬅ Назад к инструментам</a></p>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  const display = document.getElementById('timerDisplay');
+  const ring = document.getElementById('timerRing');
+  const modeText = document.getElementById('timerMode');
+  const statusText = document.getElementById('timerStatus');
+  const startBtn = document.getElementById('startBtn');
+  const pauseBtn = document.getElementById('pauseBtn');
+  const resetBtn = document.getElementById('resetBtn');
+  const modeBtns = document.querySelectorAll('.mode-btn');
+  const cyclesDone = document.getElementById('cyclesDone');
+  const minutesDone = document.getElementById('minutesDone');
+  const baseTitle = document.title;
+  let currentMinutes = 25;
+  let total = 25 * 60;
+  let remaining = total;
+  let endTime = null;      // hora exata do fim: a contagem não atrasa com a aba em segundo plano
+  let interval = null;
+  let wakeLock = null;
+  const todayKey = 'bioguaraPomodoro_' + new Date().toISOString().slice(0,10);
+  let stats = {cycles:0, minutes:0};
+  try { stats = JSON.parse(localStorage.getItem(todayKey) || '{"cycles":0,"minutes":0}'); } catch(e) {}
+  function updateStats(){
+    cyclesDone.textContent = stats.cycles;
+    minutesDone.textContent = stats.minutes;
+    try { localStorage.setItem(todayKey, JSON.stringify(stats)); } catch(e) {}
+  }
+  function format(s){
+    const m = Math.floor(s/60).toString().padStart(2,'0');
+    const sec = Math.floor(s%60).toString().padStart(2,'0');
+    return m + ':' + sec;
+  }
+  function render(){
+    display.textContent = format(remaining);
+    ring.style.setProperty('--progress', (360 - (remaining / total) * 360) + 'deg');
+    document.title = endTime ? '⏱ ' + format(remaining) + ' · ' + modeText.textContent : baseTitle;
+  }
+  function beep(){
+    try{
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      [0, 0.7, 1.4].forEach(function(t){
+        const osc = ctx.createOscillator(), gain = ctx.createGain();
+        osc.type = 'sine'; osc.frequency.value = 880;
+        osc.connect(gain); gain.connect(ctx.destination);
+        gain.gain.setValueAtTime(0.001, ctx.currentTime + t);
+        gain.gain.exponentialRampToValueAtTime(0.25, ctx.currentTime + t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + t + 0.5);
+        osc.start(ctx.currentTime + t); osc.stop(ctx.currentTime + t + 0.55);
+      });
+    }catch(e){}
+    if (navigator.vibrate) navigator.vibrate([300, 150, 300]);
+  }
+  async function keepScreenOn(on){
+    try{
+      if (on && 'wakeLock' in navigator && !wakeLock) {
+        wakeLock = await navigator.wakeLock.request('screen');
+        wakeLock.addEventListener('release', function(){ wakeLock = null; });
+      } else if (!on && wakeLock) { await wakeLock.release(); wakeLock = null; }
+    }catch(e){}
+  }
+  function notify(){
+    try{
+      if ('Notification' in window && Notification.permission === 'granted') {
+        new Notification('Помидор Bioguará', { body: modeText.textContent + ': цикл завершён! Сделайте перерыв.', icon: '../assets/favicon-48.png' });
+      }
+    }catch(e){}
+  }
+  function stopTimer(){ clearInterval(interval); interval = null; endTime = null; keepScreenOn(false); }
+  function tick(){
+    remaining = Math.max(0, Math.round((endTime - Date.now()) / 1000));
+    if (remaining <= 0) finish(); else render();
+  }
+  function finish(){
+    stopTimer();
+    remaining = 0;
+    render();
+    statusText.textContent = 'Цикл завершён! Сделайте перерыв.';
+    stats.cycles += 1;
+    if (!currentMinutes === 5) stats.minutes += currentMinutes;
+    updateStats();
+    beep();
+    notify();
+  }
+  startBtn.addEventListener('click', function(){
+    if (endTime) return;
+    if (remaining <= 0) remaining = total;
+    if ('Notification' in window && Notification.permission === 'default') { try { Notification.requestPermission(); } catch(e) {} }
+    endTime = Date.now() + remaining * 1000;
+    statusText.textContent = 'Идёт занятие. Не отвлекайтесь.';
+    keepScreenOn(true);
+    interval = setInterval(tick, 500);
+    tick();
+  });
+  pauseBtn.addEventListener('click', function(){
+    if (!endTime) return;
+    remaining = Math.max(0, Math.round((endTime - Date.now()) / 1000));
+    stopTimer();
+    statusText.textContent = 'Пауза. Продолжите, когда будете готовы.';
+    render();
+  });
+  resetBtn.addEventListener('click', function(){
+    stopTimer();
+    remaining = total;
+    statusText.textContent = 'Можно начинать';
+    render();
+  });
+  modeBtns.forEach(function(btn){ btn.addEventListener('click', function(){
+    modeBtns.forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    stopTimer();
+    currentMinutes = parseInt(btn.dataset.minutes, 10);
+    total = currentMinutes * 60;
+    remaining = total;
+    modeText.textContent = btn.dataset.label;
+    statusText.textContent = 'Можно начинать';
+    render();
+  }); });
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden && endTime) { keepScreenOn(true); tick(); } });
+  updateStats();
+  render();
+})();
+</script>
+<footer class="feature-footer"><div class="feature"><div class="fi">📖</div><p>Понятные<br>конспекты</p></div><div class="feature"><div class="fi">☑️</div><p>Задания для<br>закрепления</p></div><div class="feature"><div class="fi">🎥</div><p>Видео<br>к каждому уроку</p></div><div class="feature"><div class="fi">🎯</div><p>Учитесь дома<br>в своём темпе!</p></div><div class="feature youtube-footer-link"><a href="https://www.youtube.com/@bioguara" target="_blank" rel="noopener noreferrer"><div class="fi">▶️</div><p>Канал Bioguará<br>на YouTube</p></a></div><div class="signature"><img src="../assets/logo-bioguara.webp" alt="Logo"><div><div class="sig-name">Профессор Лукас Коста Мотерани</div><div class="sig-sub">Bioguará — естественные науки и биология</div></div></div></footer>
+<script src="../bioguara-i18n.js"></script>
+<script src="../script.js"></script>
+<script src="../bioguara-recursos.js"></script>
+</body>
+</html>

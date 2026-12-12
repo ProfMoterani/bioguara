@@ -1,0 +1,79 @@
+{
+ "cursos": [
+  {
+   "arquivo": "grade-9.html",
+   "menu": "Grade 9",
+   "titulo": "Grade 9 Integrated Science",
+   "icone": "🧪",
+   "pt": "9ano-ciencias.html",
+   "disciplina": "Integrated Science",
+   "chamada": "Matter, waves, forces, cells, heredity, evolution and sustainability in five NGSS units.",
+   "intro": "**Grade 9 Integrated Science.** Five units aligned with the NGSS high school performance expectations, following the US K-12 science progression. Each lesson has a summary, key points, assessment prep, questions and a video.",
+   "descricao_meta": "Grade 9 integrated science lessons aligned with NGSS: matter, waves, forces and space, cells and heredity, evolution and sustainability.",
+   "grupo_rotulo": "Unit",
+   "grupos_nome": "Units of Grade 9",
+   "secoes": [
+    {
+     "id": "units",
+     "titulo": "Units",
+     "descricao": "Work through the units in order. Each card lists the NGSS performance expectations it covers."
+    }
+   ],
+   "grupos": [
+    {
+     "ordem": 1,
+     "secao": "units",
+     "chip": "Unit 1",
+     "icone": "⚗️",
+     "arquivo": "grade-9-unit-1.html",
+     "titulo": "Unit 1 · Science Practices & Matter",
+     "codigos": "HS-PS1-1 · HS-PS1-2 · HS-PS1-3 · HS-PS1-5 · HS-PS1-7",
+     "descricao": "How science works, atomic models, states of matter, the periodic table and chemical reactions."
+    },
+    {
+     "ordem": 2,
+     "secao": "units",
+     "chip": "Unit 2",
+     "icone": "🌊",
+     "arquivo": "grade-9-unit-2.html",
+     "titulo": "Unit 2 · Waves & Electromagnetic Radiation",
+     "codigos": "HS-PS4-1 · HS-PS4-2 · HS-PS4-3 · HS-PS4-4 · HS-PS4-5",
+     "descricao": "Mechanical and electromagnetic waves, sound, light and color, radiation and health, and how waves carry information."
+    },
+    {
+     "ordem": 3,
+     "secao": "units",
+     "chip": "Unit 3",
+     "icone": "🚀",
+     "arquivo": "grade-9-unit-3.html",
+     "titulo": "Unit 3 · Motion, Forces & the Universe",
+     "codigos": "HS-PS2-1 · HS-PS2-2 · HS-PS2-3 · HS-PS2-4 · HS-ESS1-1 to ESS1-4",
+     "descricao": "Motion, Newton's laws, momentum, gravity, the solar system, stars and evidence for the Big Bang."
+    },
+    {
+     "ordem": 4,
+     "secao": "units",
+     "chip": "Unit 4",
+     "icone": "🧬",
+     "arquivo": "grade-9-unit-4.html",
+     "titulo": "Unit 4 · Cells, Heredity & Biotechnology",
+     "codigos": "HS-LS1-1 · HS-LS1-4 · HS-LS3-1 · HS-LS3-2 · HS-LS3-3 · HS-ETS1",
+     "descricao": "Cells, DNA and proteins, mitosis and meiosis, Mendelian genetics, pedigrees and biotechnology."
+    },
+    {
+     "ordem": 5,
+     "secao": "units",
+     "chip": "Unit 5",
+     "icone": "🌎",
+     "arquivo": "grade-9-unit-5.html",
+     "titulo": "Unit 5 · Evolution, Biodiversity & Sustainability",
+     "codigos": "HS-LS4-1 to LS4-5 · HS-LS2-7 · HS-ESS3-1 · HS-ESS3-3 · HS-ESS3-4",
+     "descricao": "Natural selection, evidence of evolution, biodiversity, watersheds, water quality, waste and sustainable action."
+    }
+   ],
+   "equivalente": {
+    "ru": "9-klass.html"
+   }
+  }
+ ]
+}
