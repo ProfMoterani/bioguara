@@ -1,0 +1,342 @@
+[
+ {
+  "tema": "Earth's Atmosphere",
+  "codigo": "MS-ESS2-6",
+  "resumo": [
+   "The atmosphere is a thin layer of gases held by gravity: about **78% nitrogen**, **21% oxygen**, and small amounts of argon, carbon dioxide and water vapor.",
+   "Its layers, from the ground up: the **troposphere** (weather), the **stratosphere** (ozone layer), the **mesosphere** (meteors burn up), and the **thermosphere** (auroras, the International Space Station).",
+   "Air gets thinner with altitude. That is why climbers on high mountains need extra oxygen."
+  ],
+  "pontos": [
+   "Air is mostly nitrogen and oxygen.",
+   "Troposphere: weather.",
+   "Stratosphere: ozone.",
+   "Mesosphere: meteors burn up.",
+   "Air thins with altitude."
+  ],
+  "prova": [
+   "Graph items show temperature changing with altitude; identify each layer by where the trend changes.",
+   "Explain why weather happens only in the troposphere."
+  ],
+  "questoes": [
+   "What gases make up most of the atmosphere?",
+   "In which layer does weather happen?",
+   "Where do most meteors burn up?",
+   "Why is it harder to breathe on high mountains?"
+  ],
+  "respostas": [
+   "Nitrogen and oxygen.",
+   "The troposphere.",
+   "In the mesosphere.",
+   "Because air is thinner, with less oxygen in each breath."
+  ],
+  "video": "cogpvf8lMXg",
+  "video_titulo": "Layers of the Atmosphere (Miacademy)"
+ },
+ {
+  "tema": "The Ozone Layer",
+  "codigo": "MS-ESS3-3 · MS-ESS3-5",
+  "resumo": [
+   "The **ozone layer**, in the stratosphere, absorbs most of the Sun's harmful **ultraviolet (UV)** radiation, which can cause sunburn, skin cancer and eye damage.",
+   "In the 1980s, scientists discovered an **ozone hole** over Antarctica, caused by **CFCs**, chemicals used in aerosol sprays and refrigerators.",
+   "In 1987, countries signed the **Montreal Protocol** to phase out CFCs. The ozone layer is slowly recovering, a great example of science and global cooperation solving a problem."
+  ],
+  "pontos": [
+   "Ozone absorbs harmful UV rays.",
+   "CFCs damaged the ozone layer.",
+   "The ozone hole is over Antarctica.",
+   "The Montreal Protocol banned CFCs.",
+   "The ozone layer is recovering."
+  ],
+  "prova": [
+   "MS-ESS3-3 asks you to evaluate solutions that reduce human impact. The Montreal Protocol is a classic success case; use data on CFC levels and ozone recovery.",
+   "Connect UV exposure to health and sunscreen use."
+  ],
+  "questoes": [
+   "What does the ozone layer do?",
+   "What caused the ozone hole?",
+   "What was the Montreal Protocol?",
+   "Why is the ozone layer story considered a success?"
+  ],
+  "respostas": [
+   "It absorbs most harmful ultraviolet radiation from the Sun.",
+   "CFCs from aerosol sprays and refrigerators.",
+   "A 1987 international agreement to phase out CFCs.",
+   "Countries worked together, CFCs were reduced, and the ozone layer is recovering."
+  ],
+  "video": "5wVJeq4mLL0",
+  "video_titulo": "Whatever Happened to the Hole in the Ozone Layer? (TED-Ed)"
+ },
+ {
+  "tema": "Air Pressure",
+  "codigo": "MS-ESS2-5",
+  "resumo": [
+   "**Air pressure** is the force of air pushing on a surface. At sea level, the air above every square inch weighs about **14.7 pounds**.",
+   "Air pressure **decreases with altitude**: that is why your ears pop in an airplane or on a mountain. It is measured with a **barometer**.",
+   "Air moves from **high pressure** to **low pressure**, creating **wind**. High pressure usually brings clear skies; low pressure brings clouds and storms."
+  ],
+  "pontos": [
+   "Air pressure is air pushing on surfaces.",
+   "It decreases with altitude.",
+   "Barometers measure it.",
+   "Wind blows from high to low pressure.",
+   "Low pressure often brings storms."
+  ],
+  "prova": [
+   "MS-ESS2-5 asks how the motions of air masses cause weather. Use a pressure map to predict wind direction and weather.",
+   "Classroom demos (crushed can, egg in a bottle) show air pressure."
+  ],
+  "questoes": [
+   "What is air pressure?",
+   "How does air pressure change with altitude?",
+   "What instrument measures air pressure?",
+   "Why does wind blow?"
+  ],
+  "respostas": [
+   "The force of air pushing on a surface.",
+   "It decreases as altitude increases.",
+   "A barometer.",
+   "Air moves from areas of high pressure to areas of low pressure."
+  ],
+  "video": "VDf00z8sMFw",
+  "video_titulo": "How Heavy Is Air? (TED-Ed)"
+ },
+ {
+  "tema": "Air Quality",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "**Air pollution** comes from burning fossil fuels in cars, power plants and factories, from wildfires and from some farming activities.",
+   "Main pollutants: **particulate matter** (tiny particles), **ground-level ozone** (smog), carbon monoxide, nitrogen and sulfur oxides.",
+   "The **Air Quality Index (AQI)** tells how clean the air is, from green (good) to maroon (hazardous). Check it at AirNow.gov, especially on wildfire smoke days. The **Clean Air Act** (1970) has greatly reduced US air pollution."
+  ],
+  "pontos": [
+   "Burning fossil fuels pollutes air.",
+   "Wildfire smoke contains particles.",
+   "Smog is ground-level ozone.",
+   "The AQI rates air quality.",
+   "The Clean Air Act reduced pollution."
+  ],
+  "prova": [
+   "Data items: an AQI graph over a week; identify unhealthy days and suggest causes (traffic, wildfires).",
+   "Propose a solution and explain how it reduces a specific pollutant."
+  ],
+  "questoes": [
+   "Name two sources of air pollution.",
+   "What is smog?",
+   "What does the Air Quality Index tell us?",
+   "What has the Clean Air Act done?"
+  ],
+  "respostas": [
+   "Cars and power plants (also factories and wildfires).",
+   "Ground-level ozone pollution that makes the air hazy.",
+   "How clean or polluted the air is and how risky it is for health.",
+   "Greatly reduced air pollution in the US."
+  ],
+  "video": "_hk63Oozcjo",
+  "video_titulo": "Air Quality Explained (National Weather Service)"
+ },
+ {
+  "tema": "Air Pollution and Respiratory Health",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Polluted air harms the **respiratory system**. Tiny particles can reach deep into the lungs and even enter the blood.",
+   "Air pollution can trigger **asthma** attacks and contributes to bronchitis, lung infections and heart disease. Children and older adults are most at risk.",
+   "Protect yourself: check the AQI, limit outdoor exercise on bad air days, avoid smoke (including tobacco and vape aerosol) and support clean energy and transportation."
+  ],
+  "pontos": [
+   "Pollution harms the lungs.",
+   "Tiny particles reach deep into the body.",
+   "Pollution triggers asthma.",
+   "Children and older adults are most at risk.",
+   "Check the AQI on bad air days."
+  ],
+  "prova": [
+   "MS-LS1-3 connects body systems: explain how pollution affects the respiratory and circulatory systems together.",
+   "Data items: compare asthma rates near highways and far from them."
+  ],
+  "questoes": [
+   "How does air pollution affect the respiratory system?",
+   "What is asthma?",
+   "Who is most at risk from air pollution?",
+   "How can you protect yourself on bad air days?"
+  ],
+  "respostas": [
+   "Particles and gases irritate and damage the airways and lungs.",
+   "A condition in which the airways swell and narrow, making breathing hard.",
+   "Children and older adults.",
+   "Check the AQI and limit outdoor activity."
+  ],
+  "video": "GVBeY1jSG9Y",
+  "video_titulo": "How Air Pollution Impacts Your Body (WHO)"
+ },
+ {
+  "tema": "Lab: Build a Terrarium",
+  "codigo": "MS-LS2-3 · MS-ESS2-4",
+  "resumo": [
+   "A **terrarium** is a closed container that models a small ecosystem. It shows how the atmosphere, water and living things interact.",
+   "Layers: gravel (drainage), activated charcoal (keeps it fresh), soil, then small plants and moss. Water lightly and close the lid.",
+   "Observe over several weeks: water **evaporates**, **condenses** on the glass and drips back (a mini water cycle). Plants use carbon dioxide and release oxygen in photosynthesis, and use oxygen in respiration."
+  ],
+  "pontos": [
+   "A terrarium models an ecosystem.",
+   "Layers: gravel, charcoal, soil, plants.",
+   "It shows a mini water cycle.",
+   "Plants exchange gases.",
+   "Observe and record changes."
+  ],
+  "prova": [
+   "MS-LS2-3 asks you to model the cycling of matter. Use the terrarium to explain how water and gases cycle.",
+   "Identify limitations: a terrarium is much simpler than a real ecosystem."
+  ],
+  "questoes": [
+   "What is a terrarium?",
+   "Why does water appear on the glass?",
+   "Which gases do plants exchange?",
+   "What is one limitation of a terrarium model?"
+  ],
+  "respostas": [
+   "A closed container that models a small ecosystem.",
+   "Water evaporates and condenses on the cooler glass.",
+   "They take in carbon dioxide and release oxygen in photosynthesis, and use oxygen in respiration.",
+   "It is much smaller and simpler than a real ecosystem."
+  ],
+  "video": "WUUtElG6nSw",
+  "video_titulo": "How to Make a Terrarium: A Simple Beginner Guide"
+ },
+ {
+  "tema": "Forces",
+  "codigo": "MS-PS2-2",
+  "resumo": [
+   "A **force** is a push or a pull. Forces can start motion, stop it, change its direction, or change an object's shape.",
+   "**Contact forces** need touching: friction, pushing, the tension in a rope. **Non-contact forces** act at a distance: gravity, magnetism and electric force.",
+   "Forces are measured in **newtons (N)**. When forces on an object are **balanced**, its motion does not change; when **unbalanced**, it speeds up, slows down or turns."
+  ],
+  "pontos": [
+   "A force is a push or pull.",
+   "Forces change motion or shape.",
+   "Contact and non-contact forces.",
+   "Measured in newtons.",
+   "Unbalanced forces change motion."
+  ],
+  "prova": [
+   "MS-PS2-2 asks you to plan an investigation showing that an object's motion depends on the sum of forces and its mass.",
+   "Force diagrams: add forces to find the net force."
+  ],
+  "questoes": [
+   "What is a force?",
+   "Give an example of a contact force and a non-contact force.",
+   "What unit measures force?",
+   "What happens when forces are unbalanced?"
+  ],
+  "respostas": [
+   "A push or a pull.",
+   "Contact: friction; non-contact: gravity.",
+   "The newton (N).",
+   "The object's motion changes: it speeds up, slows down or changes direction."
+  ],
+  "video": "Se_e5h9vtms",
+  "video_titulo": "Push and Pull Forces (Twinkl USA)"
+ },
+ {
+  "tema": "Simple Machines: Levers and Inclined Planes",
+  "codigo": "MS-PS2-2 · MS-ETS1-1",
+  "resumo": [
+   "**Simple machines** make work easier by changing the size or direction of a force. They do not reduce the total work.",
+   "A **lever** is a bar that turns on a **fulcrum**. Seesaws, scissors and bottle openers are levers. The farther from the fulcrum you push, the less force you need.",
+   "An **inclined plane** (ramp) lets you lift a load with less force over a longer distance. Wedges (knives) and screws are forms of inclined planes. Wheelchair ramps follow ADA rules: a slope of 1 inch rise per 12 inches of length."
+  ],
+  "pontos": [
+   "Simple machines change force size or direction.",
+   "Levers turn on a fulcrum.",
+   "Longer lever arms need less force.",
+   "Ramps trade distance for force.",
+   "Wedges and screws are inclined planes."
+  ],
+  "prova": [
+   "Engineering items: compare two ramp designs using data on force and distance.",
+   "Identify the fulcrum, effort and load in a lever."
+  ],
+  "questoes": [
+   "What do simple machines do?",
+   "What is a fulcrum?",
+   "How does a ramp make lifting easier?",
+   "Give two examples of levers."
+  ],
+  "respostas": [
+   "They make work easier by changing the size or direction of a force.",
+   "The point a lever turns on.",
+   "You use less force, but over a longer distance.",
+   "A seesaw and scissors (also a bottle opener)."
+  ],
+  "video": "_Lz383VMfkg",
+  "video_titulo": "Simple Machines: Levers (Next Generation Science)"
+ },
+ {
+  "tema": "Simple Machines: Wheel and Axle, Pulleys",
+  "codigo": "MS-PS2-2 · MS-ETS1-2",
+  "resumo": [
+   "A **wheel and axle** is a large wheel attached to a smaller rod. Turning the wheel turns the axle with more force: doorknobs, steering wheels, screwdrivers.",
+   "A **pulley** is a wheel with a rope. A **fixed pulley** changes the direction of the force (raising a flag). A **movable pulley** reduces the force needed. A **block and tackle** combines pulleys to lift heavy loads, like in cranes.",
+   "Most machines, like bicycles, are **compound machines** that combine several simple machines."
+  ],
+  "pontos": [
+   "Wheel and axle multiplies force.",
+   "Fixed pulleys change direction.",
+   "Movable pulleys reduce force.",
+   "Cranes use pulley systems.",
+   "Compound machines combine simple ones."
+  ],
+  "prova": [
+   "Design items: choose a machine to lift a heavy object and justify the choice.",
+   "Identify simple machines in a bicycle."
+  ],
+  "questoes": [
+   "How does a wheel and axle help?",
+   "What does a fixed pulley do?",
+   "How is a movable pulley different?",
+   "What is a compound machine? Give an example."
+  ],
+  "respostas": [
+   "Turning the large wheel turns the axle with more force.",
+   "It changes the direction of the force.",
+   "It reduces the force needed to lift a load.",
+   "A machine made of several simple machines, such as a bicycle."
+  ],
+  "video": "lRixcLBC3kQ",
+  "video_titulo": "Wheel-Axle and Pulleys (Khan Academy)"
+ },
+ {
+  "tema": "Heat and Temperature",
+  "codigo": "MS-PS3-3 · MS-PS3-4",
+  "resumo": [
+   "**Temperature** measures the average **kinetic energy** of particles: how fast they move. **Heat** is energy that flows from a warmer object to a cooler one.",
+   "Heat moves in three ways: **conduction** (through touching, like a hot pan handle), **convection** (through moving liquids or gases, like warm air rising) and **radiation** (through waves, like sunlight).",
+   "**Insulators** (foam, wool, air) slow heat flow; **conductors** (metals) let heat flow easily. Engineers design coolers, thermoses and houses using these ideas."
+  ],
+  "pontos": [
+   "Temperature = average particle motion.",
+   "Heat flows from warm to cool.",
+   "Conduction, convection, radiation.",
+   "Insulators slow heat flow.",
+   "Metals are good conductors."
+  ],
+  "prova": [
+   "MS-PS3-3 asks you to design a device that minimizes or maximizes heat transfer. Explain your material choices.",
+   "MS-PS3-4: plan an investigation on how mass and material affect temperature change."
+  ],
+  "questoes": [
+   "What is the difference between heat and temperature?",
+   "What are the three ways heat moves?",
+   "Why do pans have plastic or wooden handles?",
+   "How does a thermos keep drinks hot?"
+  ],
+  "respostas": [
+   "Temperature measures particle motion; heat is energy flowing from warm to cool.",
+   "Conduction, convection and radiation.",
+   "Plastic and wood are insulators that slow heat flow to your hand.",
+   "It has a vacuum layer and shiny walls that reduce conduction, convection and radiation."
+  ],
+  "video": "Me60Ti0E_rY",
+  "video_titulo": "Heat Transfer: Conduction, Convection and Radiation (Next Generation Science)"
+ }
+]

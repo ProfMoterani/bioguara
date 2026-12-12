@@ -1,0 +1,614 @@
+[
+ {
+  "tema": "What Is Health?",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The World Health Organization defines **health** as a state of complete **physical, mental and social well-being**, not just the absence of disease.",
+   "Health depends on personal choices (sleep, diet, exercise) and on **social and environmental factors**: clean water, safe housing, access to doctors and clean air.",
+   "**Public health** protects the health of whole communities through vaccination programs, sanitation, food safety and health education."
+  ],
+  "pontos": [
+   "Health is physical, mental and social.",
+   "It depends on choices and the environment.",
+   "Social factors affect health.",
+   "Public health protects communities.",
+   "Prevention is key."
+  ],
+  "prova": [
+   "Items may ask how an environmental factor affects a community's health, using data.",
+   "Distinguish individual health choices from public health actions."
+  ],
+  "questoes": [
+   "How does the WHO define health?",
+   "Name two personal choices that affect health.",
+   "Name two environmental factors that affect health.",
+   "What is public health?"
+  ],
+  "respostas": [
+   "A state of complete physical, mental and social well-being, not just the absence of disease.",
+   "Sleep and exercise (also diet).",
+   "Clean water and clean air (also safe housing).",
+   "Actions that protect the health of whole communities."
+  ],
+  "video": "_Z0buJokHXw",
+  "video_titulo": "Categories of Health: Physical, Mental and Social (Miacademy)"
+ },
+ {
+  "tema": "Viruses",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "**Viruses** are tiny particles of genetic material (DNA or RNA) inside a **protein coat**. They are about 100 times smaller than bacteria.",
+   "They cannot reproduce on their own. A virus attaches to a **host cell**, injects its genetic material, uses the cell to make new viruses, and the new viruses burst out to infect more cells.",
+   "Viruses infect all kinds of organisms: people, animals, plants and even bacteria."
+  ],
+  "pontos": [
+   "Viruses are genetic material in a protein coat.",
+   "They are much smaller than bacteria.",
+   "They need host cells to reproduce.",
+   "They damage the cells they infect.",
+   "They infect all kinds of organisms."
+  ],
+  "prova": [
+   "Model items: put the steps of viral reproduction in order.",
+   "Argue whether viruses are living, using evidence."
+  ],
+  "questoes": [
+   "What is a virus made of?",
+   "How does a virus reproduce?",
+   "Why is a virus not considered a cell?",
+   "Can viruses infect plants?"
+  ],
+  "respostas": [
+   "Genetic material inside a protein coat.",
+   "It takes over a host cell to make copies of itself.",
+   "It has no cytoplasm or organelles and cannot reproduce alone.",
+   "Yes, viruses infect plants, animals and even bacteria."
+  ],
+  "video": "oqGuJhOeMek",
+  "video_titulo": "Cell vs. Virus: A Battle for Health (TED-Ed)"
+ },
+ {
+  "tema": "Viral Diseases",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Viruses cause many diseases: the **common cold**, **influenza (flu)**, **COVID-19**, **measles**, **chickenpox**, HPV and HIV.",
+   "They spread through respiratory droplets, contact, contaminated food or water, blood, or insect bites (like **West Nile virus** from mosquitoes).",
+   "**Antibiotics do not work** on viruses. Treatment helps the body while the immune system fights; some antiviral drugs exist. **Vaccines** prevent many viral diseases."
+  ],
+  "pontos": [
+   "Viruses cause colds, flu, COVID-19 and measles.",
+   "They spread in many ways.",
+   "Antibiotics don't work on viruses.",
+   "Some antiviral drugs exist.",
+   "Vaccines prevent many viral diseases."
+  ],
+  "prova": [
+   "Classification items: viral or bacterial disease?",
+   "Explain why taking antibiotics for a cold doesn't help."
+  ],
+  "questoes": [
+   "Name three viral diseases.",
+   "How do viruses spread?",
+   "Why don't antibiotics cure viral infections?",
+   "How can we prevent viral diseases?"
+  ],
+  "respostas": [
+   "Flu, measles and COVID-19.",
+   "Through droplets, contact, food or water, blood or insect bites.",
+   "Antibiotics target bacteria, not viruses.",
+   "With vaccines, handwashing and covering coughs."
+  ],
+  "video": "Rpj0emEGShQ",
+  "video_titulo": "Flu Attack! How a Virus Invades Your Body (NPR)"
+ },
+ {
+  "tema": "Bacteria",
+  "codigo": "MS-LS1-1",
+  "resumo": [
+   "**Bacteria** are single-celled prokaryotes. They come in shapes like spheres (cocci), rods (bacilli) and spirals.",
+   "Most are harmless or helpful: your body hosts trillions of bacteria, the **microbiome**, which helps digest food and protect against harmful microbes.",
+   "Bacteria reproduce quickly by **binary fission**, splitting in two, sometimes every 20 minutes. That is why food left out can spoil fast."
+  ],
+  "pontos": [
+   "Bacteria are single-celled prokaryotes.",
+   "Shapes: spheres, rods, spirals.",
+   "The microbiome helps us.",
+   "Binary fission is fast.",
+   "Most bacteria are harmless or helpful."
+  ],
+  "prova": [
+   "Math items: a bacterium doubles every 20 minutes; how many after 2 hours? (2⁶ = 64).",
+   "Explain why refrigeration slows food spoilage."
+  ],
+  "questoes": [
+   "What are bacteria?",
+   "What is the microbiome?",
+   "How do bacteria reproduce?",
+   "Starting with one bacterium that doubles every 20 minutes, how many are there after 1 hour?"
+  ],
+  "respostas": [
+   "Single-celled organisms without a nucleus.",
+   "The trillions of bacteria living in and on our bodies.",
+   "By binary fission, splitting in two.",
+   "8 (2 → 4 → 8)."
+  ],
+  "video": "ORB866QSGv8",
+  "video_titulo": "Bacteria (Amoeba Sisters)"
+ },
+ {
+  "tema": "Bacterial Diseases",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Some bacteria cause disease: **strep throat**, **tuberculosis**, **Lyme disease** (from tick bites), **food poisoning** from *Salmonella* or *E. coli*, and **tetanus**.",
+   "**Antibiotics** like penicillin kill bacteria. Discovered by **Alexander Fleming** in 1928, they have saved millions of lives.",
+   "Overusing antibiotics or not finishing a prescribed course helps **resistant bacteria** survive. Antibiotic resistance is one of the biggest threats to global health."
+  ],
+  "pontos": [
+   "Bacteria cause strep throat, TB and Lyme disease.",
+   "Food poisoning can come from bacteria.",
+   "Antibiotics kill bacteria.",
+   "Fleming discovered penicillin.",
+   "Overuse causes resistance."
+  ],
+  "prova": [
+   "MS-LS4-4-type reasoning: explain how antibiotic resistance spreads using variation and survival.",
+   "Know safe food practices: cook, chill, clean, separate."
+  ],
+  "questoes": [
+   "Name three bacterial diseases.",
+   "Who discovered penicillin?",
+   "What is antibiotic resistance?",
+   "How can we prevent food poisoning?"
+  ],
+  "respostas": [
+   "Strep throat, tuberculosis and Lyme disease.",
+   "Alexander Fleming.",
+   "When bacteria survive antibiotics and the medicines stop working.",
+   "Cook food well, keep it cold, wash hands and separate raw meat."
+  ],
+  "video": "znnp-Ivj2ek",
+  "video_titulo": "What Causes Antibiotic Resistance? (TED-Ed)"
+ },
+ {
+  "tema": "Outbreak, Epidemic, Pandemic",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "An **outbreak** is a sudden rise in cases in a small area. An **epidemic** is a large increase in a region or country. A **pandemic** spreads across many countries and continents, like the 1918 flu and COVID-19.",
+   "An **endemic** disease is always present in a region at a steady level, like malaria in parts of Africa.",
+   "Scientists called **epidemiologists** track diseases, find their sources and recommend actions. In the US, the **CDC** (Centers for Disease Control and Prevention) leads this work."
+  ],
+  "pontos": [
+   "Outbreak: local rise in cases.",
+   "Epidemic: large regional increase.",
+   "Pandemic: worldwide spread.",
+   "Endemic: always present at a steady level.",
+   "The CDC tracks diseases."
+  ],
+  "prova": [
+   "Classification items: label scenarios as outbreak, epidemic, pandemic or endemic.",
+   "Graph items: describe how cases rose and fell during an epidemic."
+  ],
+  "questoes": [
+   "What is an outbreak?",
+   "How is a pandemic different from an epidemic?",
+   "What does endemic mean?",
+   "What do epidemiologists do?"
+  ],
+  "respostas": [
+   "A sudden rise in cases in a small area.",
+   "A pandemic spreads across many countries; an epidemic affects one region or country.",
+   "A disease that is always present in a region at a steady level.",
+   "They track diseases, find their sources and recommend actions."
+  ],
+  "video": "nclAnJXdgqs",
+  "video_titulo": "Endemic vs. Epidemic vs. Pandemic (2 Minute Classroom)"
+ },
+ {
+  "tema": "How Pandemics Spread",
+  "codigo": "MS-LS1-3 · NGSS · Using mathematics",
+  "resumo": [
+   "Diseases spread from person to person. The **basic reproduction number (R₀)** is the average number of people one sick person infects. If R₀ is above 1, cases grow; below 1, they shrink.",
+   "Spread grows **exponentially** at first: 1 → 3 → 9 → 27. Travel and crowded places speed it up.",
+   "Measures that slow spread: **vaccination**, handwashing, masks, ventilation, staying home when sick and testing. Slowing spread \"flattens the curve\" so hospitals are not overwhelmed."
+  ],
+  "pontos": [
+   "R₀ = average new infections per case.",
+   "R₀ > 1 means growth.",
+   "Early spread is exponential.",
+   "Vaccines and hygiene slow spread.",
+   "Flattening the curve protects hospitals."
+  ],
+  "prova": [
+   "Math items: if R₀ = 2, how many new cases after 5 rounds of infection? (2⁵ = 32).",
+   "Interpret a \"flatten the curve\" graph."
+  ],
+  "questoes": [
+   "What is R₀?",
+   "What happens to cases when R₀ is greater than 1?",
+   "Name three ways to slow the spread of disease.",
+   "What does flattening the curve mean?"
+  ],
+  "respostas": [
+   "The average number of people one sick person infects.",
+   "They increase.",
+   "Vaccination, handwashing and staying home when sick (also masks, ventilation, testing).",
+   "Slowing the spread so fewer people are sick at the same time and hospitals are not overwhelmed."
+  ],
+  "video": "Kas0tIxDvrg",
+  "video_titulo": "Exponential Growth and Epidemics (3Blue1Brown)"
+ },
+ {
+  "tema": "The Immune System: Key Features",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **immune system** defends the body against pathogens.",
+   "**First line of defense**: skin, mucus, tears, stomach acid. **Second line**: **inflammation** and **white blood cells** called phagocytes that engulf invaders, plus fever.",
+   "**Third line**: the **specific (adaptive) response**. **Lymphocytes** recognize specific pathogens; **B cells** make **antibodies** and **T cells** destroy infected cells. **Memory cells** remember the pathogen for faster protection next time."
+  ],
+  "pontos": [
+   "Skin and mucus are the first defense.",
+   "Phagocytes engulf invaders.",
+   "Fever and inflammation fight infection.",
+   "B cells make antibodies; T cells kill infected cells.",
+   "Memory cells give lasting protection."
+  ],
+  "prova": [
+   "Sequence items: order the lines of defense.",
+   "Explain why you rarely get chickenpox twice (memory cells)."
+  ],
+  "questoes": [
+   "What is the first line of defense?",
+   "What do phagocytes do?",
+   "What do antibodies do?",
+   "Why do memory cells matter?"
+  ],
+  "respostas": [
+   "Skin, mucus, tears and stomach acid.",
+   "They engulf and destroy invaders.",
+   "They attach to specific pathogens and mark them for destruction.",
+   "They remember a pathogen so the body responds faster next time."
+  ],
+  "video": "PSRJfaAYkW4",
+  "video_titulo": "How Does Your Immune System Work? (TED-Ed)"
+ },
+ {
+  "tema": "The Immune Response",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "When a pathogen enters for the first time, the specific immune response takes **days** to build up: you get sick while your body learns to fight it. This is the **primary response**.",
+   "If the same pathogen returns, **memory cells** recognize it quickly and produce many antibodies in a short time: the **secondary response**. Often you don't even feel sick. This is **immunity**.",
+   "**Allergies** happen when the immune system overreacts to harmless substances like pollen or peanuts."
+  ],
+  "pontos": [
+   "The first response is slow.",
+   "Memory cells make the second response fast.",
+   "Immunity prevents repeat illness.",
+   "Allergies are overreactions.",
+   "Antibodies are specific."
+  ],
+  "prova": [
+   "Graph items compare antibody levels in primary and secondary responses: the second is faster and higher.",
+   "Explain how this graph supports vaccination."
+  ],
+  "questoes": [
+   "Why do you feel sick during a first infection?",
+   "Why is the secondary response faster?",
+   "What is immunity?",
+   "What is an allergy?"
+  ],
+  "respostas": [
+   "Because the immune system needs days to build up a specific response.",
+   "Memory cells recognize the pathogen quickly.",
+   "The ability to resist a disease because of an earlier exposure or vaccination.",
+   "An overreaction of the immune system to a harmless substance."
+  ],
+  "video": "lXfEK8G8CUI",
+  "video_titulo": "How the Immune System Actually Works (Kurzgesagt)"
+ },
+ {
+  "tema": "Vaccines",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "A **vaccine** trains the immune system to recognize a pathogen without causing the disease. It contains a weakened or killed pathogen, a piece of it, or instructions (mRNA) to make a harmless piece.",
+   "The body makes antibodies and **memory cells**, so it is ready if the real pathogen appears.",
+   "**Edward Jenner** created the first vaccine (smallpox) in 1796. Thanks to vaccination, **smallpox was eradicated** in 1980, and polio has nearly disappeared. When most people are vaccinated, **herd immunity** protects those who cannot be."
+  ],
+  "pontos": [
+   "Vaccines train the immune system.",
+   "They create memory cells.",
+   "Jenner made the first vaccine.",
+   "Smallpox was eradicated.",
+   "Herd immunity protects others."
+  ],
+  "prova": [
+   "Argument items: use data on measles cases before and after vaccines to support vaccination.",
+   "Explain herd immunity with a diagram."
+  ],
+  "questoes": [
+   "How does a vaccine work?",
+   "Who created the first vaccine?",
+   "Which disease was eradicated thanks to vaccines?",
+   "What is herd immunity?"
+  ],
+  "respostas": [
+   "It trains the immune system to recognize a pathogen without causing the disease.",
+   "Edward Jenner.",
+   "Smallpox.",
+   "When enough people are immune, a disease cannot spread easily, protecting those who cannot be vaccinated."
+  ],
+  "video": "rb7TVW77ZCs",
+  "video_titulo": "How Do Vaccines Work? (TED-Ed)"
+ },
+ {
+  "tema": "How Vaccines Are Made and Tested",
+  "codigo": "MS-LS1-3 · NGSS · Nature of Science",
+  "resumo": [
+   "Developing a vaccine follows careful steps: research in the lab, tests in animals, then **clinical trials** in people.",
+   "**Phase 1** tests safety in a small group; **Phase 2** tests safety and dose in hundreds; **Phase 3** compares thousands of volunteers who get the vaccine with others who get a **placebo**.",
+   "Regulators like the **FDA** review the data before approval, and safety is monitored after. COVID-19 vaccines were developed fast because of years of earlier research, global funding and phases that overlapped, not skipped."
+  ],
+  "pontos": [
+   "Vaccines go through lab and clinical trials.",
+   "Three phases of clinical trials.",
+   "Phase 3 uses a placebo group.",
+   "The FDA reviews data.",
+   "Safety is monitored after approval."
+  ],
+  "prova": [
+   "Investigation items: identify the control group (placebo) and explain why it matters.",
+   "Evaluate a claim about vaccine safety using trial data."
+  ],
+  "questoes": [
+   "What are clinical trials?",
+   "What happens in Phase 3?",
+   "What is a placebo and why is it used?",
+   "Why could COVID-19 vaccines be made quickly?"
+  ],
+  "respostas": [
+   "Studies that test a vaccine in people.",
+   "Thousands of volunteers are compared: some get the vaccine, others a placebo.",
+   "A fake treatment used as a control to compare results.",
+   "Earlier research, global funding and overlapping phases."
+  ],
+  "video": "5sAGzIE3NBg",
+  "video_titulo": "Vaccine Testing: What You Should Know (Ask A Biologist)"
+ },
+ {
+  "tema": "Why Vaccination Matters: A Case Study",
+  "codigo": "MS-LS1-3 · NGSS · Analyzing and interpreting data",
+  "resumo": [
+   "**Measles** is one of the most contagious diseases: one person can infect 12–18 others. The US declared measles eliminated in **2000** thanks to high vaccination rates.",
+   "When vaccination rates dropped in some communities, outbreaks returned, such as the **Disneyland outbreak** (2014–2015) and large outbreaks in **2019** and **2025**.",
+   "Most cases happened in people who were not vaccinated. Measles can cause pneumonia, brain swelling and death, especially in young children."
+  ],
+  "pontos": [
+   "Measles is extremely contagious.",
+   "The US eliminated measles in 2000.",
+   "Lower vaccination led to outbreaks.",
+   "Most cases were unvaccinated people.",
+   "Measles can be deadly."
+  ],
+  "prova": [
+   "Data items: a table of vaccination rates and outbreak sizes; describe the relationship.",
+   "Construct a CER: vaccination prevents measles outbreaks."
+  ],
+  "questoes": [
+   "How contagious is measles?",
+   "When was measles declared eliminated in the US?",
+   "Why did measles outbreaks return?",
+   "Who was most affected in these outbreaks?"
+  ],
+  "respostas": [
+   "One person can infect 12–18 others.",
+   "In 2000.",
+   "Vaccination rates dropped in some communities.",
+   "People who were not vaccinated."
+  ],
+  "video": "y0opgc1WoS4",
+  "video_titulo": "Measles Explained (Kurzgesagt)"
+ },
+ {
+  "tema": "Vaccination and Misinformation",
+  "codigo": "MS-LS1-3 · NGSS · Evaluating information",
+  "resumo": [
+   "False claims about vaccines spread quickly online. A well-known example: a 1998 study claiming a link between the MMR vaccine and autism was found to be **fraudulent** and was retracted; its author lost his medical license.",
+   "Large studies of **millions of children** have found no link between vaccines and autism.",
+   "To check a health claim, ask: Who says it? What is the evidence? What do the CDC, WHO and major medical groups say? Is it a single story or many studies?"
+  ],
+  "pontos": [
+   "Misinformation spreads fast online.",
+   "The MMR-autism study was fraudulent.",
+   "Huge studies found no link.",
+   "Check the source and evidence.",
+   "Trust scientific consensus."
+  ],
+  "prova": [
+   "Evaluating-information items: compare a social media post with a scientific study and decide which is more reliable.",
+   "Explain why one study is weaker evidence than many."
+  ],
+  "questoes": [
+   "What happened to the 1998 study linking vaccines and autism?",
+   "What have large studies found?",
+   "Name three questions to ask about a health claim.",
+   "Why is scientific consensus important?"
+  ],
+  "respostas": [
+   "It was found to be fraudulent and was retracted.",
+   "No link between vaccines and autism.",
+   "Who says it, what is the evidence, and what do major health organizations say?",
+   "It reflects the conclusion of many studies and experts, not a single opinion."
+  ],
+  "video": "hkiuGdbLvo8",
+  "video_titulo": "How to Tell If Online Medical Info Is Fake"
+ },
+ {
+  "tema": "Sanitation in Everyday Life",
+  "codigo": "MS-ESS3-3 · MS-LS1-3",
+  "resumo": [
+   "**Sanitation** includes clean drinking water, sewage collection and treatment, trash management and drainage.",
+   "In the US, most people have running water and sewers, but some rural and tribal communities, like parts of the **Navajo Nation**, still lack running water at home.",
+   "Good sanitation prevents diseases like cholera, typhoid and hepatitis A. Each person can help: don't flush trash, wipes or medicines, and keep storm drains clear."
+  ],
+  "pontos": [
+   "Sanitation: water, sewage, trash, drainage.",
+   "Some US communities lack running water.",
+   "Sanitation prevents many diseases.",
+   "Don't flush wipes or medicines.",
+   "Keep storm drains clear."
+  ],
+  "prova": [
+   "Data items: compare disease rates with access to sanitation.",
+   "Propose a solution for a community without running water."
+  ],
+  "questoes": [
+   "What does sanitation include?",
+   "Which diseases does sanitation help prevent?",
+   "Why do some US communities lack running water?",
+   "What can you do to help sanitation systems?"
+  ],
+  "respostas": [
+   "Clean water, sewage treatment, trash management and drainage.",
+   "Cholera, typhoid and hepatitis A.",
+   "Because of remote locations and lack of infrastructure investment.",
+   "Don't flush trash or wipes and keep storm drains clear."
+  ],
+  "video": "9rJ2nWskHdQ",
+  "video_titulo": "How Off-the-Grid Navajo Residents Are Getting Running Water (PBS NewsHour)"
+ },
+ {
+  "tema": "Sanitation and Sustainability",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "Treated wastewater protects rivers and lakes. Untreated sewage adds **nutrients** and **pathogens** that cause algae blooms and make water unsafe.",
+   "Modern treatment plants can **recycle water** for irrigation and even drinking: places like Orange County, California, purify wastewater to drinking-water quality.",
+   "Sanitation also connects to the SDGs: **Goal 6** is clean water and sanitation for all."
+  ],
+  "pontos": [
+   "Treatment protects rivers and lakes.",
+   "Untreated sewage causes algae blooms.",
+   "Water can be recycled.",
+   "Sanitation connects to SDG 6.",
+   "Clean water is a global goal."
+  ],
+  "prova": [
+   "MS-ESS3-3 design items: propose a way to reduce sewage pollution in a river.",
+   "Evaluate water recycling as a solution for drought regions."
+  ],
+  "questoes": [
+   "Why must sewage be treated?",
+   "What problem do nutrients in sewage cause?",
+   "How can wastewater be reused?",
+   "Which SDG covers sanitation?"
+  ],
+  "respostas": [
+   "To remove pathogens and pollutants before the water returns to nature.",
+   "They cause algae blooms that use up oxygen in the water.",
+   "It can be purified for irrigation or even drinking.",
+   "Goal 6: clean water and sanitation."
+  ],
+  "video": "2FBvBrTeUnE",
+  "video_titulo": "Purified Water Goes From Toilet to Tap (Inside Edition)"
+ },
+ {
+  "tema": "Health Indicators",
+  "codigo": "MS-LS1-3 · NGSS · Analyzing and interpreting data",
+  "resumo": [
+   "**Health indicators** are numbers that measure a population's health: **life expectancy**, **infant mortality**, vaccination coverage, access to clean water and rates of diseases.",
+   "US life expectancy is about **79 years**. Indicators vary between states and communities, often because of differences in income, access to care and environment.",
+   "Governments use indicators to plan health programs and check whether they work."
+  ],
+  "pontos": [
+   "Indicators measure population health.",
+   "Life expectancy and infant mortality are key.",
+   "US life expectancy is about 79 years.",
+   "Indicators vary between communities.",
+   "They guide health programs."
+  ],
+  "prova": [
+   "Graph items: compare life expectancy over time or between places and explain possible causes.",
+   "Choose an indicator to measure the success of a health program."
+  ],
+  "questoes": [
+   "What is a health indicator?",
+   "What is life expectancy?",
+   "Why do health indicators vary between communities?",
+   "How do governments use health indicators?"
+  ],
+  "respostas": [
+   "A number that measures the health of a population.",
+   "The average number of years a person is expected to live.",
+   "Because of differences in income, access to care and environment.",
+   "To plan health programs and check if they work."
+  ],
+  "video": "i2qckcs_tmI",
+  "video_titulo": "The Problem With Life Expectancy (MinuteEarth)"
+ },
+ {
+  "tema": "Review: Epidemiology",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "**Epidemiology** studies how diseases spread and how to control them.",
+   "Key ideas: outbreak, epidemic, pandemic and endemic; **R₀**; exponential growth; and measures that slow spread, like vaccination and hygiene.",
+   "Epidemiologists use **data**: case counts, maps and graphs. The story of **John Snow** and cholera in 1854 shows how data can reveal a disease's source."
+  ],
+  "pontos": [
+   "Epidemiology studies disease spread.",
+   "Know outbreak, epidemic, pandemic, endemic.",
+   "R₀ predicts growth.",
+   "Data reveal sources.",
+   "Prevention slows spread."
+  ],
+  "prova": [
+   "Combined data items: a case map and a graph; identify the source and the trend.",
+   "Explain how one prevention measure lowers R₀."
+  ],
+  "questoes": [
+   "What is epidemiology?",
+   "What is the difference between an epidemic and a pandemic?",
+   "What does R₀ tell us?",
+   "How did John Snow find the source of cholera?"
+  ],
+  "respostas": [
+   "The study of how diseases spread and how to control them.",
+   "An epidemic affects a region; a pandemic spreads worldwide.",
+   "How many people one sick person infects on average.",
+   "He mapped cases and found they clustered around one water pump."
+  ],
+  "video": "J4cSBrr3I1U",
+  "video_titulo": "John Snow: The Disease Detective"
+ },
+ {
+  "tema": "Review: Health",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Health is physical, mental and social well-being. It depends on choices, the environment and public health.",
+   "**Pathogens** (viruses, bacteria, fungi, protists) cause infectious diseases. The **immune system** defends us with barriers, white blood cells, antibodies and memory cells.",
+   "**Vaccines**, **sanitation** and **hygiene** are among the greatest achievements of public health, and reliable information helps people make good decisions."
+  ],
+  "pontos": [
+   "Health has several dimensions.",
+   "Pathogens cause infectious diseases.",
+   "The immune system has three lines of defense.",
+   "Vaccines and sanitation save lives.",
+   "Check information sources."
+  ],
+  "prova": [
+   "Mixed review items: identify the pathogen, the defense and the prevention for a disease case.",
+   "Practice CER answers on vaccination or sanitation."
+  ],
+  "questoes": [
+   "What are the four main types of pathogens?",
+   "What are the immune system's three lines of defense?",
+   "Why are vaccines important?",
+   "How can you check if health information is reliable?"
+  ],
+  "respostas": [
+   "Viruses, bacteria, fungi and protists.",
+   "Barriers (skin, mucus), nonspecific responses (phagocytes, fever) and specific responses (antibodies, T cells).",
+   "They prevent diseases and protect people who cannot be vaccinated.",
+   "Check the source, the evidence and what major health organizations say."
+  ],
+  "video": "zQGOcOUBi6s",
+  "video_titulo": "The Immune System Explained (Kurzgesagt)"
+ }
+]

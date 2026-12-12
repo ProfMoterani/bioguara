@@ -25,3 +25,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 
 ## Andamento
 (atualizar a cada unidade publicada)
+- 12/12: estrutura publicada; grade-6 completo (4 unidades, 76 aulas).

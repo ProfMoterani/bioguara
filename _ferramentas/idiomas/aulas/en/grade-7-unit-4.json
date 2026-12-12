@@ -1,0 +1,852 @@
+[
+ {
+  "tema": "Diversity of Life: Microorganisms",
+  "codigo": "MS-LS1-1 · MS-LS2-3",
+  "resumo": [
+   "**Microorganisms** are living things too small to see without a microscope: bacteria, many protists, some fungi (like yeasts) and microscopic algae.",
+   "They live everywhere: in soil, water, air, ice and inside other organisms. A teaspoon of soil can hold more than a billion bacteria.",
+   "Microorganisms are essential to ecosystems as **decomposers** and **producers** (algae and cyanobacteria make much of Earth's oxygen). People use them to make bread, yogurt, cheese, medicines and to clean wastewater."
+  ],
+  "pontos": [
+   "Microorganisms need a microscope to be seen.",
+   "They live almost everywhere.",
+   "They decompose and produce oxygen.",
+   "Some cause disease, most do not.",
+   "People use them in food and medicine."
+  ],
+  "prova": [
+   "MS-LS2-3 model items: include decomposers in the cycling of matter.",
+   "Argue whether microorganisms are more helpful or harmful, with evidence."
+  ],
+  "questoes": [
+   "What are microorganisms?",
+   "Give three examples of microorganisms.",
+   "Why are microorganisms important in ecosystems?",
+   "How do people use microorganisms?"
+  ],
+  "respostas": [
+   "Living things too small to see without a microscope.",
+   "Bacteria, yeasts and microscopic algae (also protozoa).",
+   "They decompose dead matter and some produce oxygen.",
+   "To make bread, yogurt, cheese and medicines, and to treat wastewater."
+  ],
+  "video": "JZjzQhFG6Ec",
+  "video_titulo": "Microorganisms (The Dr. Binocs Show)"
+ },
+ {
+  "tema": "Invertebrate Diversity",
+  "codigo": "MS-LS4-2",
+  "resumo": [
+   "**Invertebrates** are animals without a backbone. They make up about **97%** of all animal species.",
+   "Major groups: **sponges**, **cnidarians** (jellyfish, corals), **worms** (flatworms, roundworms, earthworms), **mollusks** (snails, clams, octopuses), **arthropods** (insects, spiders, crustaceans) and **echinoderms** (sea stars).",
+   "**Arthropods** are the largest group, with jointed legs and an **exoskeleton**. Insects alone include more than a million known species."
+  ],
+  "pontos": [
+   "Invertebrates have no backbone.",
+   "They are 97% of animal species.",
+   "Arthropods are the largest group.",
+   "Arthropods have exoskeletons and jointed legs.",
+   "Insects are the most diverse group."
+  ],
+  "prova": [
+   "MS-LS4-2 asks you to use anatomical similarities to infer relationships. Classify animals by body features.",
+   "Dichotomous key items: identify an invertebrate."
+  ],
+  "questoes": [
+   "What is an invertebrate?",
+   "Name four groups of invertebrates.",
+   "What features do arthropods share?",
+   "Which is the most diverse animal group?"
+  ],
+  "respostas": [
+   "An animal without a backbone.",
+   "Cnidarians, worms, mollusks and arthropods (also sponges and echinoderms).",
+   "Jointed legs, a segmented body and an exoskeleton.",
+   "Insects."
+  ],
+  "video": "Sr_T4skBYNo",
+  "video_titulo": "Invertebrates (The Dr. Binocs Show)"
+ },
+ {
+  "tema": "Invertebrates in Everyday Life",
+  "codigo": "MS-LS2-2 · MS-LS2-4",
+  "resumo": [
+   "Invertebrates play huge roles. **Bees** and other insects **pollinate** about three-quarters of food crops. **Earthworms** loosen and enrich soil.",
+   "Some are food (shrimp, oysters), and others give us products like honey and silk. **Coral reefs**, built by tiny animals, support a quarter of all marine species.",
+   "Some invertebrates are pests or spread disease: **mosquitoes** carry West Nile and other viruses, and **ticks** spread Lyme disease. Honeybee and monarch butterfly populations have declined because of pesticides, habitat loss and disease."
+  ],
+  "pontos": [
+   "Insects pollinate most food crops.",
+   "Earthworms improve soil.",
+   "Coral reefs support marine life.",
+   "Mosquitoes and ticks spread disease.",
+   "Pollinators are declining."
+  ],
+  "prova": [
+   "MS-LS2-4 asks you to argue that changes to an ecosystem affect populations. Use pollinator decline as an example.",
+   "Data items: monarch population graphs over time."
+  ],
+  "questoes": [
+   "Why are pollinators important?",
+   "How do earthworms help soil?",
+   "Name an invertebrate that spreads disease.",
+   "Why are some pollinators declining?"
+  ],
+  "respostas": [
+   "They pollinate many of the plants we eat.",
+   "They loosen the soil and add nutrients.",
+   "Mosquitoes (or ticks).",
+   "Because of pesticides, habitat loss and disease."
+  ],
+  "video": "rOALjGOUtoY",
+  "video_titulo": "Pollinators and Pollination (Learn Bright)"
+ },
+ {
+  "tema": "How Vertebrates Are Related",
+  "codigo": "MS-LS4-1 · MS-LS4-2",
+  "resumo": [
+   "**Vertebrates** have a **backbone** made of vertebrae. They belong to the group **chordates**.",
+   "Vertebrates share a common ancestor. Fish appeared first; then amphibians moved onto land; reptiles developed eggs with shells; birds evolved from dinosaurs; and mammals evolved from reptile-like ancestors.",
+   "Evidence comes from **fossils** (like *Tiktaalik*, a fish with leg-like fins) and **similar structures**: the arm bones of humans, bats, whales and cats follow the same pattern."
+  ],
+  "pontos": [
+   "Vertebrates have a backbone.",
+   "They share a common ancestor.",
+   "Fish came first, then amphibians, reptiles, birds and mammals.",
+   "Tiktaalik links fish and land animals.",
+   "Similar bones show common ancestry."
+  ],
+  "prova": [
+   "MS-LS4-2 asks you to compare anatomical structures to infer relationships. Use limb bones as evidence.",
+   "Cladogram items: identify the closest relatives."
+  ],
+  "questoes": [
+   "What do all vertebrates have?",
+   "Which group of vertebrates appeared first?",
+   "What is Tiktaalik?",
+   "How do limb bones show that vertebrates are related?"
+  ],
+  "respostas": [
+   "A backbone made of vertebrae.",
+   "Fish.",
+   "A fossil fish with leg-like fins that links fish and land animals.",
+   "Humans, bats, whales and cats have the same basic pattern of limb bones."
+  ],
+  "video": "E1h4kgt2520",
+  "video_titulo": "When Fish First Breathed Air (PBS Eons)"
+ },
+ {
+  "tema": "Vertebrate Diversity",
+  "codigo": "MS-LS4-2",
+  "resumo": [
+   "**Fish** live in water, breathe with **gills** and most have scales. **Amphibians** (frogs, salamanders) live in water when young and on land as adults; they have moist skin.",
+   "**Reptiles** (snakes, lizards, turtles, alligators) have dry scales and lay eggs with shells. **Birds** have feathers, beaks and hollow bones. **Mammals** have hair and feed their young with milk.",
+   "Fish, amphibians and reptiles are **ectotherms** (body temperature depends on the environment); birds and mammals are **endotherms** (they make their own heat)."
+  ],
+  "pontos": [
+   "Fish: gills and scales.",
+   "Amphibians: moist skin, life in water and land.",
+   "Reptiles: dry scales, shelled eggs.",
+   "Birds: feathers; mammals: hair and milk.",
+   "Ectotherms vs. endotherms."
+  ],
+  "prova": [
+   "Classification items: assign an animal to a group by its traits.",
+   "Explain why a lizard basks in the sun (ectotherm)."
+  ],
+  "questoes": [
+   "How do fish breathe?",
+   "Why do amphibians need moist places?",
+   "What features do all mammals share?",
+   "What is the difference between ectotherms and endotherms?"
+  ],
+  "respostas": [
+   "With gills.",
+   "Their skin must stay moist and they lay eggs in water.",
+   "Hair and feeding their young with milk.",
+   "Ectotherms depend on the environment for body heat; endotherms make their own heat."
+  ],
+  "video": "obn214CE6mY",
+  "video_titulo": "What Is a Vertebrate? (Learn Bright)"
+ },
+ {
+  "tema": "Plant Diversity",
+  "codigo": "MS-LS1-4 · MS-LS1-6",
+  "resumo": [
+   "Plants are multicellular organisms that make food by **photosynthesis**.",
+   "Four main groups: **mosses** (no vessels, need moisture), **ferns** (vessels but no seeds, reproduce with spores), **gymnosperms** (seeds without fruit, like pines and the giant sequoias) and **angiosperms** (flowering plants with fruits, the largest group).",
+   "Flowers and fruits helped angiosperms spread: flowers attract **pollinators** and fruits help **disperse seeds**."
+  ],
+  "pontos": [
+   "Plants make food by photosynthesis.",
+   "Mosses have no vessels.",
+   "Ferns reproduce with spores.",
+   "Gymnosperms have seeds without fruit.",
+   "Angiosperms have flowers and fruits."
+  ],
+  "prova": [
+   "MS-LS1-4 asks how plant structures and animal behaviors increase reproductive success. Explain flowers and fruits.",
+   "Classification items: identify plant groups."
+  ],
+  "questoes": [
+   "How do plants make food?",
+   "What is the difference between mosses and ferns?",
+   "What are gymnosperms? Give an example.",
+   "Why are angiosperms so successful?"
+  ],
+  "respostas": [
+   "By photosynthesis.",
+   "Mosses have no vessels; ferns have vessels but no seeds.",
+   "Seed plants without fruits, such as pines.",
+   "Flowers attract pollinators and fruits help spread seeds."
+  ],
+  "video": "A_DF246uVlU",
+  "video_titulo": "Plants: Diversity, Structure and Adaptations (Amoeba Sisters)"
+ },
+ {
+  "tema": "Why Plants Matter to Ecosystems",
+  "codigo": "MS-LS1-6 · MS-LS2-3",
+  "resumo": [
+   "Plants are **producers**: they capture energy from sunlight and make food that supports almost every food web.",
+   "They release **oxygen**, absorb **carbon dioxide**, hold soil with their roots, provide **habitat** and help regulate the water cycle through **transpiration**.",
+   "People depend on plants for food, wood, cotton, medicines (aspirin came from willow bark) and fuel."
+  ],
+  "pontos": [
+   "Plants are producers.",
+   "They release oxygen and absorb CO₂.",
+   "Roots prevent erosion.",
+   "They provide habitat.",
+   "People depend on plants."
+  ],
+  "prova": [
+   "MS-LS1-6 asks you to explain the role of photosynthesis in cycling matter and energy.",
+   "Model items: show energy flow from sunlight to plants to animals."
+  ],
+  "questoes": [
+   "Why are plants called producers?",
+   "How do plants affect the air?",
+   "How do plants protect soil?",
+   "Name three products we get from plants."
+  ],
+  "respostas": [
+   "They make their own food from sunlight.",
+   "They release oxygen and absorb carbon dioxide.",
+   "Their roots hold soil in place.",
+   "Food, wood and medicines (also cotton and fuel)."
+  ],
+  "video": "cNn6Z8UlTsQ",
+  "video_titulo": "Why Are Plants So Important? (Nerdy About Nature)"
+ },
+ {
+  "tema": "Investigation: Local Plant Biodiversity",
+  "codigo": "MS-LS2-1 · NGSS · Planning and carrying out investigations",
+  "resumo": [
+   "In this investigation, you survey the plants around your school.",
+   "Mark a **quadrat** (a 1 m × 1 m square) in two different places, such as a lawn and a garden or wooded edge. Count and identify the plants in each, using apps like iNaturalist or Seek.",
+   "Compare the number of different **species** (species richness). Discuss why some areas have more diversity, and which species are **native** or **invasive**."
+  ],
+  "pontos": [
+   "Quadrats sample an area.",
+   "Count and identify plants.",
+   "Compare species richness.",
+   "Use apps to identify plants.",
+   "Native vs. invasive species."
+  ],
+  "prova": [
+   "Investigation items: explain why using several quadrats gives more reliable results.",
+   "Data items: compare species counts between sites."
+  ],
+  "questoes": [
+   "What is a quadrat?",
+   "What is species richness?",
+   "Why should you sample more than one area?",
+   "What is the difference between native and invasive species?"
+  ],
+  "respostas": [
+   "A square frame used to sample a small area.",
+   "The number of different species in an area.",
+   "To compare places and get more reliable results.",
+   "Native species occur naturally in an area; invasive species were introduced and spread harmfully."
+  ],
+  "video": "KuG-UjpQzm0",
+  "video_titulo": "Using Quadrats to Study Grassland Ecology"
+ },
+ {
+  "tema": "Food Webs and Energy Flow",
+  "codigo": "MS-LS2-3",
+  "resumo": [
+   "A **food chain** shows who eats whom: grass → grasshopper → frog → snake → hawk. A **food web** connects many food chains.",
+   "**Producers** make food; **consumers** eat other organisms (herbivores, carnivores, omnivores); **decomposers** break down dead matter.",
+   "Only about **10%** of energy passes from one level to the next; the rest is used or lost as heat. That is why there are fewer top predators than plants. Matter, however, is **recycled**."
+  ],
+  "pontos": [
+   "Food chains show feeding relationships.",
+   "Food webs connect many chains.",
+   "Producers, consumers and decomposers.",
+   "About 10% of energy passes to the next level.",
+   "Matter cycles; energy flows."
+  ],
+  "prova": [
+   "MS-LS2-3 asks you to model the cycling of matter and flow of energy. Draw arrows from food to eater.",
+   "Calculations: if plants have 10,000 units of energy, herbivores get about 1,000."
+  ],
+  "questoes": [
+   "What is the difference between a food chain and a food web?",
+   "What do decomposers do?",
+   "How much energy passes from one level to the next?",
+   "Why are there fewer predators than plants?"
+  ],
+  "respostas": [
+   "A food chain is one path; a food web connects many paths.",
+   "They break down dead matter and recycle nutrients.",
+   "About 10%.",
+   "Because energy decreases at each level."
+  ],
+  "video": "WlyT5gjPC1k",
+  "video_titulo": "Trophic Levels (Khan Academy)"
+ },
+ {
+  "tema": "Ecological Relationships",
+  "codigo": "MS-LS2-2",
+  "resumo": [
+   "Organisms interact in predictable ways. **Competition**: organisms compete for limited resources. **Predation**: one eats another (wolf and elk).",
+   "**Symbiosis** is a close relationship. **Mutualism**: both benefit (bees and flowers). **Commensalism**: one benefits, the other is unaffected (barnacles on whales). **Parasitism**: one benefits, the other is harmed (ticks on deer).",
+   "When **wolves** returned to Yellowstone in 1995, they changed elk behavior and helped trees and rivers recover: a **trophic cascade**."
+  ],
+  "pontos": [
+   "Competition for limited resources.",
+   "Predator-prey relationships.",
+   "Mutualism: both benefit.",
+   "Commensalism: one benefits.",
+   "Parasitism: one is harmed."
+  ],
+  "prova": [
+   "MS-LS2-2 asks you to explain patterns of interactions across ecosystems. Classify examples of relationships.",
+   "Graph items: predator and prey populations rise and fall together."
+  ],
+  "questoes": [
+   "What is competition?",
+   "What is mutualism? Give an example.",
+   "What is parasitism? Give an example.",
+   "What happened when wolves returned to Yellowstone?"
+  ],
+  "respostas": [
+   "When organisms need the same limited resource.",
+   "A relationship where both benefit, like bees and flowers.",
+   "A relationship where one benefits and the other is harmed, like ticks on deer.",
+   "Elk behavior changed and trees and rivers recovered."
+  ],
+  "video": "xo6kO-wE_YY",
+  "video_titulo": "Symbiotic Relationships (EasyTeaching)"
+ },
+ {
+  "tema": "Aquatic Ecosystems",
+  "codigo": "MS-LS2-1 · MS-LS2-4",
+  "resumo": [
+   "About 71% of Earth is covered by water. **Freshwater ecosystems** include rivers, lakes and wetlands; **marine ecosystems** include oceans, coral reefs and estuaries.",
+   "**Estuaries**, where rivers meet the sea, like the **Chesapeake Bay**, are among the most productive ecosystems, serving as nurseries for fish and shellfish.",
+   "Threats include pollution, overfishing, warming water and **dead zones**. Coral reefs, like Florida's, suffer from **bleaching** when water gets too warm."
+  ],
+  "pontos": [
+   "Freshwater and marine ecosystems.",
+   "Estuaries are very productive.",
+   "Chesapeake Bay is a major US estuary.",
+   "Threats: pollution, overfishing, warming.",
+   "Corals bleach in warm water."
+  ],
+  "prova": [
+   "MS-LS2-4 asks how changes in physical or biological components affect populations. Use coral bleaching or dead zones.",
+   "Compare freshwater and marine ecosystems."
+  ],
+  "questoes": [
+   "Name two freshwater and two marine ecosystems.",
+   "What is an estuary?",
+   "Why are estuaries important?",
+   "What is coral bleaching?"
+  ],
+  "respostas": [
+   "Freshwater: rivers and lakes; marine: oceans and coral reefs.",
+   "A place where a river meets the sea.",
+   "They are nurseries for many fish and shellfish.",
+   "When corals lose their algae because the water is too warm and turn white."
+  ],
+  "video": "4tU08jCvwGg",
+  "video_titulo": "Aquatic Ecosystems (ORCA)"
+ },
+ {
+  "tema": "Temperate Deciduous Forests",
+  "codigo": "MS-LS2-1",
+  "resumo": [
+   "A **biome** is a large area with a similar climate and similar plants and animals. The eastern US is mostly **temperate deciduous forest**.",
+   "It has four seasons and moderate rainfall. Trees like oaks, maples and hickories **lose their leaves** in fall to save water in winter.",
+   "Animals include white-tailed deer, black bears, squirrels, foxes and many birds. Some animals **hibernate** or **migrate** in winter."
+  ],
+  "pontos": [
+   "A biome has similar climate and life.",
+   "The eastern US is deciduous forest.",
+   "Four seasons, moderate rain.",
+   "Trees lose leaves in fall.",
+   "Animals hibernate or migrate."
+  ],
+  "prova": [
+   "Climate graph items: identify a biome from temperature and rainfall.",
+   "Explain an adaptation to seasonal change."
+  ],
+  "questoes": [
+   "What is a biome?",
+   "What is the climate of a temperate deciduous forest?",
+   "Why do deciduous trees lose their leaves?",
+   "Name two animals of this biome."
+  ],
+  "respostas": [
+   "A large area with similar climate, plants and animals.",
+   "Four seasons with moderate rainfall.",
+   "To save water and energy during winter.",
+   "White-tailed deer and black bears."
+  ],
+  "video": "lUoaO8daX0A",
+  "video_titulo": "Temperate Deciduous Forest Biome (MooMooMath and Science)"
+ },
+ {
+  "tema": "Protecting Eastern Forests",
+  "codigo": "MS-LS2-5 · MS-ESS3-3",
+  "resumo": [
+   "By the 1900s, most of the eastern US forests had been cut for farms, timber and cities. Many have regrown, but they face new threats.",
+   "**Invasive species** like the emerald ash borer and the spotted lanternfly kill trees. **Urban sprawl** breaks forests into small fragments, and deer overpopulation prevents young trees from growing.",
+   "Solutions include national and state forests, controlling invasive pests, planting native trees and creating **wildlife corridors** between forest fragments."
+  ],
+  "pontos": [
+   "Eastern forests were heavily cut.",
+   "Many have regrown.",
+   "Invasive insects kill trees.",
+   "Fragmentation harms wildlife.",
+   "Corridors connect fragments."
+  ],
+  "prova": [
+   "MS-LS2-5 asks you to evaluate competing solutions for maintaining biodiversity. Compare two solutions with pros and cons.",
+   "Explain why fragmentation reduces biodiversity."
+  ],
+  "questoes": [
+   "What happened to eastern forests by the 1900s?",
+   "Name an invasive species that threatens forests.",
+   "What is habitat fragmentation?",
+   "How do wildlife corridors help?"
+  ],
+  "respostas": [
+   "Most were cut down for farms, timber and cities.",
+   "The emerald ash borer (or spotted lanternfly).",
+   "When habitat is broken into small, isolated pieces.",
+   "They connect fragments so animals can move between them."
+  ],
+  "video": "WAOEaLGm-Ic",
+  "video_titulo": "Emerald Ash Borer (Natural Resources Canada)"
+ },
+ {
+  "tema": "Grasslands: The Great Plains Prairie",
+  "codigo": "MS-LS2-1",
+  "resumo": [
+   "The **Great Plains** once held a vast **prairie**: grasslands with hot summers, cold winters, moderate rain and frequent fires.",
+   "Prairie grasses have **deep roots** that survive fire and drought and build rich soil. Animals included **bison**, prairie dogs, pronghorn and many birds.",
+   "Bison numbered in the tens of millions before being hunted to near extinction in the 1800s. Fire and grazing are natural parts of prairie health."
+  ],
+  "pontos": [
+   "The Great Plains were prairie.",
+   "Grasses have deep roots.",
+   "Fire and grazing maintain prairies.",
+   "Bison were nearly wiped out.",
+   "Prairie soil is very fertile."
+  ],
+  "prova": [
+   "Explain how deep roots help grasses survive fire and drought.",
+   "Predict what happens to a prairie without fire (trees and shrubs invade)."
+  ],
+  "questoes": [
+   "What is a prairie?",
+   "How do prairie grasses survive fires?",
+   "What happened to the bison?",
+   "Why are prairie soils so fertile?"
+  ],
+  "respostas": [
+   "A grassland biome, like the Great Plains.",
+   "Their deep roots survive and regrow.",
+   "They were hunted to near extinction in the 1800s.",
+   "Deep grass roots added organic matter over thousands of years."
+  ],
+  "video": "j6mAnMQ_qao",
+  "video_titulo": "What Is a Grassland? (Lesson Boosters)"
+ },
+ {
+  "tema": "Challenges for Grasslands",
+  "codigo": "MS-LS2-4 · MS-LS2-5",
+  "resumo": [
+   "Most of the original **tallgrass prairie** has been converted to farmland; less than 5% remains. The fertile soil made it ideal for corn and wheat.",
+   "Loss of prairie means less habitat for grassland birds and pollinators, more erosion, and more fertilizer runoff.",
+   "Conservation includes prairie restoration, **bison reintroduction** (such as on tribal lands and in Yellowstone), prescribed burns and planting prairie strips in farm fields."
+  ],
+  "pontos": [
+   "Less than 5% of tallgrass prairie remains.",
+   "Most became farmland.",
+   "Grassland birds and pollinators declined.",
+   "Restoration and bison reintroduction help.",
+   "Prairie strips reduce erosion on farms."
+  ],
+  "prova": [
+   "MS-LS2-5 compare solutions: prairie strips vs. full restoration. Use criteria like cost and biodiversity.",
+   "Data items: grassland bird population trends."
+  ],
+  "questoes": [
+   "How much tallgrass prairie remains?",
+   "Why was so much prairie converted?",
+   "How does prairie loss affect wildlife?",
+   "Name two ways to restore prairies."
+  ],
+  "respostas": [
+   "Less than 5%.",
+   "Its fertile soil was ideal for farming.",
+   "Grassland birds and pollinators lose habitat.",
+   "Prairie restoration with native plants and bison reintroduction (also prescribed burns)."
+  ],
+  "video": "HuYGSrGLeZE",
+  "video_titulo": "How Bison Are Saving America's Lost Prairie (PBS Terra)"
+ },
+ {
+  "tema": "Investigation: Biodiversity Around You",
+  "codigo": "MS-LS2-1 · NGSS · Planning and carrying out investigations",
+  "resumo": [
+   "Biodiversity is all around you, even in a city. In this investigation, you observe animals and plants near your school or home.",
+   "Choose a spot, observe for 15 minutes at the same time each day, and record species with photos or drawings. Upload observations to **iNaturalist** to help scientists (this is **community science**).",
+   "Analyze: which species were most common? Did weather or time of day matter? How could you make the area better for wildlife?"
+  ],
+  "pontos": [
+   "Biodiversity exists everywhere.",
+   "Observe at the same time and place.",
+   "Record and identify species.",
+   "Community science helps researchers.",
+   "Analyze patterns in your data."
+  ],
+  "prova": [
+   "Investigation items: identify sources of error and ways to improve reliability.",
+   "Explain how community science data help scientists."
+  ],
+  "questoes": [
+   "Why observe at the same time each day?",
+   "What is community science?",
+   "How could weather affect your observations?",
+   "How could you improve your area for wildlife?"
+  ],
+  "respostas": [
+   "To keep conditions the same and compare results fairly.",
+   "When members of the public collect data that help scientists.",
+   "Some animals are less active in rain or cold.",
+   "Plant native flowers, add water or leave leaf litter."
+  ],
+  "video": "xENz1xRu0wI",
+  "video_titulo": "How to Make an Observation on iNaturalist"
+ },
+ {
+  "tema": "Tropical Rainforests: The Amazon",
+  "codigo": "MS-LS2-1 · MS-LS2-4",
+  "resumo": [
+   "**Tropical rainforests** near the equator are warm and wet all year. They cover about 6% of Earth's land but hold more than half of its species.",
+   "The **Amazon**, mostly in Brazil, is the largest rainforest. It is home to jaguars, sloths, macaws and thousands of tree species, and many Indigenous peoples.",
+   "Its trees release huge amounts of water vapor, forming **\"flying rivers\"** that bring rain to farms far away. The Amazon also stores enormous amounts of carbon."
+  ],
+  "pontos": [
+   "Rainforests are warm and wet.",
+   "They hold over half of Earth's species.",
+   "The Amazon is the largest.",
+   "It creates rain through transpiration.",
+   "It stores huge amounts of carbon."
+  ],
+  "prova": [
+   "Climate graph items: identify a tropical rainforest (high temperature and rain all year).",
+   "Explain how a distant forest affects the climate elsewhere."
+  ],
+  "questoes": [
+   "What is the climate of a tropical rainforest?",
+   "Why are rainforests important for biodiversity?",
+   "Where is most of the Amazon?",
+   "What are flying rivers?"
+  ],
+  "respostas": [
+   "Warm and wet all year.",
+   "They hold more than half of Earth's species.",
+   "In Brazil.",
+   "Huge flows of water vapor released by the forest that bring rain to other regions."
+  ],
+  "video": "3vijLre760w",
+  "video_titulo": "Rainforests 101 (National Geographic)"
+ },
+ {
+  "tema": "Conserving the Amazon",
+  "codigo": "MS-LS2-5 · MS-ESS3-3",
+  "resumo": [
+   "The main threats to the Amazon are **deforestation** for cattle ranching and soy, illegal logging and mining, and **fires**.",
+   "Scientists warn that if too much forest is lost, parts of the Amazon could reach a **tipping point** and turn into dry savanna.",
+   "Solutions include protected areas, **Indigenous territories** (which have some of the lowest deforestation rates), satellite monitoring and consumers choosing products not linked to deforestation."
+  ],
+  "pontos": [
+   "Threats: cattle, soy, logging, mining, fires.",
+   "A tipping point could turn forest to savanna.",
+   "Indigenous territories protect forests.",
+   "Satellites monitor deforestation.",
+   "Consumer choices matter."
+  ],
+  "prova": [
+   "MS-LS2-5 compare solutions with evidence (deforestation data inside vs. outside protected areas).",
+   "Explain how products bought in the US can be connected to deforestation."
+  ],
+  "questoes": [
+   "What are the main threats to the Amazon?",
+   "What is a tipping point?",
+   "Why are Indigenous territories important?",
+   "How can consumers help?"
+  ],
+  "respostas": [
+   "Deforestation for cattle and soy, illegal logging and mining, and fires.",
+   "A point after which the forest could change into dry savanna.",
+   "They have some of the lowest deforestation rates.",
+   "By choosing products not linked to deforestation."
+  ],
+  "video": "Qxby1J5bnPQ",
+  "video_titulo": "Is the Amazon Rainforest Disappearing? (TED-Ed)"
+ },
+ {
+  "tema": "Wetlands: The Everglades",
+  "codigo": "MS-LS2-1 · MS-LS2-4",
+  "resumo": [
+   "**Wetlands** are areas covered by shallow water for at least part of the year: marshes, swamps and bogs.",
+   "The **Everglades** in Florida is a slow-moving \"river of grass\" home to alligators, manatees, wading birds and the endangered Florida panther. It filters water and supplies drinking water to millions of people.",
+   "Draining for farms and cities cut the Everglades in half, and invasive **Burmese pythons** eat native animals. A major restoration plan is underway. Brazil's **Pantanal** is the world's largest tropical wetland."
+  ],
+  "pontos": [
+   "Wetlands are covered by shallow water.",
+   "The Everglades is a river of grass.",
+   "Wetlands filter water.",
+   "Draining and invasive species threaten them.",
+   "The Pantanal is the largest tropical wetland."
+  ],
+  "prova": [
+   "MS-LS2-4 asks how changes in an ecosystem affect populations. Use python data on declining mammals.",
+   "Explain the ecosystem services of wetlands."
+  ],
+  "questoes": [
+   "What is a wetland?",
+   "Why is the Everglades called a river of grass?",
+   "What services do wetlands provide?",
+   "Name two threats to the Everglades."
+  ],
+  "respostas": [
+   "An area covered by shallow water for at least part of the year.",
+   "Because it is a wide, slow-moving sheet of water flowing through grasses.",
+   "They filter water, store floodwater and provide habitat.",
+   "Draining for development and invasive Burmese pythons."
+  ],
+  "video": "ga8TZw5eP0U",
+  "video_titulo": "Everglades: A Virtual Field Trip (Next Generation Science)"
+ },
+ {
+  "tema": "Deserts",
+  "codigo": "MS-LS2-1 · MS-LS1-4",
+  "resumo": [
+   "**Deserts** get less than 25 cm (10 inches) of rain per year. The US has four: the Mojave, Sonoran, Chihuahuan and Great Basin deserts.",
+   "Plants have adaptations to save water: **cacti** store water in thick stems and have spines instead of leaves; the **saguaro** can hold hundreds of liters.",
+   "Animals avoid heat by being **nocturnal** or living in burrows; kangaroo rats get water from seeds. Brazil's **Caatinga** is a dry forest with similar adaptations."
+  ],
+  "pontos": [
+   "Deserts get less than 25 cm of rain.",
+   "The US has four deserts.",
+   "Cacti store water.",
+   "Many animals are nocturnal.",
+   "Adaptations save water."
+  ],
+  "prova": [
+   "Adaptation items: explain how a structure helps an organism survive in a dry climate.",
+   "Climate graph items: identify a desert."
+  ],
+  "questoes": [
+   "What makes a place a desert?",
+   "Name two US deserts.",
+   "How are cacti adapted to deserts?",
+   "How do desert animals avoid the heat?"
+  ],
+  "respostas": [
+   "Very little rain, less than 25 cm per year.",
+   "The Mojave and the Sonoran (also Chihuahuan, Great Basin).",
+   "They store water in thick stems and have spines instead of leaves.",
+   "By being active at night or staying in burrows."
+  ],
+  "video": "g9Szzb2YBXY",
+  "video_titulo": "How Cacti Keep Water In and Predators Out (TED-Ed)"
+ },
+ {
+  "tema": "Taiga and Tundra",
+  "codigo": "MS-LS2-1",
+  "resumo": [
+   "The **taiga** (boreal forest) covers much of Canada and Alaska. It has long, cold winters and is dominated by **conifers** like spruce and fir. Moose, lynx and wolves live there.",
+   "The **tundra**, in northern Alaska, is treeless with a layer of permanently frozen soil called **permafrost**. Plants are short; animals include caribou, Arctic foxes and migrating birds.",
+   "The Arctic is warming about **four times faster** than the global average. Thawing permafrost releases greenhouse gases and damages roads and buildings."
+  ],
+  "pontos": [
+   "Taiga: conifer forests, cold winters.",
+   "Tundra: treeless with permafrost.",
+   "Alaska has both biomes.",
+   "The Arctic is warming fast.",
+   "Thawing permafrost releases greenhouse gases."
+  ],
+  "prova": [
+   "Compare two biomes using climate graphs.",
+   "Explain the feedback between permafrost thaw and warming."
+  ],
+  "questoes": [
+   "What trees dominate the taiga?",
+   "What is permafrost?",
+   "Name two animals of the tundra.",
+   "Why is permafrost thaw a problem?"
+  ],
+  "respostas": [
+   "Conifers such as spruce and fir.",
+   "Soil that stays frozen all year.",
+   "Caribou and Arctic foxes.",
+   "It releases greenhouse gases and damages buildings and roads."
+  ],
+  "video": "mitypr4AY1E",
+  "video_titulo": "Taiga vs. Tundra (MooMooMath and Science)"
+ },
+ {
+  "tema": "Protected Areas",
+  "codigo": "MS-LS2-5",
+  "resumo": [
+   "Protected areas conserve ecosystems and species. **Yellowstone** (1872) was the world's first national park.",
+   "The US has national parks, national forests, **national wildlife refuges**, marine sanctuaries and wilderness areas, each with different rules.",
+   "Protection works best when areas are large, connected and supported by local communities. The **Endangered Species Act** (1973) also protects species and their habitats."
+  ],
+  "pontos": [
+   "Protected areas conserve biodiversity.",
+   "Yellowstone was the first national park.",
+   "There are several types of protected areas.",
+   "Large, connected areas work best.",
+   "The Endangered Species Act protects species."
+  ],
+  "prova": [
+   "MS-LS2-5 asks you to evaluate solutions for maintaining biodiversity. Compare a large park with several small ones.",
+   "Explain the role of the Endangered Species Act."
+  ],
+  "questoes": [
+   "What was the first national park?",
+   "Name three types of protected areas in the US.",
+   "Why are connected protected areas better?",
+   "What does the Endangered Species Act do?"
+  ],
+  "respostas": [
+   "Yellowstone, in 1872.",
+   "National parks, national wildlife refuges and marine sanctuaries (also wilderness areas).",
+   "Animals can move between them, keeping populations healthy.",
+   "It protects threatened species and their habitats."
+  ],
+  "video": "DojGPBV4U0w",
+  "video_titulo": "The Endangered Species Act (U.S. Fish and Wildlife Service)"
+ },
+ {
+  "tema": "Agriculture and Land Use",
+  "codigo": "MS-ESS3-3 · MS-LS2-5",
+  "resumo": [
+   "Agriculture feeds billions of people but uses about **half** of the world's habitable land and most fresh water withdrawn by humans.",
+   "Large **monocultures** (a single crop over huge areas) can reduce biodiversity, deplete soil and require more pesticides and fertilizers.",
+   "**Sustainable agriculture** uses crop rotation, cover crops, integrated pest management, efficient irrigation and keeping hedgerows and pollinator habitat. Reducing food waste also reduces land needed for farming."
+  ],
+  "pontos": [
+   "Agriculture uses half of habitable land.",
+   "Monocultures reduce biodiversity.",
+   "Fertilizer runoff pollutes water.",
+   "Sustainable practices protect soil and wildlife.",
+   "Reducing food waste helps."
+  ],
+  "prova": [
+   "MS-ESS3-3 design items: propose a farming practice that reduces a human impact and explain how to measure it.",
+   "Compare monoculture and diversified farms."
+  ],
+  "questoes": [
+   "How much land does agriculture use?",
+   "What is a monoculture?",
+   "Name two sustainable farming practices.",
+   "How does reducing food waste help the environment?"
+  ],
+  "respostas": [
+   "About half of the world's habitable land.",
+   "A single crop grown over a large area.",
+   "Crop rotation and cover crops (also integrated pest management).",
+   "Less food needs to be grown, saving land, water and energy."
+  ],
+  "video": "xFqecEtdGZ0",
+  "video_titulo": "Can We Create the Perfect Farm? (TED-Ed)"
+ },
+ {
+  "tema": "Mock Trial: Food Production and Land Use",
+  "codigo": "MS-LS2-5 · NGSS · Engaging in argument from evidence",
+  "resumo": [
+   "In this **mock trial**, the class debates a case: Should a county allow a large wetland to be drained for a new farm?",
+   "**Roles**: farmers (food and jobs), environmental scientists (habitat and water filtering), community members (flooding and drinking water), a jury and a judge. Each side prepares claims with **evidence**.",
+   "The jury decides based on the strongest evidence and can propose **conditions**, such as protecting part of the wetland or requiring sustainable practices."
+  ],
+  "pontos": [
+   "A mock trial practices argument from evidence.",
+   "Each role represents real interests.",
+   "Claims need evidence.",
+   "The jury weighs evidence.",
+   "Solutions can include conditions."
+  ],
+  "prova": [
+   "Argument items: evaluate two claims and choose the better-supported one.",
+   "Use the CER format."
+  ],
+  "questoes": [
+   "What is the question in this mock trial?",
+   "What would farmers argue?",
+   "What would scientists argue?",
+   "Why can a verdict include conditions?"
+  ],
+  "respostas": [
+   "Whether a wetland should be drained for a new farm.",
+   "That the farm provides food and jobs.",
+   "That the wetland provides habitat and filters water.",
+   "Because a compromise can balance benefits and harms."
+  ],
+  "video": "98d8p49XJGM",
+  "video_titulo": "Restoring the Florida Everglades (Florida International University)"
+ },
+ {
+  "tema": "One Health",
+  "codigo": "MS-LS2-4 · MS-LS1-3",
+  "resumo": [
+   "**One Health** is the idea that the health of **people, animals and the environment** is connected.",
+   "About **60%** of infectious diseases in people come from animals (**zoonoses**), such as rabies, Lyme disease, avian flu and COVID-19. Deforestation and wildlife trade bring people and animals into closer contact.",
+   "Protecting ecosystems, monitoring animal diseases, using antibiotics wisely and vaccinating pets and livestock protect everyone."
+  ],
+  "pontos": [
+   "Human, animal and environmental health are connected.",
+   "Most new diseases come from animals.",
+   "Habitat destruction increases contact.",
+   "Monitoring animals protects people.",
+   "Healthy ecosystems mean healthier people."
+  ],
+  "prova": [
+   "MS-LS2-4 systems items: explain how a change in an ecosystem can increase disease risk for people.",
+   "Give an example of a zoonosis."
+  ],
+  "questoes": [
+   "What is One Health?",
+   "What is a zoonosis? Give an example.",
+   "How can deforestation increase disease risk?",
+   "Name two One Health actions."
+  ],
+  "respostas": [
+   "The idea that people, animals and the environment share connected health.",
+   "A disease that passes from animals to people, such as rabies.",
+   "It brings people and wild animals into closer contact.",
+   "Monitoring animal diseases and protecting ecosystems (also vaccinating pets and livestock)."
+  ],
+  "video": "sz_AtxlBRTI",
+  "video_titulo": "What Is the One Health Approach?"
+ }
+]

@@ -1,0 +1,342 @@
+[
+ {
+  "tema": "Fossil Fuels",
+  "codigo": "MS-ESS3-1 · MS-ESS3-4",
+  "resumo": [
+   "**Fossil fuels** (coal, oil and natural gas) formed over millions of years from the remains of ancient plants and microorganisms, buried and changed by heat and pressure.",
+   "They supply most of the world's energy for electricity, transportation and industry. In the US, about **80%** of energy still comes from fossil fuels.",
+   "Fossil fuels are **nonrenewable** and unevenly distributed. Burning them releases **carbon dioxide** and air pollutants, and extracting them can damage land and water."
+  ],
+  "pontos": [
+   "Coal, oil and natural gas are fossil fuels.",
+   "They formed over millions of years.",
+   "They supply most energy.",
+   "They are nonrenewable.",
+   "Burning them releases CO₂."
+  ],
+  "prova": [
+   "MS-ESS3-1 asks how geologic processes created an uneven distribution of resources. Explain why oil is found in some places and not others.",
+   "Data items: a pie chart of US energy sources; describe what share is fossil fuels."
+  ],
+  "questoes": [
+   "How did fossil fuels form?",
+   "Name the three main fossil fuels.",
+   "Why are fossil fuels nonrenewable?",
+   "What environmental problem does burning them cause?"
+  ],
+  "respostas": [
+   "From ancient plants and microorganisms buried and changed by heat and pressure over millions of years.",
+   "Coal, oil and natural gas.",
+   "They take millions of years to form, much longer than we take to use them.",
+   "They release carbon dioxide (and air pollutants), which contributes to climate change."
+  ],
+  "video": "zaXBVYr9Ij0",
+  "video_titulo": "Fossil Fuels 101 (Student Energy)"
+ },
+ {
+  "tema": "Deforestation and Wildfires",
+  "codigo": "MS-ESS3-3 · MS-ESS3-4",
+  "resumo": [
+   "**Deforestation** is the clearing of forests for farms, cattle, mining or cities. It destroys habitats, increases erosion and releases stored carbon.",
+   "Forests act as **carbon sinks**: trees absorb CO₂ as they grow. Cutting or burning them puts that carbon back into the air.",
+   "**Wildfires** are natural in many ecosystems, but hotter, drier conditions have made them larger. Fires in the western US and Canada now send smoke across the continent. Forest management and preventing human-caused fires reduce the risk."
+  ],
+  "pontos": [
+   "Deforestation destroys habitats.",
+   "Forests store carbon.",
+   "Burning forests releases CO₂.",
+   "Wildfires are getting larger.",
+   "Prevention and management reduce risk."
+  ],
+  "prova": [
+   "Data items: graphs of area burned over decades; describe the trend and suggest causes.",
+   "Explain the feedback: warming → drier forests → more fires → more CO₂."
+  ],
+  "questoes": [
+   "What is deforestation?",
+   "Why are forests called carbon sinks?",
+   "How does deforestation affect climate?",
+   "Why are wildfires getting larger?"
+  ],
+  "respostas": [
+   "The clearing of forests for other uses.",
+   "Trees absorb and store carbon dioxide as they grow.",
+   "It releases stored carbon into the air as CO₂.",
+   "Hotter, drier conditions make forests easier to burn."
+  ],
+  "video": "Ic-J6hcSKa8",
+  "video_titulo": "Climate 101: Deforestation (National Geographic)"
+ },
+ {
+  "tema": "The Greenhouse Effect",
+  "codigo": "MS-ESS3-5",
+  "resumo": [
+   "The **greenhouse effect** is a natural process. Sunlight warms Earth's surface, which gives off heat (infrared radiation). **Greenhouse gases** such as carbon dioxide, methane and water vapor trap part of this heat.",
+   "Without it, Earth's average temperature would be about **−18 °C (0 °F)**, too cold for most life.",
+   "Burning fossil fuels and cutting forests have increased CO₂ from about **280 ppm** before the Industrial Revolution to more than **420 ppm** today, **strengthening** the greenhouse effect."
+  ],
+  "pontos": [
+   "The greenhouse effect is natural.",
+   "Greenhouse gases trap heat.",
+   "Without it, Earth would be frozen.",
+   "Human activities added CO₂.",
+   "More greenhouse gases mean more warming."
+  ],
+  "prova": [
+   "MS-ESS3-5 asks you to ask questions about evidence for the rise in global temperature. Use the Keeling Curve (CO₂ measurements since 1958) as evidence.",
+   "Draw a model: sunlight in, heat out, some heat trapped."
+  ],
+  "questoes": [
+   "What is the greenhouse effect?",
+   "Name two greenhouse gases.",
+   "Why is the greenhouse effect important for life?",
+   "How have humans changed it?"
+  ],
+  "respostas": [
+   "The trapping of heat by gases in the atmosphere.",
+   "Carbon dioxide and methane (also water vapor).",
+   "Without it, Earth would be too cold for most life.",
+   "By burning fossil fuels and cutting forests, adding more CO₂."
+  ],
+  "video": "SN5-DnOHQmE",
+  "video_titulo": "What Is the Greenhouse Effect? (NASA Space Place)"
+ },
+ {
+  "tema": "Climate Change",
+  "codigo": "MS-ESS3-5",
+  "resumo": [
+   "**Climate change** is the long-term change in Earth's climate. Since the late 1800s, the average global temperature has risen about **1.2 °C (2 °F)**, mainly because of human greenhouse gas emissions.",
+   "Evidence: thermometer records, satellites, **melting glaciers and sea ice**, **rising sea levels**, and earlier springs.",
+   "Effects in the US include more intense heat waves, droughts in the Southwest, stronger hurricanes, coastal flooding and longer wildfire seasons."
+  ],
+  "pontos": [
+   "Global temperature rose about 1.2 °C.",
+   "The main cause is human emissions.",
+   "Glaciers and sea ice are melting.",
+   "Sea level is rising.",
+   "Extreme events are increasing."
+  ],
+  "prova": [
+   "MS-ESS3-5 graph items: describe the trend in global temperature and relate it to CO₂ data.",
+   "Distinguish weather (short term) from climate (long term)."
+  ],
+  "questoes": [
+   "What is climate change?",
+   "What is the main cause of current climate change?",
+   "Give two pieces of evidence for climate change.",
+   "Name one effect of climate change in the US."
+  ],
+  "respostas": [
+   "A long-term change in Earth's climate.",
+   "Greenhouse gases released by human activities.",
+   "Melting glaciers and rising sea levels (also temperature records).",
+   "Stronger heat waves (or droughts, wildfires, coastal flooding)."
+  ],
+  "video": "IJoAcD0oUww",
+  "video_titulo": "Climate Change (Smile and Learn)"
+ },
+ {
+  "tema": "Extreme Weather Events",
+  "codigo": "MS-ESS3-2 · MS-ESS3-5",
+  "resumo": [
+   "**Extreme weather events** include heat waves, droughts, floods, hurricanes and severe storms.",
+   "A warmer atmosphere holds more **water vapor**, so heavy rains become more intense. Warmer oceans give **hurricanes** more energy, like Hurricane Harvey's record rainfall in Texas (2017).",
+   "Communities adapt with **early warning systems**, stronger buildings, flood defenses, cooling centers and better planning. Preparing saves lives."
+  ],
+  "pontos": [
+   "Extreme events include heat waves, floods and hurricanes.",
+   "Warmer air holds more water vapor.",
+   "Warmer oceans fuel hurricanes.",
+   "Warnings and planning reduce harm.",
+   "Preparation saves lives."
+  ],
+  "prova": [
+   "MS-ESS3-2 asks you to use data to forecast hazards and reduce their impact. Use hurricane track or rainfall data.",
+   "Propose an adaptation for your region."
+  ],
+  "questoes": [
+   "Give three examples of extreme weather events.",
+   "Why does a warmer climate cause heavier rain?",
+   "Why are hurricanes getting stronger?",
+   "How can communities prepare?"
+  ],
+  "respostas": [
+   "Heat waves, floods and hurricanes (also droughts).",
+   "Warmer air holds more water vapor, which falls as heavy rain.",
+   "Warmer oceans give hurricanes more energy.",
+   "With early warning systems, stronger buildings and emergency plans."
+  ],
+  "video": "NCPTbfQyMt8",
+  "video_titulo": "Is the Weather Actually Becoming More Extreme? (TED-Ed)"
+ },
+ {
+  "tema": "Project: Environmental Awareness Campaign",
+  "codigo": "MS-ESS3-3 · NGSS · Communicating information",
+  "resumo": [
+   "In this project, your group creates a campaign to raise awareness about one environmental problem: climate change, air pollution, deforestation or water use.",
+   "Steps: 1) choose a problem and research **reliable sources** (NOAA, NASA, EPA); 2) choose your audience (classmates, families); 3) create a poster, video or social media post with **clear facts** and **actions people can take**; 4) present and get feedback.",
+   "Good campaigns are accurate, positive and specific: \"Turn off lights when you leave a room\" works better than \"Save the planet.\""
+  ],
+  "pontos": [
+   "Choose one problem.",
+   "Use reliable sources.",
+   "Know your audience.",
+   "Give clear facts and specific actions.",
+   "Present and get feedback."
+  ],
+  "prova": [
+   "Communication items ask you to evaluate whether a message is supported by evidence.",
+   "Practice writing one-sentence claims backed by data."
+  ],
+  "questoes": [
+   "Why should a campaign use reliable sources?",
+   "Name a reliable source for climate data.",
+   "Why are specific actions better than general slogans?",
+   "How can you tell if your campaign worked?"
+  ],
+  "respostas": [
+   "So the message is accurate and trustworthy.",
+   "NASA (or NOAA, EPA).",
+   "People know exactly what to do.",
+   "By surveying people before and after or measuring a change in behavior."
+  ],
+  "video": "voPkttQKe70",
+  "video_titulo": "PLASTIK: A Wake-Up Call to End Plastic Pollution (UNEP)"
+ },
+ {
+  "tema": "Sustainability",
+  "codigo": "MS-ESS3-3 · MS-ESS3-4",
+  "resumo": [
+   "**Sustainability** means meeting our needs today without preventing future generations from meeting theirs.",
+   "It has three parts: **environmental** (protecting nature), **social** (fairness and health) and **economic** (jobs and prosperity).",
+   "Sustainable practices: renewable energy, recycling, reducing waste, public transportation, water conservation, protecting forests and buying only what we need. Per-person consumption matters: Americans use far more resources than the world average."
+  ],
+  "pontos": [
+   "Sustainability protects future generations.",
+   "Three parts: environment, society, economy.",
+   "Renewable energy is sustainable.",
+   "Reducing consumption matters.",
+   "Individual and collective actions count."
+  ],
+  "prova": [
+   "MS-ESS3-4 asks you to argue how increases in population and per-capita consumption affect Earth's systems. Use data on resource use per person.",
+   "Propose a sustainable solution and its trade-offs."
+  ],
+  "questoes": [
+   "What is sustainability?",
+   "What are the three parts of sustainability?",
+   "Give three sustainable practices.",
+   "How does consumption affect the environment?"
+  ],
+  "respostas": [
+   "Meeting today's needs without preventing future generations from meeting theirs.",
+   "Environmental, social and economic.",
+   "Using renewable energy, recycling and public transportation.",
+   "More consumption uses more resources and creates more pollution and waste."
+  ],
+  "video": "zx04Kl8y4dE",
+  "video_titulo": "What Is Sustainability? (UCLA)"
+ },
+ {
+  "tema": "The Sustainable Development Goals",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "In 2015, the United Nations adopted **17 Sustainable Development Goals (SDGs)** to make the world fairer and more sustainable by 2030.",
+   "Examples: no poverty, zero hunger, good health, quality education, clean water, affordable clean energy, **climate action**, life below water and life on land.",
+   "The goals are connected: clean water improves health, and health helps children stay in school."
+  ],
+  "pontos": [
+   "17 goals adopted by the UN in 2015.",
+   "Target year: 2030.",
+   "They cover people and the planet.",
+   "The goals are connected.",
+   "Everyone has a role."
+  ],
+  "prova": [
+   "Items may ask you to connect a local problem to an SDG and suggest an action.",
+   "Explain how two goals are connected."
+  ],
+  "questoes": [
+   "What are the SDGs?",
+   "When were they adopted and for what year?",
+   "Name three SDGs.",
+   "Give an example of how two goals are connected."
+  ],
+  "respostas": [
+   "Seventeen United Nations goals for a fairer, more sustainable world.",
+   "In 2015, for 2030.",
+   "Zero hunger, clean water and climate action.",
+   "Clean water (Goal 6) improves health (Goal 3)."
+  ],
+  "video": "7dzFbP2AgFo",
+  "video_titulo": "What Are the SDGs? (Smile and Learn)"
+ },
+ {
+  "tema": "Agenda 2030 in Your Community",
+  "codigo": "MS-ESS3-3",
+  "resumo": [
+   "The SDGs are global, but action is **local**. Cities, schools and families can each contribute.",
+   "Many US cities have climate plans, bike lanes, composting programs and tree-planting projects. Schools can reduce food waste, save energy and create gardens.",
+   "Choose one goal and investigate your community: What is already being done? What is missing? Who could help?"
+  ],
+  "pontos": [
+   "Global goals need local action.",
+   "Cities have climate and sustainability plans.",
+   "Schools can reduce waste and energy use.",
+   "Investigate your community.",
+   "Find partners."
+  ],
+  "prova": [
+   "Investigation items: design a survey to learn about a local sustainability issue.",
+   "Explain how a local action connects to a global goal."
+  ],
+  "questoes": [
+   "Why is local action important for global goals?",
+   "Give an example of a sustainable project in a city.",
+   "What can a school do to support the SDGs?",
+   "How would you investigate your community?"
+  ],
+  "respostas": [
+   "Because global change is the sum of many local actions.",
+   "Bike lanes (or composting programs or tree planting).",
+   "Reduce food waste and save energy (or start a garden).",
+   "Observe, collect data, interview people and look up local plans."
+  ],
+  "video": "UabSO0X1rYw",
+  "video_titulo": "Why Bike Lanes Don't Make Traffic Worse (The Guardian)"
+ },
+ {
+  "tema": "Project: A Sustainable Action Plan",
+  "codigo": "MS-ESS3-3 · MS-ETS1-1",
+  "resumo": [
+   "Now design an **action plan** to solve one sustainability problem at your school or in your neighborhood.",
+   "A good plan includes: a clear **goal**, **actions**, **people responsible**, **resources**, a **timeline** and a way to **measure success** (for example, kilograms of food waste per week).",
+   "Define **criteria and constraints**: what must the solution achieve, and what limits does it have (budget, time, space)? Present your plan to the class or school leaders."
+  ],
+  "pontos": [
+   "Set a clear goal.",
+   "List actions, people and resources.",
+   "Make a timeline.",
+   "Choose a measurable indicator.",
+   "Define criteria and constraints."
+  ],
+  "prova": [
+   "MS-ETS1-1 asks you to define a design problem precisely. Write the criteria and constraints of your plan.",
+   "MS-ESS3-3: explain how your plan reduces a human impact."
+  ],
+  "questoes": [
+   "What should an action plan include?",
+   "What is an indicator? Give an example.",
+   "What is the difference between criteria and constraints?",
+   "Why is it important to measure success?"
+  ],
+  "respostas": [
+   "A goal, actions, responsible people, resources, a timeline and a way to measure success.",
+   "A measurable value that shows progress, such as kilograms of food waste per week.",
+   "Criteria are what the solution must achieve; constraints are its limits.",
+   "To know whether the plan works and to improve it."
+  ],
+  "video": "atAGQ7kqL-g",
+  "video_titulo": "How to Make Your School More Sustainable"
+ }
+]

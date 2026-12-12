@@ -98,7 +98,8 @@
      "arquivo": "grade-7-unit-1.html",
      "titulo": "Unit 1 · Plate Tectonics & Natural Hazards",
      "codigos": "ESS2.B · ESS3.B · MS-ESS2-2 · MS-ESS2-3 · MS-ESS3-2",
-     "descricao": "Plate tectonics, continental drift, volcanoes, earthquakes and tsunamis."
+     "descricao": "Plate tectonics, continental drift, volcanoes, earthquakes and tsunamis.",
+     "aulas": "grade-7-unit-1.json"
     },
     {
      "ordem": 2,
@@ -108,7 +109,8 @@
      "arquivo": "grade-7-unit-2.html",
      "titulo": "Unit 2 · Atmosphere, Machines & Heat",
      "codigos": "ESS2.D · PS2.A · PS3.A · MS-ESS2-6 · MS-PS3-3 · MS-PS3-4",
-     "descricao": "Layers of the atmosphere, the ozone layer, air pressure, air quality, simple machines, heat and temperature."
+     "descricao": "Layers of the atmosphere, the ozone layer, air pressure, air quality, simple machines, heat and temperature.",
+     "aulas": "grade-7-unit-2.json"
     },
     {
      "ordem": 3,
@@ -118,7 +120,8 @@
      "arquivo": "grade-7-unit-3.html",
      "titulo": "Unit 3 · Climate Change & Sustainability",
      "codigos": "ESS3.C · ESS3.D · MS-ESS3-3 · MS-ESS3-4 · MS-ESS3-5",
-     "descricao": "Fossil fuels, deforestation, the greenhouse effect, climate change, extreme weather and the Sustainable Development Goals."
+     "descricao": "Fossil fuels, deforestation, the greenhouse effect, climate change, extreme weather and the Sustainable Development Goals.",
+     "aulas": "grade-7-unit-3.json"
     },
     {
      "ordem": 4,
@@ -128,7 +131,8 @@
      "arquivo": "grade-7-unit-4.html",
      "titulo": "Unit 4 · Biodiversity & Ecosystems",
      "codigos": "LS2.A · LS2.C · LS4.D · MS-LS2-1 · MS-LS2-4 · MS-LS2-5",
-     "descricao": "Microorganisms, invertebrates, vertebrates, plants, aquatic ecosystems, US biomes, protected areas and food production."
+     "descricao": "Microorganisms, invertebrates, vertebrates, plants, aquatic ecosystems, US biomes, protected areas and food production.",
+     "aulas": "grade-7-unit-4.json"
     },
     {
      "ordem": 5,
@@ -138,7 +142,8 @@
      "arquivo": "grade-7-unit-5.html",
      "titulo": "Unit 5 · Microbes, Immunity & Public Health",
      "codigos": "LS1.A · MS-LS1-3",
-     "descricao": "Viruses and bacteria, epidemics and pandemics, the immune system, vaccines, sanitation and health indicators."
+     "descricao": "Viruses and bacteria, epidemics and pandemics, the immune system, vaccines, sanitation and health indicators.",
+     "aulas": "grade-7-unit-5.json"
     }
    ],
    "nivel": "ms",

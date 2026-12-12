@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Plate Tectonics",
+  "codigo": "MS-ESS2-3 · MS-ESS2-2",
+  "resumo": [
+   "Earth's outer shell, the **lithosphere**, is broken into large pieces called **tectonic plates**. They float on the hot, slowly flowing **mantle** and move a few centimeters per year, about as fast as your fingernails grow.",
+   "Heat from Earth's interior drives **convection currents** in the mantle that push and pull the plates.",
+   "Most earthquakes, volcanoes and mountain ranges are found along **plate boundaries**. The **Ring of Fire** around the Pacific Ocean, including Alaska and the West Coast of the US, is full of them."
+  ],
+  "pontos": [
+   "The lithosphere is split into tectonic plates.",
+   "Plates move a few centimeters per year.",
+   "Mantle convection drives plate motion.",
+   "Earthquakes and volcanoes cluster at boundaries.",
+   "The Ring of Fire surrounds the Pacific."
+  ],
+  "prova": [
+   "MS-ESS2-3 asks you to analyze data on fossils, rocks, continental shapes and seafloor features as evidence of plate motion. Look for matching patterns across oceans.",
+   "Map items: locate plate boundaries using earthquake and volcano data."
+  ],
+  "questoes": [
+   "What are tectonic plates?",
+   "What makes the plates move?",
+   "How fast do plates move?",
+   "What is the Ring of Fire?"
+  ],
+  "respostas": [
+   "Large pieces of Earth's lithosphere.",
+   "Convection currents in the mantle, driven by Earth's internal heat.",
+   "A few centimeters per year.",
+   "A zone of frequent earthquakes and volcanoes around the Pacific Ocean."
+  ],
+  "video": "bVn04eJRjV4",
+  "video_titulo": "Plate Tectonics for Kids (Learn Bright)"
+ },
+ {
+  "tema": "Continental Drift",
+  "codigo": "MS-ESS2-3",
+  "resumo": [
+   "In 1912, **Alfred Wegener** proposed that the continents were once joined in a supercontinent he called **Pangaea**, about 200 million years ago, and later drifted apart.",
+   "His evidence: the coastlines of South America and Africa fit like puzzle pieces; the same **fossils** (like the reptile *Mesosaurus*) appear on continents now separated by oceans; matching **rock layers** and mountain ranges; and signs of ancient glaciers in today's warm places.",
+   "Most scientists rejected his idea because he could not explain **how** continents moved. In the 1960s, the discovery of **seafloor spreading** provided the mechanism, leading to plate tectonics theory."
+  ],
+  "pontos": [
+   "Wegener proposed continental drift in 1912.",
+   "Pangaea existed about 200 million years ago.",
+   "Evidence: coastline fit, fossils, rocks, climate clues.",
+   "He lacked a mechanism.",
+   "Seafloor spreading provided it."
+  ],
+  "prova": [
+   "MS-ESS2-3 data items show fossil maps across continents; explain how they support continental drift.",
+   "Nature of science: explain why a good idea can be rejected without a mechanism and later accepted with new evidence."
+  ],
+  "questoes": [
+   "What was Pangaea?",
+   "List three pieces of evidence for continental drift.",
+   "Why did many scientists reject Wegener's idea?",
+   "What discovery supported it later?"
+  ],
+  "respostas": [
+   "A supercontinent that joined all the continents about 200 million years ago.",
+   "Matching coastlines, the same fossils on different continents and matching rock layers (also ancient climate clues).",
+   "He could not explain how the continents moved.",
+   "Seafloor spreading."
+  ],
+  "video": "AqrInJ8_Nes",
+  "video_titulo": "What Is Pangaea? Continental Drift (Peekaboo Kidz)"
+ },
+ {
+  "tema": "Plate Boundaries and Landforms",
+  "codigo": "MS-ESS2-2 · MS-ESS2-3",
+  "resumo": [
+   "At **divergent boundaries**, plates move apart and new crust forms, as at the **Mid-Atlantic Ridge**.",
+   "At **convergent boundaries**, plates collide. Mountains form (the **Himalayas**), or one plate sinks under another (**subduction**), creating deep trenches and volcanoes like those of the **Cascade Range** (Mount St. Helens).",
+   "At **transform boundaries**, plates slide past each other, causing earthquakes, like along the **San Andreas Fault** in California."
+  ],
+  "pontos": [
+   "Divergent: plates move apart.",
+   "Convergent: plates collide.",
+   "Subduction creates trenches and volcanoes.",
+   "Transform: plates slide past each other.",
+   "The San Andreas Fault is a transform boundary."
+  ],
+  "prova": [
+   "MS-ESS2-2 asks how geoscience processes change Earth's surface at different time and spatial scales. Compare slow mountain building with sudden earthquakes.",
+   "Diagram items: identify the boundary type from arrows."
+  ],
+  "questoes": [
+   "What happens at a divergent boundary?",
+   "What is subduction?",
+   "What type of boundary is the San Andreas Fault?",
+   "How do mountains like the Himalayas form?"
+  ],
+  "respostas": [
+   "Plates move apart and new crust forms.",
+   "When one plate sinks beneath another at a convergent boundary.",
+   "A transform boundary.",
+   "Two continental plates collide and push the crust upward."
+  ],
+  "video": "oCPjgv2Pccc",
+  "video_titulo": "The 4 Tectonic Plate Boundaries and Their Hazards (Simple Geography)"
+ },
+ {
+  "tema": "Volcanoes",
+  "codigo": "MS-ESS2-2 · MS-ESS3-2",
+  "resumo": [
+   "A **volcano** is an opening in Earth's crust where **magma** (molten rock) reaches the surface as **lava**, along with gases and ash.",
+   "Most volcanoes form at **plate boundaries**, but some form over **hot spots**, like the Hawaiian Islands and Yellowstone.",
+   "Eruptions can be gentle, with flowing lava (Hawaii's Kīlauea), or explosive, like **Mount St. Helens** in 1980. Scientists monitor earthquakes, ground swelling and gases to forecast eruptions and protect people. Volcanic soil is very fertile."
+  ],
+  "pontos": [
+   "Volcanoes release magma, gas and ash.",
+   "Most form at plate boundaries.",
+   "Hot spots form Hawaii and Yellowstone.",
+   "Eruptions can be gentle or explosive.",
+   "Monitoring helps forecast eruptions."
+  ],
+  "prova": [
+   "MS-ESS3-2 asks you to analyze data on natural hazards to forecast future events. Use monitoring data (earthquakes, ground swelling) to predict risk.",
+   "Compare gentle and explosive eruptions."
+  ],
+  "questoes": [
+   "What is the difference between magma and lava?",
+   "Where do most volcanoes form?",
+   "How did the Hawaiian Islands form?",
+   "How do scientists forecast eruptions?"
+  ],
+  "respostas": [
+   "Magma is molten rock underground; lava is molten rock on the surface.",
+   "At plate boundaries.",
+   "Over a hot spot in the mantle.",
+   "By monitoring earthquakes, ground swelling and gases."
+  ],
+  "video": "K7Oq9_DU1Mc",
+  "video_titulo": "All About Volcanoes (SciShow Kids)"
+ },
+ {
+  "tema": "Earthquakes and Tsunamis",
+  "codigo": "MS-ESS3-2",
+  "resumo": [
+   "An **earthquake** is shaking caused by the sudden movement of rock along a **fault**. The point underground where it starts is the **focus**; the point above it on the surface is the **epicenter**.",
+   "Energy travels as **seismic waves**, recorded by **seismographs**. Earthquake size is measured with the **moment magnitude scale**; each step up releases about 32 times more energy.",
+   "An undersea earthquake can push up water and create a **tsunami**, a series of huge waves. The 2011 tsunami in Japan reached the US West Coast. Warning systems, strong buildings and drills save lives: drop, cover and hold on."
+  ],
+  "pontos": [
+   "Earthquakes happen along faults.",
+   "Focus underground; epicenter on the surface.",
+   "Seismographs record seismic waves.",
+   "Each magnitude step is about 32 times more energy.",
+   "Undersea earthquakes can cause tsunamis."
+  ],
+  "prova": [
+   "MS-ESS3-2 data items: a map of past earthquakes; predict where future earthquakes are likely.",
+   "Evaluate solutions: earthquake-resistant building designs."
+  ],
+  "questoes": [
+   "What causes an earthquake?",
+   "What is the difference between the focus and the epicenter?",
+   "What is a tsunami?",
+   "What should you do during an earthquake?"
+  ],
+  "respostas": [
+   "The sudden movement of rock along a fault.",
+   "The focus is where the earthquake starts underground; the epicenter is the point directly above on the surface.",
+   "A series of huge waves usually caused by an undersea earthquake.",
+   "Drop, cover and hold on."
+  ],
+  "video": "Q-v-G1iL67w",
+  "video_titulo": "Earthquakes and Tsunamis (Learn Bright)"
+ },
+ {
+  "tema": "Natural Hazards: Being Prepared",
+  "codigo": "MS-ESS3-2",
+  "resumo": [
+   "**Natural hazards** are natural events that can harm people and property: earthquakes, volcanoes, tsunamis, landslides, hurricanes, tornadoes and floods.",
+   "We cannot stop them, but we can reduce the risk with **forecasting**, **warning systems**, **building codes**, land-use planning and **emergency plans**.",
+   "The US Geological Survey (USGS) monitors earthquakes and volcanoes, and FEMA helps communities prepare. Every family should have an emergency kit and a plan."
+  ],
+  "pontos": [
+   "Natural hazards can harm people and property.",
+   "Forecasting and warnings reduce risk.",
+   "Building codes make structures safer.",
+   "USGS and FEMA help prepare.",
+   "Families need an emergency plan."
+  ],
+  "prova": [
+   "MS-ESS3-2 asks how data can forecast hazards and inform technologies that reduce their effects. Give one hazard, the data used and a solution.",
+   "Compare risk in different US regions."
+  ],
+  "questoes": [
+   "What is a natural hazard?",
+   "Give two ways to reduce the risk of natural hazards.",
+   "What does the USGS do?",
+   "What should an emergency kit include?"
+  ],
+  "respostas": [
+   "A natural event that can harm people and property.",
+   "Warning systems and strong building codes (also land-use planning and emergency plans).",
+   "It monitors earthquakes, volcanoes and other natural hazards.",
+   "Water, food, a flashlight, batteries, a first aid kit and important documents."
+  ],
+  "video": "TbzvomQYJpE",
+  "video_titulo": "Disaster Dodgers: Introduction to Emergency Planning (FEMA)"
+ }
+]
