@@ -2148,8 +2148,8 @@ main p,main li,main td{overflow-wrap:anywhere}
 .bim-chip:hover{background:#ffe9cf}
 .bim-chip.atual{background:#c2410c;border-color:#c2410c;color:#fff}
 .bim-chip.vazio{opacity:.45;cursor:default}
-.sidebox .bim-row{display:flex;gap:6px;margin:0 0 8px}
-.sidebox .bim-row .bim-chip{flex:1;min-width:0;padding:7px 4px;border-bottom:1px solid #f0bd8a;display:flex;justify-content:center}
+.sidebox .bim-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.sidebox .bim-row .bim-chip{flex:1 1 auto;min-width:44px;padding:7px 10px;border-bottom:1px solid #f0bd8a;display:flex;justify-content:center;text-align:center;line-height:1.25;font-size:13px;word-break:normal;overflow-wrap:normal}
 @media(min-width:1101px){
   aside.aula-aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 170px);display:flex;flex-direction:column;gap:14px}
   aside.aula-aside>.sidebox{margin:0}
