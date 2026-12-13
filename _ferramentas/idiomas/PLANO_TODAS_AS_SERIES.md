@@ -28,3 +28,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 - 12/12: estrutura publicada; grade-6 completo (4 unidades, 76 aulas).
 - 12/12: grade-7 completo (5 unidades, 69 aulas). Próximo: grade-8 (U1 reprodução 24 aulas do 8º 1º bim; U2 nutrição 24 do 2º bim; U3 Terra-Lua/clima 20 do 3º; U4 energia 21 do 4º; U5 hereditariedade/seleção e U6 forças/ondas novas).
 - 12/12: grade-8 completo (6 unidades, 101 aulas). Total en: 344 aulas. Próximo: RU 5–8 класс.
+- 12/12: 5 класс completo (4 разделов, 25 aulas, vídeos RU verificados).
