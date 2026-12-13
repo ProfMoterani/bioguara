@@ -103,7 +103,8 @@
      "arquivo": "6-klass-biologiya-rastenie.html",
      "titulo": "Растительный организм",
      "codigos": "ФРП, биология, 6 класс",
-     "descricao": "Растительная клетка, ткани и органы растений, многообразие растений."
+     "descricao": "Растительная клетка, ткани и органы растений, многообразие растений.",
+     "aulas": "6-klass-biologiya-rastenie.json"
     },
     {
      "ordem": 2,
@@ -114,7 +115,8 @@
      "arquivo": "6-klass-biologiya-organy.html",
      "titulo": "Строение и многообразие покрытосеменных",
      "codigos": "ФРП, биология, 6 класс",
-     "descricao": "Семя, корень, побег, лист, стебель, цветок, плод."
+     "descricao": "Семя, корень, побег, лист, стебель, цветок, плод.",
+     "aulas": "6-klass-biologiya-organy.json"
     },
     {
      "ordem": 3,
@@ -125,7 +127,8 @@
      "arquivo": "6-klass-biologiya-zhiznedeyatelnost.html",
      "titulo": "Жизнедеятельность растительного организма",
      "codigos": "ФРП, биология, 6 класс",
-     "descricao": "Питание, фотосинтез, дыхание, транспорт веществ, рост, развитие и размножение растений."
+     "descricao": "Питание, фотосинтез, дыхание, транспорт веществ, рост, развитие и размножение растений.",
+     "aulas": "6-klass-biologiya-zhiznedeyatelnost.json"
     }
    ],
    "nivel": "osn",
