@@ -30,3 +30,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 - 12/12: grade-8 completo (6 unidades, 101 aulas). Total en: 344 aulas. Próximo: RU 5–8 класс.
 - 12/12: 5 класс completo (4 разделов, 25 aulas, vídeos RU verificados).
 - 12/12: 6 класс completo (3 разделa, 20 aulas).
+- 12/12: 7 класс completo (физика 4 разделa + биология 3; 41 aulas).
