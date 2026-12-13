@@ -179,7 +179,8 @@
      "arquivo": "grade-8-unit-1.html",
      "titulo": "Unit 1 · Growth, Reproduction & Adolescent Health",
      "codigos": "LS1.B · LS3.B · MS-LS1-4 · MS-LS1-5 · MS-LS3-2",
-     "descricao": "Puberty, asexual and sexual reproduction, plant reproduction and pollinators, reproductive health, STIs and drug prevention."
+     "descricao": "Puberty, asexual and sexual reproduction, plant reproduction and pollinators, reproductive health, STIs and drug prevention.",
+     "aulas": "grade-8-unit-1.json"
     },
     {
      "ordem": 2,
@@ -189,7 +190,8 @@
      "arquivo": "grade-8-unit-2.html",
      "titulo": "Unit 2 · Nutrition & Body Systems",
      "codigos": "LS1.A · LS1.C · MS-LS1-3 · MS-LS1-7",
-     "descricao": "Nutrients, food labels, the digestive, respiratory, cardiovascular and immune systems, and chronic diseases."
+     "descricao": "Nutrients, food labels, the digestive, respiratory, cardiovascular and immune systems, and chronic diseases.",
+     "aulas": "grade-8-unit-2.json"
     },
     {
      "ordem": 3,
@@ -199,7 +201,8 @@
      "arquivo": "grade-8-unit-3.html",
      "titulo": "Unit 3 · Earth–Moon System, Weather & Climate",
      "codigos": "ESS1.A · ESS2.C · ESS2.D · MS-ESS1-1 · MS-ESS2-5 · MS-ESS2-6 · MS-ESS3-5",
-     "descricao": "Earth and Moon motions, Moon phases, eclipses, weather forecasting, atmospheric and ocean circulation, climate and El Niño."
+     "descricao": "Earth and Moon motions, Moon phases, eclipses, weather forecasting, atmospheric and ocean circulation, climate and El Niño.",
+     "aulas": "grade-8-unit-3.json"
     },
     {
      "ordem": 4,
@@ -209,7 +212,8 @@
      "arquivo": "grade-8-unit-4.html",
      "titulo": "Unit 4 · Energy & Electricity",
      "codigos": "PS2.B · PS3.A · PS3.B · MS-PS2-3 · MS-PS2-5 · MS-PS3-1 · MS-PS3-5",
-     "descricao": "Energy sources and transformations, magnetism, electric charge, current, circuits, electrical safety and saving energy."
+     "descricao": "Energy sources and transformations, magnetism, electric charge, current, circuits, electrical safety and saving energy.",
+     "aulas": "grade-8-unit-4.json"
     },
     {
      "ordem": 5,
@@ -219,7 +223,8 @@
      "arquivo": "grade-8-unit-5.html",
      "titulo": "Unit 5 · Heredity & Natural Selection",
      "codigos": "LS3.A · LS3.B · LS4.A · LS4.B · MS-LS3-1 · MS-LS4-1 · MS-LS4-4 · MS-LS4-5",
-     "descricao": "Genes and mutations, inheritance, the fossil record, natural and artificial selection and genetic engineering."
+     "descricao": "Genes and mutations, inheritance, the fossil record, natural and artificial selection and genetic engineering.",
+     "aulas": "grade-8-unit-5.json"
     },
     {
      "ordem": 6,
@@ -229,7 +234,8 @@
      "arquivo": "grade-8-unit-6.html",
      "titulo": "Unit 6 · Forces, Motion & Waves",
      "codigos": "PS2.A · PS4.A · PS4.B · MS-PS2-1 · MS-PS2-2 · MS-PS4-1 · MS-PS4-2 · MS-PS4-3",
-     "descricao": "Newton's laws, collisions, wave properties, light and sound, and digital signals."
+     "descricao": "Newton's laws, collisions, wave properties, light and sound, and digital signals.",
+     "aulas": "grade-8-unit-6.json"
     }
    ],
    "nivel": "ms",

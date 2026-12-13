@@ -1,0 +1,818 @@
+[
+ {
+  "tema": "Macronutrients",
+  "codigo": "MS-LS1-7",
+  "resumo": [
+   "**Nutrients** are substances in food that the body needs. **Macronutrients** are needed in large amounts and provide energy (measured in **Calories**).",
+   "**Carbohydrates** (bread, rice, fruit) are the main energy source. **Proteins** (beans, meat, eggs, dairy) build and repair tissues. **Fats** (oils, nuts, avocado) store energy and help absorb some vitamins.",
+   "Water is also essential: it makes up about 60% of the body and is needed for almost every process."
+  ],
+  "pontos": [
+   "Macronutrients provide energy.",
+   "Carbohydrates: main energy source.",
+   "Proteins build and repair tissue.",
+   "Fats store energy.",
+   "Water is essential."
+  ],
+  "prova": [
+   "MS-LS1-7 asks how food is rearranged through chemical reactions to form new molecules and release energy. Explain how proteins in food become proteins in your muscles.",
+   "Classify foods by main macronutrient."
+  ],
+  "questoes": [
+   "What are macronutrients?",
+   "What is the main job of carbohydrates?",
+   "Why does the body need proteins?",
+   "Why is water important?"
+  ],
+  "respostas": [
+   "Nutrients needed in large amounts that provide energy.",
+   "To provide energy.",
+   "To build and repair tissues.",
+   "It makes up most of the body and is needed for almost every process."
+  ],
+  "video": "uSMvgpxYDnc",
+  "video_titulo": "Macronutrients: Carbs, Protein and Fat (Miacademy)"
+ },
+ {
+  "tema": "Micronutrients",
+  "codigo": "MS-LS1-7",
+  "resumo": [
+   "**Micronutrients** are needed in small amounts: **vitamins** and **minerals**. They don't give energy, but the body can't work without them.",
+   "Examples: **vitamin C** (immunity, healing; lack causes scurvy), **vitamin D** (bones; made in skin with sunlight), **vitamin A** (vision), **calcium** (bones and teeth), **iron** (carries oxygen in blood; lack causes anemia).",
+   "**Fiber**, from fruits, vegetables and whole grains, helps digestion. A varied diet usually supplies all micronutrients."
+  ],
+  "pontos": [
+   "Micronutrients: vitamins and minerals.",
+   "Vitamin C prevents scurvy.",
+   "Vitamin D and calcium build bones.",
+   "Iron carries oxygen.",
+   "Fiber helps digestion."
+  ],
+  "prova": [
+   "Matching items: nutrient, food source, deficiency disease.",
+   "Explain why sailors once got scurvy."
+  ],
+  "questoes": [
+   "What are micronutrients?",
+   "What does iron do in the body?",
+   "How does the body make vitamin D?",
+   "Why is fiber important?"
+  ],
+  "respostas": [
+   "Vitamins and minerals needed in small amounts.",
+   "It helps blood carry oxygen.",
+   "The skin makes it with sunlight.",
+   "It helps digestion."
+  ],
+  "video": "LG3LjykAa4k",
+  "video_titulo": "Vitamins and Minerals (Learn Bright)"
+ },
+ {
+  "tema": "MyPlate: Building a Healthy Plate",
+  "codigo": "MS-LS1-7 · Health",
+  "resumo": [
+   "The USDA's **MyPlate** shows a healthy meal: half the plate **fruits and vegetables**, about a quarter **grains** (at least half whole grains), a quarter **protein**, plus **dairy** or fortified alternatives.",
+   "The **Dietary Guidelines for Americans** recommend limiting **added sugars**, **saturated fat** and **sodium**, and choosing water instead of sugary drinks.",
+   "Healthy eating fits different cultures and budgets: rice and beans, tortillas with vegetables, or pasta with lentils can all follow MyPlate."
+  ],
+  "pontos": [
+   "Half the plate: fruits and vegetables.",
+   "Make half your grains whole grains.",
+   "Include protein and dairy.",
+   "Limit added sugar, saturated fat and sodium.",
+   "Choose water over sugary drinks."
+  ],
+  "prova": [
+   "Analyze a meal and suggest changes to match MyPlate.",
+   "Compare sugar content of drinks using data."
+  ],
+  "questoes": [
+   "What does MyPlate recommend for half of the plate?",
+   "What should people limit?",
+   "Why choose water instead of soda?",
+   "Give an example of a MyPlate meal from any culture."
+  ],
+  "respostas": [
+   "Fruits and vegetables.",
+   "Added sugars, saturated fat and sodium.",
+   "Soda has lots of added sugar and no nutrients.",
+   "Rice and beans with vegetables and a glass of milk."
+  ],
+  "video": "-J1hmmy1OB4",
+  "video_titulo": "Choose MyPlate Dietary Guidelines"
+ },
+ {
+  "tema": "Food Security",
+  "codigo": "MS-ESS3-4 · Health",
+  "resumo": [
+   "**Food security** means everyone has reliable access to enough safe, nutritious food. About **1 in 8** US households faced food insecurity in recent years.",
+   "Causes include poverty, high food prices, and **food deserts**: areas without stores selling fresh, affordable food.",
+   "Programs like **SNAP**, free and reduced-price **school meals** and **food banks** help. Reducing **food waste** (about 30–40% of the US food supply is wasted) also matters."
+  ],
+  "pontos": [
+   "Food security: reliable access to nutritious food.",
+   "Many US households face food insecurity.",
+   "Food deserts lack fresh food.",
+   "SNAP and school meals help.",
+   "Food waste is a big problem."
+  ],
+  "prova": [
+   "Data items: map of food deserts; explain impacts on health.",
+   "Propose a solution to reduce food waste at school."
+  ],
+  "questoes": [
+   "What is food security?",
+   "What is a food desert?",
+   "Name two programs that help people get food.",
+   "How much of the US food supply is wasted?"
+  ],
+  "respostas": [
+   "Reliable access to enough safe, nutritious food.",
+   "An area without stores selling fresh, affordable food.",
+   "SNAP and school meals (also food banks).",
+   "About 30–40%."
+  ],
+  "video": "Zs7A00m-0Dw",
+  "video_titulo": "Understanding Food Security (World Vision)"
+ },
+ {
+  "tema": "Reading Nutrition Facts Labels",
+  "codigo": "Health · NGSS · Analyzing data",
+  "resumo": [
+   "The **Nutrition Facts label** helps you compare foods. Start with the **serving size** and the number of servings per container.",
+   "Check **Calories**, then nutrients. The **% Daily Value (%DV)** shows how much one serving contributes to a daily diet: **5% or less is low, 20% or more is high**.",
+   "Look for foods high in fiber, vitamins and minerals, and low in **added sugars**, sodium and saturated fat. The ingredients list is in order by weight."
+  ],
+  "pontos": [
+   "Check serving size first.",
+   "%DV: 5% low, 20% high.",
+   "Choose more fiber and vitamins.",
+   "Limit added sugars and sodium.",
+   "Ingredients are listed by weight."
+  ],
+  "prova": [
+   "Compare two labels and decide which food is healthier, citing %DV.",
+   "Calculate nutrients for two servings."
+  ],
+  "questoes": [
+   "What should you check first on a nutrition label?",
+   "What does %DV mean?",
+   "Is 25% DV of sodium low or high?",
+   "How are ingredients listed?"
+  ],
+  "respostas": [
+   "The serving size.",
+   "How much one serving contributes to a daily diet.",
+   "High.",
+   "In order by weight, from most to least."
+  ],
+  "video": "ylY0w04AAVk",
+  "video_titulo": "How to Read Nutrition Facts Labels (Dr. Smarty)"
+ },
+ {
+  "tema": "The Digestive System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **digestive system** breaks food into molecules small enough to enter the blood.",
+   "Path of food: **mouth** → **esophagus** → **stomach** → **small intestine** → **large intestine** → rectum. Helper organs are the **liver** (makes bile), **gallbladder** (stores bile) and **pancreas** (makes enzymes).",
+   "The small intestine is about 6 meters long and covered with tiny **villi** that absorb nutrients into the blood. The large intestine absorbs water."
+  ],
+  "pontos": [
+   "Digestion breaks food into small molecules.",
+   "Path: mouth, esophagus, stomach, intestines.",
+   "Liver, gallbladder and pancreas help.",
+   "Villi absorb nutrients.",
+   "The large intestine absorbs water."
+  ],
+  "prova": [
+   "Pathway items: order the organs food passes through.",
+   "Explain how the digestive and circulatory systems work together."
+  ],
+  "questoes": [
+   "What is the job of the digestive system?",
+   "List the organs food passes through.",
+   "What do villi do?",
+   "What does the large intestine absorb?"
+  ],
+  "respostas": [
+   "To break food into molecules the body can absorb.",
+   "Mouth, esophagus, stomach, small intestine, large intestine.",
+   "They absorb nutrients into the blood.",
+   "Water."
+  ],
+  "video": "VwrsL-lCZYo",
+  "video_titulo": "How the Digestive System Works (Nemours KidsHealth)"
+ },
+ {
+  "tema": "How Digestion Works",
+  "codigo": "MS-LS1-7",
+  "resumo": [
+   "**Mechanical digestion** breaks food into smaller pieces: chewing and the churning stomach. **Chemical digestion** uses **enzymes** to break molecules apart.",
+   "**Saliva** starts breaking down starch. In the **stomach**, acid and enzymes digest proteins. In the **small intestine**, enzymes from the pancreas and **bile** from the liver finish digesting carbohydrates, proteins and fats.",
+   "Starch becomes **glucose**, proteins become **amino acids** and fats become fatty acids. Cells use these to get energy and build new molecules."
+  ],
+  "pontos": [
+   "Mechanical digestion: chewing, churning.",
+   "Chemical digestion: enzymes.",
+   "Saliva digests starch.",
+   "Stomach digests proteins.",
+   "Bile breaks fats into droplets."
+  ],
+  "prova": [
+   "MS-LS1-7 model: show starch becoming glucose and glucose being used for energy.",
+   "Investigation: test how temperature affects an enzyme."
+  ],
+  "questoes": [
+   "What is the difference between mechanical and chemical digestion?",
+   "What are enzymes?",
+   "Where does protein digestion begin?",
+   "What does bile do?"
+  ],
+  "respostas": [
+   "Mechanical digestion breaks food into pieces; chemical digestion breaks molecules with enzymes.",
+   "Proteins that speed up chemical reactions.",
+   "In the stomach.",
+   "It breaks fats into small droplets."
+  ],
+  "video": "Og5xAdC8EUI",
+  "video_titulo": "How Your Digestive System Works (TED-Ed)"
+ },
+ {
+  "tema": "Project: Plan a Healthy Menu",
+  "codigo": "Health · MS-ETS1-1",
+  "resumo": [
+   "In this project, you plan a day of meals for a teenager.",
+   "**Criteria**: follow MyPlate, include all food groups, meet protein and fiber needs, keep added sugar low. **Constraints**: a realistic budget, foods available locally, and the person's culture or dietary needs (vegetarian, allergies).",
+   "Use Nutrition Facts labels or USDA FoodData Central to estimate nutrients. Present your menu and explain your choices."
+  ],
+  "pontos": [
+   "Plan meals for a full day.",
+   "Define criteria and constraints.",
+   "Respect culture and dietary needs.",
+   "Use labels and databases.",
+   "Explain your choices."
+  ],
+  "prova": [
+   "MS-ETS1-1: write criteria and constraints for a design problem.",
+   "Evaluate a menu against nutritional criteria."
+  ],
+  "questoes": [
+   "Name two criteria for a healthy menu.",
+   "Name two constraints.",
+   "Where can you find nutrient information?",
+   "Why should the menu respect culture?"
+  ],
+  "respostas": [
+   "Follow MyPlate and keep added sugar low.",
+   "Budget and food availability (also allergies).",
+   "On Nutrition Facts labels or USDA FoodData Central.",
+   "So the person will actually enjoy and eat the food."
+  ],
+  "video": "J6geXfxP6VI",
+  "video_titulo": "Top 5 Healthy Habits for Teens (Park Pediatrics)"
+ },
+ {
+  "tema": "The Respiratory System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **respiratory system** takes in **oxygen** and removes **carbon dioxide**.",
+   "Air enters the **nose** (filtered, warmed and moistened), passes the **pharynx**, **larynx** (voice box) and **trachea**, then the **bronchi** into the **lungs**.",
+   "In the lungs, air reaches millions of tiny sacs called **alveoli**, surrounded by capillaries. Oxygen moves into the blood and carbon dioxide moves out: **gas exchange**."
+  ],
+  "pontos": [
+   "The respiratory system exchanges gases.",
+   "The nose filters and warms air.",
+   "Air passes trachea and bronchi.",
+   "Alveoli are tiny air sacs.",
+   "Gas exchange happens in alveoli."
+  ],
+  "prova": [
+   "Pathway items: order the organs air passes through.",
+   "MS-LS1-3: explain how respiratory and circulatory systems work together."
+  ],
+  "questoes": [
+   "What does the respiratory system do?",
+   "Why is breathing through the nose helpful?",
+   "What are alveoli?",
+   "What happens during gas exchange?"
+  ],
+  "respostas": [
+   "It takes in oxygen and removes carbon dioxide.",
+   "The nose filters, warms and moistens air.",
+   "Tiny air sacs in the lungs.",
+   "Oxygen moves into the blood and carbon dioxide moves out."
+  ],
+  "video": "0giiDDBJVQU",
+  "video_titulo": "How Your Lungs Work (Nemours KidsHealth)"
+ },
+ {
+  "tema": "Breathing In and Out",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "Breathing is controlled by the **diaphragm**, a dome-shaped muscle below the lungs, and the muscles between the ribs.",
+   "**Inhaling**: the diaphragm contracts and moves down, the ribs move up and out, the chest gets bigger and air rushes in. **Exhaling**: the diaphragm relaxes and moves up, the chest gets smaller and air is pushed out.",
+   "The **brainstem** controls breathing automatically. When you exercise, carbon dioxide rises and you breathe faster."
+  ],
+  "pontos": [
+   "The diaphragm drives breathing.",
+   "Inhale: diaphragm contracts and moves down.",
+   "Exhale: diaphragm relaxes and moves up.",
+   "The brainstem controls breathing.",
+   "Exercise increases breathing rate."
+  ],
+  "prova": [
+   "Model items: explain a balloon-lung model.",
+   "Data items: breathing rate before and after exercise."
+  ],
+  "questoes": [
+   "What muscle controls breathing?",
+   "What happens when you inhale?",
+   "What happens when you exhale?",
+   "Why do you breathe faster during exercise?"
+  ],
+  "respostas": [
+   "The diaphragm.",
+   "The diaphragm contracts and moves down, the chest expands and air enters.",
+   "The diaphragm relaxes and moves up, and air is pushed out.",
+   "Muscles produce more carbon dioxide and need more oxygen."
+  ],
+  "video": "Kl4cU9sG_08",
+  "video_titulo": "How Breathing Works (TED-Ed)"
+ },
+ {
+  "tema": "Air Pollution and the Lungs",
+  "codigo": "MS-ESS3-3 · MS-LS1-3",
+  "resumo": [
+   "**Air pollution** from traffic, power plants, factories and wildfire smoke contains tiny particles (**PM2.5**) and gases like ozone and nitrogen dioxide.",
+   "PM2.5 particles are about 30 times thinner than a hair, so they reach deep into the alveoli and even the bloodstream.",
+   "Pollution triggers **asthma** attacks and increases lung and heart disease. Communities near highways and industrial areas, often low-income, are more exposed: an issue of **environmental justice**."
+  ],
+  "pontos": [
+   "Sources: traffic, power plants, wildfires.",
+   "PM2.5 reaches deep into the lungs.",
+   "Pollution triggers asthma.",
+   "It also harms the heart.",
+   "Some communities are more exposed."
+  ],
+  "prova": [
+   "Data items: AQI and asthma visits; describe the relationship.",
+   "Propose a solution to reduce exposure near schools."
+  ],
+  "questoes": [
+   "Name three sources of air pollution.",
+   "What is PM2.5?",
+   "How does air pollution affect people with asthma?",
+   "What is environmental justice?"
+  ],
+  "respostas": [
+   "Traffic, power plants and wildfire smoke.",
+   "Tiny particles that can reach deep into the lungs.",
+   "It can trigger asthma attacks.",
+   "The idea that all communities deserve equal protection from environmental harm."
+  ],
+  "video": "G1mUopisDX4",
+  "video_titulo": "What PM2.5 Air Pollution Does Inside Children's Bodies (UNICEF)"
+ },
+ {
+  "tema": "Keeping the Respiratory System Healthy",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "Healthy lungs need clean air, exercise and protection from infections.",
+   "**Smoking and vaping** damage the airways and alveoli. **Respiratory infections** like flu and COVID-19 spread through droplets; vaccines, handwashing and covering coughs help prevent them.",
+   "**Asthma** affects about 1 in 12 US children. With proper medicine and avoiding triggers (smoke, dust, pollen), people with asthma can live active lives."
+  ],
+  "pontos": [
+   "Avoid smoking and vaping.",
+   "Vaccines prevent respiratory infections.",
+   "Cover coughs and wash hands.",
+   "Asthma is common but manageable.",
+   "Exercise strengthens breathing muscles."
+  ],
+  "prova": [
+   "Health items: identify behaviors that protect the lungs.",
+   "Explain how an inhaler helps during an asthma attack (opens airways)."
+  ],
+  "questoes": [
+   "Name two ways to keep your lungs healthy.",
+   "How do respiratory infections spread?",
+   "What is asthma?",
+   "How can people with asthma stay healthy?"
+  ],
+  "respostas": [
+   "Avoid smoking and vaping, and exercise.",
+   "Through droplets from coughs and sneezes.",
+   "A condition in which the airways narrow and make breathing hard.",
+   "Take their medicine and avoid triggers."
+  ],
+  "video": "PzfLDi-sL3w",
+  "video_titulo": "How Does Asthma Work? (TED-Ed)"
+ },
+ {
+  "tema": "Engineering: Build a Lung Model (Part 1)",
+  "codigo": "MS-LS1-3 · NGSS · Developing and using models",
+  "resumo": [
+   "In this project, you build a model of the lungs with a plastic bottle (chest), a straw (trachea), balloons (lungs) and a balloon stretched over the bottom (diaphragm).",
+   "Plan first: draw your design, list materials and decide what each part represents.",
+   "Build carefully: the seals must be airtight, or the model will not work."
+  ],
+  "pontos": [
+   "Bottle = chest cavity.",
+   "Straw = trachea.",
+   "Balloons = lungs.",
+   "Stretched balloon = diaphragm.",
+   "Seals must be airtight."
+  ],
+  "prova": [
+   "Model items: identify what each part represents.",
+   "Explain why the seals must be airtight."
+  ],
+  "questoes": [
+   "What does the bottle represent?",
+   "What does the bottom balloon represent?",
+   "Why must the model be airtight?",
+   "What do the small balloons represent?"
+  ],
+  "respostas": [
+   "The chest cavity.",
+   "The diaphragm.",
+   "Air must enter only through the straw, like through the trachea.",
+   "The lungs."
+  ],
+  "video": "WJ06mrNliC0",
+  "video_titulo": "Make a Lung Model (Science Buddies)"
+ },
+ {
+  "tema": "Engineering: Build a Lung Model (Part 2)",
+  "codigo": "MS-LS1-3 · NGSS · Developing and using models",
+  "resumo": [
+   "Test the model: pull the bottom balloon down. The space inside the bottle grows, pressure drops and the small balloons **inflate**: inhaling. Push it up and they **deflate**: exhaling.",
+   "Explain using **air pressure**: air flows from higher to lower pressure.",
+   "Discuss limitations: real lungs are spongy with alveoli, the chest wall moves too, and real breathing involves gas exchange with blood."
+  ],
+  "pontos": [
+   "Pulling down the diaphragm inflates the lungs.",
+   "Air moves from high to low pressure.",
+   "The model shows inhaling and exhaling.",
+   "Real lungs have alveoli.",
+   "Every model has limitations."
+  ],
+  "prova": [
+   "Explain the model's results using pressure.",
+   "Name a limitation and how to improve the model."
+  ],
+  "questoes": [
+   "What happens when you pull the bottom balloon down?",
+   "Why do the small balloons inflate?",
+   "What does the model show well?",
+   "What is one limitation of the model?"
+  ],
+  "respostas": [
+   "The small balloons inflate.",
+   "The pressure inside the bottle drops, so air flows in through the straw.",
+   "How the diaphragm causes inhaling and exhaling.",
+   "It does not show alveoli or gas exchange."
+  ],
+  "video": "fybV8zIGyu8",
+  "video_titulo": "DIY Model Lungs (MEL Chemistry)"
+ },
+ {
+  "tema": "The Cardiovascular System: The Heart",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **cardiovascular (circulatory) system** moves blood through the body, delivering oxygen and nutrients and removing wastes.",
+   "The **heart** is a muscle about the size of your fist with **four chambers**: two **atria** (receive blood) and two **ventricles** (pump blood). Valves keep blood flowing in one direction.",
+   "The right side pumps blood to the **lungs** to pick up oxygen; the left side pumps oxygen-rich blood to the **body**. The heart beats about 100,000 times a day."
+  ],
+  "pontos": [
+   "The heart has four chambers.",
+   "Atria receive; ventricles pump.",
+   "Valves prevent backflow.",
+   "Right side to lungs, left side to body.",
+   "About 100,000 beats a day."
+  ],
+  "prova": [
+   "Pathway items: trace blood from the body to the lungs and back.",
+   "Explain why the left ventricle has a thicker wall."
+  ],
+  "questoes": [
+   "How many chambers does the heart have?",
+   "What do the ventricles do?",
+   "Where does the right side of the heart pump blood?",
+   "What do valves do?"
+  ],
+  "respostas": [
+   "Four.",
+   "They pump blood out of the heart.",
+   "To the lungs.",
+   "They keep blood flowing in one direction."
+  ],
+  "video": "rnIUFrx0DjI",
+  "video_titulo": "The Human Heart (Learn Bright)"
+ },
+ {
+  "tema": "The Cardiovascular System: Blood",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "**Blood** is a connective tissue. More than half is **plasma**, a yellowish liquid that carries nutrients, hormones and wastes.",
+   "**Red blood cells** carry oxygen using **hemoglobin**, an iron-containing protein. **White blood cells** fight infections. **Platelets** help blood clot when you are cut.",
+   "Blood types (A, B, AB, O) matter for transfusions. Donating blood saves lives; in the US someone needs blood about every two seconds."
+  ],
+  "pontos": [
+   "Plasma carries dissolved materials.",
+   "Red blood cells carry oxygen.",
+   "White blood cells fight infection.",
+   "Platelets help clotting.",
+   "Blood types matter for transfusions."
+  ],
+  "prova": [
+   "Matching items: blood component and function.",
+   "Explain why iron deficiency makes people tired."
+  ],
+  "questoes": [
+   "What is plasma?",
+   "What do red blood cells do?",
+   "What do platelets do?",
+   "Why do blood types matter?"
+  ],
+  "respostas": [
+   "The liquid part of blood that carries nutrients, hormones and wastes.",
+   "They carry oxygen.",
+   "They help blood clot.",
+   "Because transfusions must use compatible blood."
+  ],
+  "video": "nnH6Q0u2-BI",
+  "video_titulo": "What Is Blood Made Of? (Operation Ouch)"
+ },
+ {
+  "tema": "The Cardiovascular System: Blood Vessels",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "**Arteries** carry blood **away** from the heart. They have thick, elastic walls to handle high pressure.",
+   "**Veins** carry blood **back** to the heart. They have thinner walls and **valves** to keep blood from flowing backward.",
+   "**Capillaries** are tiny vessels, one cell thick, where oxygen, nutrients and wastes move between the blood and the body's cells. If laid end to end, a person's blood vessels would stretch about 100,000 km."
+  ],
+  "pontos": [
+   "Arteries carry blood away from the heart.",
+   "Veins carry blood to the heart.",
+   "Veins have valves.",
+   "Capillaries exchange materials with cells.",
+   "Blood vessels are very long in total."
+  ],
+  "prova": [
+   "Compare vessels in a table: direction, wall, pressure.",
+   "Explain why capillary walls are thin."
+  ],
+  "questoes": [
+   "What do arteries do?",
+   "How are veins different from arteries?",
+   "What happens in capillaries?",
+   "Why are capillary walls so thin?"
+  ],
+  "respostas": [
+   "Carry blood away from the heart.",
+   "They carry blood to the heart, have thinner walls and have valves.",
+   "Oxygen, nutrients and wastes are exchanged with cells.",
+   "So materials can pass easily between blood and cells."
+  ],
+  "video": "v43ej5lCeBo",
+  "video_titulo": "Blood Vessels (Crash Course Anatomy & Physiology)"
+ },
+ {
+  "tema": "The Immune System",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "The **immune system** protects the body from **pathogens**: bacteria, viruses, fungi and parasites.",
+   "Barriers like the **skin** and **mucus** keep many pathogens out. **White blood cells** patrol the body: some engulf invaders, others make **antibodies**.",
+   "The **lymphatic system**, with lymph nodes, the spleen and the tonsils, filters fluid and helps immune cells meet pathogens. Swollen lymph nodes often mean the body is fighting an infection."
+  ],
+  "pontos": [
+   "The immune system fights pathogens.",
+   "Skin and mucus are barriers.",
+   "White blood cells engulf invaders.",
+   "Antibodies target specific pathogens.",
+   "Lymph nodes filter fluid."
+  ],
+  "prova": [
+   "Systems items: explain how the immune and circulatory systems work together.",
+   "Explain why swollen lymph nodes are a sign of infection."
+  ],
+  "questoes": [
+   "What does the immune system do?",
+   "Name two barriers against pathogens.",
+   "What do white blood cells do?",
+   "What do lymph nodes do?"
+  ],
+  "respostas": [
+   "It protects the body from pathogens.",
+   "Skin and mucus.",
+   "They engulf invaders and make antibodies.",
+   "They filter fluid and help immune cells find pathogens."
+  ],
+  "video": "24IYt5Z3eC4",
+  "video_titulo": "How Your Immune System Works (Nemours KidsHealth)"
+ },
+ {
+  "tema": "How the Immune System Responds",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "When a pathogen enters, the **innate response** acts first: inflammation (redness, swelling, heat) and **phagocytes** that eat invaders. **Fever** can slow pathogens.",
+   "Then the **adaptive response** targets the specific pathogen: **B cells** make **antibodies** and **T cells** destroy infected cells.",
+   "**Memory cells** remain. If the same pathogen returns, the response is fast and strong, which is how **immunity** and **vaccines** work."
+  ],
+  "pontos": [
+   "Innate response acts first.",
+   "Inflammation and fever fight infection.",
+   "B cells make antibodies.",
+   "T cells destroy infected cells.",
+   "Memory cells create immunity."
+  ],
+  "prova": [
+   "Graph items: compare the first and second immune responses.",
+   "Explain how vaccines use memory cells."
+  ],
+  "questoes": [
+   "What is inflammation?",
+   "What do B cells do?",
+   "What do T cells do?",
+   "How do memory cells protect us?"
+  ],
+  "respostas": [
+   "Redness, swelling and heat where the body fights an infection.",
+   "They make antibodies.",
+   "They destroy infected cells.",
+   "They recognize a pathogen quickly if it returns."
+  ],
+  "video": "wjzppoUEfvw",
+  "video_titulo": "How We Fight Off Infections (BBC Earth Science)"
+ },
+ {
+  "tema": "Heart Health",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "**Heart disease** is the leading cause of death in the US. Many risk factors begin in youth.",
+   "Risk factors: smoking and vaping, physical inactivity, unhealthy diet (too much salt, sugar and saturated fat), obesity, high blood pressure, high cholesterol, diabetes and stress.",
+   "Protect your heart: at least **60 minutes of physical activity** daily, eat fruits, vegetables and whole grains, avoid tobacco, sleep well and manage stress."
+  ],
+  "pontos": [
+   "Heart disease is the top cause of death in the US.",
+   "Risk factors start early.",
+   "Inactivity and smoking are risks.",
+   "Teens need 60 minutes of activity daily.",
+   "Diet and sleep matter."
+  ],
+  "prova": [
+   "Data items: compare heart rate at rest and after exercise.",
+   "Identify risk factors in a case study."
+  ],
+  "questoes": [
+   "What is the leading cause of death in the US?",
+   "Name three risk factors for heart disease.",
+   "How much physical activity do teens need?",
+   "Name two habits that protect the heart."
+  ],
+  "respostas": [
+   "Heart disease.",
+   "Smoking, physical inactivity and an unhealthy diet (also high blood pressure, obesity).",
+   "At least 60 minutes a day.",
+   "Regular exercise and eating fruits and vegetables."
+  ],
+  "video": "lSuekPtI_Kc",
+  "video_titulo": "Benefits of Physical Exercise (Smile and Learn)"
+ },
+ {
+  "tema": "Chronic Diseases",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "**Chronic diseases** last a long time and usually develop slowly. They are not contagious.",
+   "Examples: heart disease, **type 2 diabetes**, some cancers, asthma, and chronic lung disease. Six in ten US adults have at least one chronic disease.",
+   "Many are linked to lifestyle: tobacco, poor diet, physical inactivity and excessive alcohol. Prevention and early detection are the best strategies."
+  ],
+  "pontos": [
+   "Chronic diseases last a long time.",
+   "They are not contagious.",
+   "Many are linked to lifestyle.",
+   "Six in ten US adults have one.",
+   "Prevention is key."
+  ],
+  "prova": [
+   "Compare infectious and chronic diseases in a table.",
+   "Data items: trends in type 2 diabetes among youth."
+  ],
+  "questoes": [
+   "What is a chronic disease?",
+   "Give three examples of chronic diseases.",
+   "Are chronic diseases contagious?",
+   "What lifestyle factors are linked to chronic diseases?"
+  ],
+  "respostas": [
+   "A long-lasting disease that usually develops slowly.",
+   "Heart disease, type 2 diabetes and asthma.",
+   "No.",
+   "Tobacco, poor diet, inactivity and excessive alcohol."
+  ],
+  "video": "1XI4MFVLY9A",
+  "video_titulo": "Preventing and Managing Chronic Diseases"
+ },
+ {
+  "tema": "Blood Pressure",
+  "codigo": "MS-LS1-3",
+  "resumo": [
+   "**Blood pressure** is the force of blood pushing against artery walls. It is written as two numbers, like **120/80 mmHg**: **systolic** (when the heart beats) over **diastolic** (when it rests).",
+   "**High blood pressure** (hypertension) makes the heart work harder and damages arteries. It often has no symptoms, so it is called the \"silent killer.\"",
+   "Too much **salt**, inactivity, obesity, stress and smoking raise blood pressure. Nearly half of US adults have hypertension."
+  ],
+  "pontos": [
+   "Blood pressure: blood pushing on arteries.",
+   "Written as systolic/diastolic.",
+   "High blood pressure has few symptoms.",
+   "Salt and inactivity raise it.",
+   "Nearly half of US adults have it."
+  ],
+  "prova": [
+   "Data items: interpret blood pressure readings.",
+   "Explain why reducing sodium helps."
+  ],
+  "questoes": [
+   "What is blood pressure?",
+   "What do the two numbers mean?",
+   "Why is high blood pressure called the silent killer?",
+   "Name two things that raise blood pressure."
+  ],
+  "respostas": [
+   "The force of blood pushing against artery walls.",
+   "Systolic is pressure when the heart beats; diastolic is pressure when it rests.",
+   "It often has no symptoms.",
+   "Too much salt and inactivity (also stress, smoking)."
+  ],
+  "video": "pr29CWlkg8Y",
+  "video_titulo": "Blood Pressure, Explained (Cleveland Clinic)"
+ },
+ {
+  "tema": "Health Campaign (Part 1): Research",
+  "codigo": "MS-LS1-3 · NGSS · Obtaining information",
+  "resumo": [
+   "In this project, your group creates a campaign to prevent a chronic disease among teens and families.",
+   "Step 1: choose a topic (heart health, type 2 diabetes, sugary drinks, physical activity, vaping). Step 2: research with **reliable sources** (CDC, American Heart Association, NIH).",
+   "Step 3: collect **data** to show the problem (for example, how much sugar is in popular drinks) and identify actions people can take."
+  ],
+  "pontos": [
+   "Choose a prevention topic.",
+   "Use reliable sources.",
+   "Collect data.",
+   "Identify specific actions.",
+   "Know your audience."
+  ],
+  "prova": [
+   "Evaluate sources for reliability.",
+   "Turn data into a clear message."
+  ],
+  "questoes": [
+   "Name two reliable sources for health information.",
+   "Why use data in a campaign?",
+   "Give an example of a specific action for heart health.",
+   "Why must you know your audience?"
+  ],
+  "respostas": [
+   "CDC and the American Heart Association (also NIH).",
+   "Data make the message convincing and accurate.",
+   "Walk or bike for 60 minutes a day.",
+   "So the message fits their interests and needs."
+  ],
+  "video": "ZeV8s1FDmFY",
+  "video_titulo": "How Much Sugar Is in Your Soft Drink? (UF Health)"
+ },
+ {
+  "tema": "Health Campaign (Part 2): Create and Share",
+  "codigo": "MS-LS1-3 · NGSS · Communicating information",
+  "resumo": [
+   "Create your campaign: a poster, short video, infographic or school announcement.",
+   "Good health messages are **clear**, **positive**, **accurate** and give **specific actions**: \"Swap one soda a day for water\" instead of \"Don't be unhealthy.\"",
+   "Share it, then measure impact with a short survey before and after. Reflect: what worked and what would you change?"
+  ],
+  "pontos": [
+   "Create a clear, positive message.",
+   "Be accurate.",
+   "Give specific actions.",
+   "Measure impact.",
+   "Reflect and improve."
+  ],
+  "prova": [
+   "Communicating information: critique a sample health message.",
+   "Design a way to measure a campaign's impact."
+  ],
+  "questoes": [
+   "What makes a health message effective?",
+   "Why are specific actions better than general advice?",
+   "How can you measure your campaign's impact?",
+   "What did you learn from the project?"
+  ],
+  "respostas": [
+   "It is clear, positive, accurate and gives specific actions.",
+   "People know exactly what to do.",
+   "With a survey before and after the campaign.",
+   "Answers will vary."
+  ],
+  "video": "uZX14W4rVCU",
+  "video_titulo": "Let's Be Active: Health for All (WHO)"
+ }
+]

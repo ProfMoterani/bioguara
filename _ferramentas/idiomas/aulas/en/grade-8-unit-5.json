@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Genes, Traits and Inheritance",
+  "codigo": "MS-LS3-1 · MS-LS3-2",
+  "resumo": [
+   "**Genes** are sections of DNA on **chromosomes** that carry instructions for making **proteins**. Proteins shape our **traits**, like eye color.",
+   "You inherit **two copies** of each gene, one from each parent. Different versions of a gene are called **alleles**.",
+   "**Dominant** alleles show their trait even with one copy; **recessive** alleles show only when there are two. **Punnett squares** predict the chance of each trait in offspring."
+  ],
+  "pontos": [
+   "Genes are on chromosomes.",
+   "Genes code for proteins.",
+   "Two copies of each gene.",
+   "Dominant and recessive alleles.",
+   "Punnett squares predict outcomes."
+  ],
+  "prova": [
+   "MS-LS3-2 Punnett square items: Bb × Bb gives 75% chance of the dominant trait.",
+   "Explain why siblings differ."
+  ],
+  "questoes": [
+   "What are genes?",
+   "What are alleles?",
+   "What is the difference between dominant and recessive?",
+   "Cross Bb × bb. What is the chance of a recessive trait?"
+  ],
+  "respostas": [
+   "Sections of DNA that carry instructions for proteins.",
+   "Different versions of a gene.",
+   "Dominant alleles show with one copy; recessive alleles need two.",
+   "50%."
+  ],
+  "video": "ZmE0Q4no5Pk",
+  "video_titulo": "Genotype, Phenotype and Punnett Squares Made Easy"
+ },
+ {
+  "tema": "Mutations",
+  "codigo": "MS-LS3-1",
+  "resumo": [
+   "A **mutation** is a change in the DNA sequence of a gene. It can happen during DNA copying or be caused by radiation or chemicals.",
+   "Mutations can change the **protein**, and therefore the trait. Effects can be **harmful** (sickle cell disease), **beneficial** (lactose tolerance in adults) or **neutral**.",
+   "Only mutations in **sex cells** are passed to offspring. Mutations create new variation in populations."
+  ],
+  "pontos": [
+   "A mutation changes DNA.",
+   "It may change a protein and a trait.",
+   "Effects: harmful, beneficial or neutral.",
+   "Only sex-cell mutations are inherited.",
+   "Mutations create variation."
+  ],
+  "prova": [
+   "MS-LS3-1 asks why mutations may affect protein structure and function. Use a model: changed DNA → changed protein → changed trait.",
+   "Give examples of each effect."
+  ],
+  "questoes": [
+   "What is a mutation?",
+   "What can cause mutations?",
+   "Give an example of a harmful and a beneficial mutation.",
+   "Which mutations are passed to offspring?"
+  ],
+  "respostas": [
+   "A change in the DNA sequence.",
+   "Copying errors, radiation or certain chemicals.",
+   "Harmful: sickle cell disease; beneficial: lactose tolerance in adults.",
+   "Mutations in sex cells."
+  ],
+  "video": "vl6Vlf2thvI",
+  "video_titulo": "Mutations | Amoeba Sisters"
+ },
+ {
+  "tema": "The Fossil Record",
+  "codigo": "MS-LS4-1",
+  "resumo": [
+   "The **fossil record** is the collection of all known fossils, arranged by age.",
+   "Fossils show that life has changed over time: simple organisms appear in older rocks and more complex ones in younger rocks. Many species have gone **extinct**.",
+   "**Transitional fossils** show intermediate forms: *Tiktaalik* (fish to land animals), *Archaeopteryx* (dinosaurs to birds) and fossils of early whales with legs."
+  ],
+  "pontos": [
+   "The fossil record shows change over time.",
+   "Older rocks have simpler life.",
+   "Many species went extinct.",
+   "Transitional fossils show intermediate forms.",
+   "Rock layers help date fossils."
+  ],
+  "prova": [
+   "MS-LS4-1 asks you to analyze patterns in the fossil record. Use a diagram of rock layers with fossils.",
+   "Explain the importance of transitional fossils."
+  ],
+  "questoes": [
+   "What is the fossil record?",
+   "What pattern does the fossil record show?",
+   "What is a transitional fossil?",
+   "Give an example of a transitional fossil."
+  ],
+  "respostas": [
+   "The collection of all known fossils arranged by age.",
+   "Life has changed over time, from simpler to more complex forms.",
+   "A fossil with features between two groups.",
+   "Archaeopteryx (or Tiktaalik)."
+  ],
+  "video": "2f38r4qKkLw",
+  "video_titulo": "Earth's fossil record | Khan Academy"
+ },
+ {
+  "tema": "Evidence of Common Ancestry",
+  "codigo": "MS-LS4-2 · MS-LS4-3",
+  "resumo": [
+   "**Homologous structures**, like the arm bones of humans, bats and whales, have the same basic pattern because they come from a **common ancestor**.",
+   "**Embryos** of fish, chickens and humans look very similar in early stages, another clue to shared ancestry.",
+   "**DNA** comparisons give the strongest evidence: humans and chimpanzees share about 98–99% of their DNA."
+  ],
+  "pontos": [
+   "Homologous structures show common ancestry.",
+   "Early embryos are similar.",
+   "DNA similarity shows relatedness.",
+   "Humans and chimps share 98–99% of DNA.",
+   "Several lines of evidence agree."
+  ],
+  "prova": [
+   "MS-LS4-2: compare anatomy to infer relationships.",
+   "MS-LS4-3: analyze embryo drawings for similarities."
+  ],
+  "questoes": [
+   "What are homologous structures?",
+   "What do similar embryos suggest?",
+   "Why is DNA strong evidence?",
+   "How much DNA do humans and chimpanzees share?"
+  ],
+  "respostas": [
+   "Structures with the same basic pattern from a common ancestor.",
+   "That the organisms share a common ancestor.",
+   "More similar DNA means more closely related species.",
+   "About 98–99%."
+  ],
+  "video": "nCtgMDHDvXQ",
+  "video_titulo": "Evidence of Evolution: Homologous structures"
+ },
+ {
+  "tema": "Natural Selection",
+  "codigo": "MS-LS4-4 · MS-LS4-6",
+  "resumo": [
+   "**Natural selection**, described by **Charles Darwin**, explains how populations change over time.",
+   "Steps: individuals **vary**; some variations are **inherited**; more offspring are born than can survive; individuals with helpful traits **survive and reproduce more**; over generations, those traits become **more common**.",
+   "Example: the **peppered moth** in England. During the Industrial Revolution, soot darkened trees, and dark moths survived better than light ones, so the dark form became common."
+  ],
+  "pontos": [
+   "Darwin described natural selection.",
+   "Individuals vary.",
+   "Helpful traits increase survival.",
+   "Traits become more common over generations.",
+   "The peppered moth is a classic example."
+  ],
+  "prova": [
+   "MS-LS4-4 asks you to explain how variations increase some individuals' chances of survival. Use the peppered moth data.",
+   "MS-LS4-6: use math to describe changes in trait frequencies."
+  ],
+  "questoes": [
+   "Who described natural selection?",
+   "List the steps of natural selection.",
+   "What happened to peppered moths during the Industrial Revolution?",
+   "Do individuals evolve? Explain."
+  ],
+  "respostas": [
+   "Charles Darwin.",
+   "Variation, inheritance, overproduction, survival of the best-adapted and change over generations.",
+   "Dark moths survived better on soot-covered trees and became more common.",
+   "No, populations evolve over generations; individuals don't change their genes."
+  ],
+  "video": "y4BHYYBif3Q",
+  "video_titulo": "Natural selection in peppered moths | Khan Academy"
+ },
+ {
+  "tema": "Artificial Selection and Genetic Engineering",
+  "codigo": "MS-LS4-5",
+  "resumo": [
+   "In **artificial selection**, humans choose which organisms reproduce. Over thousands of years this produced dog breeds from wolves and corn from a wild grass called **teosinte**.",
+   "**Genetic engineering** changes an organism's DNA directly. Bacteria engineered with a human gene make **insulin**; some crops resist insects.",
+   "**CRISPR** is a tool that edits genes precisely. These technologies bring benefits and raise ethical questions."
+  ],
+  "pontos": [
+   "Humans choose traits in artificial selection.",
+   "Dogs came from wolves.",
+   "Corn came from teosinte.",
+   "Genetic engineering changes DNA directly.",
+   "CRISPR edits genes."
+  ],
+  "prova": [
+   "MS-LS4-5 asks you to gather information about technologies that change inheritance. Compare selective breeding and genetic engineering.",
+   "Discuss a benefit and a concern."
+  ],
+  "questoes": [
+   "What is artificial selection?",
+   "Give two examples of artificial selection.",
+   "What is genetic engineering?",
+   "What is CRISPR?"
+  ],
+  "respostas": [
+   "When humans choose which organisms reproduce.",
+   "Dog breeds from wolves and corn from teosinte.",
+   "Changing an organism's DNA directly.",
+   "A tool that edits genes precisely."
+  ],
+  "video": "CDw4WPng2iE",
+  "video_titulo": "Genetic Engineering | Amoeba Sisters"
+ }
+]

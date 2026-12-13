@@ -1,0 +1,716 @@
+[
+ {
+  "tema": "Energy in Everyday Life",
+  "codigo": "MS-PS3-1 · MS-PS3-2",
+  "resumo": [
+   "**Energy** is the ability to do work or cause change. It is measured in **joules (J)**.",
+   "Forms of energy: **kinetic** (motion), **potential** (stored: gravitational, elastic, chemical), **thermal**, **electrical**, **light**, **sound** and **nuclear**.",
+   "Kinetic energy depends on **mass** and **speed**: a faster or heavier object has more. Speed matters more: doubling speed gives four times the kinetic energy."
+  ],
+  "pontos": [
+   "Energy is the ability to cause change.",
+   "Measured in joules.",
+   "Kinetic energy is energy of motion.",
+   "Potential energy is stored energy.",
+   "Speed matters more than mass for kinetic energy."
+  ],
+  "prova": [
+   "MS-PS3-1 asks you to graph the relationship between kinetic energy, mass and speed.",
+   "Classify examples by energy form."
+  ],
+  "questoes": [
+   "What is energy?",
+   "What is the difference between kinetic and potential energy?",
+   "What two factors affect kinetic energy?",
+   "What happens to kinetic energy if speed doubles?"
+  ],
+  "respostas": [
+   "The ability to do work or cause change.",
+   "Kinetic is energy of motion; potential is stored energy.",
+   "Mass and speed.",
+   "It becomes four times greater."
+  ],
+  "video": "OpxGp2P48kI",
+  "video_titulo": "STEMonstrations: Kinetic and Potential Energy | NASA"
+ },
+ {
+  "tema": "Energy Sources",
+  "codigo": "MS-ESS3-1 · MS-ESS3-4",
+  "resumo": [
+   "**Nonrenewable** sources will run out: coal, oil, natural gas and uranium (nuclear).",
+   "**Renewable** sources are replaced naturally: solar, wind, hydroelectric, geothermal and biomass.",
+   "In the US, natural gas is the largest source of electricity, followed by nuclear, wind, coal, hydro and solar. Renewables are the fastest-growing sources."
+  ],
+  "pontos": [
+   "Nonrenewable: coal, oil, gas, uranium.",
+   "Renewable: solar, wind, hydro, geothermal, biomass.",
+   "Natural gas is the largest US electricity source.",
+   "Renewables are growing fast.",
+   "Each source has pros and cons."
+  ],
+  "prova": [
+   "Data items: a pie chart of US electricity sources; calculate the renewable share.",
+   "Compare two sources by cost, emissions and reliability."
+  ],
+  "questoes": [
+   "What is a nonrenewable energy source?",
+   "Name three renewable energy sources.",
+   "What is the largest source of US electricity?",
+   "Name one advantage and one disadvantage of solar energy."
+  ],
+  "respostas": [
+   "A source that will run out because it forms much slower than we use it.",
+   "Solar, wind and hydroelectric (also geothermal, biomass).",
+   "Natural gas.",
+   "Advantage: no emissions while running; disadvantage: depends on sunlight."
+  ],
+  "video": "axCR3uIn3Vs",
+  "video_titulo": "Renewable and Non-renewable Resources"
+ },
+ {
+  "tema": "Energy Transformations",
+  "codigo": "MS-PS3-5",
+  "resumo": [
+   "Energy can **change form** but is **never created or destroyed**: the **law of conservation of energy**.",
+   "Examples: a toaster changes electrical energy into thermal energy; a car engine changes chemical energy into motion and heat; in photosynthesis, light becomes chemical energy.",
+   "In every transformation, some energy becomes **thermal energy** that spreads out and is hard to use. That is why no machine is 100% efficient."
+  ],
+  "pontos": [
+   "Energy changes form.",
+   "Energy is conserved.",
+   "Toasters: electrical → thermal.",
+   "Some energy always becomes heat.",
+   "No machine is 100% efficient."
+  ],
+  "prova": [
+   "MS-PS3-5 asks you to argue that when kinetic energy changes, energy is transferred. Use a bouncing ball as evidence.",
+   "Energy chain items: trace energy from the Sun to a moving car."
+  ],
+  "questoes": [
+   "What is the law of conservation of energy?",
+   "What transformation happens in a toaster?",
+   "Why is no machine 100% efficient?",
+   "Trace the energy in a flashlight."
+  ],
+  "respostas": [
+   "Energy cannot be created or destroyed, only changed in form.",
+   "Electrical energy becomes thermal energy.",
+   "Some energy always becomes thermal energy that is lost.",
+   "Chemical energy in the battery → electrical → light (and heat)."
+  ],
+  "video": "PKm4ZVNmJyQ",
+  "video_titulo": "Energy Transformations"
+ },
+ {
+  "tema": "Renewable Energy",
+  "codigo": "MS-ESS3-3 · MS-ESS3-4",
+  "resumo": [
+   "**Solar panels** turn sunlight into electricity. **Wind turbines** turn moving air into electricity. **Hydroelectric dams**, like the Hoover Dam, use falling water.",
+   "Renewables produce little or no greenhouse gas while running. Their challenge is that sun and wind vary, so **batteries** and power grids that share energy are important.",
+   "Texas leads the US in wind power, and California leads in solar. Costs of solar and wind have fallen dramatically in the last decade."
+  ],
+  "pontos": [
+   "Solar panels: sunlight to electricity.",
+   "Wind turbines: wind to electricity.",
+   "Hydro uses falling water.",
+   "Batteries store energy.",
+   "Costs have fallen sharply."
+  ],
+  "prova": [
+   "MS-ESS3-3: design a renewable energy plan for your town with criteria and constraints.",
+   "Data: compare costs of energy sources over time."
+  ],
+  "questoes": [
+   "How do solar panels work?",
+   "Why are batteries important for renewable energy?",
+   "Which state leads in wind power?",
+   "Why are renewables growing?"
+  ],
+  "respostas": [
+   "They turn sunlight into electricity.",
+   "Because sun and wind vary, so energy must be stored.",
+   "Texas.",
+   "Their costs have fallen and they produce little pollution."
+  ],
+  "video": "xKxrkht7CpY",
+  "video_titulo": "How do solar panels work? | TED-Ed"
+ },
+ {
+  "tema": "Magnetism",
+  "codigo": "MS-PS2-3 · MS-PS2-5",
+  "resumo": [
+   "**Magnets** have a **north** and a **south pole**. Like poles **repel**; opposite poles **attract**.",
+   "The space around a magnet where its force acts is the **magnetic field**. Iron filings show the field lines.",
+   "**Earth** is a giant magnet because of its liquid iron outer core. A **compass** needle points north along Earth's magnetic field. Earth's field also protects us from solar particles and creates **auroras**."
+  ],
+  "pontos": [
+   "Magnets have north and south poles.",
+   "Like poles repel; opposite poles attract.",
+   "Magnetic fields act at a distance.",
+   "Earth is a giant magnet.",
+   "Compasses align with Earth's field."
+  ],
+  "prova": [
+   "MS-PS2-5 asks you to show that fields exist between objects not in contact. Use iron filings or compasses as evidence.",
+   "Predict attraction or repulsion."
+  ],
+  "questoes": [
+   "What happens when two north poles meet?",
+   "What is a magnetic field?",
+   "Why does a compass point north?",
+   "Why is Earth a magnet?"
+  ],
+  "respostas": [
+   "They repel.",
+   "The area around a magnet where its force acts.",
+   "Its needle lines up with Earth's magnetic field.",
+   "Its liquid iron outer core creates a magnetic field."
+  ],
+  "video": "7HHs98PBgk0",
+  "video_titulo": "Magnets for Kids | What is a magnet?"
+ },
+ {
+  "tema": "Electric Charge (Part 1)",
+  "codigo": "MS-PS2-5",
+  "resumo": [
+   "Atoms contain **protons** (positive charge) and **electrons** (negative charge). Objects are usually **neutral**.",
+   "When you rub a balloon on your hair, electrons move from your hair to the balloon. The balloon becomes **negative** and your hair **positive**: **static electricity**.",
+   "**Like charges repel**, and **opposite charges attract**. That is why your hair stands up toward the balloon."
+  ],
+  "pontos": [
+   "Protons are positive; electrons negative.",
+   "Neutral objects have equal charges.",
+   "Rubbing transfers electrons.",
+   "Like charges repel.",
+   "Opposite charges attract."
+  ],
+  "prova": [
+   "MS-PS2-5: design an investigation showing electric forces act at a distance.",
+   "Explain charging by friction with a diagram."
+  ],
+  "questoes": [
+   "What charges do protons and electrons have?",
+   "What is static electricity?",
+   "What happens when you rub a balloon on your hair?",
+   "Do like charges attract or repel?"
+  ],
+  "respostas": [
+   "Protons are positive; electrons are negative.",
+   "A buildup of electric charge on an object.",
+   "Electrons move to the balloon, making it negative and your hair positive.",
+   "They repel."
+  ],
+  "video": "5TAIUCYMlIQ",
+  "video_titulo": "The Sticky Balloon Trick! | SciShow Kids"
+ },
+ {
+  "tema": "Electric Charge (Part 2): Lightning and Shocks",
+  "codigo": "MS-PS2-3 · MS-PS2-5",
+  "resumo": [
+   "**Electric force** is stronger when charges are **larger** and when they are **closer** together.",
+   "A static **shock** happens when built-up charge jumps to a conductor, like your finger to a doorknob. **Lightning** is a giant spark between charged clouds and the ground.",
+   "Lightning safety: \"When thunder roars, go indoors.\" Stay away from tall objects and water. **Lightning rods**, invented by Benjamin Franklin, protect buildings."
+  ],
+  "pontos": [
+   "Electric force grows with charge size.",
+   "Electric force grows as distance shrinks.",
+   "Shocks are sudden discharges.",
+   "Lightning is a giant spark.",
+   "When thunder roars, go indoors."
+  ],
+  "prova": [
+   "MS-PS2-3 asks you to ask questions about factors affecting electric force. Identify them: charge and distance.",
+   "Explain how a lightning rod protects a building."
+  ],
+  "questoes": [
+   "What two factors affect electric force?",
+   "What causes a static shock?",
+   "What is lightning?",
+   "How does a lightning rod work?"
+  ],
+  "respostas": [
+   "The amount of charge and the distance between charges.",
+   "Built-up charge jumping to a conductor.",
+   "A giant electric spark between clouds and the ground.",
+   "It gives lightning a safe path to the ground."
+  ],
+  "video": "VqXnN_FQfrc",
+  "video_titulo": "What Causes Lightning? | NOAA SciJinks"
+ },
+ {
+  "tema": "Electric Current",
+  "codigo": "MS-PS2-3 · MS-PS3-5",
+  "resumo": [
+   "**Electric current** is the flow of electric charge, usually electrons, through a conductor. It is measured in **amperes (A)**.",
+   "**Voltage**, measured in **volts (V)**, is the push that makes charges flow; a battery provides voltage. **Resistance**, measured in **ohms (Ω)**, opposes the flow.",
+   "**Ohm's law**: current = voltage ÷ resistance (I = V/R). More voltage means more current; more resistance means less."
+  ],
+  "pontos": [
+   "Current is the flow of charge.",
+   "Measured in amperes.",
+   "Voltage pushes charges.",
+   "Resistance opposes flow.",
+   "I = V ÷ R."
+  ],
+  "prova": [
+   "Calculation items: a 9 V battery and a 3 Ω resistor give 3 A.",
+   "Analogy: compare current, voltage and resistance to water in pipes."
+  ],
+  "questoes": [
+   "What is electric current?",
+   "What is voltage?",
+   "What is resistance?",
+   "Find the current: 12 V and 4 Ω."
+  ],
+  "respostas": [
+   "The flow of electric charge.",
+   "The push that makes charges flow.",
+   "Opposition to the flow of current.",
+   "I = 12 ÷ 4 = 3 A."
+  ],
+  "video": "HsLLq6Rm5tU",
+  "video_titulo": "Ohm's Law Explained - The basics of circuit theory"
+ },
+ {
+  "tema": "Alternating and Direct Current",
+  "codigo": "MS-PS3-5",
+  "resumo": [
+   "In **direct current (DC)**, charges flow in **one direction**. Batteries, phones and solar panels use DC.",
+   "In **alternating current (AC)**, charges **reverse direction** many times per second: 60 times per second in the US (60 Hz). Wall outlets supply AC.",
+   "In the 1880s, **Thomas Edison** promoted DC and **Nikola Tesla** and George Westinghouse promoted AC: the \"War of the Currents.\" AC won for power grids because its voltage is easy to change with transformers."
+  ],
+  "pontos": [
+   "DC flows in one direction.",
+   "AC reverses direction.",
+   "US outlets: 60 Hz AC.",
+   "Batteries supply DC.",
+   "AC won the War of the Currents."
+  ],
+  "prova": [
+   "Classify devices by AC or DC.",
+   "Explain why AC is used for power grids."
+  ],
+  "questoes": [
+   "What is direct current?",
+   "What is alternating current?",
+   "What kind of current do batteries supply?",
+   "Why did AC win the War of the Currents?"
+  ],
+  "respostas": [
+   "Current that flows in one direction.",
+   "Current that reverses direction many times per second.",
+   "Direct current.",
+   "Its voltage is easy to change with transformers, making long-distance transmission efficient."
+  ],
+  "video": "2jqJZxxX6gQ",
+  "video_titulo": "AC and DC Electricity basics"
+ },
+ {
+  "tema": "Conductors and Insulators",
+  "codigo": "MS-PS1-2 · MS-PS3-3",
+  "resumo": [
+   "**Conductors** let electric current flow easily: copper, aluminum, gold, salt water. Metals have free electrons that move easily.",
+   "**Insulators** resist current: rubber, plastic, glass, dry wood, air.",
+   "Wires are made of **copper** (conductor) covered with **plastic** (insulator) for safety. Water with dissolved salts conducts, so never use electrical devices near water."
+  ],
+  "pontos": [
+   "Conductors allow current.",
+   "Metals are good conductors.",
+   "Insulators resist current.",
+   "Wires: copper inside, plastic outside.",
+   "Water and electricity are dangerous together."
+  ],
+  "prova": [
+   "Investigation items: test materials in a simple circuit and classify them.",
+   "Explain why wires have plastic coatings."
+  ],
+  "questoes": [
+   "What is a conductor?",
+   "Name three insulators.",
+   "Why are wires covered in plastic?",
+   "Why is it dangerous to use a hair dryer near water?"
+  ],
+  "respostas": [
+   "A material that lets current flow easily.",
+   "Rubber, plastic and glass.",
+   "Plastic is an insulator that protects people from shocks.",
+   "Water with dissolved salts conducts electricity and can cause a shock."
+  ],
+  "video": "iZ6IQ51u6T8",
+  "video_titulo": "Conductors and Insulators | Science for Kids"
+ },
+ {
+  "tema": "How Electricity Reaches Your Home",
+  "codigo": "MS-PS3-5 · MS-ESS3-3",
+  "resumo": [
+   "Most electricity is made in **power plants** where turbines spin **generators**. Generators use magnets and coils to produce current: **electromagnetic induction**.",
+   "**Step-up transformers** raise voltage for long-distance **transmission lines**, which reduces energy loss. **Step-down transformers** lower it before it enters homes (120 V in US outlets).",
+   "The network of power plants, lines and transformers is the **power grid**. Grids are adding more renewables and smart technology."
+  ],
+  "pontos": [
+   "Generators produce electricity with magnets and coils.",
+   "Step-up transformers raise voltage.",
+   "High voltage reduces losses.",
+   "Step-down transformers lower voltage.",
+   "US outlets are 120 V."
+  ],
+  "prova": [
+   "Pathway items: order the steps from power plant to home.",
+   "Explain why high voltage is used for transmission."
+  ],
+  "questoes": [
+   "How does a generator make electricity?",
+   "Why is voltage raised for transmission?",
+   "What voltage do US outlets use?",
+   "What is the power grid?"
+  ],
+  "respostas": [
+   "By moving magnets near coils of wire (electromagnetic induction).",
+   "To reduce energy loss over long distances.",
+   "120 volts.",
+   "The network of power plants, lines and transformers that delivers electricity."
+  ],
+  "video": "v1BMWczn7JM",
+  "video_titulo": "How Does the Power Grid Work? | Practical Engineering"
+ },
+ {
+  "tema": "Electric Circuits",
+  "codigo": "MS-PS3-5 · NGSS · Developing models",
+  "resumo": [
+   "An **electric circuit** is a closed path for current. It needs an **energy source** (battery), **wires** and a **load** (bulb, motor). A **switch** opens or closes the circuit.",
+   "In a **closed circuit** current flows; in an **open circuit** it stops.",
+   "Engineers draw circuits with standard **symbols** in **circuit diagrams**."
+  ],
+  "pontos": [
+   "A circuit is a closed path.",
+   "It needs a source, wires and a load.",
+   "Switches open and close circuits.",
+   "Open circuit: no current.",
+   "Diagrams use standard symbols."
+  ],
+  "prova": [
+   "Diagram items: identify whether a circuit is open or closed.",
+   "Draw a circuit diagram from a description."
+  ],
+  "questoes": [
+   "What is an electric circuit?",
+   "What are the main parts of a circuit?",
+   "What does a switch do?",
+   "What happens in an open circuit?"
+  ],
+  "respostas": [
+   "A closed path that current can flow through.",
+   "An energy source, wires and a load (and often a switch).",
+   "It opens or closes the circuit.",
+   "Current stops flowing."
+  ],
+  "video": "HOFp8bHTN30",
+  "video_titulo": "The Power of Circuits! | SciShow Kids"
+ },
+ {
+  "tema": "Series and Parallel Circuits",
+  "codigo": "MS-PS3-5",
+  "resumo": [
+   "In a **series circuit**, all parts are on **one path**. If one bulb burns out, all go off. Adding bulbs makes each one dimmer.",
+   "In a **parallel circuit**, parts are on **separate branches**. If one bulb burns out, the others stay on, and each gets the full voltage.",
+   "Homes use **parallel circuits** so devices work independently. Circuit breakers protect circuits from overloads."
+  ],
+  "pontos": [
+   "Series: one path.",
+   "In series, one break stops everything.",
+   "Parallel: several branches.",
+   "Homes use parallel circuits.",
+   "Breakers prevent overloads."
+  ],
+  "prova": [
+   "Prediction items: what happens when a bulb is removed in each circuit type?",
+   "Explain why homes are wired in parallel."
+  ],
+  "questoes": [
+   "What is a series circuit?",
+   "What happens in a series circuit if one bulb burns out?",
+   "What is a parallel circuit?",
+   "Why are homes wired in parallel?"
+  ],
+  "respostas": [
+   "A circuit with only one path for current.",
+   "All the bulbs go off.",
+   "A circuit with several branches.",
+   "So each device works independently and gets full voltage."
+  ],
+  "video": "8Z0jhQeYDUE",
+  "video_titulo": "Series and Parallel Circuits | FuseSchool"
+ },
+ {
+  "tema": "Electrical Safety",
+  "codigo": "Health · MS-PS3-5",
+  "resumo": [
+   "Electric current through the body can cause burns, heart problems and death. Even household current (120 V) is dangerous.",
+   "Rules: never touch outlets with wet hands; don't overload outlets; don't pull plugs by the cord; replace damaged cords; stay away from **downed power lines** and call 911.",
+   "**GFCI outlets** in kitchens and bathrooms shut off power in a fraction of a second if current leaks, preventing shocks."
+  ],
+  "pontos": [
+   "Electric shocks can kill.",
+   "Keep electricity away from water.",
+   "Don't overload outlets.",
+   "Stay away from downed lines.",
+   "GFCI outlets prevent shocks."
+  ],
+  "prova": [
+   "Scenario items: identify unsafe behaviors and correct them.",
+   "Explain how a GFCI or circuit breaker protects people."
+  ],
+  "questoes": [
+   "Why is electricity dangerous to the body?",
+   "Name three electrical safety rules.",
+   "What should you do if you see a downed power line?",
+   "What does a GFCI outlet do?"
+  ],
+  "respostas": [
+   "Current through the body can cause burns and stop the heart.",
+   "Never touch outlets with wet hands, don't overload outlets and replace damaged cords.",
+   "Stay far away and call 911.",
+   "It shuts off power quickly if current leaks, preventing shocks."
+  ],
+  "video": "Qr2GBbQgw0g",
+  "video_titulo": "Electrical Safety | STEM and Beyond"
+ },
+ {
+  "tema": "Simulation: Build a Circuit (Part 1)",
+  "codigo": "MS-PS3-5 · NGSS · Developing and using models",
+  "resumo": [
+   "The free **PhET Circuit Construction Kit: DC** simulation lets you build circuits safely on screen.",
+   "Build a simple circuit with a battery, wires, a switch and a bulb. Then add an **ammeter** to measure current and a **voltmeter** to measure voltage.",
+   "Change the battery voltage and the bulb's resistance and record how the current changes. Check whether your data match **Ohm's law**."
+  ],
+  "pontos": [
+   "PhET simulates circuits safely.",
+   "Build a simple circuit first.",
+   "Ammeters measure current.",
+   "Voltmeters measure voltage.",
+   "Test Ohm's law with data."
+  ],
+  "prova": [
+   "Data items: a table of voltage and current; find the resistance.",
+   "Explain how to connect an ammeter (in series) and a voltmeter (in parallel)."
+  ],
+  "questoes": [
+   "What does an ammeter measure?",
+   "What does a voltmeter measure?",
+   "What happens to current when voltage increases?",
+   "Voltage 6 V and current 2 A: what is the resistance?"
+  ],
+  "respostas": [
+   "Current.",
+   "Voltage.",
+   "It increases.",
+   "R = V ÷ I = 3 Ω."
+  ],
+  "video": "ZZKfPzawKms",
+  "video_titulo": "Using Circuit Construction Kit DC"
+ },
+ {
+  "tema": "Simulation: Build a Circuit (Part 2)",
+  "codigo": "MS-PS3-5 · NGSS · Planning investigations",
+  "resumo": [
+   "Now compare **series** and **parallel** circuits in the simulation. Build each with three bulbs.",
+   "Observe brightness and current. In series, bulbs are dimmer and current is the same everywhere. In parallel, bulbs are brighter and the total current is larger.",
+   "Remove one bulb from each circuit and record what happens. Write a conclusion supported by your data."
+  ],
+  "pontos": [
+   "Build series and parallel circuits.",
+   "Compare brightness and current.",
+   "Series bulbs are dimmer.",
+   "Parallel bulbs stay bright.",
+   "Support conclusions with data."
+  ],
+  "prova": [
+   "Investigation items: identify variables in a circuit experiment.",
+   "Use data to explain which circuit is better for a home."
+  ],
+  "questoes": [
+   "In which circuit are bulbs brighter?",
+   "What happens when one bulb is removed in series?",
+   "What happens in parallel?",
+   "Which circuit is better for a home? Why?"
+  ],
+  "respostas": [
+   "In the parallel circuit.",
+   "All the other bulbs go off.",
+   "The other bulbs stay on.",
+   "Parallel, because devices work independently and get full voltage."
+  ],
+  "video": "z4ggGPQbArI",
+  "video_titulo": "Building Series & Parallel Circuits with PhET Simulations"
+ },
+ {
+  "tema": "Electrical Appliances and Power",
+  "codigo": "MS-PS3-5",
+  "resumo": [
+   "Appliances change electrical energy into other forms: **heat** (toasters, heaters), **motion** (fans, blenders), **light** (lamps) and **sound and images** (TVs, phones).",
+   "**Power** is the rate at which energy is used, measured in **watts (W)**. A 1,500 W hair dryer uses energy much faster than a 10 W LED bulb.",
+   "Appliances that make heat usually use the most power."
+  ],
+  "pontos": [
+   "Appliances transform electrical energy.",
+   "Power is measured in watts.",
+   "Heating appliances use the most power.",
+   "LEDs use little power.",
+   "Power = rate of energy use."
+  ],
+  "prova": [
+   "Classification items: group appliances by main energy output.",
+   "Compare power ratings to decide which uses more energy."
+  ],
+  "questoes": [
+   "Name three energy forms appliances produce.",
+   "What is power?",
+   "Which uses more power: a hair dryer or an LED bulb?",
+   "Why do heating appliances use so much power?"
+  ],
+  "respostas": [
+   "Heat, motion and light (also sound).",
+   "The rate at which energy is used, measured in watts.",
+   "A hair dryer.",
+   "Producing heat requires a lot of energy."
+  ],
+  "video": "mvuHsu8S6v8",
+  "video_titulo": "Volts, Amps, and Watts Explained"
+ },
+ {
+  "tema": "Calculating Energy Use",
+  "codigo": "MS-PS3-5 · NGSS · Using mathematics",
+  "resumo": [
+   "Electric companies charge for energy in **kilowatt-hours (kWh)**. Energy = power (kW) × time (h).",
+   "Example: a 1,000 W (1 kW) microwave used for 0.5 hours uses 0.5 kWh. At 17 cents per kWh, that costs about 8.5 cents.",
+   "The **EnergyGuide** label on appliances shows estimated yearly energy use and cost. An average US home uses about 850 kWh per month."
+  ],
+  "pontos": [
+   "Energy is measured in kWh.",
+   "Energy = power × time.",
+   "Cost = kWh × price.",
+   "EnergyGuide labels show yearly costs.",
+   "US homes use about 850 kWh a month."
+  ],
+  "prova": [
+   "Calculation items: find energy and cost for an appliance.",
+   "Compare two appliances using EnergyGuide labels."
+  ],
+  "questoes": [
+   "What unit do electric companies use for energy?",
+   "How do you calculate energy use?",
+   "A 2 kW heater runs 3 hours. How much energy does it use?",
+   "At 15 cents per kWh, how much does that cost?"
+  ],
+  "respostas": [
+   "The kilowatt-hour (kWh).",
+   "Multiply power in kW by time in hours.",
+   "6 kWh.",
+   "90 cents."
+  ],
+  "video": "SMPhh8gT_1E",
+  "video_titulo": "What is a kWh - kilowatt hour + calculations"
+ },
+ {
+  "tema": "Saving Electricity",
+  "codigo": "MS-ESS3-3 · MS-ESS3-4",
+  "resumo": [
+   "Saving electricity lowers bills and reduces pollution from power plants.",
+   "Simple actions: switch to **LED bulbs** (about 75% less energy than incandescent), turn off lights and unplug chargers, use **ENERGY STAR** appliances, and wash clothes in cold water.",
+   "**Phantom loads** (devices drawing power while off) can be 5–10% of home use. Smart power strips help."
+  ],
+  "pontos": [
+   "Saving energy saves money and reduces pollution.",
+   "LEDs use about 75% less energy.",
+   "ENERGY STAR appliances are efficient.",
+   "Phantom loads waste energy.",
+   "Smart power strips help."
+  ],
+  "prova": [
+   "MS-ESS3-3 design: propose and evaluate a plan to reduce energy use at school.",
+   "Calculate savings from switching to LEDs."
+  ],
+  "questoes": [
+   "Why save electricity?",
+   "How much less energy do LEDs use?",
+   "What is a phantom load?",
+   "Name three ways to save electricity at home."
+  ],
+  "respostas": [
+   "To lower bills and reduce pollution.",
+   "About 75% less than incandescent bulbs.",
+   "Energy used by devices while they are off but plugged in.",
+   "Use LEDs, turn off lights and unplug chargers."
+  ],
+  "video": "CTBPK8YeHmk",
+  "video_titulo": "How to Save Energy at Home | 15 tips"
+ },
+ {
+  "tema": "Simulation: Energy Saving at Home",
+  "codigo": "MS-PS3-5 · NGSS · Using computational thinking",
+  "resumo": [
+   "In this activity, you audit energy use at home. List appliances, their power (on the label) and hours used per day.",
+   "Use a spreadsheet to calculate daily and monthly kWh and cost for each appliance.",
+   "Then **simulate** changes: switch to LEDs, reduce screen time, unplug devices. Calculate how much energy and money each change saves, and rank the changes by impact."
+  ],
+  "pontos": [
+   "List appliances, power and hours.",
+   "Calculate kWh and cost.",
+   "Use a spreadsheet.",
+   "Simulate changes.",
+   "Rank changes by impact."
+  ],
+  "prova": [
+   "Computational thinking items: use a table to find which change saves the most.",
+   "Explain trade-offs (cost of new appliance vs. savings)."
+  ],
+  "questoes": [
+   "What information do you need for an energy audit?",
+   "How do you calculate monthly kWh for one appliance?",
+   "How can a spreadsheet help?",
+   "Why rank changes by impact?"
+  ],
+  "respostas": [
+   "Each appliance's power and hours of use.",
+   "Power in kW × hours per day × 30.",
+   "It calculates quickly and lets you test changes.",
+   "To focus on the actions that save the most."
+  ],
+  "video": "seSlAAB9aTo",
+  "video_titulo": "How to Perform a Home Energy Audit | This Old House"
+ },
+ {
+  "tema": "Energy Use and Development",
+  "codigo": "MS-ESS3-4",
+  "resumo": [
+   "Energy use per person is very unequal. The average American uses about **4 times** more energy than the world average.",
+   "About **700 million people** still lack electricity, mostly in sub-Saharan Africa. Electricity improves health, education and income.",
+   "The challenge is to provide energy for everyone while cutting emissions: **SDG 7** calls for affordable, reliable, sustainable and modern energy for all."
+  ],
+  "pontos": [
+   "Energy use is unequal.",
+   "Americans use much more energy per person.",
+   "Millions lack electricity.",
+   "Electricity improves lives.",
+   "SDG 7: clean energy for all."
+  ],
+  "prova": [
+   "MS-ESS3-4: argue how per-capita consumption affects Earth's systems, using data.",
+   "Compare energy use between countries."
+  ],
+  "questoes": [
+   "How does US energy use per person compare with the world?",
+   "How many people lack electricity?",
+   "How does electricity improve lives?",
+   "What does SDG 7 call for?"
+  ],
+  "respostas": [
+   "The average American uses about 4 times more.",
+   "About 700 million.",
+   "It improves health, education and income.",
+   "Affordable, reliable, sustainable and modern energy for all."
+  ],
+  "video": "ene0CvnnkwU",
+  "video_titulo": "Energy Poverty and Energy Access Primer"
+ }
+]

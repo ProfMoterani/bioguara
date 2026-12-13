@@ -1,0 +1,818 @@
+[
+ {
+  "tema": "Adolescence",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "**Adolescence** is the period between childhood and adulthood, roughly ages 10 to 19. It brings physical, emotional, social and mental changes.",
+   "The brain keeps developing until about age 25. The **prefrontal cortex**, which controls planning and decision-making, matures last, while areas linked to emotions and rewards develop earlier.",
+   "This is a time to build identity, independence and relationships. Sleep (8–10 hours), physical activity, good nutrition and supportive people help teens thrive."
+  ],
+  "pontos": [
+   "Adolescence is about ages 10 to 19.",
+   "Changes are physical, emotional and social.",
+   "The brain matures until about 25.",
+   "The prefrontal cortex matures last.",
+   "Sleep and support help teens thrive."
+  ],
+  "prova": [
+   "Items may connect brain development to behavior, using evidence from studies.",
+   "Explain why sleep is especially important in adolescence."
+  ],
+  "questoes": [
+   "What is adolescence?",
+   "What kinds of changes happen during adolescence?",
+   "Which part of the brain matures last, and what does it do?",
+   "How many hours of sleep do teens need?"
+  ],
+  "respostas": [
+   "The period between childhood and adulthood, roughly ages 10 to 19.",
+   "Physical, emotional, social and mental changes.",
+   "The prefrontal cortex, which controls planning and decision-making.",
+   "About 8 to 10 hours."
+  ],
+  "video": "EpfnDijz2d8",
+  "video_titulo": "Teen Brain Development (NIDA)"
+ },
+ {
+  "tema": "Puberty",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "**Puberty** is the stage when the body becomes able to reproduce. It usually starts between ages 8 and 13 in girls and 9 and 14 in boys, and timing varies a lot from person to person.",
+   "It is triggered by **hormones**. The brain signals the **ovaries** to make **estrogen** and the **testes** to make **testosterone**.",
+   "Changes include growth spurts, body hair, acne, breast development and the start of **menstruation** in girls, and a deeper voice and facial hair in boys. All of these changes are normal."
+  ],
+  "pontos": [
+   "Puberty prepares the body to reproduce.",
+   "It starts at different ages.",
+   "Hormones trigger puberty.",
+   "Estrogen and testosterone are key hormones.",
+   "The changes are normal."
+  ],
+  "prova": [
+   "Items may ask how the endocrine and reproductive systems interact during puberty.",
+   "Explain why puberty timing varies."
+  ],
+  "questoes": [
+   "What is puberty?",
+   "What triggers puberty?",
+   "Name two changes of puberty.",
+   "Why do friends go through puberty at different times?"
+  ],
+  "respostas": [
+   "The stage when the body becomes able to reproduce.",
+   "Hormones released by the brain and the sex glands.",
+   "Growth spurts and body hair (also acne, voice changes, menstruation).",
+   "Because genes and other factors make timing vary from person to person."
+  ],
+  "video": "uFekBQ18CXU",
+  "video_titulo": "Pimples and Periods: A Puberty Guide (AMAZE)"
+ },
+ {
+  "tema": "The Nervous and Endocrine Systems in Adolescence",
+  "codigo": "MS-LS1-3 · MS-LS1-8",
+  "resumo": [
+   "The **endocrine system** uses **hormones**, chemical messengers carried by the blood. The **nervous system** uses electrical signals. Together they control growth, development and behavior.",
+   "The **hypothalamus** in the brain controls the **pituitary gland**, the \"master gland,\" which signals other glands: the thyroid, adrenal glands, ovaries and testes.",
+   "Hormones work more slowly than nerves but last longer. **Adrenaline** prepares the body for stress; **growth hormone** drives the teenage growth spurt."
+  ],
+  "pontos": [
+   "Hormones are chemical messengers.",
+   "The nervous system uses electrical signals.",
+   "The hypothalamus controls the pituitary.",
+   "The pituitary is the master gland.",
+   "Hormones act slower but last longer."
+  ],
+  "prova": [
+   "Compare the nervous and endocrine systems in a table: speed, signal, duration.",
+   "Trace the pathway from hypothalamus to sex glands during puberty."
+  ],
+  "questoes": [
+   "What are hormones?",
+   "How is the endocrine system different from the nervous system?",
+   "Why is the pituitary called the master gland?",
+   "What does adrenaline do?"
+  ],
+  "respostas": [
+   "Chemical messengers carried by the blood.",
+   "It uses hormones that act slowly but last longer; the nervous system uses fast electrical signals.",
+   "Because it controls many other glands.",
+   "It prepares the body to respond to stress or danger."
+  ],
+  "video": "HXPCQBD_WGI",
+  "video_titulo": "How the Endocrine System Works (Nemours KidsHealth)"
+ },
+ {
+  "tema": "Asexual Reproduction",
+  "codigo": "MS-LS3-2",
+  "resumo": [
+   "In **asexual reproduction**, one parent produces offspring that are **genetically identical** to it: clones.",
+   "Examples: bacteria split in two (**binary fission**); yeast and hydras form **buds**; sea stars can regrow from pieces (**fragmentation**); strawberries send out runners and potatoes sprout from tubers (**vegetative reproduction**).",
+   "It is fast and needs only one parent, but offspring have **no genetic variation**, so a disease or environmental change can wipe them all out."
+  ],
+  "pontos": [
+   "One parent, identical offspring.",
+   "Binary fission, budding, fragmentation.",
+   "Vegetative reproduction in plants.",
+   "Fast and efficient.",
+   "No genetic variation."
+  ],
+  "prova": [
+   "MS-LS3-2 asks you to explain why asexual reproduction gives identical offspring and sexual reproduction gives variation. Use a model.",
+   "Give an advantage and a disadvantage."
+  ],
+  "questoes": [
+   "What is asexual reproduction?",
+   "Give three examples of asexual reproduction.",
+   "What is an advantage of asexual reproduction?",
+   "What is a disadvantage?"
+  ],
+  "respostas": [
+   "Reproduction with one parent that produces identical offspring.",
+   "Binary fission in bacteria, budding in yeast and runners in strawberries.",
+   "It is fast and needs only one parent.",
+   "There is no genetic variation, so all offspring may be harmed by the same change."
+  ],
+  "video": "F89XgjHyt0Q",
+  "video_titulo": "Asexual Reproduction: Fission, Budding, Fragmentation (MooMooMath and Science)"
+ },
+ {
+  "tema": "Sexual Reproduction",
+  "codigo": "MS-LS3-2",
+  "resumo": [
+   "In **sexual reproduction**, two parents each give a **sex cell** (gamete): sperm and egg. They join in **fertilization** to form a **zygote**.",
+   "Each parent passes on **half** of its genetic information, so offspring are **genetically different** from both parents and from their siblings (except identical twins).",
+   "Variation helps a species survive changes in the environment, because some individuals may have traits that help them survive. It takes more time and energy than asexual reproduction."
+  ],
+  "pontos": [
+   "Two parents, two gametes.",
+   "Fertilization forms a zygote.",
+   "Each parent gives half of the genetic information.",
+   "Offspring show variation.",
+   "Variation helps species adapt."
+  ],
+  "prova": [
+   "MS-LS3-2 modeling: use a Punnett square or a diagram to show how two parents produce different offspring.",
+   "Compare sexual and asexual reproduction in a table."
+  ],
+  "questoes": [
+   "What are gametes?",
+   "What happens in fertilization?",
+   "Why are siblings different from each other?",
+   "Why is variation useful for a species?"
+  ],
+  "respostas": [
+   "Sex cells: sperm and egg.",
+   "A sperm and an egg join to form a zygote.",
+   "Each one receives a different combination of genes from the parents.",
+   "It increases the chance that some individuals survive environmental changes."
+  ],
+  "video": "IZ6EvH240iA",
+  "video_titulo": "Sexual and Asexual Reproduction (Khan Academy)"
+ },
+ {
+  "tema": "Parental Care and Reproductive Success",
+  "codigo": "MS-LS1-4",
+  "resumo": [
+   "Animals use different strategies to increase the chance their offspring survive. Some, like many fish and frogs, produce **thousands of eggs** and give **little or no care**.",
+   "Others have **few offspring** and give **a lot of care**: birds build nests and feed chicks, elephants raise one calf for years, and mammals nurse their young.",
+   "Behaviors like courtship displays, songs, nest building and protecting young all increase **reproductive success**."
+  ],
+  "pontos": [
+   "Many offspring, little care.",
+   "Few offspring, much care.",
+   "Mammals nurse their young.",
+   "Courtship behaviors attract mates.",
+   "Behaviors increase reproductive success."
+  ],
+  "prova": [
+   "MS-LS1-4 asks you to argue how behaviors and structures increase reproductive success. Use evidence such as survival rates.",
+   "Compare two strategies with data."
+  ],
+  "questoes": [
+   "What is reproductive success?",
+   "Describe the strategy of having many offspring.",
+   "Give an example of parental care.",
+   "How do courtship behaviors help reproduction?"
+  ],
+  "respostas": [
+   "The ability to produce offspring that survive and reproduce.",
+   "Producing many eggs or young with little or no care, so some survive.",
+   "Birds feeding their chicks (or mammals nursing their young).",
+   "They help animals attract mates."
+  ],
+  "video": "Xa2_sXeGG4k",
+  "video_titulo": "Parental Care (FuseSchool)"
+ },
+ {
+  "tema": "How Plants Reproduce",
+  "codigo": "MS-LS1-4",
+  "resumo": [
+   "Plants reproduce **sexually** (with seeds or spores) and **asexually** (runners, bulbs, cuttings).",
+   "Mosses and ferns use **spores**. Seed plants produce **pollen** (male) and **ovules** (female); after fertilization, an ovule becomes a **seed** with an embryo and stored food.",
+   "Plants cannot move, so they rely on **wind, water and animals** to carry pollen and seeds. Dandelion seeds float on the wind; burrs stick to fur; berries are eaten and seeds pass through animals."
+  ],
+  "pontos": [
+   "Plants reproduce sexually and asexually.",
+   "Mosses and ferns use spores.",
+   "Seed plants use pollen and ovules.",
+   "Seeds contain an embryo and food.",
+   "Wind, water and animals spread pollen and seeds."
+  ],
+  "prova": [
+   "MS-LS1-4 asks how plant structures increase reproductive success. Explain a seed's dispersal structure.",
+   "Match seeds to dispersal methods."
+  ],
+  "questoes": [
+   "What do mosses and ferns use to reproduce?",
+   "What is inside a seed?",
+   "Why do plants need wind, water or animals?",
+   "Give two examples of seed dispersal."
+  ],
+  "respostas": [
+   "Spores.",
+   "An embryo and stored food.",
+   "Because plants cannot move to spread pollen and seeds.",
+   "Dandelion seeds carried by wind and berries eaten by birds (also burrs on fur)."
+  ],
+  "video": "XElVeDsDpUw",
+  "video_titulo": "How Plants Disperse Their Seeds (Free Animated Education)"
+ },
+ {
+  "tema": "Reproduction in Gymnosperms and Angiosperms",
+  "codigo": "MS-LS1-4",
+  "resumo": [
+   "**Gymnosperms** (pines, firs, sequoias) produce seeds in **cones**. Pollen from male cones is carried by the **wind** to female cones; seeds are not enclosed in fruit.",
+   "**Angiosperms** are flowering plants. A **flower** has **stamens** (male parts that make pollen) and a **pistil** (female part with the ovary). After pollination and fertilization, the ovary becomes a **fruit** that protects and spreads the seeds.",
+   "Angiosperms are the most diverse plants, partly because flowers attract pollinators and fruits attract seed dispersers."
+  ],
+  "pontos": [
+   "Gymnosperms use cones.",
+   "Gymnosperm seeds are not in fruit.",
+   "Flowers have stamens and pistils.",
+   "The ovary becomes a fruit.",
+   "Flowers and fruits help angiosperms spread."
+  ],
+  "prova": [
+   "Diagram items: label the parts of a flower.",
+   "Explain how a fruit forms from a flower."
+  ],
+  "questoes": [
+   "Where do gymnosperms produce seeds?",
+   "What are the male and female parts of a flower?",
+   "What does the ovary become after fertilization?",
+   "Why are angiosperms so diverse?"
+  ],
+  "respostas": [
+   "In cones.",
+   "Stamens are male; the pistil is female.",
+   "A fruit.",
+   "Flowers attract pollinators and fruits help spread seeds."
+  ],
+  "video": "QMBGMUgAqCs",
+  "video_titulo": "Angiosperm Reproduction (Amoeba Sisters)"
+ },
+ {
+  "tema": "The Role of Pollinators",
+  "codigo": "MS-LS1-4 · MS-LS2-2",
+  "resumo": [
+   "**Pollination** is the transfer of pollen to the female part of a flower. **Pollinators** like bees, butterflies, moths, hummingbirds and bats do it while feeding on **nectar**.",
+   "Plants and pollinators show **mutualism**: both benefit. Flowers have colors, scents and shapes that attract specific pollinators. Hummingbirds prefer red, tubular flowers.",
+   "About **75%** of food crops depend at least partly on pollinators. Planting native flowers and reducing pesticides helps protect them."
+  ],
+  "pontos": [
+   "Pollinators carry pollen.",
+   "Plants and pollinators are mutualists.",
+   "Flower traits attract specific pollinators.",
+   "Most crops depend on pollinators.",
+   "Native plants help pollinators."
+  ],
+  "prova": [
+   "MS-LS2-2 asks you to explain patterns of interactions. Use plant-pollinator mutualism.",
+   "Data items: crop yield with and without pollinators."
+  ],
+  "questoes": [
+   "What is pollination?",
+   "Name three pollinators.",
+   "Why is the plant-pollinator relationship called mutualism?",
+   "How can people help pollinators?"
+  ],
+  "respostas": [
+   "The transfer of pollen to the female part of a flower.",
+   "Bees, butterflies and hummingbirds (also bats and moths).",
+   "Both benefit: the plant is pollinated and the animal gets food.",
+   "By planting native flowers and using fewer pesticides."
+  ],
+  "video": "p8uxJnNteNY",
+  "video_titulo": "Why Protect Pollinators? (California Academy of Sciences)"
+ },
+ {
+  "tema": "Reproductive Health: The Reproductive System",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "The **reproductive system** produces gametes and hormones and makes reproduction possible.",
+   "**Female system**: the **ovaries** produce eggs and hormones; an egg travels through the **fallopian tube**; the **uterus** is where a baby develops. About once a month, the uterus lining is shed: the **menstrual period**.",
+   "**Male system**: the **testes** produce sperm and testosterone; sperm travel through tubes and mix with fluids to form semen. Regular checkups and hygiene keep the reproductive system healthy."
+  ],
+  "pontos": [
+   "The reproductive system makes gametes and hormones.",
+   "Ovaries make eggs; testes make sperm.",
+   "The uterus is where a baby develops.",
+   "The menstrual cycle lasts about a month.",
+   "Checkups and hygiene keep it healthy."
+  ],
+  "prova": [
+   "Items may ask how the reproductive and endocrine systems interact.",
+   "Label a diagram of the reproductive organs and their functions."
+  ],
+  "questoes": [
+   "What does the reproductive system do?",
+   "What do the ovaries and testes produce?",
+   "What happens during the menstrual period?",
+   "How can people keep their reproductive system healthy?"
+  ],
+  "respostas": [
+   "It produces gametes and hormones and makes reproduction possible.",
+   "Ovaries produce eggs and hormones; testes produce sperm and testosterone.",
+   "The lining of the uterus is shed.",
+   "With hygiene and regular medical checkups."
+  ],
+  "video": "vXrQ_FhZmos",
+  "video_titulo": "The Menstrual Cycle (Nemours KidsHealth)"
+ },
+ {
+  "tema": "Prevention and Self-Care",
+  "codigo": "Health",
+  "resumo": [
+   "Taking care of your body includes **hygiene**, regular **medical checkups**, vaccines and knowing when to ask for help.",
+   "**Consent** means agreeing freely to something. Everyone has the right to say no to unwanted touch, and to have that respected. If something makes you uncomfortable, tell a trusted adult.",
+   "Reliable health information comes from doctors, school nurses, parents or caregivers and trusted organizations, not from rumors or social media."
+  ],
+  "pontos": [
+   "Hygiene and checkups protect health.",
+   "Vaccines prevent some infections.",
+   "Consent must be free and clear.",
+   "Talk to trusted adults.",
+   "Use reliable health information."
+  ],
+  "prova": [
+   "Health education items ask you to identify reliable sources of information.",
+   "Explain why consent matters."
+  ],
+  "questoes": [
+   "Name two self-care habits.",
+   "What is consent?",
+   "What should you do if something makes you uncomfortable?",
+   "Where can you find reliable health information?"
+  ],
+  "respostas": [
+   "Hygiene and regular medical checkups.",
+   "Freely agreeing to something.",
+   "Say no and tell a trusted adult.",
+   "From doctors, school nurses, caregivers or trusted health organizations."
+  ],
+  "video": "EGT8YJE3zC0",
+  "video_titulo": "Boundaries and Consent 101"
+ },
+ {
+  "tema": "Sexually Transmitted Infections (STIs)",
+  "codigo": "Health · MS-LS1-3",
+  "resumo": [
+   "**Sexually transmitted infections (STIs)** are infections passed from person to person through sexual contact. They are caused by bacteria (chlamydia, gonorrhea, syphilis), viruses (HPV, herpes, HIV) or parasites.",
+   "Many STIs have **no symptoms** at first, so people can spread them without knowing. Untreated, some cause infertility or other serious problems.",
+   "Prevention includes abstinence, **condoms**, vaccines (like the **HPV vaccine**) and testing. Bacterial STIs can be cured with antibiotics; viral ones can be treated but not always cured."
+  ],
+  "pontos": [
+   "STIs spread through sexual contact.",
+   "Bacteria, viruses and parasites cause STIs.",
+   "Many have no symptoms.",
+   "Condoms and vaccines help prevent them.",
+   "Testing finds infections early."
+  ],
+  "prova": [
+   "Classify STIs by pathogen type and treatment.",
+   "Explain why testing matters even without symptoms."
+  ],
+  "questoes": [
+   "What are STIs?",
+   "Name an STI caused by bacteria and one caused by a virus.",
+   "Why can STIs spread without people knowing?",
+   "Name two ways to prevent STIs."
+  ],
+  "respostas": [
+   "Infections passed through sexual contact.",
+   "Bacteria: chlamydia (or syphilis); virus: HPV (or HIV).",
+   "Many have no symptoms at first.",
+   "Condoms and the HPV vaccine (also abstinence and testing)."
+  ],
+  "video": "Th07rJ5Jdt8",
+  "video_titulo": "Understanding STIs: Syphilis, Chlamydia and Gonorrhea"
+ },
+ {
+  "tema": "HPV and the HPV Vaccine",
+  "codigo": "Health · MS-LS1-3",
+  "resumo": [
+   "**Human papillomavirus (HPV)** is the most common STI. Most people clear it naturally, but some types cause **cancers**, especially cervical cancer, and others cause warts.",
+   "The **HPV vaccine** prevents infection by the most dangerous types. The CDC recommends it at ages **11–12** (it can start at 9), because it works best before any exposure.",
+   "Since the vaccine was introduced in 2006, HPV infections and precancers have dropped sharply among young people. Regular screening also helps detect problems early."
+  ],
+  "pontos": [
+   "HPV is the most common STI.",
+   "Some HPV types cause cancer.",
+   "The vaccine is recommended at ages 11–12.",
+   "It works best before exposure.",
+   "Infections have dropped since 2006."
+  ],
+  "prova": [
+   "Data items: graphs of HPV infections before and after vaccination; describe the change.",
+   "Explain why the vaccine is given to preteens."
+  ],
+  "questoes": [
+   "What is HPV?",
+   "What health problems can HPV cause?",
+   "At what age is the HPV vaccine recommended?",
+   "Why is it given before teens are exposed?"
+  ],
+  "respostas": [
+   "Human papillomavirus, the most common STI.",
+   "Some cancers, especially cervical cancer, and warts.",
+   "At 11–12 years old (it can start at 9).",
+   "Because it works best before any contact with the virus."
+  ],
+  "video": "jq346hkaEec",
+  "video_titulo": "How Does the HPV Vaccine Work? (Cancer Council Victoria)"
+ },
+ {
+  "tema": "Syphilis",
+  "codigo": "Health · MS-LS1-3",
+  "resumo": [
+   "**Syphilis** is an STI caused by the bacterium *Treponema pallidum*. It develops in stages: a painless sore, then a rash, then a hidden stage.",
+   "Untreated, after many years it can damage the heart, brain and nerves. A pregnant person can pass it to the baby (**congenital syphilis**), which can be very serious.",
+   "Syphilis is cured with **penicillin**. US cases, including congenital syphilis, have risen in recent years, so testing, especially during pregnancy, is important."
+  ],
+  "pontos": [
+   "Syphilis is caused by a bacterium.",
+   "It develops in stages.",
+   "Untreated, it can damage organs.",
+   "It can pass to a baby during pregnancy.",
+   "Penicillin cures it."
+  ],
+  "prova": [
+   "Data items: rising syphilis cases; propose public health actions.",
+   "Explain why early testing matters."
+  ],
+  "questoes": [
+   "What causes syphilis?",
+   "What is the first sign of syphilis?",
+   "What is congenital syphilis?",
+   "How is syphilis treated?"
+  ],
+  "respostas": [
+   "The bacterium Treponema pallidum.",
+   "A painless sore.",
+   "Syphilis passed from a pregnant person to the baby.",
+   "With penicillin."
+  ],
+  "video": "ZpCu4YiQ13U",
+  "video_titulo": "The Symptoms and Stages of Syphilis (Doctor O'Donovan)"
+ },
+ {
+  "tema": "HIV and AIDS",
+  "codigo": "Health · MS-LS1-3",
+  "resumo": [
+   "**HIV** (human immunodeficiency virus) attacks **T cells** of the immune system. Without treatment, it can lead to **AIDS**, when the immune system is too weak to fight infections.",
+   "HIV spreads through certain body fluids: blood, sexual fluids and breast milk. It does **not** spread through hugging, sharing cups, toilet seats or mosquito bites.",
+   "There is no cure yet, but **antiretroviral therapy (ART)** lets people with HIV live long, healthy lives. When the virus is undetectable, it cannot be transmitted sexually (**U=U**). Testing and prevention, including PrEP, are key."
+  ],
+  "pontos": [
+   "HIV attacks immune T cells.",
+   "Untreated HIV can lead to AIDS.",
+   "It spreads through certain body fluids only.",
+   "Treatment allows long, healthy lives.",
+   "Undetectable = untransmittable."
+  ],
+  "prova": [
+   "Myth-vs-fact items: identify how HIV does and does not spread.",
+   "Explain how HIV weakens the immune system."
+  ],
+  "questoes": [
+   "What does HIV attack?",
+   "What is AIDS?",
+   "Name two ways HIV does NOT spread.",
+   "How has treatment changed life with HIV?"
+  ],
+  "respostas": [
+   "T cells of the immune system.",
+   "The advanced stage of HIV infection, when the immune system is very weak.",
+   "Hugging and sharing cups (also toilet seats, mosquito bites).",
+   "With antiretroviral therapy, people with HIV can live long, healthy lives."
+  ],
+  "video": "FDVNdn0CvKI",
+  "video_titulo": "The Science of HIV/AIDS (AsapSCIENCE)"
+ },
+ {
+  "tema": "Contraception",
+  "codigo": "Health",
+  "resumo": [
+   "**Contraception** means methods that prevent pregnancy. **Abstinence** (not having sex) is the only method that is 100% effective.",
+   "**Barrier methods** like **condoms** block sperm and are the only method that also protects against most STIs. **Hormonal methods** (pills, shots, implants, IUDs) prevent ovulation or fertilization and require a doctor.",
+   "Methods differ in effectiveness. Decisions about contraception are personal and best made with accurate information and a health professional."
+  ],
+  "pontos": [
+   "Contraception prevents pregnancy.",
+   "Abstinence is 100% effective.",
+   "Condoms also protect against STIs.",
+   "Hormonal methods need a doctor.",
+   "Use accurate information."
+  ],
+  "prova": [
+   "Health items may ask which method protects against both pregnancy and STIs (condoms).",
+   "Compare methods using effectiveness data."
+  ],
+  "questoes": [
+   "What is contraception?",
+   "Which method is 100% effective?",
+   "Which method also protects against STIs?",
+   "How do hormonal methods work?"
+  ],
+  "respostas": [
+   "Methods that prevent pregnancy.",
+   "Abstinence.",
+   "Condoms.",
+   "They prevent ovulation or fertilization."
+  ],
+  "video": "T736Dwo3DQ4",
+  "video_titulo": "How Does Birth Control Work? (MinuteEarth)"
+ },
+ {
+  "tema": "Life Plan (Part 1): Who Do I Want to Be?",
+  "codigo": "Health · Social-emotional learning",
+  "resumo": [
+   "A **life plan** helps you think about your goals, values and the steps to reach them.",
+   "Start with self-knowledge: What do I like? What am I good at? What matters to me? Think about school, hobbies, health, relationships and future careers.",
+   "Set **SMART goals**: Specific, Measurable, Achievable, Relevant and Time-bound. Example: \"I will raise my science grade to a B by the end of the semester by studying 30 minutes, three times a week.\""
+  ],
+  "pontos": [
+   "A life plan connects goals and values.",
+   "Self-knowledge comes first.",
+   "Think about many areas of life.",
+   "Use SMART goals.",
+   "Plans can change."
+  ],
+  "prova": [
+   "Practice writing a SMART goal.",
+   "Explain how good health choices support future goals."
+  ],
+  "questoes": [
+   "What is a life plan?",
+   "What questions help with self-knowledge?",
+   "What does SMART stand for?",
+   "Write one SMART goal for yourself."
+  ],
+  "respostas": [
+   "A plan that connects your values and goals with steps to reach them.",
+   "What do I like, what am I good at and what matters to me?",
+   "Specific, Measurable, Achievable, Relevant, Time-bound.",
+   "Example: I will read one book per month this year."
+  ],
+  "video": "U4IU-y9-J8Q",
+  "video_titulo": "How to Write a SMART Goal (Khan Academy)"
+ },
+ {
+  "tema": "Life Plan (Part 2): Steps and Support",
+  "codigo": "Health · Social-emotional learning",
+  "resumo": [
+   "Turn goals into **action steps**: what to do this week, this month and this year.",
+   "Identify **obstacles** (time, money, distractions) and **supports** (family, teachers, counselors, friends, community programs). Asking for help is a strength.",
+   "Review your plan regularly. Science careers like nurse, engineer, environmental scientist or lab technician start with steps you can take now: good grades in science and math, clubs, science fairs and curiosity."
+  ],
+  "pontos": [
+   "Break goals into action steps.",
+   "Identify obstacles and supports.",
+   "Asking for help is a strength.",
+   "Review the plan regularly.",
+   "Science careers start now."
+  ],
+  "prova": [
+   "Communicating information: present your plan clearly to a partner.",
+   "Connect a career to school subjects."
+  ],
+  "questoes": [
+   "Why break a goal into action steps?",
+   "Name two possible obstacles and two supports.",
+   "Why should you review your plan?",
+   "Name a science career and one step toward it."
+  ],
+  "respostas": [
+   "Small steps are easier to start and track.",
+   "Obstacles: time and distractions; supports: teachers and family.",
+   "Because goals and situations change.",
+   "Nurse: do well in biology and volunteer in health programs."
+  ],
+  "video": "Q5hR34g3kLc",
+  "video_titulo": "SMART Goals for Kids and Teens"
+ },
+ {
+  "tema": "Vulnerability and Protection",
+  "codigo": "Health",
+  "resumo": [
+   "**Vulnerability** means being more exposed to risks. Teens can be vulnerable to peer pressure, online dangers, bullying and substance use.",
+   "**Protective factors** reduce risk: supportive family and friends, connection to school, healthy activities, good communication and knowing where to find help.",
+   "Online safety: don't share personal information or images, block and report people who make you uncomfortable, and talk to a trusted adult. In a crisis in the US, call or text **988**."
+  ],
+  "pontos": [
+   "Vulnerability means more exposure to risk.",
+   "Peer pressure and online risks affect teens.",
+   "Protective factors reduce risk.",
+   "Protect personal information online.",
+   "988 is the US crisis line."
+  ],
+  "prova": [
+   "Health items: identify risk and protective factors in a scenario.",
+   "Propose a strategy to stay safe online."
+  ],
+  "questoes": [
+   "What does vulnerability mean?",
+   "Name two protective factors.",
+   "Name two online safety rules.",
+   "What number can you call or text in a crisis in the US?"
+  ],
+  "respostas": [
+   "Being more exposed to risks.",
+   "Supportive family and friends and connection to school.",
+   "Don't share personal information and block or report people who make you uncomfortable.",
+   "988."
+  ],
+  "video": "Cnc4LaevRBw",
+  "video_titulo": "Internet Safety Tips for Teens (Josh Shipp)"
+ },
+ {
+  "tema": "Respecting Diversity",
+  "codigo": "Health · Social-emotional learning",
+  "resumo": [
+   "People are diverse in many ways: culture, religion, abilities, appearance, family types, and also in **identity** and in who they are attracted to.",
+   "Respect means treating everyone with dignity, even when they are different from you. **Bullying**, including name-calling and online harassment, causes real harm to mental health.",
+   "Schools work best when everyone feels safe. If you see bullying, speak up if it is safe, support the target and report it to an adult."
+  ],
+  "pontos": [
+   "People are diverse in many ways.",
+   "Everyone deserves respect and dignity.",
+   "Bullying harms mental health.",
+   "Safe schools help everyone learn.",
+   "Report bullying to an adult."
+  ],
+  "prova": [
+   "Social-emotional items: choose a respectful response in a scenario.",
+   "Explain the effects of bullying on health."
+  ],
+  "questoes": [
+   "Name three ways people can be diverse.",
+   "What does respect mean?",
+   "How does bullying affect people?",
+   "What can you do if you see bullying?"
+  ],
+  "respostas": [
+   "Culture, abilities and family types (also religion, appearance, identity).",
+   "Treating everyone with dignity.",
+   "It can harm their mental health and make them feel unsafe.",
+   "Speak up if safe, support the target and report it to an adult."
+  ],
+  "video": "XVnY8qPbP1U",
+  "video_titulo": "Yes... That's Bullying (HRSA)"
+ },
+ {
+  "tema": "What Are Drugs?",
+  "codigo": "MS-LS1-8 · Health",
+  "resumo": [
+   "A **drug** is any substance that changes how the body or mind works. **Medicines** treat diseases when used as directed. Misuse of medicines and use of illegal drugs can be dangerous.",
+   "Drugs are grouped by effect: **stimulants** (nicotine, caffeine) speed up the nervous system; **depressants** (alcohol) slow it down; **hallucinogens** change perception; **opioids** relieve pain but are highly addictive.",
+   "**Fentanyl**, a very strong opioid, is now found in many fake pills sold online and has caused many overdose deaths among teens. Never take a pill that wasn't prescribed to you."
+  ],
+  "pontos": [
+   "Drugs change how the body or mind works.",
+   "Medicines must be used as directed.",
+   "Stimulants, depressants, hallucinogens, opioids.",
+   "Opioids are highly addictive.",
+   "Fake pills may contain fentanyl."
+  ],
+  "prova": [
+   "Classification items: group substances by effect.",
+   "Explain why fake pills are so dangerous."
+  ],
+  "questoes": [
+   "What is a drug?",
+   "What is the difference between a stimulant and a depressant?",
+   "Why are opioids dangerous?",
+   "Why should you never take pills that weren't prescribed to you?"
+  ],
+  "respostas": [
+   "A substance that changes how the body or mind works.",
+   "Stimulants speed up the nervous system; depressants slow it down.",
+   "They are highly addictive and can stop breathing in an overdose.",
+   "They may be fake and contain deadly fentanyl."
+  ],
+  "video": "wQl_4kcE5nw",
+  "video_titulo": "Teen Substance Use: Alcohol, Tobacco, Vaping"
+ },
+ {
+  "tema": "How Drugs Affect the Body",
+  "codigo": "MS-LS1-8 · MS-LS1-3",
+  "resumo": [
+   "Most drugs act on the brain's **reward system**, releasing large amounts of **dopamine**, a neurotransmitter linked to pleasure. The brain starts to want the drug again.",
+   "With repeated use, the brain adapts: the person needs more to feel the same effect (**tolerance**) and feels sick without it (**withdrawal**). This is **addiction**, a disease of the brain.",
+   "Drugs also harm other systems: alcohol damages the liver, smoking and vaping harm the lungs and heart, and many drugs impair judgment and coordination."
+  ],
+  "pontos": [
+   "Drugs flood the brain with dopamine.",
+   "Tolerance: needing more for the same effect.",
+   "Withdrawal: feeling sick without the drug.",
+   "Addiction is a brain disease.",
+   "Drugs harm many body systems."
+  ],
+  "prova": [
+   "MS-LS1-8: explain how drugs change communication between neurons.",
+   "Systems thinking: describe effects of one drug on two body systems."
+  ],
+  "questoes": [
+   "What is dopamine?",
+   "What is tolerance?",
+   "What is withdrawal?",
+   "Name one way alcohol harms the body."
+  ],
+  "respostas": [
+   "A neurotransmitter linked to pleasure and reward.",
+   "Needing more of a drug to feel the same effect.",
+   "Feeling sick when stopping a drug the body depends on.",
+   "It damages the liver (and impairs judgment and coordination)."
+  ],
+  "video": "RZ5LH634W8s",
+  "video_titulo": "How an Addicted Brain Works (Yale Medicine)"
+ },
+ {
+  "tema": "Tobacco, Vaping and Alcohol",
+  "codigo": "MS-LS1-3 · Health",
+  "resumo": [
+   "**Tobacco** smoke contains nicotine and thousands of chemicals, many of which cause cancer. Smoking damages the lungs, heart and blood vessels and is the leading preventable cause of death in the US.",
+   "**Vapes (e-cigarettes)** usually contain high levels of **nicotine**, which is highly addictive and harms the developing brain. Their aerosol contains metals and other harmful substances.",
+   "**Alcohol** is a depressant. It slows reaction time and impairs judgment, and drinking during adolescence raises the risk of addiction later. In the US, it is illegal to drink alcohol under 21."
+  ],
+  "pontos": [
+   "Smoking is the leading preventable cause of death.",
+   "Vapes contain addictive nicotine.",
+   "Nicotine harms the developing brain.",
+   "Alcohol is a depressant.",
+   "The US drinking age is 21."
+  ],
+  "prova": [
+   "Data items: trends in teen vaping; describe and suggest prevention.",
+   "Evaluate a claim: \"vaping is harmless water vapor.\""
+  ],
+  "questoes": [
+   "Why is tobacco smoke harmful?",
+   "What is in most vapes, and why is it a problem?",
+   "How does alcohol affect the body?",
+   "Why is the claim that vapes are just water vapor wrong?"
+  ],
+  "respostas": [
+   "It contains nicotine and many chemicals that cause cancer.",
+   "Nicotine, which is highly addictive and harms the developing brain.",
+   "It slows reaction time and impairs judgment.",
+   "The aerosol contains nicotine, metals and other harmful substances."
+  ],
+  "video": "N0IYc-leYFg",
+  "video_titulo": "Is Vaping Worse Than Smoking? (AsapSCIENCE)"
+ },
+ {
+  "tema": "Preventing Drug Use",
+  "codigo": "Health",
+  "resumo": [
+   "Most teens **do not** use drugs. Knowing this helps resist the myth that \"everyone is doing it.\"",
+   "Prevention strategies: know the facts, practice **refusal skills**, choose friends who respect your choices, get involved in sports, arts or clubs, and manage stress in healthy ways (exercise, talking, sleep).",
+   "If you or someone you know needs help, talk to a trusted adult or call the **SAMHSA National Helpline (1-800-662-4357)**, which is free and confidential."
+  ],
+  "pontos": [
+   "Most teens don't use drugs.",
+   "Know the facts.",
+   "Practice refusal skills.",
+   "Healthy activities protect.",
+   "Free help is available."
+  ],
+  "prova": [
+   "Design a prevention campaign based on scientific evidence.",
+   "Identify protective factors in a scenario."
+  ],
+  "questoes": [
+   "Is it true that everyone uses drugs? Explain.",
+   "Name two prevention strategies.",
+   "Name two healthy ways to manage stress.",
+   "Where can someone get help in the US?"
+  ],
+  "respostas": [
+   "No, most teens do not use drugs.",
+   "Know the facts and practice refusal skills.",
+   "Exercise and talking to someone you trust (also sleep).",
+   "From a trusted adult or the SAMHSA National Helpline (1-800-662-4357)."
+  ],
+  "video": "6fmhLcYSn-Y",
+  "video_titulo": "Teen Health: Substance Use (Penn State PRO Wellness)"
+ }
+]

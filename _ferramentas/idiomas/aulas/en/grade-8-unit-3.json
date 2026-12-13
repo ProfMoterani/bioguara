@@ -1,0 +1,682 @@
+[
+ {
+  "tema": "What Is Astronomy?",
+  "codigo": "MS-ESS1-1 · MS-ESS1-3",
+  "resumo": [
+   "**Astronomy** is the science that studies objects beyond Earth: the Moon, planets, stars, galaxies and the universe itself.",
+   "For thousands of years, people watched the sky to keep calendars, navigate and plan farming. Today astronomers use **telescopes** on the ground and in space, **space probes** and computer models.",
+   "Important US contributions include NASA missions like Apollo, the Hubble and James Webb space telescopes and the Mars rovers."
+  ],
+  "pontos": [
+   "Astronomy studies objects beyond Earth.",
+   "People used the sky for calendars and navigation.",
+   "Telescopes and probes collect data.",
+   "Space telescopes avoid the atmosphere.",
+   "NASA leads many missions."
+  ],
+  "prova": [
+   "MS-ESS1-3 asks you to analyze data from Earth-based and space-based instruments. Compare what each can observe.",
+   "Explain why space telescopes see more clearly."
+  ],
+  "questoes": [
+   "What does astronomy study?",
+   "How did ancient people use the sky?",
+   "What tools do astronomers use today?",
+   "Why are some telescopes placed in space?"
+  ],
+  "respostas": [
+   "Objects and events beyond Earth.",
+   "To keep calendars, navigate and plan farming.",
+   "Telescopes, space probes and computer models.",
+   "To avoid the blurring and absorption caused by Earth's atmosphere."
+  ],
+  "video": "0rHUDWjR5gg",
+  "video_titulo": "Introduction to Astronomy: Crash Course Astronomy #1"
+ },
+ {
+  "tema": "Earth's Motions",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "Earth **rotates** on its axis once every 24 hours, causing **day and night**.",
+   "Earth **revolves** around the Sun once every 365¼ days: one **year**.",
+   "Earth's axis is **tilted about 23.5°** and always points toward the North Star (Polaris). The tilt and revolution together cause the seasons."
+  ],
+  "pontos": [
+   "Rotation: 24 hours, day and night.",
+   "Revolution: 365¼ days, one year.",
+   "Axis tilted 23.5°.",
+   "The axis points to Polaris.",
+   "Tilt plus revolution cause seasons."
+  ],
+  "prova": [
+   "MS-ESS1-1 model items: use a diagram of Earth's orbit to explain day/night and seasons.",
+   "Distinguish rotation from revolution."
+  ],
+  "questoes": [
+   "What causes day and night?",
+   "How long is one revolution?",
+   "How much is Earth's axis tilted?",
+   "What two factors together cause the seasons?"
+  ],
+  "respostas": [
+   "Earth's rotation.",
+   "About 365¼ days.",
+   "About 23.5°.",
+   "Earth's tilt and its revolution around the Sun."
+  ],
+  "video": "l64YwNl1wr0",
+  "video_titulo": "Earth's Rotation & Revolution: Crash Course Kids 8.1"
+ },
+ {
+  "tema": "The Seasons",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "When the Northern Hemisphere tilts **toward** the Sun (June), sunlight hits it more **directly** and days are **longer**: it is summer. In December it tilts away and has winter.",
+   "The Southern Hemisphere has the **opposite** seasons, so December is summer in Brazil and Australia.",
+   "Seasons are **not** caused by distance: Earth is actually closest to the Sun in early January."
+  ],
+  "pontos": [
+   "Direct sunlight and long days bring summer.",
+   "Hemispheres have opposite seasons.",
+   "June: northern summer.",
+   "December: southern summer.",
+   "Distance does not cause seasons."
+  ],
+  "prova": [
+   "Common item: refute the claim that summer happens because Earth is closer to the Sun, using evidence.",
+   "Diagram items: identify the season from the tilt."
+  ],
+  "questoes": [
+   "Why is it summer in the Northern Hemisphere in June?",
+   "Why are seasons opposite in the two hemispheres?",
+   "When is Earth closest to the Sun?",
+   "What two effects does the tilt have on sunlight?"
+  ],
+  "respostas": [
+   "The Northern Hemisphere tilts toward the Sun and gets more direct light and longer days.",
+   "When one hemisphere tilts toward the Sun, the other tilts away.",
+   "In early January.",
+   "It changes the angle of sunlight and the length of the day."
+  ],
+  "video": "0r9Lc7oYq5M",
+  "video_titulo": "Seasons | Khan Academy"
+ },
+ {
+  "tema": "Observing the Moon",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "The **Moon** is Earth's only natural satellite, about one-quarter of Earth's diameter and about 384,000 km away.",
+   "With your eyes or binoculars you can see dark areas called **maria** (ancient lava plains) and bright **highlands** full of **craters** from impacts.",
+   "Keep a **Moon journal** for a month: draw the Moon's shape and note the date, time and where it is in the sky. You will see a pattern repeat about every 29.5 days."
+  ],
+  "pontos": [
+   "The Moon is Earth's natural satellite.",
+   "It is about 384,000 km away.",
+   "Maria are dark lava plains.",
+   "Craters come from impacts.",
+   "A Moon journal reveals patterns."
+  ],
+  "prova": [
+   "Data items: a Moon journal; predict the next phase.",
+   "Explain why the Moon has so many craters (no atmosphere or erosion)."
+  ],
+  "questoes": [
+   "How far is the Moon from Earth?",
+   "What are maria?",
+   "Why does the Moon have so many craters?",
+   "What pattern does a Moon journal show?"
+  ],
+  "respostas": [
+   "About 384,000 km.",
+   "Dark plains of ancient lava on the Moon.",
+   "It has no atmosphere to burn up meteoroids and no erosion to erase craters.",
+   "The phases repeat about every 29.5 days."
+  ],
+  "video": "6bSShLJMOmc",
+  "video_titulo": "The Moon for Kids | Facts About Earth's Moon"
+ },
+ {
+  "tema": "The Moon's Motions",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "The Moon **revolves** around Earth about every **27.3 days** and **rotates** once in the same time, so the same side always faces Earth. This is called **synchronous rotation**.",
+   "The Moon also moves with Earth around the Sun. Because Earth moves along its orbit, the full cycle of phases takes a little longer: about **29.5 days**.",
+   "The Moon rises about **50 minutes later** each day."
+  ],
+  "pontos": [
+   "The Moon orbits Earth in about 27.3 days.",
+   "It rotates once per orbit.",
+   "We always see the same side.",
+   "The phase cycle is 29.5 days.",
+   "The Moon rises about 50 minutes later each day."
+  ],
+  "prova": [
+   "Explain synchronous rotation with a model (walk around a chair while facing it).",
+   "Why is the phase cycle longer than the orbit?"
+  ],
+  "questoes": [
+   "How long does the Moon take to orbit Earth?",
+   "Why do we always see the same side of the Moon?",
+   "Why is the cycle of phases about 29.5 days?",
+   "How much later does the Moon rise each day?"
+  ],
+  "respostas": [
+   "About 27.3 days.",
+   "It rotates once in the same time it takes to orbit Earth.",
+   "Because Earth also moves around the Sun, the Moon needs extra time to return to the same position relative to the Sun.",
+   "About 50 minutes."
+  ],
+  "video": "OZIB_leg75Q",
+  "video_titulo": "Synchronous Rotation of the Moon"
+ },
+ {
+  "tema": "Phases of the Moon",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "Half of the Moon is always lit by the Sun. **Phases** show how much of that lit half we see from Earth.",
+   "Order: **new moon** (unlit side faces us) → **waxing crescent** → **first quarter** → **waxing gibbous** → **full moon** (whole lit side faces us) → **waning gibbous** → **third quarter** → **waning crescent**.",
+   "**Waxing** means the lit part is growing; **waning** means it is shrinking. A full moon rises at sunset."
+  ],
+  "pontos": [
+   "Half of the Moon is always lit.",
+   "Phases show how much lit area we see.",
+   "Eight main phases.",
+   "Waxing grows; waning shrinks.",
+   "A full moon rises at sunset."
+  ],
+  "prova": [
+   "MS-ESS1-1: draw the Sun-Earth-Moon positions for each phase.",
+   "Common error: phases are not caused by Earth's shadow."
+  ],
+  "questoes": [
+   "What causes the phases of the Moon?",
+   "What happens at new moon?",
+   "What does waxing mean?",
+   "When does a full moon rise?"
+  ],
+  "respostas": [
+   "We see different amounts of the Moon's sunlit half as it orbits Earth.",
+   "The Moon's unlit side faces Earth, so we can't see it.",
+   "The lit part we see is growing.",
+   "At sunset."
+  ],
+  "video": "yXe0yxzYkjo",
+  "video_titulo": "Why Does the Moon Change? | SciShow Kids"
+ },
+ {
+  "tema": "Solar and Lunar Eclipses",
+  "codigo": "MS-ESS1-1",
+  "resumo": [
+   "A **solar eclipse** happens at new moon when the Moon passes between the Sun and Earth and casts its shadow on Earth. In a **total** eclipse, the sky goes dark; never look at the Sun without certified eclipse glasses.",
+   "A **lunar eclipse** happens at full moon when Earth passes between the Sun and the Moon. The Moon can turn red because Earth's atmosphere bends red light onto it.",
+   "Eclipses are rare because the Moon's orbit is tilted about 5° compared with Earth's. The next total solar eclipse visible from the US mainland will be in 2044."
+  ],
+  "pontos": [
+   "Solar eclipse: Moon blocks the Sun.",
+   "Lunar eclipse: Earth's shadow on the Moon.",
+   "Solar at new moon; lunar at full moon.",
+   "Use certified eclipse glasses.",
+   "The Moon's tilted orbit makes eclipses rare."
+  ],
+  "prova": [
+   "Model items: identify the eclipse type from a diagram.",
+   "Explain why the Moon looks red in a lunar eclipse."
+  ],
+  "questoes": [
+   "What happens in a solar eclipse?",
+   "What happens in a lunar eclipse?",
+   "Why can the Moon look red during a lunar eclipse?",
+   "Why don't eclipses happen every month?"
+  ],
+  "respostas": [
+   "The Moon passes between the Sun and Earth and blocks the Sun.",
+   "Earth passes between the Sun and the Moon, and its shadow falls on the Moon.",
+   "Earth's atmosphere bends red light onto the Moon.",
+   "The Moon's orbit is tilted about 5°."
+  ],
+  "video": "L9oP7fqc0s0",
+  "video_titulo": "What is an Eclipse? | Smithsonian"
+ },
+ {
+  "tema": "Lab: The Moon Box",
+  "codigo": "MS-ESS1-1 · NGSS · Developing and using models",
+  "resumo": [
+   "A **Moon box** is a model for seeing phases. Inside a closed shoebox, hang a ball (the Moon) in the center and place a small flashlight (the Sun) at one end.",
+   "Cut viewing holes around the sides. Looking through each hole is like viewing the Moon from a different position in its orbit.",
+   "Draw what you see from each hole and put the drawings in order. Compare with real Moon photos and explain the pattern."
+  ],
+  "pontos": [
+   "The ball is the Moon.",
+   "The flashlight is the Sun.",
+   "Each hole is a viewing position.",
+   "Drawings show the phases.",
+   "Compare with real photos."
+  ],
+  "prova": [
+   "Model items: explain what each part represents and one limitation.",
+   "Predict what phase you see from the hole opposite the light."
+  ],
+  "questoes": [
+   "What does the flashlight represent?",
+   "What do the viewing holes represent?",
+   "What phase do you see from the hole next to the light?",
+   "What is a limitation of the Moon box?"
+  ],
+  "respostas": [
+   "The Sun.",
+   "Different positions of the Moon in its orbit, seen from Earth.",
+   "A new moon (or a thin crescent).",
+   "Sizes and distances are not to scale."
+  ],
+  "video": "wz01pTvuMa0",
+  "video_titulo": "Moon Phases Demonstration | NSTA"
+ },
+ {
+  "tema": "Weather and Climate",
+  "codigo": "MS-ESS2-5 · MS-ESS2-6",
+  "resumo": [
+   "**Weather** is the condition of the atmosphere at a certain place and time: temperature, precipitation, wind, humidity and cloud cover. It changes from hour to hour.",
+   "**Climate** is the average weather in a region over **30 years or more**. Miami has a hot, humid climate; Phoenix has a desert climate.",
+   "A simple way to remember: \"Climate is what you expect; weather is what you get.\""
+  ],
+  "pontos": [
+   "Weather: short-term conditions.",
+   "Climate: long-term average.",
+   "Climate uses at least 30 years of data.",
+   "Weather changes quickly.",
+   "Climate changes slowly."
+  ],
+  "prova": [
+   "Classification items: label statements as weather or climate.",
+   "Explain why one cold day does not disprove global warming."
+  ],
+  "questoes": [
+   "What is weather?",
+   "What is climate?",
+   "How many years of data define a climate?",
+   "Does a cold winter day disprove global warming? Explain."
+  ],
+  "respostas": [
+   "The condition of the atmosphere at a certain place and time.",
+   "The average weather in a region over many years.",
+   "At least 30 years.",
+   "No, one day is weather; climate change is about long-term averages."
+  ],
+  "video": "YbAWny7FV3w",
+  "video_titulo": "Weather vs. Climate: Crash Course Kids #28.1"
+ },
+ {
+  "tema": "Weather Forecasting",
+  "codigo": "MS-ESS2-5",
+  "resumo": [
+   "**Meteorologists** forecast weather by collecting data from weather stations, balloons, satellites and **radar**, and running **computer models**.",
+   "**Air masses** (large bodies of air with similar temperature and humidity) meet at **fronts**. A **cold front** often brings storms and cooler air; a **warm front** brings steady rain and warmer air.",
+   "**High pressure** usually means clear skies; **low pressure** brings clouds and precipitation. The **National Weather Service (NWS)** issues forecasts and warnings."
+  ],
+  "pontos": [
+   "Forecasts use data and computer models.",
+   "Air masses meet at fronts.",
+   "Cold fronts bring storms.",
+   "Low pressure brings clouds and rain.",
+   "The NWS issues warnings."
+  ],
+  "prova": [
+   "MS-ESS2-5 asks how air masses cause weather changes. Use a weather map to predict tomorrow's weather.",
+   "Interpret weather map symbols."
+  ],
+  "questoes": [
+   "How do meteorologists forecast the weather?",
+   "What is an air mass?",
+   "What weather does a cold front usually bring?",
+   "What does low pressure usually bring?"
+  ],
+  "respostas": [
+   "They collect data from stations, balloons, satellites and radar and use computer models.",
+   "A large body of air with similar temperature and humidity.",
+   "Storms followed by cooler air.",
+   "Clouds and precipitation."
+  ],
+  "video": "nVooyj73dwA",
+  "video_titulo": "Air Masses and Fronts - How They Affect Weather Patterns"
+ },
+ {
+  "tema": "Weather Instruments",
+  "codigo": "MS-ESS2-5 · NGSS · Planning investigations",
+  "resumo": [
+   "Weather stations use instruments: a **thermometer** (temperature), **barometer** (air pressure), **rain gauge** (precipitation), **anemometer** (wind speed), **wind vane** (wind direction) and **hygrometer** (humidity).",
+   "You can build simple versions: a rain gauge from a plastic bottle and a ruler, a wind vane from a straw and cardboard.",
+   "Instruments must be placed correctly: a thermometer in the shade, a rain gauge away from trees and buildings."
+  ],
+  "pontos": [
+   "Thermometer: temperature.",
+   "Barometer: air pressure.",
+   "Rain gauge: precipitation.",
+   "Anemometer: wind speed.",
+   "Place instruments correctly."
+  ],
+  "prova": [
+   "Matching items: instrument and measurement.",
+   "Explain why a thermometer must be in the shade."
+  ],
+  "questoes": [
+   "What does a barometer measure?",
+   "What does an anemometer measure?",
+   "How can you build a simple rain gauge?",
+   "Why should a thermometer be in the shade?"
+  ],
+  "respostas": [
+   "Air pressure.",
+   "Wind speed.",
+   "With a plastic bottle and a ruler.",
+   "Direct sunlight would heat it and give a false air temperature."
+  ],
+  "video": "fPneyo-KiZo",
+  "video_titulo": "Thermometer and Barometer: Weather Instruments"
+ },
+ {
+  "tema": "Lab: Make a Weather Forecast",
+  "codigo": "MS-ESS2-5 · NGSS · Analyzing and interpreting data",
+  "resumo": [
+   "In this lab, your class runs a **school weather station** for a week, each group in charge of one instrument.",
+   "Record data at the same time each day in a shared table: temperature, pressure, rainfall, wind speed and direction, and cloud cover.",
+   "Look for patterns: does falling pressure come before rain? Use your data and an NWS forecast to predict tomorrow's weather, then check how accurate you were."
+  ],
+  "pontos": [
+   "Collect data at the same time daily.",
+   "Use a shared data table.",
+   "Falling pressure often comes before rain.",
+   "Make a prediction.",
+   "Check your accuracy."
+  ],
+  "prova": [
+   "MS-ESS2-5 data items: use pressure and wind data to predict weather.",
+   "Identify sources of error in student data."
+  ],
+  "questoes": [
+   "Why collect data at the same time each day?",
+   "What pattern often comes before rain?",
+   "How can you test your forecast?",
+   "Name one source of error in a school weather station."
+  ],
+  "respostas": [
+   "To compare data fairly.",
+   "Falling air pressure.",
+   "Compare it with the actual weather the next day.",
+   "Instruments placed in the wrong spot (or reading errors)."
+  ],
+  "video": "58_FkW4kljk",
+  "video_titulo": "How to Read a Weather Forecast"
+ },
+ {
+  "tema": "Communicating the Forecast",
+  "codigo": "MS-ESS2-5 · NGSS · Communicating information",
+  "resumo": [
+   "Forecasts are shared on TV, radio, websites and apps using **standard symbols**: sun, clouds, rain, snow and lightning.",
+   "In the US, temperatures are usually given in **degrees Fahrenheit (°F)**; most of the world uses **Celsius (°C)**. Convert: °F = °C × 9/5 + 32.",
+   "A **watch** means conditions are favorable for a hazard (like a tornado watch); a **warning** means it is happening or about to happen. Present your own forecast as a weather reporter."
+  ],
+  "pontos": [
+   "Standard symbols communicate weather.",
+   "The US uses °F.",
+   "°F = °C × 9/5 + 32.",
+   "Watch: possible; warning: happening.",
+   "Clear communication saves lives."
+  ],
+  "prova": [
+   "Conversion items: 20 °C = 68 °F.",
+   "Explain the difference between a watch and a warning."
+  ],
+  "questoes": [
+   "What temperature unit is used in US forecasts?",
+   "Convert 30 °C to °F.",
+   "What is the difference between a watch and a warning?",
+   "Why is clear forecast communication important?"
+  ],
+  "respostas": [
+   "Degrees Fahrenheit.",
+   "30 × 9/5 + 32 = 86 °F.",
+   "A watch means a hazard is possible; a warning means it is happening or about to.",
+   "So people can prepare and stay safe."
+  ],
+  "video": "faFVyBTlVfc",
+  "video_titulo": "Watch vs. Warning Explained"
+ },
+ {
+  "tema": "Atmospheric Circulation",
+  "codigo": "MS-ESS2-6",
+  "resumo": [
+   "The Sun heats Earth **unevenly**: the equator gets more direct sunlight than the poles. Warm air rises and cool air sinks, creating large **convection cells**.",
+   "Earth's rotation bends moving air (the **Coriolis effect**), creating global wind belts: **trade winds** near the equator, **westerlies** in the middle latitudes and **polar easterlies**.",
+   "Most of the US lies in the westerlies, so weather systems usually move from **west to east** across the country. The **jet stream** steers storms."
+  ],
+  "pontos": [
+   "Uneven heating drives wind.",
+   "Warm air rises; cool air sinks.",
+   "The Coriolis effect bends winds.",
+   "Global wind belts form.",
+   "US weather usually moves west to east."
+  ],
+  "prova": [
+   "MS-ESS2-6 asks you to model how uneven heating and rotation cause atmospheric circulation.",
+   "Explain why US weather moves west to east."
+  ],
+  "questoes": [
+   "Why is Earth heated unevenly?",
+   "What is the Coriolis effect?",
+   "Name the three main global wind belts.",
+   "Why does US weather usually move from west to east?"
+  ],
+  "respostas": [
+   "The equator gets more direct sunlight than the poles.",
+   "The bending of moving air caused by Earth's rotation.",
+   "Trade winds, westerlies and polar easterlies.",
+   "Because most of the US lies in the westerlies."
+  ],
+  "video": "jjEfDULyEOg",
+  "video_titulo": "Global winds and currents | Khan Academy"
+ },
+ {
+  "tema": "Ocean Circulation",
+  "codigo": "MS-ESS2-6",
+  "resumo": [
+   "**Surface currents** are driven by winds. The warm **Gulf Stream** carries heat from the Gulf of Mexico up the US East Coast toward Europe.",
+   "**Deep currents** are driven by differences in **temperature and salinity**: cold, salty water is dense and sinks. Together they form the **global conveyor belt**.",
+   "Ocean currents move heat around the planet and shape climates: the cold **California Current** keeps San Francisco cool in summer."
+  ],
+  "pontos": [
+   "Winds drive surface currents.",
+   "The Gulf Stream is warm.",
+   "Density drives deep currents.",
+   "The global conveyor belt moves heat.",
+   "Currents shape coastal climates."
+  ],
+  "prova": [
+   "MS-ESS2-6 map items: explain how a current affects a coastal climate.",
+   "Explain why cold, salty water sinks."
+  ],
+  "questoes": [
+   "What drives surface currents?",
+   "What is the Gulf Stream?",
+   "What drives deep ocean currents?",
+   "How do ocean currents affect climate?"
+  ],
+  "respostas": [
+   "Winds.",
+   "A warm current flowing from the Gulf of Mexico up the US East Coast toward Europe.",
+   "Differences in temperature and salinity (density).",
+   "They move heat, making some coasts warmer and others cooler."
+  ],
+  "video": "p4pWafuvdrY",
+  "video_titulo": "How do ocean currents work? | TED-Ed"
+ },
+ {
+  "tema": "Climates of the World",
+  "codigo": "MS-ESS2-6",
+  "resumo": [
+   "Climate depends on **latitude**, **altitude**, distance from **oceans**, **ocean currents**, **prevailing winds** and **mountains**.",
+   "Main climate types: **tropical** (hot and wet), **dry** (deserts), **temperate** (four seasons), **continental** (big temperature swings) and **polar** (very cold).",
+   "Mountains create **rain shadows**: the Sierra Nevada blocks moist Pacific air, so Nevada is dry while western California is wetter."
+  ],
+  "pontos": [
+   "Latitude, altitude and oceans affect climate.",
+   "Five main climate types.",
+   "Mountains create rain shadows.",
+   "Currents and winds matter.",
+   "Climate graphs show patterns."
+  ],
+  "prova": [
+   "Climate graph items: identify a climate type from temperature and rainfall.",
+   "Explain a rain shadow."
+  ],
+  "questoes": [
+   "Name four factors that affect climate.",
+   "What are the five main climate types?",
+   "What is a rain shadow?",
+   "Why is Nevada so dry?"
+  ],
+  "respostas": [
+   "Latitude, altitude, distance from oceans and mountains (also currents and winds).",
+   "Tropical, dry, temperate, continental and polar.",
+   "A dry area on the downwind side of mountains.",
+   "The Sierra Nevada blocks moist air from the Pacific."
+  ],
+  "video": "5tC8OOxOFEk",
+  "video_titulo": "Climate Zones of the Earth | Dr. Binocs"
+ },
+ {
+  "tema": "El Niño and La Niña",
+  "codigo": "MS-ESS2-6 · MS-ESS3-2",
+  "resumo": [
+   "**El Niño** happens when surface waters in the central and eastern Pacific become **warmer** than normal. **La Niña** is the opposite: **cooler** than normal.",
+   "They change weather around the world. El Niño often brings wetter winters to the southern US and drought to Australia and parts of Brazil; La Niña often brings drought to the southern US and more Atlantic hurricanes.",
+   "NOAA monitors the Pacific to forecast them months in advance, helping farmers and cities prepare."
+  ],
+  "pontos": [
+   "El Niño: warmer Pacific waters.",
+   "La Niña: cooler Pacific waters.",
+   "They affect global weather.",
+   "El Niño: wetter southern US winters.",
+   "NOAA forecasts them."
+  ],
+  "prova": [
+   "MS-ESS3-2 data: use ocean temperature maps to predict effects.",
+   "Compare El Niño and La Niña in a table."
+  ],
+  "questoes": [
+   "What is El Niño?",
+   "What is La Niña?",
+   "How does El Niño usually affect the southern US?",
+   "Why is forecasting El Niño useful?"
+  ],
+  "respostas": [
+   "A warming of the central and eastern Pacific Ocean surface.",
+   "A cooling of the central and eastern Pacific Ocean surface.",
+   "It often brings wetter winters.",
+   "Farmers and cities can prepare for droughts or floods."
+  ],
+  "video": "wVlfyhs64IY",
+  "video_titulo": "El Niño and La Niña Explained | NOAA"
+ },
+ {
+  "tema": "Climate Change",
+  "codigo": "MS-ESS3-5",
+  "resumo": [
+   "**Climate change** is a long-term shift in temperatures and weather patterns. Since the late 1800s, Earth has warmed about **1.2 °C**.",
+   "Scientists agree the main cause is **greenhouse gases** from burning fossil fuels and deforestation. Atmospheric CO₂ has risen from 280 ppm to more than 420 ppm.",
+   "Evidence includes thermometer records, shrinking glaciers and Arctic sea ice, rising sea levels and earlier springs."
+  ],
+  "pontos": [
+   "Earth has warmed about 1.2 °C.",
+   "Greenhouse gases are the main cause.",
+   "CO₂ is above 420 ppm.",
+   "Glaciers and sea ice are shrinking.",
+   "Sea level is rising."
+  ],
+  "prova": [
+   "MS-ESS3-5 asks you to clarify evidence of factors causing the rise in global temperature. Use CO₂ and temperature graphs together.",
+   "Distinguish natural and human factors."
+  ],
+  "questoes": [
+   "What is climate change?",
+   "What is the main cause of current climate change?",
+   "How much has CO₂ increased?",
+   "Give two pieces of evidence for climate change."
+  ],
+  "respostas": [
+   "A long-term shift in temperatures and weather patterns.",
+   "Greenhouse gases from burning fossil fuels and deforestation.",
+   "From about 280 ppm to more than 420 ppm.",
+   "Shrinking glaciers and rising sea levels (also temperature records)."
+  ],
+  "video": "WXvlP9Zyxss",
+  "video_titulo": "Climate change explained in 5 minutes | CBC Kids News"
+ },
+ {
+  "tema": "Global Warming and Its Effects",
+  "codigo": "MS-ESS3-5 · MS-ESS3-3",
+  "resumo": [
+   "**Global warming** is the rise in Earth's average temperature, one part of climate change.",
+   "Effects: more intense **heat waves**, heavier rain, **droughts**, bigger **wildfires**, sea level rise threatening coastal cities like Miami, ocean **acidification** harming coral reefs, and shifting habitats.",
+   "Solutions: **mitigation** (reducing emissions with clean energy, efficient buildings, electric transport, protecting forests) and **adaptation** (preparing for changes, like sea walls and cooling centers)."
+  ],
+  "pontos": [
+   "Global warming is the rise in average temperature.",
+   "Heat waves and wildfires are increasing.",
+   "Sea level rise threatens coasts.",
+   "Mitigation reduces emissions.",
+   "Adaptation prepares for changes."
+  ],
+  "prova": [
+   "MS-ESS3-3 design items: propose a mitigation or adaptation solution and evaluate it.",
+   "Distinguish mitigation from adaptation."
+  ],
+  "questoes": [
+   "What is global warming?",
+   "Name three effects of global warming.",
+   "What is mitigation? Give an example.",
+   "What is adaptation? Give an example."
+  ],
+  "respostas": [
+   "The rise in Earth's average temperature.",
+   "Heat waves, sea level rise and bigger wildfires.",
+   "Reducing emissions, for example using solar energy.",
+   "Preparing for changes, for example building sea walls."
+  ],
+  "video": "G4H1N_yXBiA",
+  "video_titulo": "Causes and Effects of Climate Change | National Geographic"
+ },
+ {
+  "tema": "Environmental Balance",
+  "codigo": "MS-LS2-4 · MS-ESS3-3",
+  "resumo": [
+   "Earth's systems are connected: the atmosphere, oceans, land and living things constantly exchange energy and matter.",
+   "When one part changes, others respond. Warmer oceans bleach coral reefs; melting ice exposes dark ocean that absorbs more heat; losing forests changes rainfall.",
+   "Keeping balance means reducing our impact: using energy wisely, protecting ecosystems, reducing waste and making decisions based on science."
+  ],
+  "pontos": [
+   "Earth's systems are connected.",
+   "Changes in one system affect others.",
+   "Feedbacks can amplify warming.",
+   "Protecting ecosystems keeps balance.",
+   "Science-based decisions matter."
+  ],
+  "prova": [
+   "Systems items: trace how one change (like melting sea ice) affects other systems.",
+   "Propose an action and explain its effect on Earth's systems."
+  ],
+  "questoes": [
+   "Why are Earth's systems connected?",
+   "Give an example of how a change in one system affects another.",
+   "What is a feedback that amplifies warming?",
+   "Name two ways to keep environmental balance."
+  ],
+  "respostas": [
+   "They constantly exchange energy and matter.",
+   "Warmer oceans bleach coral reefs.",
+   "Melting ice exposes dark ocean that absorbs more heat.",
+   "Use energy wisely and protect ecosystems."
+  ],
+  "video": "inVZoI1AkC8",
+  "video_titulo": "Feedback loops: How nature gets its rhythms | TED-Ed"
+ }
+]

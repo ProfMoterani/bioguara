@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Newton's Laws of Motion",
+  "codigo": "MS-PS2-2",
+  "resumo": [
+   "**First law (inertia)**: an object stays at rest or keeps moving at constant velocity unless an unbalanced force acts on it.",
+   "**Second law**: acceleration depends on force and mass, F = m × a. A bigger force gives more acceleration; a bigger mass gives less.",
+   "**Third law**: for every action force there is an equal and opposite reaction force. A rocket pushes gas down, and the gas pushes the rocket up."
+  ],
+  "pontos": [
+   "Inertia keeps motion unchanged.",
+   "F = m × a.",
+   "More mass means less acceleration.",
+   "Action and reaction are equal and opposite.",
+   "Rockets use the third law."
+  ],
+  "prova": [
+   "MS-PS2-2: plan an investigation showing that motion depends on force and mass, such as pushing carts with different loads.",
+   "Identify action-reaction pairs."
+  ],
+  "questoes": [
+   "State Newton's first law.",
+   "What does F = m × a mean?",
+   "Why is a full shopping cart harder to start moving?",
+   "Give an example of Newton's third law."
+  ],
+  "respostas": [
+   "An object keeps its state of motion unless an unbalanced force acts on it.",
+   "Force equals mass times acceleration.",
+   "It has more mass, so the same force gives less acceleration.",
+   "A swimmer pushes water back and moves forward."
+  ],
+  "video": "JGO_zDWmkvk",
+  "video_titulo": "Newton's 3 Laws, with a bicycle | TED-Ed"
+ },
+ {
+  "tema": "Collisions and Safety",
+  "codigo": "MS-PS2-1",
+  "resumo": [
+   "In a **collision**, two objects exert equal and opposite forces on each other (Newton's third law), but the object with less mass changes its motion more.",
+   "Engineers design safety devices that **increase the time** of a collision, reducing the force: airbags, seat belts, helmets and crumple zones.",
+   "Egg-drop challenges test designs: the goal is to slow the egg's stop with padding or parachutes."
+  ],
+  "pontos": [
+   "Collision forces are equal and opposite.",
+   "Lighter objects change motion more.",
+   "Longer collision time means less force.",
+   "Airbags and helmets increase stopping time.",
+   "Engineers test and improve designs."
+  ],
+  "prova": [
+   "MS-PS2-1 asks you to apply Newton's third law to design a solution for a collision problem. Explain your egg-drop design.",
+   "Compare designs using test data."
+  ],
+  "questoes": [
+   "In a collision between a truck and a car, which feels more force?",
+   "Which one changes its motion more?",
+   "How do airbags protect passengers?",
+   "How would you design an egg-drop container?"
+  ],
+  "respostas": [
+   "They feel equal forces.",
+   "The car, because it has less mass.",
+   "They increase the stopping time, reducing the force.",
+   "With padding or a parachute to slow the egg's stop."
+  ],
+  "video": "b3AZlH8_8UU",
+  "video_titulo": "These Crashes Show the Difference 20 Years Has Made to Car Safety | WIRED"
+ },
+ {
+  "tema": "Waves and Their Properties",
+  "codigo": "MS-PS4-1",
+  "resumo": [
+   "A **wave** carries **energy** from place to place without moving matter along with it.",
+   "Wave properties: **amplitude** (height), **wavelength** (distance between crests) and **frequency** (waves per second, in hertz).",
+   "A wave with greater amplitude carries more **energy**. In sound, amplitude means loudness; in light, it means brightness."
+  ],
+  "pontos": [
+   "Waves carry energy, not matter.",
+   "Amplitude is wave height.",
+   "Wavelength is crest to crest.",
+   "Frequency is waves per second.",
+   "More amplitude means more energy."
+  ],
+  "prova": [
+   "MS-PS4-1 asks you to use math to describe how amplitude relates to energy. Compare two wave drawings.",
+   "Measure wavelength and amplitude on a diagram."
+  ],
+  "questoes": [
+   "What does a wave carry?",
+   "What is amplitude?",
+   "What is frequency?",
+   "How is amplitude related to energy?"
+  ],
+  "respostas": [
+   "Energy.",
+   "The height of a wave from its rest position.",
+   "The number of waves passing a point each second.",
+   "Greater amplitude means more energy."
+  ],
+  "video": "1NJHHA9bp5Y",
+  "video_titulo": "Waves for Kids | Wavelength & Amplitude"
+ },
+ {
+  "tema": "Sound Waves",
+  "codigo": "MS-PS4-2",
+  "resumo": [
+   "**Sound** is a mechanical wave: it needs a **medium** (air, water, solids) and cannot travel through space.",
+   "Sound travels about **343 m/s** in air, faster in water and fastest in solids.",
+   "**Pitch** depends on frequency (high frequency = high pitch); **loudness** depends on amplitude and is measured in **decibels (dB)**. Sounds above 85 dB can damage hearing over time."
+  ],
+  "pontos": [
+   "Sound needs a medium.",
+   "No sound in space.",
+   "Sound is fastest in solids.",
+   "Pitch depends on frequency.",
+   "Loudness depends on amplitude."
+  ],
+  "prova": [
+   "MS-PS4-2 asks how waves are reflected, absorbed or transmitted. Explain how soundproofing absorbs sound.",
+   "Compare sound speed in different materials."
+  ],
+  "questoes": [
+   "Why can't sound travel in space?",
+   "In which material does sound travel fastest?",
+   "What determines pitch?",
+   "What determines loudness?"
+  ],
+  "respostas": [
+   "Space has no medium for the wave to travel through.",
+   "Solids.",
+   "Frequency.",
+   "Amplitude."
+  ],
+  "video": "2dZTAR96V8A",
+  "video_titulo": "Sound Waves - Vibrations, Pitch, and Loudness Explained"
+ },
+ {
+  "tema": "Light Waves",
+  "codigo": "MS-PS4-2",
+  "resumo": [
+   "**Light** is an electromagnetic wave that can travel through empty space at about **300,000 km/s**.",
+   "When light hits an object, it can be **reflected** (mirrors), **refracted** or bent (lenses, water), **absorbed** (dark clothes get warm) or **transmitted** (glass).",
+   "White light contains all colors. A prism separates them into a **spectrum**. We see an object's color because of the light it reflects."
+  ],
+  "pontos": [
+   "Light is an electromagnetic wave.",
+   "It travels 300,000 km/s.",
+   "Light can be reflected, refracted, absorbed or transmitted.",
+   "White light has all colors.",
+   "Color comes from reflected light."
+  ],
+  "prova": [
+   "MS-PS4-2 asks you to model how light interacts with materials. Draw rays for reflection and refraction.",
+   "Explain why a red shirt looks red."
+  ],
+  "questoes": [
+   "How fast does light travel?",
+   "What is refraction?",
+   "What happens when white light passes through a prism?",
+   "Why does a red shirt look red?"
+  ],
+  "respostas": [
+   "About 300,000 km/s.",
+   "The bending of light when it passes into a new material.",
+   "It separates into a spectrum of colors.",
+   "It reflects red light and absorbs the other colors."
+  ],
+  "video": "DOsro2kGjGc",
+  "video_titulo": "Light Absorption, Reflection, and Transmission | Bozeman Science"
+ },
+ {
+  "tema": "Digital Signals",
+  "codigo": "MS-PS4-3",
+  "resumo": [
+   "Waves can carry **information**. **Analog signals** vary continuously; **digital signals** use only two values, **0 and 1**.",
+   "Phones, Wi-Fi and streaming send data as digital signals carried by radio waves or light in **fiber-optic cables**.",
+   "Digital signals are more **reliable**: they resist noise, can be copied perfectly, compressed and encrypted."
+  ],
+  "pontos": [
+   "Waves carry information.",
+   "Analog: continuous; digital: 0s and 1s.",
+   "Wi-Fi uses radio waves.",
+   "Fiber optics use light.",
+   "Digital is more reliable."
+  ],
+  "prova": [
+   "MS-PS4-3 asks you to support the claim that digital signals are more reliable than analog signals. Give two reasons.",
+   "Identify devices that use digital signals."
+  ],
+  "questoes": [
+   "What is a digital signal?",
+   "How is it different from an analog signal?",
+   "How does Wi-Fi send data?",
+   "Why are digital signals more reliable?"
+  ],
+  "respostas": [
+   "A signal that uses only two values, 0 and 1.",
+   "An analog signal varies continuously.",
+   "With radio waves.",
+   "They resist noise and can be copied perfectly."
+  ],
+  "video": "PEYdn56pdcQ",
+  "video_titulo": "Analog vs. digital signals | Khan Academy"
+ }
+]
