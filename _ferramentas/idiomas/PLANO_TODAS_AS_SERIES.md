@@ -35,3 +35,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 - 14/12: Biology (EN) completo: U5–U9 (40 aulas). Vídeos verificados via oEmbed (navegador indisponível). Próximo: RU 10–11 биология.
 - 14/12: 10 класс биология completo (4 разделa, 25 aulas). Próximo: 11 класс биология.
 - 14/12: 11 класс биология completo (3 разделa, 16 aulas). Biologia HS completa em EN e RU. Próximo: química e física (EN chemistry/physics; RU 10–11 физика/химия), depois EN Earth & Space.
+- 14/12: Chemistry (EN) completo (5 unidades, 30 aulas). Próximo: Physics (EN).

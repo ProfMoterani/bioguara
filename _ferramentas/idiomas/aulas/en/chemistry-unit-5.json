@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Energy in Chemical Reactions",
+  "codigo": "HS-PS1-4",
+  "resumo": [
+   "Breaking bonds **absorbs** energy; forming bonds **releases** energy.",
+   "**Exothermic** reactions release heat (combustion, hand warmers): ΔH < 0. **Endothermic** reactions absorb heat (cold packs, photosynthesis): ΔH > 0.",
+   "**Energy diagrams** show reactants, products and the **activation energy** hump."
+  ],
+  "pontos": [
+   "Bond breaking absorbs energy.",
+   "Bond forming releases energy.",
+   "Exothermic: ΔH < 0.",
+   "Endothermic: ΔH > 0.",
+   "Activation energy barrier."
+  ],
+  "prova": [
+   "HS-PS1-4: develop a model showing that energy change depends on bond energies.",
+   "Interpret an energy diagram."
+  ],
+  "questoes": [
+   "What is an exothermic reaction?",
+   "Give an example of an endothermic process.",
+   "What is activation energy?",
+   "Why does a cold pack feel cold?"
+  ],
+  "respostas": [
+   "A reaction that releases heat.",
+   "Photosynthesis (or a cold pack dissolving).",
+   "The minimum energy needed to start a reaction.",
+   "It absorbs heat from your skin."
+  ],
+  "video": "0MBVIXufFbM",
+  "video_titulo": "Exothermic and Endothermic Reactions"
+ },
+ {
+  "tema": "Calorimetry and Specific Heat",
+  "codigo": "HS-PS3-4",
+  "resumo": [
+   "**Specific heat** (c) is the energy to raise 1 g by 1 °C. Water: 4.18 J/(g·°C).",
+   "**q = mcΔT**. A **calorimeter** measures heat transferred in a reaction.",
+   "Heat lost by the hot object = heat gained by the cold one (HS-PS3-4)."
+  ],
+  "pontos": [
+   "q = mcΔT.",
+   "Water's c = 4.18 J/(g·°C).",
+   "Calorimeters measure heat.",
+   "Heat lost = heat gained.",
+   "Thermal equilibrium."
+  ],
+  "prova": [
+   "How much heat raises 100 g of water by 10 °C? (4,180 J)",
+   "HS-PS3-4: plan an investigation showing heat flows to reach equilibrium."
+  ],
+  "questoes": [
+   "What is specific heat?",
+   "Write the calorimetry equation.",
+   "Calculate q for 50 g of water heated 20 °C.",
+   "What happens when hot and cold water mix?"
+  ],
+  "respostas": [
+   "Energy needed to raise 1 g of a substance by 1 °C.",
+   "q = mcΔT.",
+   "4,180 J.",
+   "Heat flows until both reach the same temperature."
+  ],
+  "video": "JuWtBR-rDQk",
+  "video_titulo": "Calorimetry: Crash Course Chemistry #19"
+ },
+ {
+  "tema": "Reaction Rates",
+  "codigo": "HS-PS1-5",
+  "resumo": [
+   "**Collision theory**: particles must collide with enough energy and the right orientation.",
+   "Rate increases with **temperature**, **concentration**, **surface area** (powder vs. lump) and **catalysts**.",
+   "**Catalysts** lower activation energy without being used up (enzymes, catalytic converters)."
+  ],
+  "pontos": [
+   "Collision theory.",
+   "Temperature speeds reactions.",
+   "Concentration and surface area.",
+   "Catalysts lower activation energy.",
+   "Enzymes are biological catalysts."
+  ],
+  "prova": [
+   "HS-PS1-5: explain the effects of temperature and concentration on rate using particle collisions.",
+   "Design an experiment with antacid tablets in water at different temperatures."
+  ],
+  "questoes": [
+   "What is collision theory?",
+   "How does temperature affect rate?",
+   "Why does powdered sugar dissolve faster?",
+   "What does a catalyst do?"
+  ],
+  "respostas": [
+   "Particles must collide with enough energy and correct orientation to react.",
+   "Higher temperature increases rate.",
+   "It has more surface area.",
+   "It lowers activation energy and speeds the reaction."
+  ],
+  "video": "7qOFtL3VEBc",
+  "video_titulo": "Kinetics: Crash Course Chemistry #32"
+ },
+ {
+  "tema": "Chemical Equilibrium",
+  "codigo": "HS-PS1-6",
+  "resumo": [
+   "In reversible reactions, **equilibrium** is reached when forward and reverse rates are **equal**; concentrations stay constant.",
+   "**Le Chatelier's principle**: a system at equilibrium shifts to counteract a change in concentration, temperature or pressure.",
+   "The **Haber process** (N₂ + 3H₂ ⇌ 2NH₃) uses high pressure, moderate temperature and a catalyst to make fertilizer."
+  ],
+  "pontos": [
+   "Equilibrium is dynamic.",
+   "Forward rate = reverse rate.",
+   "Le Chatelier's principle.",
+   "Pressure favors fewer gas moles.",
+   "Haber process makes ammonia."
+  ],
+  "prova": [
+   "HS-PS1-6: refine the design of a system to increase product at equilibrium.",
+   "Predict the shift when NH₃ is removed (to the right)."
+  ],
+  "questoes": [
+   "What is chemical equilibrium?",
+   "State Le Chatelier's principle.",
+   "How does high pressure affect the Haber process?",
+   "Why is equilibrium called dynamic?"
+  ],
+  "respostas": [
+   "The state when forward and reverse reaction rates are equal.",
+   "A system shifts to counteract a change.",
+   "It shifts toward ammonia (fewer gas molecules).",
+   "Reactions continue in both directions at equal rates."
+  ],
+  "video": "g5wNg_dKsYY",
+  "video_titulo": "Equilibrium: Crash Course Chemistry #28"
+ },
+ {
+  "tema": "Organic Chemistry and Polymers",
+  "codigo": "HS-PS2-6",
+  "resumo": [
+   "**Organic chemistry** studies carbon compounds. Carbon forms 4 bonds, chains and rings.",
+   "**Hydrocarbons**: alkanes (single bonds), alkenes (double), alkynes (triple). Functional groups: alcohols (–OH), carboxylic acids (–COOH).",
+   "**Polymers** are long chains of monomers: polyethylene, PET, nylon, plus natural polymers (proteins, DNA, cellulose). Plastic waste is a major environmental problem."
+  ],
+  "pontos": [
+   "Carbon forms 4 bonds.",
+   "Alkanes, alkenes, alkynes.",
+   "Functional groups.",
+   "Polymers from monomers.",
+   "Plastic pollution."
+  ],
+  "prova": [
+   "HS-PS2-6: explain why polymer structure gives plastics their properties.",
+   "Name methane, ethane, propane, butane."
+  ],
+  "questoes": [
+   "Why can carbon form so many compounds?",
+   "What is an alkene?",
+   "What is a polymer?",
+   "Why is plastic pollution a problem?"
+  ],
+  "respostas": [
+   "It forms four bonds and makes chains and rings.",
+   "A hydrocarbon with at least one double bond.",
+   "A long chain of repeating monomers.",
+   "Plastics persist for centuries and harm wildlife."
+  ],
+  "video": "rHxxLYzJ8Sw",
+  "video_titulo": "Polymers: Crash Course Chemistry #45"
+ },
+ {
+  "tema": "Green Chemistry and Fuels",
+  "codigo": "HS-ESS3-4 · HS-ETS1-3",
+  "resumo": [
+   "Burning fossil fuels releases CO₂: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O + energy.",
+   "**Green chemistry** designs processes that reduce waste and hazards: safer solvents, catalysts, renewable feedstocks, biodegradable products.",
+   "Alternatives: **hydrogen** fuel cells (only water), biofuels, batteries; each has trade-offs in cost, energy and materials."
+  ],
+  "pontos": [
+   "Combustion releases CO₂.",
+   "Green chemistry reduces waste.",
+   "Catalysts save energy.",
+   "Hydrogen makes only water.",
+   "Every fuel has trade-offs."
+  ],
+  "prova": [
+   "HS-ETS1-3: evaluate a fuel choice based on criteria and trade-offs.",
+   "Calculate CO₂ produced from burning 44 g of propane (132 g)."
+  ],
+  "questoes": [
+   "What gas is released by burning fossil fuels?",
+   "What is green chemistry?",
+   "What does a hydrogen fuel cell produce?",
+   "Name one trade-off of biofuels."
+  ],
+  "respostas": [
+   "Carbon dioxide.",
+   "Designing chemical processes that reduce waste and hazards.",
+   "Electricity and water.",
+   "They can compete with food crops for land."
+  ],
+  "video": "X4J32_B9bn8",
+  "video_titulo": "An Introduction to Green Chemistry | MIT BLOSSOMS"
+ }
+]

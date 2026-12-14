@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Chemical Equations and Conservation of Mass",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "A **chemical equation** shows reactants → products. Atoms are rearranged, never created or destroyed: **conservation of mass** (Lavoisier).",
+   "**Balance** equations with coefficients: 2H₂ + O₂ → 2H₂O.",
+   "Never change subscripts — that would change the substances."
+  ],
+  "pontos": [
+   "Reactants → products.",
+   "Mass is conserved.",
+   "Balance with coefficients.",
+   "Never change subscripts.",
+   "Lavoisier's law."
+  ],
+  "prova": [
+   "HS-PS1-7: use math to show atoms and mass are conserved.",
+   "Balance: CH₄ + O₂ → CO₂ + H₂O (1, 2, 1, 2)."
+  ],
+  "questoes": [
+   "What is conservation of mass?",
+   "Why can't you change subscripts when balancing?",
+   "Balance Na + Cl₂ → NaCl.",
+   "Who stated the law of conservation of mass?"
+  ],
+  "respostas": [
+   "Mass is neither created nor destroyed in a reaction.",
+   "It would change the identity of the substances.",
+   "2Na + Cl₂ → 2NaCl.",
+   "Antoine Lavoisier."
+  ],
+  "video": "3ocTtB29wkw",
+  "video_titulo": "Balancing Chemical Equations"
+ },
+ {
+  "tema": "Types of Chemical Reactions",
+  "codigo": "HS-PS1-2",
+  "resumo": [
+   "**Synthesis** (A + B → AB), **decomposition** (AB → A + B), **single replacement** (A + BC → AC + B), **double replacement** (AB + CD → AD + CB), **combustion** (fuel + O₂ → CO₂ + H₂O).",
+   "The **activity series** predicts whether single replacement happens: a more active metal replaces a less active one.",
+   "Double replacement often forms a **precipitate**, gas or water."
+  ],
+  "pontos": [
+   "Five main reaction types.",
+   "Combustion needs oxygen.",
+   "Activity series.",
+   "Precipitates in double replacement.",
+   "Predict products from patterns."
+  ],
+  "prova": [
+   "HS-PS1-2: predict the products of a reaction using outer electrons and periodic trends.",
+   "Classify reactions by type."
+  ],
+  "questoes": [
+   "What is a synthesis reaction?",
+   "What are the products of hydrocarbon combustion?",
+   "Will copper replace zinc in ZnSO₄?",
+   "What often forms in double replacement?"
+  ],
+  "respostas": [
+   "Two substances combine to form one.",
+   "Carbon dioxide and water.",
+   "No, copper is less active than zinc.",
+   "A precipitate (or a gas or water)."
+  ],
+  "video": "OYW4pJvs3AU",
+  "video_titulo": "Types of Chemical Reactions"
+ },
+ {
+  "tema": "The Mole",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "The **mole** counts particles: 1 mol = **6.022 × 10²³** (Avogadro's number).",
+   "**Molar mass** (g/mol) converts grams to moles: n = m / M. 36 g of water = 2 mol.",
+   "At STP, 1 mol of gas occupies **22.4 L**."
+  ],
+  "pontos": [
+   "1 mol = 6.022 × 10²³.",
+   "n = m / M.",
+   "Molar mass in g/mol.",
+   "1 mol gas = 22.4 L at STP.",
+   "The mole links atoms to grams."
+  ],
+  "prova": [
+   "How many molecules in 0.5 mol of CO₂? (3.01 × 10²³)",
+   "Convert 88 g of CO₂ to moles (2 mol)."
+  ],
+  "questoes": [
+   "What is Avogadro's number?",
+   "How many moles are in 36 g of water?",
+   "What volume does 2 mol of gas occupy at STP?",
+   "Why do chemists use moles?"
+  ],
+  "respostas": [
+   "6.022 × 10²³.",
+   "2 mol.",
+   "44.8 L.",
+   "To count huge numbers of particles using mass."
+  ],
+  "video": "qmCAnw7D17g",
+  "video_titulo": "The Mole (Avogadro's Number)"
+ },
+ {
+  "tema": "Stoichiometry",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "**Stoichiometry** uses balanced equations to calculate amounts: mole ratios from coefficients.",
+   "Path: grams A → moles A → (mole ratio) → moles B → grams B.",
+   "Example: 2H₂ + O₂ → 2H₂O. 4 g H₂ (2 mol) produce 2 mol H₂O = 36 g."
+  ],
+  "pontos": [
+   "Balanced equation first.",
+   "Mole ratios from coefficients.",
+   "Grams → moles → moles → grams.",
+   "Mass is conserved.",
+   "Units guide the setup."
+  ],
+  "prova": [
+   "HS-PS1-7: how many grams of CO₂ form from burning 16 g of CH₄? (44 g)",
+   "Set up a dimensional analysis chain."
+  ],
+  "questoes": [
+   "What is stoichiometry?",
+   "Where do mole ratios come from?",
+   "How many moles of water form from 2 mol of H₂?",
+   "What is the first step in a stoichiometry problem?"
+  ],
+  "respostas": [
+   "Calculating amounts of reactants and products.",
+   "From the coefficients of the balanced equation.",
+   "2 mol.",
+   "Balance the equation."
+  ],
+  "video": "UL1jmJaUkaQ",
+  "video_titulo": "Stoichiometry: Crash Course Chemistry #6"
+ },
+ {
+  "tema": "Limiting Reactant and Percent Yield",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "The **limiting reactant** runs out first and determines how much product forms; the other is in **excess**.",
+   "**Theoretical yield** is the maximum product predicted; **actual yield** is what you get in the lab.",
+   "**Percent yield** = actual / theoretical × 100%. Losses come from side reactions, incomplete reactions and transfer losses."
+  ],
+  "pontos": [
+   "Limiting reactant runs out first.",
+   "Excess reactant remains.",
+   "Theoretical vs. actual yield.",
+   "Percent yield formula.",
+   "Yields are usually below 100%."
+  ],
+  "prova": [
+   "N₂ + 3H₂ → 2NH₃: find the limiting reactant when 2 mol H₂ reacts with 1 mol N₂ (H₂ limits; 1 mol N₂ would need 3 mol H₂).",
+   "Calculate percent yield: 18 g actual, 20 g theoretical (90%)."
+  ],
+  "questoes": [
+   "What is a limiting reactant?",
+   "What is theoretical yield?",
+   "Calculate percent yield: actual 45 g, theoretical 50 g.",
+   "Why is percent yield usually below 100%?"
+  ],
+  "respostas": [
+   "The reactant that is used up first.",
+   "The maximum amount of product predicted by stoichiometry.",
+   "90%.",
+   "Side reactions, incomplete reactions and losses during handling."
+  ],
+  "video": "P2TKgSiPj1U",
+  "video_titulo": "Limiting Reagent, Theoretical Yield, and Percent Yield"
+ },
+ {
+  "tema": "Nuclear Chemistry",
+  "codigo": "HS-PS1-8",
+  "resumo": [
+   "Nuclear reactions change the **nucleus**: **alpha** decay (helium nucleus), **beta** decay (electron), **gamma** rays (energy).",
+   "**Half-life** is the time for half of a radioactive sample to decay; carbon-14 has a half-life of 5,730 years (radiocarbon dating).",
+   "**Fission** splits heavy nuclei (nuclear power plants); **fusion** joins light nuclei (the Sun). Both release huge energy (E = mc²)."
+  ],
+  "pontos": [
+   "Alpha, beta, gamma.",
+   "Half-life.",
+   "Carbon-14 dating.",
+   "Fission in power plants.",
+   "Fusion powers stars."
+  ],
+  "prova": [
+   "HS-PS1-8: model changes in the nucleus during fission, fusion and decay.",
+   "After 3 half-lives, what fraction remains? (1/8)"
+  ],
+  "questoes": [
+   "What is a half-life?",
+   "What is the difference between fission and fusion?",
+   "What powers the Sun?",
+   "How much of a sample remains after two half-lives?"
+  ],
+  "respostas": [
+   "The time for half of a radioactive sample to decay.",
+   "Fission splits heavy nuclei; fusion joins light nuclei.",
+   "Nuclear fusion.",
+   "One quarter."
+  ],
+  "video": "KWAsz59F8gA",
+  "video_titulo": "Nuclear Chemistry: Crash Course Chemistry #38"
+ }
+]

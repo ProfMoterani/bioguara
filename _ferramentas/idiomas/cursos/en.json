@@ -466,7 +466,8 @@
      "arquivo": "chemistry-unit-1.html",
      "titulo": "Unit 1 · Atomic Structure & the Periodic Table",
      "codigos": "PS1.A · PS1.C · HS-PS1-1 · HS-PS1-8",
-     "descricao": "Atomic models, subatomic particles, isotopes, electron configuration, periodic trends and nuclear chemistry."
+     "descricao": "Atomic models, subatomic particles, isotopes, electron configuration, periodic trends and nuclear chemistry.",
+     "aulas": "chemistry-unit-1.json"
     },
     {
      "ordem": 2,
@@ -476,7 +477,8 @@
      "arquivo": "chemistry-unit-2.html",
      "titulo": "Unit 2 · Bonding & Molecular Structure",
      "codigos": "PS1.A · PS2.B · HS-PS1-1 · HS-PS1-3 · HS-PS2-6",
-     "descricao": "Ionic, covalent and metallic bonds, Lewis structures, molecular shape, polarity and intermolecular forces."
+     "descricao": "Ionic, covalent and metallic bonds, Lewis structures, molecular shape, polarity and intermolecular forces.",
+     "aulas": "chemistry-unit-2.json"
     },
     {
      "ordem": 3,
@@ -486,7 +488,8 @@
      "arquivo": "chemistry-unit-3.html",
      "titulo": "Unit 3 · Chemical Reactions & Stoichiometry",
      "codigos": "PS1.B · HS-PS1-2 · HS-PS1-7",
-     "descricao": "Balancing equations, reaction types, the mole, molar mass, stoichiometry, limiting reactants and percent yield."
+     "descricao": "Balancing equations, reaction types, the mole, molar mass, stoichiometry, limiting reactants and percent yield.",
+     "aulas": "chemistry-unit-3.json"
     },
     {
      "ordem": 4,
@@ -496,7 +499,8 @@
      "arquivo": "chemistry-unit-4.html",
      "titulo": "Unit 4 · Gases, Solutions, Acids & Bases",
      "codigos": "PS1.A · PS1.B · PS3.B · HS-PS1-3 · HS-PS3-4",
-     "descricao": "Kinetic molecular theory, gas laws, solutions and concentration, acids, bases, pH and neutralization."
+     "descricao": "Kinetic molecular theory, gas laws, solutions and concentration, acids, bases, pH and neutralization.",
+     "aulas": "chemistry-unit-4.json"
     },
     {
      "ordem": 5,
@@ -506,7 +510,8 @@
      "arquivo": "chemistry-unit-5.html",
      "titulo": "Unit 5 · Energy, Rates & Equilibrium",
      "codigos": "PS1.B · PS3.A · HS-PS1-4 · HS-PS1-5 · HS-PS1-6",
-     "descricao": "Thermochemistry, reaction rates, catalysts, chemical equilibrium, redox and an introduction to organic chemistry."
+     "descricao": "Thermochemistry, reaction rates, catalysts, chemical equilibrium, redox and an introduction to organic chemistry.",
+     "aulas": "chemistry-unit-5.json"
     }
    ],
    "equivalente": {

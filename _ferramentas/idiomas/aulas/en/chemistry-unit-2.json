@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Ionic Bonding",
+  "codigo": "HS-PS1-1 · HS-PS1-2",
+  "resumo": [
+   "**Ionic bonds** form when a metal **transfers** electrons to a nonmetal: Na → Na⁺, Cl → Cl⁻; opposite ions attract.",
+   "Ionic compounds form **crystal lattices**, have **high melting points**, are brittle and conduct electricity when melted or dissolved.",
+   "Formulas balance charges: Ca²⁺ and Cl⁻ → **CaCl₂**; Al³⁺ and O²⁻ → **Al₂O₃**."
+  ],
+  "pontos": [
+   "Electron transfer.",
+   "Metal + nonmetal.",
+   "Crystal lattices.",
+   "High melting points.",
+   "Charges must balance."
+  ],
+  "prova": [
+   "Write formulas for magnesium oxide (MgO) and calcium chloride.",
+   "Explain why salt water conducts but solid salt does not."
+  ],
+  "questoes": [
+   "What happens in an ionic bond?",
+   "What types of elements form ionic bonds?",
+   "Write the formula for aluminum oxide.",
+   "When do ionic compounds conduct electricity?"
+  ],
+  "respostas": [
+   "Electrons transfer from one atom to another, forming ions that attract.",
+   "A metal and a nonmetal.",
+   "Al₂O₃.",
+   "When melted or dissolved in water."
+  ],
+  "video": "QXT4OVM4vXI",
+  "video_titulo": "Types of Chemical Bonds: Crash Course Chemistry #22"
+ },
+ {
+  "tema": "Covalent Bonding and Lewis Structures",
+  "codigo": "HS-PS1-2",
+  "resumo": [
+   "**Covalent bonds** form when nonmetals **share** electrons to reach an octet. Single, double and triple bonds share 2, 4 or 6 electrons.",
+   "**Lewis structures** show valence electrons as dots and bonds as lines: H₂O has two bonds and two lone pairs on oxygen.",
+   "Unequal sharing creates **polar covalent** bonds (O–H); equal sharing is **nonpolar** (H–H, Cl–Cl)."
+  ],
+  "pontos": [
+   "Covalent = sharing.",
+   "Octet rule.",
+   "Single, double, triple bonds.",
+   "Lewis dot structures.",
+   "Polar vs. nonpolar bonds."
+  ],
+  "prova": [
+   "Draw Lewis structures of CO₂ and NH₃.",
+   "Predict bond polarity from electronegativity differences."
+  ],
+  "questoes": [
+   "What is a covalent bond?",
+   "How many electrons does a double bond share?",
+   "Draw (describe) the Lewis structure of water.",
+   "What makes a bond polar?"
+  ],
+  "respostas": [
+   "A bond where atoms share electrons.",
+   "Four.",
+   "O in the center bonded to two H atoms, with two lone pairs.",
+   "Unequal sharing due to different electronegativities."
+  ],
+  "video": "a8LF7JEb0IA",
+  "video_titulo": "Bonding Models and Lewis Structures: Crash Course Chemistry #24"
+ },
+ {
+  "tema": "Molecular Shape (VSEPR)",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "**VSEPR theory**: electron pairs around a central atom repel and spread as far apart as possible.",
+   "Shapes: **linear** (CO₂, 180°), **trigonal planar** (BF₃, 120°), **tetrahedral** (CH₄, 109.5°), **trigonal pyramidal** (NH₃), **bent** (H₂O, 104.5°).",
+   "Shape plus bond polarity determines whether a molecule is **polar**: water is polar; CO₂ is nonpolar because its dipoles cancel."
+  ],
+  "pontos": [
+   "Electron pairs repel.",
+   "CH₄ is tetrahedral.",
+   "H₂O is bent.",
+   "CO₂ is linear.",
+   "Shape decides polarity."
+  ],
+  "prova": [
+   "Predict the shape and polarity of NH₃ and CCl₄.",
+   "Explain why CO₂ is nonpolar though its bonds are polar."
+  ],
+  "questoes": [
+   "What does VSEPR stand for in idea?",
+   "What is the shape of methane?",
+   "Why is water bent?",
+   "Why is CO₂ nonpolar?"
+  ],
+  "respostas": [
+   "Valence-shell electron pairs repel and spread out.",
+   "Tetrahedral.",
+   "Its two lone pairs push the bonds closer together.",
+   "It is linear, so its bond dipoles cancel."
+  ],
+  "video": "v5OzQl860tA",
+  "video_titulo": "Molecular geometry (VSEPR theory) | Khan Academy"
+ },
+ {
+  "tema": "Intermolecular Forces",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "**Intermolecular forces** act between molecules: **London dispersion** (all molecules), **dipole–dipole** (polar molecules) and **hydrogen bonds** (H bonded to N, O or F).",
+   "Stronger forces mean **higher boiling points**: water (100 °C) boils much higher than methane (−162 °C) thanks to hydrogen bonding.",
+   "They also explain surface tension, why ice floats and why 'like dissolves like'."
+  ],
+  "pontos": [
+   "Forces between molecules.",
+   "London forces in all molecules.",
+   "Hydrogen bonds are strongest.",
+   "Stronger forces, higher boiling point.",
+   "Like dissolves like."
+  ],
+  "prova": [
+   "HS-PS1-3: plan an investigation comparing evaporation rates of liquids.",
+   "Rank substances by boiling point using intermolecular forces."
+  ],
+  "questoes": [
+   "Name three intermolecular forces.",
+   "When do hydrogen bonds form?",
+   "Why does water have a high boiling point?",
+   "What does 'like dissolves like' mean?"
+  ],
+  "respostas": [
+   "London dispersion, dipole–dipole and hydrogen bonds.",
+   "When H is bonded to N, O or F.",
+   "Strong hydrogen bonds hold its molecules together.",
+   "Polar substances dissolve polar ones; nonpolar dissolve nonpolar."
+  ],
+  "video": "BqQJPCdmIp8",
+  "video_titulo": "Liquids: Crash Course Chemistry #26"
+ },
+ {
+  "tema": "Metallic Bonding and Materials",
+  "codigo": "HS-PS2-6",
+  "resumo": [
+   "In **metallic bonds**, metal cations sit in a **sea of delocalized electrons**.",
+   "This explains conductivity, **malleability**, **ductility** and luster.",
+   "**HS-PS2-6** links molecular structure to function: polymers (plastics), alloys (steel), semiconductors (silicon) and graphene are designed for their properties."
+  ],
+  "pontos": [
+   "Sea of electrons.",
+   "Metals conduct.",
+   "Malleable and ductile.",
+   "Alloys improve properties.",
+   "Structure determines function."
+  ],
+  "prova": [
+   "HS-PS2-6: explain why a material's structure makes it useful (e.g., copper wires).",
+   "Compare ionic, covalent and metallic substances."
+  ],
+  "questoes": [
+   "Describe a metallic bond.",
+   "Why do metals conduct electricity?",
+   "What is an alloy?",
+   "Why is copper used in wires?"
+  ],
+  "respostas": [
+   "Metal cations in a sea of shared, delocalized electrons.",
+   "Their electrons move freely.",
+   "A mixture of a metal with other elements, like steel.",
+   "It is a good conductor and ductile."
+  ],
+  "video": "3V3tO0C8L0E",
+  "video_titulo": "Metallic Bonding"
+ },
+ {
+  "tema": "Naming Compounds and Writing Formulas",
+  "codigo": "HS-PS1-2",
+  "resumo": [
+   "**Ionic**: name cation then anion with -ide (NaCl, sodium chloride). Transition metals use Roman numerals (FeCl₃, iron(III) chloride). **Polyatomic ions**: sulfate SO₄²⁻, nitrate NO₃⁻, hydroxide OH⁻, carbonate CO₃²⁻.",
+   "**Molecular** compounds use prefixes: mono-, di-, tri-, tetra-, penta- (CO₂, carbon dioxide; N₂O₄, dinitrogen tetroxide).",
+   "**Molar mass**: add atomic masses (H₂O = 18 g/mol)."
+  ],
+  "pontos": [
+   "Ionic: cation + anion-ide.",
+   "Roman numerals for transition metals.",
+   "Polyatomic ions.",
+   "Prefixes for molecular compounds.",
+   "Molar mass from atomic masses."
+  ],
+  "prova": [
+   "Name Ca(NO₃)₂ (calcium nitrate) and write the formula for copper(II) sulfate.",
+   "Calculate the molar mass of CO₂ (44 g/mol)."
+  ],
+  "questoes": [
+   "Name NaCl.",
+   "What does the Roman numeral in iron(III) mean?",
+   "Write the formula for dinitrogen tetroxide.",
+   "What is the molar mass of water?"
+  ],
+  "respostas": [
+   "Sodium chloride.",
+   "Iron has a +3 charge.",
+   "N₂O₄.",
+   "18 g/mol."
+  ],
+  "video": "rjsx6MP0Vos",
+  "video_titulo": "Worked example: Formula for an ionic compound | Khan Academy"
+ }
+]

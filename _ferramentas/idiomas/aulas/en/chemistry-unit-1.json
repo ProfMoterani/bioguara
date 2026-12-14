@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Matter and Its Properties",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "**Matter** is anything with mass and volume. **Pure substances** (elements and compounds) have fixed composition; **mixtures** can be homogeneous (solutions) or heterogeneous.",
+   "**Physical properties** (density, melting point, color) can be observed without changing the substance; **chemical properties** (flammability, reactivity) describe how it reacts.",
+   "**Physical changes** (melting, dissolving) keep the substance the same; **chemical changes** form new substances (gas, precipitate, color change, heat or light)."
+  ],
+  "pontos": [
+   "Elements, compounds, mixtures.",
+   "Homogeneous vs. heterogeneous.",
+   "Physical vs. chemical properties.",
+   "Chemical changes make new substances.",
+   "Signs: gas, precipitate, color, energy."
+  ],
+  "prova": [
+   "Classify examples as element, compound, homogeneous or heterogeneous mixture.",
+   "HS-PS1-3: plan an investigation relating bulk properties to forces between particles."
+  ],
+  "questoes": [
+   "What is the difference between an element and a compound?",
+   "Give an example of a homogeneous mixture.",
+   "Is melting ice a physical or chemical change?",
+   "Name three signs of a chemical change."
+  ],
+  "respostas": [
+   "An element has one kind of atom; a compound has two or more elements chemically combined.",
+   "Salt water (or air).",
+   "Physical.",
+   "Gas production, a precipitate and a color change."
+  ],
+  "video": "wL6_cFOIM8Y",
+  "video_titulo": "Physical and Chemical Properties and Changes"
+ },
+ {
+  "tema": "The History of the Atom",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "**Dalton** (1803): atoms are indivisible spheres; each element has its own atoms.",
+   "**Thomson** (1897) discovered the **electron** (plum pudding model). **Rutherford** (1911), with the gold foil experiment, found a tiny, dense, positive **nucleus**.",
+   "**Bohr** (1913) placed electrons in energy levels; the modern **quantum model** describes electrons in **orbitals** (probability clouds)."
+  ],
+  "pontos": [
+   "Dalton: indivisible atoms.",
+   "Thomson: electrons.",
+   "Rutherford: nucleus.",
+   "Bohr: energy levels.",
+   "Modern model: orbitals."
+  ],
+  "prova": [
+   "Explain what the gold foil experiment showed and why most particles passed through.",
+   "Order the atomic models in time."
+  ],
+  "questoes": [
+   "What did Thomson discover?",
+   "What did Rutherford's experiment show?",
+   "What did Bohr add to the atomic model?",
+   "What is an orbital?"
+  ],
+  "respostas": [
+   "The electron.",
+   "Atoms have a tiny, dense, positive nucleus and are mostly empty space.",
+   "Electrons move in specific energy levels.",
+   "A region where an electron is likely to be found."
+  ],
+  "video": "MY0mB4_DbC0",
+  "video_titulo": "Atomic Structure: Dalton, Thomson & Rutherford"
+ },
+ {
+  "tema": "Subatomic Particles, Isotopes and Atomic Mass",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "**Protons** (+1, in nucleus), **neutrons** (0, in nucleus), **electrons** (−1, around nucleus). The **atomic number** (Z) = number of protons and identifies the element.",
+   "**Mass number** (A) = protons + neutrons. **Isotopes** have the same number of protons but different neutrons (carbon-12, carbon-14).",
+   "**Average atomic mass** is a weighted average of isotope masses: chlorine ≈ 35.45 u because ~76% is Cl-35 and ~24% is Cl-37."
+  ],
+  "pontos": [
+   "Protons define the element.",
+   "Mass number = p + n.",
+   "Isotopes differ in neutrons.",
+   "Ions have gained or lost electrons.",
+   "Atomic mass is a weighted average."
+  ],
+  "prova": [
+   "Find p, n, e for ⁵⁶Fe³⁺ (26, 30, 23).",
+   "Calculate the average atomic mass from isotope abundances."
+  ],
+  "questoes": [
+   "What determines the identity of an element?",
+   "What is an isotope?",
+   "How many neutrons are in carbon-14?",
+   "Why is chlorine's atomic mass not a whole number?"
+  ],
+  "respostas": [
+   "The number of protons (atomic number).",
+   "An atom of the same element with a different number of neutrons.",
+   "8.",
+   "It is a weighted average of its isotopes' masses."
+  ],
+  "video": "EboWeWmh5Pg",
+  "video_titulo": "What are Isotopes? | Tyler DeWitt"
+ },
+ {
+  "tema": "Electron Configuration",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "Electrons fill orbitals in order of increasing energy (**Aufbau principle**): 1s, 2s, 2p, 3s, 3p, 4s, 3d...",
+   "Each orbital holds 2 electrons (**Pauli**); electrons spread out in equal orbitals before pairing (**Hund's rule**).",
+   "**Valence electrons** (outer shell) determine chemical behavior. Oxygen: 1s² 2s² 2p⁴, 6 valence electrons."
+  ],
+  "pontos": [
+   "Aufbau: lowest energy first.",
+   "Two electrons per orbital.",
+   "Hund's rule.",
+   "Valence electrons drive reactions.",
+   "s, p, d, f sublevels."
+  ],
+  "prova": [
+   "Write configurations for Na (1s² 2s² 2p⁶ 3s¹) and Cl.",
+   "Relate the configuration to position in the periodic table."
+  ],
+  "questoes": [
+   "What is the Aufbau principle?",
+   "How many electrons can one orbital hold?",
+   "Write the configuration of oxygen.",
+   "Why are valence electrons important?"
+  ],
+  "respostas": [
+   "Electrons fill the lowest-energy orbitals first.",
+   "Two.",
+   "1s² 2s² 2p⁴.",
+   "They determine how an atom bonds and reacts."
+  ],
+  "video": "rcKilE9CdaA",
+  "video_titulo": "The Electron: Crash Course Chemistry #5"
+ },
+ {
+  "tema": "The Periodic Table",
+  "codigo": "HS-PS1-1 · HS-PS1-2",
+  "resumo": [
+   "**Mendeleev** (1869) arranged elements by atomic mass and left gaps for undiscovered elements; today they are ordered by **atomic number**.",
+   "**Groups** (columns) share valence electrons and properties: alkali metals (1), alkaline earth metals (2), halogens (17), noble gases (18). **Periods** are rows.",
+   "**Metals** (left) conduct and lose electrons; **nonmetals** (right) gain or share electrons; **metalloids** lie on the staircase."
+  ],
+  "pontos": [
+   "Ordered by atomic number.",
+   "Groups share properties.",
+   "Alkali metals are very reactive.",
+   "Noble gases are stable.",
+   "Metals, nonmetals, metalloids."
+  ],
+  "prova": [
+   "HS-PS1-1: use the periodic table to predict properties from outer electrons.",
+   "Identify group and period of an element."
+  ],
+  "questoes": [
+   "How is the modern periodic table ordered?",
+   "Why do elements in a group behave similarly?",
+   "Name the halogens.",
+   "Where are metals located?"
+  ],
+  "respostas": [
+   "By atomic number.",
+   "They have the same number of valence electrons.",
+   "Fluorine, chlorine, bromine, iodine (and astatine).",
+   "On the left and center."
+  ],
+  "video": "0RRVV4Diomg",
+  "video_titulo": "The Periodic Table: Crash Course Chemistry #4"
+ },
+ {
+  "tema": "Periodic Trends",
+  "codigo": "HS-PS1-1",
+  "resumo": [
+   "**Atomic radius** decreases across a period (more protons pull harder) and increases down a group (more shells).",
+   "**Ionization energy** (energy to remove an electron) increases across a period and decreases down a group.",
+   "**Electronegativity** (pull on bonding electrons) increases across and up; **fluorine** is the most electronegative element."
+  ],
+  "pontos": [
+   "Radius: smaller across, larger down.",
+   "Ionization energy: higher across, lower down.",
+   "Electronegativity: higher across and up.",
+   "Fluorine is most electronegative.",
+   "Trends come from nuclear charge and shielding."
+  ],
+  "prova": [
+   "Rank Na, Mg, Cl by atomic radius.",
+   "Explain why cesium loses electrons more easily than lithium."
+  ],
+  "questoes": [
+   "How does atomic radius change across a period?",
+   "What is ionization energy?",
+   "Which element is most electronegative?",
+   "Why does radius increase down a group?"
+  ],
+  "respostas": [
+   "It decreases.",
+   "The energy needed to remove an electron.",
+   "Fluorine.",
+   "Atoms have more electron shells."
+  ],
+  "video": "APHHQdPjpe0",
+  "video_titulo": "Periodic Trends & Properties Tutorial"
+ }
+]

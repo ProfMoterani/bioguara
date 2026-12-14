@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Kinetic Molecular Theory and States of Matter",
+  "codigo": "HS-PS1-3 · HS-PS3-2",
+  "resumo": [
+   "Particles are always moving; **temperature** measures their average **kinetic energy**.",
+   "Solids vibrate in place; liquids slide past each other; gases move fast and far apart.",
+   "**Phase changes** (melting, boiling, condensation, sublimation) absorb or release energy while temperature stays constant (heating curve plateaus)."
+  ],
+  "pontos": [
+   "Particles always move.",
+   "Temperature = average kinetic energy.",
+   "Phase changes at constant temperature.",
+   "Melting and boiling absorb energy.",
+   "Heating curves have plateaus."
+  ],
+  "prova": [
+   "Read a heating curve and identify phase changes.",
+   "Explain why temperature stays constant while ice melts."
+  ],
+  "questoes": [
+   "What does temperature measure?",
+   "How do particles move in a gas?",
+   "Why is there a plateau on a heating curve?",
+   "What is sublimation?"
+  ],
+  "respostas": [
+   "The average kinetic energy of particles.",
+   "Quickly and far apart in random directions.",
+   "Energy goes into changing the phase, not raising temperature.",
+   "Change from solid directly to gas."
+  ],
+  "video": "2rBrCX7ZcKY",
+  "video_titulo": "Heating Curves Explained!"
+ },
+ {
+  "tema": "The Gas Laws",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "**Boyle's law**: P₁V₁ = P₂V₂ (constant T). **Charles's law**: V₁/T₁ = V₂/T₂ (Kelvin!). **Gay-Lussac's law**: P₁/T₁ = P₂/T₂.",
+   "**Ideal gas law**: **PV = nRT** (R = 0.0821 L·atm/(mol·K)).",
+   "Examples: a balloon shrinks in the freezer; tire pressure drops in winter; syringes use Boyle's law."
+  ],
+  "pontos": [
+   "Boyle: P and V inverse.",
+   "Charles: V and T direct.",
+   "Always use Kelvin.",
+   "PV = nRT.",
+   "Real-life gas behavior."
+  ],
+  "prova": [
+   "A gas at 2 atm and 3 L expands to 6 L. New pressure? (1 atm)",
+   "Convert 27 °C to K (300 K) and apply Charles's law."
+  ],
+  "questoes": [
+   "State Boyle's law.",
+   "Why must temperature be in Kelvin?",
+   "Write the ideal gas law.",
+   "Why does tire pressure drop in winter?"
+  ],
+  "respostas": [
+   "Pressure and volume are inversely proportional at constant temperature.",
+   "Kelvin starts at absolute zero, so ratios work.",
+   "PV = nRT.",
+   "Lower temperature lowers gas pressure."
+  ],
+  "video": "BxUS1K7xu30",
+  "video_titulo": "The Ideal Gas Law: Crash Course Chemistry #12"
+ },
+ {
+  "tema": "Solutions and Concentration",
+  "codigo": "HS-PS1-3",
+  "resumo": [
+   "A **solution** = **solute** dissolved in a **solvent**. Water dissolves polar and ionic substances.",
+   "**Solubility** depends on temperature (most solids dissolve more when hot; gases dissolve less).",
+   "**Molarity** M = moles of solute / liters of solution. Dilution: **M₁V₁ = M₂V₂**."
+  ],
+  "pontos": [
+   "Solute + solvent.",
+   "Like dissolves like.",
+   "Temperature affects solubility.",
+   "Molarity = mol/L.",
+   "M₁V₁ = M₂V₂."
+  ],
+  "prova": [
+   "Find the molarity of 0.5 mol NaCl in 250 mL (2 M).",
+   "How much water to dilute 100 mL of 6 M acid to 2 M? (to 300 mL total)"
+  ],
+  "questoes": [
+   "What is molarity?",
+   "How does temperature affect gas solubility?",
+   "Find the molarity of 2 mol in 4 L.",
+   "Why do fish struggle in warm water?"
+  ],
+  "respostas": [
+   "Moles of solute per liter of solution.",
+   "Gases dissolve less at higher temperatures.",
+   "0.5 M.",
+   "Warm water holds less dissolved oxygen."
+  ],
+  "video": "ANi709MYnWg",
+  "video_titulo": "Acid-Base Reactions in Solution: Crash Course Chemistry #8"
+ },
+ {
+  "tema": "Acids, Bases and pH",
+  "codigo": "HS-PS1-2",
+  "resumo": [
+   "**Acids** release H⁺ (H₃O⁺) in water; **bases** release OH⁻ (Arrhenius) or accept H⁺ (Brønsted–Lowry).",
+   "**pH** = −log[H⁺]. pH < 7 acidic, 7 neutral, > 7 basic. Each pH unit is a **10×** change.",
+   "Strong acids (HCl) ionize completely; weak acids (vinegar) partially. Indicators (litmus, phenolphthalein) show pH."
+  ],
+  "pontos": [
+   "Acids give H⁺; bases give OH⁻.",
+   "pH scale 0–14.",
+   "Each unit is 10×.",
+   "Strong vs. weak acids.",
+   "Indicators show pH."
+  ],
+  "prova": [
+   "How many times more acidic is pH 3 than pH 5? (100)",
+   "Calculate pH when [H⁺] = 10⁻⁴ M (4)."
+  ],
+  "questoes": [
+   "What is an acid according to Arrhenius?",
+   "What pH is neutral?",
+   "How much more acidic is pH 2 than pH 4?",
+   "What is the difference between strong and weak acids?"
+  ],
+  "respostas": [
+   "A substance that releases H⁺ in water.",
+   "7.",
+   "100 times.",
+   "Strong acids ionize completely; weak acids only partially."
+  ],
+  "video": "LS67vS10O5Y",
+  "video_titulo": "pH and pOH: Crash Course Chemistry #30"
+ },
+ {
+  "tema": "Neutralization and Titration",
+  "codigo": "HS-PS1-7",
+  "resumo": [
+   "**Neutralization**: acid + base → salt + water (HCl + NaOH → NaCl + H₂O).",
+   "**Titration** finds an unknown concentration: add base of known molarity until the indicator changes at the **equivalence point**.",
+   "**Buffers** resist pH changes; blood is buffered near pH 7.4. Antacids neutralize stomach acid."
+  ],
+  "pontos": [
+   "Acid + base → salt + water.",
+   "Titration finds concentration.",
+   "Equivalence point.",
+   "Buffers resist pH change.",
+   "Blood pH ≈ 7.4."
+  ],
+  "prova": [
+   "25 mL of HCl is neutralized by 50 mL of 0.1 M NaOH. Find [HCl] (0.2 M).",
+   "Explain how antacids work."
+  ],
+  "questoes": [
+   "What are the products of neutralization?",
+   "What is a titration?",
+   "What is a buffer?",
+   "What is the normal pH of blood?"
+  ],
+  "respostas": [
+   "A salt and water.",
+   "A method to find an unknown concentration by reacting with a known solution.",
+   "A solution that resists changes in pH.",
+   "About 7.4."
+  ],
+  "video": "8Fdt5WnYn1k",
+  "video_titulo": "Buffers, the Acid Rain Slayer: Crash Course Chemistry #31"
+ },
+ {
+  "tema": "Ocean Acidification",
+  "codigo": "HS-ESS3-6 · HS-PS1-6",
+  "resumo": [
+   "The ocean absorbs about a quarter of human CO₂ emissions. CO₂ + H₂O → H₂CO₃, which releases H⁺.",
+   "Ocean pH has dropped from about **8.2 to 8.1** since 1850: about **30% more acidic**.",
+   "Fewer carbonate ions make it harder for **corals, oysters and plankton** to build shells, threatening food webs and fisheries."
+  ],
+  "pontos": [
+   "Oceans absorb CO₂.",
+   "CO₂ forms carbonic acid.",
+   "pH fell from 8.2 to 8.1.",
+   "Shell builders suffer.",
+   "Coral reefs at risk."
+  ],
+  "prova": [
+   "HS-ESS3-6: use a model to show how CO₂ affects ocean chemistry.",
+   "Explain why a 0.1 pH drop is significant."
+  ],
+  "questoes": [
+   "How does CO₂ acidify the ocean?",
+   "How much has ocean pH changed?",
+   "Which organisms are most affected?",
+   "Why is a drop of 0.1 pH important?"
+  ],
+  "respostas": [
+   "It forms carbonic acid, which releases H⁺ ions.",
+   "From about 8.2 to 8.1.",
+   "Corals, oysters and shell-forming plankton.",
+   "pH is logarithmic: it means about 30% more H⁺."
+  ],
+  "video": "xuttOKcTPQs",
+  "video_titulo": "Ocean Acidification Demonstration | NOAA"
+ }
+]
