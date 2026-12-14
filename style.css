@@ -2182,3 +2182,5 @@ html[lang="ru"] body, html[lang="ru"] body *:not(.bio):not(.guara):not(.brand-ti
 /* níveis (versões em inglês e russo) */
 .level-title{font-size:24px;font-weight:900;margin:26px 0 12px;color:#3b1406}
 .level-title a{color:inherit}
+
+.page-title{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
