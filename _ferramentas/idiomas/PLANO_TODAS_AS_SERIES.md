@@ -38,3 +38,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 - 14/12: Chemistry (EN) completo (5 unidades, 30 aulas). Próximo: Physics (EN).
 - 14/12: Physics (EN) completo (5 unidades, 30 aulas). Próximo: Earth & Space Science (EN), depois RU 10–11 физика/химия.
 - 14/12: Earth & Space Science (EN) completo (4 unidades, 24 aulas). Inglês 100% completo. Próximo: RU 10–11 физика e химия.
+- 14/12: 10 класс completo (физика 16 + химия 12 aulas). Próximo: 11 класс физика e химия.
