@@ -33,3 +33,4 @@ RU (ФРП ООО/СОО, базовый уровень):
 - 12/12: 7 класс completo (физика 4 разделa + биология 3; 41 aulas).
 - 12/12: 8 класс completo (физика 2, химия 3, биология 4 разделa; 55 aulas). Основная школа RU completa (5–9). Próximo: HS — EN biology U5–9 / RU 10–11 биология; depois química, física, Earth & Space.
 - 14/12: Biology (EN) completo: U5–U9 (40 aulas). Vídeos verificados via oEmbed (navegador indisponível). Próximo: RU 10–11 биология.
+- 14/12: 10 класс биология completo (4 разделa, 25 aulas). Próximo: 11 класс биология.
