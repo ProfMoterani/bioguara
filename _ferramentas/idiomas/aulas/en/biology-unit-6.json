@@ -1,0 +1,274 @@
+[
+ {
+  "tema": "DNA Replication",
+  "codigo": "HS-LS1-4 · HS-LS3-1",
+  "resumo": [
+   "Before a cell divides, it copies its DNA: **replication**. The double helix unzips when **helicase** breaks the hydrogen bonds between bases.",
+   "**DNA polymerase** adds complementary nucleotides (A–T, C–G) to each old strand.",
+   "Replication is **semiconservative**: each new DNA molecule has one old and one new strand (Meselson–Stahl experiment, 1958). Proofreading keeps errors to about one in a billion bases."
+  ],
+  "pontos": [
+   "DNA is copied before division.",
+   "Helicase unzips the helix.",
+   "DNA polymerase adds nucleotides.",
+   "Base pairing: A–T, C–G.",
+   "Replication is semiconservative."
+  ],
+  "prova": [
+   "Complementary strand items: write the strand that pairs with ATGCCA (TACGGT).",
+   "Explain what 'semiconservative' means."
+  ],
+  "questoes": [
+   "When does DNA replication happen?",
+   "What does helicase do?",
+   "What does DNA polymerase do?",
+   "What does semiconservative mean?"
+  ],
+  "respostas": [
+   "Before cell division.",
+   "It unzips the DNA by breaking hydrogen bonds between bases.",
+   "It adds complementary nucleotides to the template strands.",
+   "Each new DNA molecule keeps one original strand."
+  ],
+  "video": "5qSrmeiWsuc",
+  "video_titulo": "DNA Replication: The Cell's Extreme Team Sport | Amoeba Sisters"
+ },
+ {
+  "tema": "Transcription",
+  "codigo": "HS-LS1-1",
+  "resumo": [
+   "**Transcription** copies a gene from DNA into **messenger RNA (mRNA)** in the nucleus.",
+   "**RNA polymerase** reads the template strand; RNA uses **uracil (U)** instead of thymine.",
+   "In eukaryotes, the mRNA is processed: **introns** are cut out and **exons** joined (**splicing**); a cap and a poly-A tail are added. The mRNA then leaves the nucleus."
+  ],
+  "pontos": [
+   "DNA → mRNA in the nucleus.",
+   "RNA polymerase builds mRNA.",
+   "RNA uses uracil instead of thymine.",
+   "Introns are removed by splicing.",
+   "mRNA travels to the cytoplasm."
+  ],
+  "prova": [
+   "Write the mRNA for DNA template TACGGA (AUGCCU).",
+   "Explain why splicing allows one gene to make several proteins."
+  ],
+  "questoes": [
+   "What is transcription?",
+   "Which enzyme performs transcription?",
+   "Which base replaces thymine in RNA?",
+   "What are introns?"
+  ],
+  "respostas": [
+   "Copying a gene from DNA into mRNA.",
+   "RNA polymerase.",
+   "Uracil.",
+   "Non-coding sections removed from mRNA during splicing."
+  ],
+  "video": "oefAI2x2CQM",
+  "video_titulo": "Protein Synthesis: Transcription and Translation | Amoeba Sisters"
+ },
+ {
+  "tema": "Translation and the Genetic Code",
+  "codigo": "HS-LS1-1",
+  "resumo": [
+   "**Translation** turns the mRNA sequence into a chain of amino acids on **ribosomes**.",
+   "The mRNA is read in **codons** (three bases). **tRNA** molecules bring amino acids; their **anticodons** pair with codons.",
+   "The genetic code is nearly **universal**. **AUG** is the start codon (methionine); UAA, UAG and UGA are **stop** codons. 64 codons code for 20 amino acids."
+  ],
+  "pontos": [
+   "Translation happens on ribosomes.",
+   "Codons are three bases.",
+   "tRNA brings amino acids.",
+   "AUG starts; three codons stop.",
+   "The code is nearly universal."
+  ],
+  "prova": [
+   "Codon chart items: translate AUG-UUU-GGC-UAA (Met–Phe–Gly–stop).",
+   "Explain why the universality of the code supports common ancestry."
+  ],
+  "questoes": [
+   "Where does translation happen?",
+   "What is a codon?",
+   "What does tRNA do?",
+   "What is the start codon?"
+  ],
+  "respostas": [
+   "On ribosomes.",
+   "A sequence of three mRNA bases coding for one amino acid.",
+   "It carries amino acids and matches codons with its anticodon.",
+   "AUG."
+  ],
+  "video": "6ulXau2HyHg",
+  "video_titulo": "Translation: Crash Course Biology #35"
+ },
+ {
+  "tema": "Gene Regulation",
+  "codigo": "HS-LS1-1 · HS-LS3-1",
+  "resumo": [
+   "Every cell in your body has the same DNA, but each type **expresses** different genes. **Gene regulation** controls which genes are turned on.",
+   "In bacteria, the **lac operon** switches on when lactose is present.",
+   "In eukaryotes, **transcription factors**, DNA packing and **epigenetic** marks (like methylation) control expression. Cell **differentiation** depends on gene regulation."
+  ],
+  "pontos": [
+   "Cells share DNA but express different genes.",
+   "Gene regulation turns genes on and off.",
+   "The lac operon responds to lactose.",
+   "Transcription factors control expression.",
+   "Epigenetics adds marks without changing DNA sequence."
+  ],
+  "prova": [
+   "Explain how a nerve cell and a muscle cell can be different with the same DNA.",
+   "Describe how the lac operon responds to lactose."
+  ],
+  "questoes": [
+   "Why do different cells look different if they have the same DNA?",
+   "What is the lac operon?",
+   "What are transcription factors?",
+   "What is epigenetics?"
+  ],
+  "respostas": [
+   "They express different genes.",
+   "A group of bacterial genes turned on when lactose is present.",
+   "Proteins that turn genes on or off.",
+   "Changes in gene expression without changes in the DNA sequence."
+  ],
+  "video": "h_1QLdtF8d0",
+  "video_titulo": "Gene Regulation and the Operon | Amoeba Sisters"
+ },
+ {
+  "tema": "Mutations at the Molecular Level",
+  "codigo": "HS-LS3-2",
+  "resumo": [
+   "**Point mutations** change one base: **substitutions** can be silent, **missense** (different amino acid, e.g., sickle cell) or **nonsense** (premature stop).",
+   "**Frameshift mutations** (insertions or deletions not in multiples of three) change every codon downstream.",
+   "Causes: copying errors and **mutagens** (UV light, X-rays, tobacco chemicals). Mutations create the genetic variation that evolution acts on."
+  ],
+  "pontos": [
+   "Substitutions change one base.",
+   "Missense changes an amino acid.",
+   "Nonsense creates a stop codon.",
+   "Frameshifts change the reading frame.",
+   "Mutagens increase mutation rates."
+  ],
+  "prova": [
+   "HS-LS3-2: argue that mutations caused by environmental factors create new genetic combinations.",
+   "Identify the type of mutation in a given sequence."
+  ],
+  "questoes": [
+   "What is a substitution mutation?",
+   "Why are frameshift mutations often severe?",
+   "Give two examples of mutagens.",
+   "What kind of mutation causes sickle cell disease?"
+  ],
+  "respostas": [
+   "A change of one base for another.",
+   "They change every codon after the mutation.",
+   "UV light and tobacco smoke chemicals.",
+   "A missense point mutation."
+  ],
+  "video": "vl6Vlf2thvI",
+  "video_titulo": "Mutations (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "Sex-Linked Inheritance",
+  "codigo": "HS-LS3-3",
+  "resumo": [
+   "Humans have 22 pairs of autosomes and one pair of **sex chromosomes**: XX (typically female) or XY (typically male).",
+   "Genes on the **X chromosome** are **X-linked**. Males have one X, so a single recessive allele is expressed.",
+   "Examples: **red-green color blindness** (about 8% of men, 0.5% of women) and **hemophilia A**. Carrier mothers pass the allele to half of their sons."
+  ],
+  "pontos": [
+   "Sex chromosomes: XX or XY.",
+   "X-linked genes are on X.",
+   "Males express a single recessive X allele.",
+   "Color blindness is X-linked.",
+   "Carrier mothers pass it to sons."
+  ],
+  "prova": [
+   "HS-LS3-3: Punnett square XᴮXᵇ × XᴮY: probability of an affected son (50% of sons).",
+   "Explain why X-linked disorders are more common in males."
+  ],
+  "questoes": [
+   "What are sex chromosomes?",
+   "Why are X-linked recessive traits more common in males?",
+   "Give an example of an X-linked disorder.",
+   "A carrier mother and a normal father: what is the chance a son is color-blind?"
+  ],
+  "respostas": [
+   "The chromosomes that determine sex (X and Y).",
+   "Males have only one X, so one recessive allele is expressed.",
+   "Color blindness or hemophilia.",
+   "50%."
+  ],
+  "video": "dN9SZHO6Wjg",
+  "video_titulo": "Punnett Squares and Sex-Linked Traits | Amoeba Sisters"
+ },
+ {
+  "tema": "Multiple Alleles and Blood Types",
+  "codigo": "HS-LS3-3",
+  "resumo": [
+   "Some genes have **multiple alleles**. ABO blood type has three: **Iᴬ, Iᴮ and i**.",
+   "Iᴬ and Iᴮ are **codominant**; i is recessive. Genotypes: A (IᴬIᴬ, Iᴬi), B (IᴮIᴮ, Iᴮi), AB (IᴬIᴮ), O (ii).",
+   "The **Rh factor** (+/−) is inherited separately. Type O− is the **universal donor** for red cells; AB+ is the universal recipient."
+  ],
+  "pontos": [
+   "ABO has three alleles.",
+   "Iᴬ and Iᴮ are codominant.",
+   "i is recessive.",
+   "O− is the universal donor.",
+   "AB+ is the universal recipient."
+  ],
+  "prova": [
+   "Cross Iᴬi × Iᴮi: list possible blood types (A, B, AB, O).",
+   "Explain why O− blood is valuable in emergencies."
+  ],
+  "questoes": [
+   "How many alleles does the ABO gene have?",
+   "What genotype gives type AB?",
+   "Can two parents with type A have a type O child?",
+   "Why is O− called the universal donor?"
+  ],
+  "respostas": [
+   "Three.",
+   "IᴬIᴮ.",
+   "Yes, if both are Iᴬi.",
+   "Its red cells have no A, B or Rh antigens to trigger a reaction."
+  ],
+  "video": "9O5JQqlngFY",
+  "video_titulo": "Multiple Alleles (ABO Blood Types) | Amoeba Sisters"
+ },
+ {
+  "tema": "Polygenic Traits and the Environment",
+  "codigo": "HS-LS3-3",
+  "resumo": [
+   "**Polygenic traits** are controlled by many genes: height, skin color, eye color. They show **continuous variation** and a **bell-shaped** distribution.",
+   "The **environment** also shapes phenotype: nutrition affects height; sunlight affects skin; hydrangea flower color depends on soil pH.",
+   "**Twin studies** help separate the effects of genes and environment."
+  ],
+  "pontos": [
+   "Many genes control polygenic traits.",
+   "Continuous variation.",
+   "Bell-shaped distribution.",
+   "Environment affects phenotype.",
+   "Twin studies compare genes and environment."
+  ],
+  "prova": [
+   "HS-LS3-3: apply statistics to explain the distribution of a trait in a population (graph of class heights).",
+   "Explain why identical twins can differ."
+  ],
+  "questoes": [
+   "What is a polygenic trait?",
+   "Give two examples of polygenic traits.",
+   "How can the environment affect phenotype?",
+   "Why are twin studies useful?"
+  ],
+  "respostas": [
+   "A trait controlled by several genes.",
+   "Height and skin color.",
+   "Nutrition can affect height; sunlight can affect skin color.",
+   "They help separate genetic from environmental effects."
+  ],
+  "video": "YJHGfbW55l0",
+  "video_titulo": "Incomplete Dominance, Codominance, Polygenic Traits | Amoeba Sisters"
+ }
+]

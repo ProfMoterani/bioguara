@@ -1,0 +1,308 @@
+[
+ {
+  "tema": "The Molecules of Life",
+  "codigo": "HS-LS1-6",
+  "resumo": [
+   "Living things are built from four kinds of **biomolecules**, mostly made of carbon, hydrogen, oxygen and nitrogen.",
+   "**Carbohydrates** (sugars, starch, cellulose) supply quick energy and structure. **Lipids** (fats, oils, phospholipids) store energy long term and build cell membranes.",
+   "**Proteins** are chains of **amino acids**; they act as enzymes, antibodies, transporters and structural parts. **Nucleic acids** (DNA, RNA) are chains of **nucleotides** that store and carry genetic information."
+  ],
+  "pontos": [
+   "Four biomolecules: carbohydrates, lipids, proteins, nucleic acids.",
+   "Carbohydrates give quick energy.",
+   "Lipids store energy and form membranes.",
+   "Proteins are made of amino acids.",
+   "Nucleic acids store genetic information."
+  ],
+  "prova": [
+   "Classification items: match each molecule to its monomer (glucose, amino acid, nucleotide, fatty acid).",
+   "HS-LS1-6: explain how carbon, hydrogen and oxygen from sugars recombine into other large molecules."
+  ],
+  "questoes": [
+   "What are the four main biomolecules?",
+   "What is the monomer of a protein?",
+   "Why are lipids important in cell membranes?",
+   "What is the function of nucleic acids?"
+  ],
+  "respostas": [
+   "Carbohydrates, lipids, proteins and nucleic acids.",
+   "The amino acid.",
+   "Phospholipids form the double layer of every cell membrane.",
+   "They store and transmit genetic information."
+  ],
+  "video": "1Dx7LDwINLU",
+  "video_titulo": "Biomolecules (Updated 2023) | Amoeba Sisters"
+ },
+ {
+  "tema": "Enzymes",
+  "codigo": "HS-LS1-6 · HS-LS1-3",
+  "resumo": [
+   "**Enzymes** are proteins that **speed up chemical reactions** by lowering the **activation energy**. They are not used up.",
+   "Each enzyme fits a specific **substrate** at its **active site**, like a lock and key (or an induced fit).",
+   "Enzymes work best at an **optimal temperature and pH**. Too much heat or the wrong pH **denatures** the enzyme: its shape changes and it stops working. Human enzymes work best near 37 °C."
+  ],
+  "pontos": [
+   "Enzymes speed up reactions.",
+   "They lower activation energy.",
+   "Substrate fits the active site.",
+   "Optimal temperature and pH.",
+   "Denaturing destroys the shape."
+  ],
+  "prova": [
+   "Graph items: read an enzyme activity vs. temperature curve and find the optimum.",
+   "Explain why a very high fever can be dangerous."
+  ],
+  "questoes": [
+   "What do enzymes do?",
+   "What is the active site?",
+   "What does it mean to denature an enzyme?",
+   "Why is a very high fever dangerous?"
+  ],
+  "respostas": [
+   "They speed up chemical reactions by lowering activation energy.",
+   "The region where the substrate binds.",
+   "To change its shape so it no longer works.",
+   "High temperatures can denature the body's enzymes."
+  ],
+  "video": "qgVFkRn8f10",
+  "video_titulo": "Enzymes (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "ATP: The Energy Currency of the Cell",
+  "codigo": "HS-LS1-7",
+  "resumo": [
+   "**ATP (adenosine triphosphate)** stores energy in the bonds between its three phosphate groups.",
+   "When the last phosphate breaks off, ATP becomes **ADP** and releases energy for muscle contraction, active transport and building molecules.",
+   "Cells recharge ADP back into ATP using energy from **cellular respiration**. A human cell recycles millions of ATP molecules every second."
+  ],
+  "pontos": [
+   "ATP stores usable energy.",
+   "Energy is in phosphate bonds.",
+   "ATP → ADP releases energy.",
+   "Respiration recharges ATP.",
+   "ATP is recycled constantly."
+  ],
+  "prova": [
+   "Model items: draw the ATP–ADP cycle and label where energy enters and leaves.",
+   "Give three cell activities that use ATP."
+  ],
+  "questoes": [
+   "What does ATP stand for?",
+   "Where is energy stored in ATP?",
+   "What happens when ATP becomes ADP?",
+   "Which process recharges ADP into ATP?"
+  ],
+  "respostas": [
+   "Adenosine triphosphate.",
+   "In the bonds between the phosphate groups.",
+   "A phosphate is removed and energy is released.",
+   "Cellular respiration."
+  ],
+  "video": "23ZzI6WZS28",
+  "video_titulo": "What is ATP? | Amoeba Sisters"
+ },
+ {
+  "tema": "Photosynthesis",
+  "codigo": "HS-LS1-5",
+  "resumo": [
+   "**Photosynthesis** turns light energy into chemical energy stored in glucose: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. It takes place in **chloroplasts**.",
+   "**Light-dependent reactions** (thylakoids): chlorophyll absorbs light, water is split, oxygen is released, ATP and NADPH are made.",
+   "The **Calvin cycle** (stroma) uses ATP and NADPH to fix CO₂ into sugar. Light intensity, CO₂ concentration and temperature limit the rate."
+  ],
+  "pontos": [
+   "Light energy becomes chemical energy.",
+   "It happens in chloroplasts.",
+   "Water is split; oxygen is released.",
+   "The Calvin cycle fixes CO₂.",
+   "Light, CO₂ and temperature limit the rate."
+  ],
+  "prova": [
+   "HS-LS1-5: use a model to show how photosynthesis transforms light energy into stored chemical energy.",
+   "Data: interpret a graph of oxygen bubbles vs. light intensity in Elodea."
+  ],
+  "questoes": [
+   "Write the overall equation for photosynthesis.",
+   "Where does the oxygen released by plants come from?",
+   "What happens in the Calvin cycle?",
+   "Name two factors that limit the rate of photosynthesis."
+  ],
+  "respostas": [
+   "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.",
+   "From splitting water molecules.",
+   "CO₂ is fixed into sugar using ATP and NADPH.",
+   "Light intensity and CO₂ concentration (also temperature)."
+  ],
+  "video": "CMiPYHNNg28",
+  "video_titulo": "Photosynthesis (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "Cellular Respiration",
+  "codigo": "HS-LS1-7",
+  "resumo": [
+   "**Cellular respiration** releases energy from glucose: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP.",
+   "Stages: **glycolysis** (cytoplasm, 2 ATP), the **Krebs cycle** (mitochondria, releases CO₂) and the **electron transport chain** (inner mitochondrial membrane, makes most ATP; oxygen is the final electron acceptor).",
+   "Aerobic respiration yields about **30–32 ATP** per glucose. Photosynthesis and respiration are complementary: the products of one are the reactants of the other."
+  ],
+  "pontos": [
+   "Respiration releases energy from glucose.",
+   "Glycolysis happens in the cytoplasm.",
+   "Krebs cycle and electron transport in mitochondria.",
+   "Oxygen is the final electron acceptor.",
+   "About 30–32 ATP per glucose."
+  ],
+  "prova": [
+   "HS-LS1-7: model how bonds are broken and formed so that energy is transferred to ATP.",
+   "Compare the equations of photosynthesis and respiration."
+  ],
+  "questoes": [
+   "Write the overall equation for cellular respiration.",
+   "Where does glycolysis take place?",
+   "What is the role of oxygen in respiration?",
+   "How are photosynthesis and respiration connected?"
+  ],
+  "respostas": [
+   "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + ATP.",
+   "In the cytoplasm.",
+   "It is the final electron acceptor in the electron transport chain.",
+   "The products of one are the reactants of the other."
+  ],
+  "video": "eJ9Zjc-jdys",
+  "video_titulo": "Cellular Respiration (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "Fermentation",
+  "codigo": "HS-LS2-3",
+  "resumo": [
+   "Without oxygen, cells use **anaerobic** pathways. Glycolysis continues, but only **2 ATP** are made per glucose.",
+   "**Lactic acid fermentation** happens in muscle cells during intense exercise and in bacteria that make yogurt.",
+   "**Alcoholic fermentation** by yeast produces ethanol and CO₂: it makes bread rise and is used to make biofuel."
+  ],
+  "pontos": [
+   "Anaerobic means without oxygen.",
+   "Fermentation makes only 2 ATP.",
+   "Lactic acid in muscles and yogurt.",
+   "Yeast makes ethanol and CO₂.",
+   "Bread rises because of CO₂."
+  ],
+  "prova": [
+   "HS-LS2-3: explain the cycling of matter and energy in aerobic and anaerobic conditions.",
+   "Design an experiment testing how sugar affects CO₂ production by yeast."
+  ],
+  "questoes": [
+   "When do cells use fermentation?",
+   "How much ATP does fermentation produce per glucose?",
+   "What does yeast produce in fermentation?",
+   "Why does bread dough rise?"
+  ],
+  "respostas": [
+   "When oxygen is not available.",
+   "2 ATP.",
+   "Ethanol and carbon dioxide.",
+   "CO₂ produced by yeast forms bubbles in the dough."
+  ],
+  "video": "YbdkbCU20_M",
+  "video_titulo": "Fermentation | Amoeba Sisters"
+ },
+ {
+  "tema": "Energy Flow in Ecosystems",
+  "codigo": "HS-LS2-4",
+  "resumo": [
+   "Energy enters ecosystems as sunlight captured by **producers** and flows to **consumers** and **decomposers** through **food chains and webs**.",
+   "Only about **10%** of energy passes to the next **trophic level**; the rest is lost mainly as heat. That is why food chains are short and **energy pyramids** narrow at the top.",
+   "Matter, unlike energy, is **recycled**: decomposers return nutrients to the soil."
+  ],
+  "pontos": [
+   "Energy comes from the Sun.",
+   "About 10% passes to each level.",
+   "Most energy is lost as heat.",
+   "Energy pyramids narrow at the top.",
+   "Matter is recycled; energy flows."
+  ],
+  "prova": [
+   "HS-LS2-4: use math to show energy loss between trophic levels (10,000 kJ → 1,000 → 100 → 10).",
+   "Explain why there are few top predators."
+  ],
+  "questoes": [
+   "What is a trophic level?",
+   "What percentage of energy passes to the next level?",
+   "Where does the rest of the energy go?",
+   "Why are there fewer top predators than herbivores?"
+  ],
+  "respostas": [
+   "A feeding level in a food chain.",
+   "About 10%.",
+   "Mostly lost as heat through metabolism.",
+   "Less energy is available at higher levels."
+  ],
+  "video": "IuQ2X5E50MY",
+  "video_titulo": "Energy Pyramids and the 10% Rule Explained"
+ },
+ {
+  "tema": "The Carbon Cycle",
+  "codigo": "HS-LS2-5",
+  "resumo": [
+   "Carbon cycles between the **atmosphere**, **organisms**, **oceans** and **rocks and fossil fuels**.",
+   "**Photosynthesis** removes CO₂ from the air; **respiration**, **decomposition** and **combustion** return it. Oceans absorb CO₂, which makes them more acidic.",
+   "Burning fossil fuels and deforestation have raised atmospheric CO₂ from about 280 ppm before 1800 to over **420 ppm** today, causing global warming."
+  ],
+  "pontos": [
+   "Carbon moves among air, life, oceans and rocks.",
+   "Photosynthesis removes CO₂.",
+   "Respiration and combustion release CO₂.",
+   "Oceans absorb CO₂ and acidify.",
+   "CO₂ is above 420 ppm."
+  ],
+  "prova": [
+   "HS-LS2-5: develop a model of the role of photosynthesis and respiration in the carbon cycle.",
+   "Interpret the Keeling Curve and explain its yearly zigzag."
+  ],
+  "questoes": [
+   "Which process removes CO₂ from the atmosphere?",
+   "Name three processes that release CO₂.",
+   "What happens when oceans absorb more CO₂?",
+   "How have humans changed the carbon cycle?"
+  ],
+  "respostas": [
+   "Photosynthesis.",
+   "Respiration, decomposition and combustion.",
+   "They become more acidic.",
+   "By burning fossil fuels and cutting forests, increasing atmospheric CO₂."
+  ],
+  "video": "aoU4UL8MjQQ",
+  "video_titulo": "The carbon cycle explained!"
+ },
+ {
+  "tema": "Population Growth and Carrying Capacity",
+  "codigo": "HS-LS2-1 · HS-LS2-2",
+  "resumo": [
+   "With unlimited resources, populations grow **exponentially** (J-curve).",
+   "Real environments have **limiting factors** (food, space, predators, disease), so growth slows and levels off at the **carrying capacity** (K): **logistic** growth (S-curve).",
+   "**Density-dependent** factors (disease, competition) increase with crowding; **density-independent** factors (fires, droughts) affect populations regardless of size."
+  ],
+  "pontos": [
+   "Exponential growth: J-curve.",
+   "Logistic growth: S-curve.",
+   "Carrying capacity is the maximum sustainable population.",
+   "Density-dependent factors grow with crowding.",
+   "Disasters are density-independent."
+  ],
+  "prova": [
+   "HS-LS2-1: use math to support explanations of factors that affect carrying capacity.",
+   "Read a population graph and identify K."
+  ],
+  "questoes": [
+   "What is carrying capacity?",
+   "What is the difference between exponential and logistic growth?",
+   "Give an example of a density-dependent factor.",
+   "Give an example of a density-independent factor."
+  ],
+  "respostas": [
+   "The largest population an environment can support over time.",
+   "Exponential growth is unlimited (J-curve); logistic growth levels off at K (S-curve).",
+   "Disease or competition for food.",
+   "A wildfire or drought."
+  ],
+  "video": "Jzsz3e5Z4kg",
+  "video_titulo": "Population Growth | Flippin' Science"
+ }
+]

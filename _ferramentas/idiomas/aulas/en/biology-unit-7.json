@@ -1,0 +1,274 @@
+[
+ {
+  "tema": "The Origin of Life",
+  "codigo": "HS-LS4-1 · HS-ESS1-6",
+  "resumo": [
+   "Earth formed about **4.6 billion years ago**; the oldest fossils (stromatolites) are about **3.5 billion years** old.",
+   "In 1953, the **Miller–Urey experiment** showed that amino acids can form from simple gases with electrical sparks, supporting chemical evolution.",
+   "The **RNA world** hypothesis suggests RNA was the first self-copying molecule. Hydrothermal vents are another possible site for life's origin."
+  ],
+  "pontos": [
+   "Earth is 4.6 billion years old.",
+   "First fossils: 3.5 billion years.",
+   "Miller–Urey made amino acids.",
+   "RNA world hypothesis.",
+   "Hydrothermal vents may have hosted early life."
+  ],
+  "prova": [
+   "Explain what the Miller–Urey experiment showed and its limits.",
+   "Order events on a geologic timeline."
+  ],
+  "questoes": [
+   "How old is Earth?",
+   "What did the Miller–Urey experiment show?",
+   "What is the RNA world hypothesis?",
+   "What are stromatolites?"
+  ],
+  "respostas": [
+   "About 4.6 billion years.",
+   "Amino acids can form from simple gases with energy.",
+   "The idea that RNA was the first self-replicating molecule.",
+   "Layered rocks built by ancient cyanobacteria, among the oldest fossils."
+  ],
+  "video": "QvTCV0Uk5yM",
+  "video_titulo": "Origins of Life: the Miller-Urey Experiment | Spectacular Science"
+ },
+ {
+  "tema": "Endosymbiosis and the First Eukaryotes",
+  "codigo": "HS-LS4-1",
+  "resumo": [
+   "Cyanobacteria released oxygen, causing the **Great Oxidation Event** about 2.4 billion years ago.",
+   "**Endosymbiotic theory** (Lynn Margulis): mitochondria and chloroplasts were once free-living bacteria engulfed by a larger cell.",
+   "Evidence: they have their **own circular DNA**, **double membranes**, bacteria-like **ribosomes**, and divide by fission."
+  ],
+  "pontos": [
+   "Cyanobacteria oxygenated the air.",
+   "Mitochondria and chloroplasts were bacteria.",
+   "They have their own DNA.",
+   "They have double membranes.",
+   "Lynn Margulis championed the theory."
+  ],
+  "prova": [
+   "HS-LS4-1: list evidence for endosymbiosis.",
+   "Explain why the oxygen revolution mattered for complex life."
+  ],
+  "questoes": [
+   "What was the Great Oxidation Event?",
+   "What does endosymbiotic theory say?",
+   "Give two pieces of evidence for it.",
+   "Who championed the theory?"
+  ],
+  "respostas": [
+   "The rise of oxygen in the atmosphere caused by cyanobacteria.",
+   "Mitochondria and chloroplasts came from bacteria engulfed by another cell.",
+   "They have their own circular DNA and double membranes.",
+   "Lynn Margulis."
+  ],
+  "video": "FGnS-Xk0ZqU",
+  "video_titulo": "Endosymbiotic Theory | Amoeba Sisters"
+ },
+ {
+  "tema": "Classification: Domains and Kingdoms",
+  "codigo": "HS-LS4-1",
+  "resumo": [
+   "**Taxonomy** names and groups organisms. Linnaeus created **binomial nomenclature**: genus + species (*Homo sapiens*).",
+   "Levels: domain, kingdom, phylum, class, order, family, genus, species.",
+   "Carl Woese used RNA sequences to define **three domains**: **Bacteria**, **Archaea** and **Eukarya**. Modern classification groups organisms by **evolutionary relationships** (phylogeny)."
+  ],
+  "pontos": [
+   "Binomial nomenclature.",
+   "Eight taxonomic levels.",
+   "Three domains.",
+   "Archaea are distinct from bacteria.",
+   "Classification reflects evolution."
+  ],
+  "prova": [
+   "Cladogram items: identify the most closely related species.",
+   "Order the taxonomic levels from broadest to most specific."
+  ],
+  "questoes": [
+   "What is binomial nomenclature?",
+   "Name the three domains.",
+   "Who proposed the three-domain system?",
+   "What does modern classification reflect?"
+  ],
+  "respostas": [
+   "A two-part scientific name: genus and species.",
+   "Bacteria, Archaea and Eukarya.",
+   "Carl Woese.",
+   "Evolutionary relationships."
+  ],
+  "video": "DVouQRAKxYo",
+  "video_titulo": "Classification | Amoeba Sisters"
+ },
+ {
+  "tema": "Viruses",
+  "codigo": "HS-LS1-1",
+  "resumo": [
+   "**Viruses** are tiny particles of **DNA or RNA** inside a **protein coat (capsid)**. They are not cells and reproduce only inside a **host cell**.",
+   "**Lytic cycle**: the virus takes over the cell, makes copies and bursts it. **Lysogenic cycle**: viral DNA hides in the host genome.",
+   "Viral diseases: flu, COVID-19, measles, HIV. **Vaccines** prevent them; antibiotics do **not** work against viruses."
+  ],
+  "pontos": [
+   "Viruses are not cells.",
+   "Genetic material in a capsid.",
+   "They need a host cell.",
+   "Lytic vs. lysogenic cycles.",
+   "Antibiotics don't kill viruses."
+  ],
+  "prova": [
+   "Argue whether viruses are alive.",
+   "Compare the lytic and lysogenic cycles."
+  ],
+  "questoes": [
+   "What are viruses made of?",
+   "Why are viruses not considered cells?",
+   "What happens in the lytic cycle?",
+   "Why don't antibiotics work against viruses?"
+  ],
+  "respostas": [
+   "Genetic material (DNA or RNA) in a protein coat.",
+   "They have no cytoplasm or metabolism and can't reproduce alone.",
+   "The virus replicates inside the cell and bursts it.",
+   "Antibiotics target bacterial structures that viruses don't have."
+  ],
+  "video": "8FqlTslU22s",
+  "video_titulo": "Viruses (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "Bacteria and Archaea",
+  "codigo": "HS-LS2-3",
+  "resumo": [
+   "**Prokaryotes** have no nucleus. Bacterial shapes: **cocci** (spheres), **bacilli** (rods), **spirilla** (spirals).",
+   "They reproduce by **binary fission** and exchange genes by **conjugation**, which spreads antibiotic resistance.",
+   "Roles: **decomposers**, **nitrogen fixers**, gut microbiome, food production. **Archaea** live in extreme places (hot springs, salt lakes) and in our guts."
+  ],
+  "pontos": [
+   "Prokaryotes lack a nucleus.",
+   "Cocci, bacilli, spirilla.",
+   "Binary fission.",
+   "Bacteria fix nitrogen and decompose.",
+   "Archaea love extremes."
+  ],
+  "prova": [
+   "Explain how bacteria can share antibiotic resistance genes.",
+   "Describe the role of nitrogen-fixing bacteria."
+  ],
+  "questoes": [
+   "Name three bacterial shapes.",
+   "How do bacteria reproduce?",
+   "What is the gut microbiome?",
+   "Where do archaea often live?"
+  ],
+  "respostas": [
+   "Cocci, bacilli and spirilla.",
+   "By binary fission.",
+   "The community of microbes living in our intestines.",
+   "In extreme environments like hot springs and salt lakes."
+  ],
+  "video": "ORB866QSGv8",
+  "video_titulo": "Bacteria (Updated) | Amoeba Sisters"
+ },
+ {
+  "tema": "Protists and Fungi",
+  "codigo": "HS-LS2-2",
+  "resumo": [
+   "**Protists** are a diverse group of mostly single-celled eukaryotes: animal-like (amoeba, *Plasmodium*), plant-like (algae, diatoms) and fungus-like (slime molds).",
+   "**Plasmodium**, spread by mosquitoes, causes **malaria**, which kills over 600,000 people a year.",
+   "**Fungi** are heterotrophs that absorb food; cell walls made of **chitin**. They include mushrooms, molds and yeasts. Fungi decompose matter, form **mycorrhizae** with roots, and give us penicillin."
+  ],
+  "pontos": [
+   "Protists are diverse eukaryotes.",
+   "Plasmodium causes malaria.",
+   "Diatoms produce much oxygen.",
+   "Fungi have chitin walls.",
+   "Mycorrhizae help plants."
+  ],
+  "prova": [
+   "Explain the malaria life cycle between humans and mosquitoes.",
+   "Describe two ecological roles of fungi."
+  ],
+  "questoes": [
+   "What are protists?",
+   "What causes malaria?",
+   "What are fungal cell walls made of?",
+   "What are mycorrhizae?"
+  ],
+  "respostas": [
+   "Eukaryotes that are not plants, animals or fungi.",
+   "The protist Plasmodium, spread by mosquitoes.",
+   "Chitin.",
+   "Partnerships between fungi and plant roots."
+  ],
+  "video": "zK7Ckmxxqds",
+  "video_titulo": "Protists and Fungi | Amoeba Sisters"
+ },
+ {
+  "tema": "Plant Diversity",
+  "codigo": "HS-LS1-2",
+  "resumo": [
+   "Plants evolved from green algae. Groups: **mosses** (no vascular tissue), **ferns** (vascular, spores), **gymnosperms** (naked seeds, cones) and **angiosperms** (flowers and fruit).",
+   "Key adaptations to land: **cuticle**, **stomata**, **vascular tissue** (xylem and phloem), **seeds** and **pollen**.",
+   "Angiosperms are the most diverse group (about 300,000 species) thanks to **flowers** that attract pollinators and **fruits** that spread seeds."
+  ],
+  "pontos": [
+   "Plants evolved from green algae.",
+   "Mosses lack vascular tissue.",
+   "Ferns reproduce by spores.",
+   "Gymnosperms have naked seeds.",
+   "Angiosperms have flowers and fruit."
+  ],
+  "prova": [
+   "Cladogram items: place mosses, ferns, conifers and flowering plants.",
+   "Explain how seeds helped plants colonize dry land."
+  ],
+  "questoes": [
+   "Which plants lack vascular tissue?",
+   "How do ferns reproduce?",
+   "What is the difference between gymnosperms and angiosperms?",
+   "Why are angiosperms so successful?"
+  ],
+  "respostas": [
+   "Mosses.",
+   "By spores.",
+   "Gymnosperms have naked seeds in cones; angiosperms have flowers and seeds inside fruit.",
+   "Flowers attract pollinators and fruits spread seeds."
+  ],
+  "video": "JvG3_r9vbrk",
+  "video_titulo": "Mosses, Ferns, and Gymnosperms"
+ },
+ {
+  "tema": "Animal Diversity",
+  "codigo": "HS-LS1-2 · HS-LS4-1",
+  "resumo": [
+   "Animals are multicellular heterotrophs. Body plans evolved from **asymmetry** (sponges) to **radial** (jellyfish) to **bilateral** symmetry.",
+   "Major invertebrates: sponges, cnidarians, flatworms, roundworms, annelids, **mollusks**, **arthropods** (the largest phylum), echinoderms.",
+   "**Chordates** have a notochord; vertebrates include fish, amphibians, reptiles, birds and mammals. Key innovations: jaws, lungs, the **amniotic egg**, and endothermy."
+  ],
+  "pontos": [
+   "Animals are multicellular heterotrophs.",
+   "Symmetry evolved from none to bilateral.",
+   "Arthropods are the largest phylum.",
+   "Chordates have a notochord.",
+   "The amniotic egg freed reptiles from water."
+  ],
+  "prova": [
+   "Cladogram items: identify where the amniotic egg evolved.",
+   "Compare radial and bilateral symmetry."
+  ],
+  "questoes": [
+   "What type of symmetry do jellyfish have?",
+   "Which phylum has the most species?",
+   "What do all chordates have?",
+   "Why was the amniotic egg important?"
+  ],
+  "respostas": [
+   "Radial.",
+   "Arthropods.",
+   "A notochord (at least as embryos).",
+   "It allowed reproduction on dry land."
+  ],
+  "video": "3y1dTsyfNQ4",
+  "video_titulo": "Animals: Tour of 9 Phyla | Amoeba Sisters"
+ }
+]

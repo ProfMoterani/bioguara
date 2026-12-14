@@ -1,0 +1,240 @@
+[
+ {
+  "tema": "PCR and Gel Electrophoresis",
+  "codigo": "HS-LS3-1 · HS-ETS1-3",
+  "resumo": [
+   "**PCR (polymerase chain reaction)** copies a DNA segment millions of times using heat cycles: denature (~95 °C), anneal primers (~55 °C), extend (~72 °C) with heat-stable Taq polymerase.",
+   "**Gel electrophoresis** separates DNA fragments by size: DNA is negative and moves toward the positive pole; small fragments travel farther.",
+   "Uses: COVID-19 tests, forensic **DNA fingerprinting**, paternity tests, disease diagnosis."
+  ],
+  "pontos": [
+   "PCR copies DNA.",
+   "Three steps: denature, anneal, extend.",
+   "Taq polymerase resists heat.",
+   "Gels separate DNA by size.",
+   "Used in forensics and diagnosis."
+  ],
+  "prova": [
+   "Gel items: match a crime-scene DNA band pattern to a suspect.",
+   "Calculate copies after 10 PCR cycles (2¹⁰ = 1,024)."
+  ],
+  "questoes": [
+   "What does PCR do?",
+   "What are the three steps of a PCR cycle?",
+   "Why does DNA move toward the positive pole?",
+   "Which fragments move farthest in a gel?"
+  ],
+  "respostas": [
+   "Makes millions of copies of a DNA segment.",
+   "Denaturation, annealing and extension.",
+   "DNA is negatively charged.",
+   "The smallest fragments."
+  ],
+  "video": "a5jmdh9AnS4",
+  "video_titulo": "PCR (Polymerase Chain Reaction) | Amoeba Sisters"
+ },
+ {
+  "tema": "CRISPR and Gene Editing",
+  "codigo": "HS-LS3-1 · HS-ETS1-1",
+  "resumo": [
+   "**CRISPR-Cas9** is a gene-editing tool adapted from a bacterial immune system. A **guide RNA** leads the **Cas9** enzyme to a precise DNA sequence, where it cuts.",
+   "The cell repairs the cut, which can **disable** a gene or **insert** a new sequence.",
+   "In 2023, the first CRISPR therapy (Casgevy) was approved to treat **sickle cell disease**. Editing **embryos** raises serious ethical concerns. Doudna and Charpentier won the 2020 Nobel Prize."
+  ],
+  "pontos": [
+   "CRISPR came from bacteria.",
+   "Guide RNA targets the sequence.",
+   "Cas9 cuts DNA.",
+   "First therapy for sickle cell (2023).",
+   "Embryo editing is controversial."
+  ],
+  "prova": [
+   "HS-ETS1-1: analyze a global challenge CRISPR could address, with constraints.",
+   "Debate: should human embryo editing be allowed?"
+  ],
+  "questoes": [
+   "What does Cas9 do?",
+   "What is the role of the guide RNA?",
+   "Name a disease treated with CRISPR.",
+   "Why is embryo editing controversial?"
+  ],
+  "respostas": [
+   "It cuts DNA at a specific site.",
+   "It leads Cas9 to the target sequence.",
+   "Sickle cell disease.",
+   "Changes would be inherited, and safety and consent are uncertain."
+  ],
+  "video": "jAhjPd4uNFY",
+  "video_titulo": "Genetic Engineering Will Change Everything Forever – CRISPR | Kurzgesagt"
+ },
+ {
+  "tema": "Stem Cells",
+  "codigo": "HS-LS1-4",
+  "resumo": [
+   "**Stem cells** are unspecialized cells that can divide and **differentiate** into specialized cells.",
+   "**Embryonic** stem cells are **pluripotent** (can become any cell). **Adult** stem cells (bone marrow) are more limited. **Induced pluripotent stem cells (iPSCs)** are adult cells reprogrammed (Yamanaka, Nobel 2012).",
+   "Uses: bone marrow transplants for leukemia, research on Parkinson's, diabetes and spinal injuries."
+  ],
+  "pontos": [
+   "Stem cells can differentiate.",
+   "Embryonic cells are pluripotent.",
+   "Adult stem cells are limited.",
+   "iPSCs are reprogrammed adult cells.",
+   "Bone marrow transplants use stem cells."
+  ],
+  "prova": [
+   "HS-LS1-4: explain the role of cell division and differentiation in producing complex organisms.",
+   "Compare embryonic, adult and induced stem cells."
+  ],
+  "questoes": [
+   "What are stem cells?",
+   "What does pluripotent mean?",
+   "What are iPSCs?",
+   "Give one medical use of stem cells."
+  ],
+  "respostas": [
+   "Unspecialized cells that can become specialized cells.",
+   "Able to become any cell type.",
+   "Adult cells reprogrammed to act like embryonic stem cells.",
+   "Bone marrow transplants to treat leukemia."
+  ],
+  "video": "wNe6RuK0FfA",
+  "video_titulo": "Specialized Cells: Significance and Examples | Amoeba Sisters"
+ },
+ {
+  "tema": "Antibiotic Resistance",
+  "codigo": "HS-LS4-4 · HS-LS4-5",
+  "resumo": [
+   "**Antibiotics** kill bacteria or stop their growth. Overuse and misuse select **resistant bacteria**: natural selection in action.",
+   "Resistance genes spread by reproduction and by **horizontal gene transfer**. **MRSA** and drug-resistant tuberculosis are serious threats.",
+   "Prevention: take antibiotics only when prescribed, finish the course as directed, don't use them for viruses, limit use in livestock, and wash hands."
+  ],
+  "pontos": [
+   "Antibiotics target bacteria.",
+   "Misuse selects resistant strains.",
+   "Genes spread between bacteria.",
+   "MRSA is a superbug.",
+   "Never use antibiotics for viruses."
+  ],
+  "prova": [
+   "HS-LS4-4: explain how natural selection leads to resistant populations, using a graph.",
+   "Propose policies to reduce resistance."
+  ],
+  "questoes": [
+   "What are antibiotics?",
+   "How does antibiotic resistance evolve?",
+   "What is MRSA?",
+   "Name two ways to reduce resistance."
+  ],
+  "respostas": [
+   "Medicines that kill bacteria or stop their growth.",
+   "Antibiotics kill susceptible bacteria, so resistant ones survive and reproduce.",
+   "A strain of Staphylococcus aureus resistant to many antibiotics.",
+   "Use antibiotics only when prescribed and avoid using them for viral infections."
+  ],
+  "video": "xZbcwi7SfZE",
+  "video_titulo": "The Antibiotic Apocalypse Explained | Kurzgesagt"
+ },
+ {
+  "tema": "Vaccine Technology",
+  "codigo": "HS-LS1-1 · HS-ETS1-3",
+  "resumo": [
+   "Types of vaccines: **inactivated** (polio shot), **live attenuated** (MMR), **subunit** (HPV), and **mRNA** (COVID-19).",
+   "**mRNA vaccines** give cells instructions to make a harmless viral protein (spike); the immune system learns to recognize it. The mRNA breaks down within days and never enters the nucleus.",
+   "Vaccines go through **clinical trials** (phases 1–3) and continued safety monitoring. Vaccines eradicated smallpox and nearly eliminated polio."
+  ],
+  "pontos": [
+   "Several types of vaccines.",
+   "mRNA vaccines teach cells to make a protein.",
+   "mRNA doesn't change DNA.",
+   "Clinical trials test safety and efficacy.",
+   "Smallpox was eradicated."
+  ],
+  "prova": [
+   "HS-ETS1-3: evaluate trade-offs of vaccine types (storage, speed of development, cost).",
+   "Explain why mRNA vaccines cannot alter DNA."
+  ],
+  "questoes": [
+   "Name three types of vaccines.",
+   "How do mRNA vaccines work?",
+   "Can mRNA vaccines change your DNA?",
+   "What disease was eradicated by vaccination?"
+  ],
+  "respostas": [
+   "Inactivated, live attenuated and mRNA (also subunit).",
+   "They instruct cells to make a viral protein that trains the immune system.",
+   "No; mRNA never enters the nucleus and breaks down quickly.",
+   "Smallpox."
+  ],
+  "video": "TbaCxIJ_VP4",
+  "video_titulo": "How mRNA vaccines work | Harvard University"
+ },
+ {
+  "tema": "Genomics and Bioinformatics",
+  "codigo": "HS-LS3-1 · HS-LS4-1",
+  "resumo": [
+   "The **Human Genome Project** (completed 2003) sequenced about 3 billion base pairs; humans have about **20,000 protein-coding genes**.",
+   "**Bioinformatics** uses computers to compare DNA sequences, find genes and build evolutionary trees.",
+   "Applications: **personalized medicine**, tracking virus variants, ancestry tests. Genetic **privacy** is an important concern (GINA law protects against genetic discrimination in health insurance and jobs)."
+  ],
+  "pontos": [
+   "Human genome: 3 billion base pairs.",
+   "About 20,000 genes.",
+   "Bioinformatics analyzes sequences.",
+   "Personalized medicine.",
+   "Genetic privacy matters."
+  ],
+  "prova": [
+   "Sequence comparison items: decide which species is most related based on DNA differences.",
+   "Discuss the privacy risks of ancestry tests."
+  ],
+  "questoes": [
+   "When was the Human Genome Project completed?",
+   "About how many genes do humans have?",
+   "What is bioinformatics?",
+   "What does the GINA law protect?"
+  ],
+  "respostas": [
+   "In 2003.",
+   "About 20,000 protein-coding genes.",
+   "Using computers to analyze biological data like DNA sequences.",
+   "People from genetic discrimination in health insurance and employment."
+  ],
+  "video": "RPZRlhxZhKo",
+  "video_titulo": "What is the Human Genome Project?"
+ },
+ {
+  "tema": "Biotechnology in Agriculture and Bioethics",
+  "codigo": "HS-LS4-6 · HS-ETS1-3",
+  "resumo": [
+   "Agricultural biotechnology includes **GMOs** like Bt corn (pest resistance) and **Golden Rice** (vitamin A), plus gene-edited crops resistant to drought and disease.",
+   "Benefits: higher yields and fewer pesticides. Concerns: gene flow to wild plants, resistant pests, corporate control of seeds, labeling.",
+   "**Bioethics** weighs benefits, risks and justice. In the US, the FDA, USDA and EPA regulate biotech products. Decisions should rely on evidence and public input."
+  ],
+  "pontos": [
+   "Bt corn resists insects.",
+   "Golden Rice provides vitamin A.",
+   "Biotech can raise yields.",
+   "Risks include resistant pests.",
+   "FDA, USDA and EPA regulate."
+  ],
+  "prova": [
+   "HS-LS4-6: create or revise a simulation of how a solution could reduce human impact on biodiversity.",
+   "Write an evidence-based argument for or against a GMO crop."
+  ],
+  "questoes": [
+   "What is Bt corn?",
+   "What problem does Golden Rice address?",
+   "Name one concern about GMOs.",
+   "Which US agencies regulate biotech products?"
+  ],
+  "respostas": [
+   "Corn engineered with a bacterial gene to resist insect pests.",
+   "Vitamin A deficiency.",
+   "Insects could evolve resistance (or gene flow to wild plants).",
+   "The FDA, USDA and EPA."
+  ],
+  "video": "CWNxy8z4aY0",
+  "video_titulo": "GMOs: How They Work and Why Farmers Adopted Them"
+ }
+]

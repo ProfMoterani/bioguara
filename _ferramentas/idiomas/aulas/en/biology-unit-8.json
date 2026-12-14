@@ -1,0 +1,274 @@
+[
+ {
+  "tema": "Levels of Organization and Homeostasis",
+  "codigo": "HS-LS1-2 · HS-LS1-3",
+  "resumo": [
+   "Multicellular organisms are organized as **cells → tissues → organs → organ systems → organism**.",
+   "**Homeostasis** is keeping internal conditions stable: body temperature (~37 °C), blood glucose, water balance, pH.",
+   "**Negative feedback** reverses a change (sweating when hot, shivering when cold). **Positive feedback** amplifies a change (contractions during childbirth, blood clotting)."
+  ],
+  "pontos": [
+   "Cells → tissues → organs → systems.",
+   "Homeostasis keeps conditions stable.",
+   "Negative feedback reverses change.",
+   "Positive feedback amplifies change.",
+   "Body temperature ~37 °C."
+  ],
+  "prova": [
+   "HS-LS1-3: plan an investigation showing feedback mechanisms (heart rate during exercise).",
+   "Identify feedback type in examples."
+  ],
+  "questoes": [
+   "What is homeostasis?",
+   "Give an example of negative feedback.",
+   "Give an example of positive feedback.",
+   "List the levels of organization."
+  ],
+  "respostas": [
+   "Keeping internal conditions stable.",
+   "Sweating to cool down when body temperature rises.",
+   "Contractions during childbirth.",
+   "Cells, tissues, organs, organ systems, organism."
+  ],
+  "video": "Iz0Q9nTZCw4",
+  "video_titulo": "Homeostasis and Negative/Positive Feedback | Amoeba Sisters"
+ },
+ {
+  "tema": "Digestion and Nutrition",
+  "codigo": "HS-LS1-2 · HS-LS1-7",
+  "resumo": [
+   "The **digestive system** breaks food into small molecules: mouth (amylase), stomach (acid, pepsin), **small intestine** (most digestion and absorption through villi), large intestine (water absorption, microbiome).",
+   "The **liver** makes bile to emulsify fats; the **pancreas** releases enzymes and insulin.",
+   "A balanced diet provides carbohydrates, proteins, fats, vitamins, minerals, fiber and water. MyPlate recommends half the plate as fruits and vegetables."
+  ],
+  "pontos": [
+   "Digestion breaks food into small molecules.",
+   "Small intestine absorbs nutrients.",
+   "Villi increase surface area.",
+   "Liver makes bile.",
+   "Half the plate: fruits and vegetables."
+  ],
+  "prova": [
+   "Trace a sandwich through the digestive system.",
+   "Explain why villi improve absorption."
+  ],
+  "questoes": [
+   "Where does most absorption happen?",
+   "What does bile do?",
+   "What does the pancreas produce?",
+   "Why is fiber important?"
+  ],
+  "respostas": [
+   "In the small intestine.",
+   "It breaks fats into small droplets (emulsifies).",
+   "Digestive enzymes and insulin.",
+   "It helps digestion and keeps the gut healthy."
+  ],
+  "video": "1UvuBYUbFk0",
+  "video_titulo": "Digestive System | Amoeba Sisters"
+ },
+ {
+  "tema": "Circulatory and Respiratory Systems",
+  "codigo": "HS-LS1-2",
+  "resumo": [
+   "The **heart** has four chambers and pumps blood through **double circulation**: pulmonary (to the lungs) and systemic (to the body).",
+   "**Arteries** carry blood away from the heart; **veins** return it; **capillaries** exchange materials. Red cells carry oxygen with **hemoglobin**.",
+   "In the lungs, gas exchange happens in **alveoli**: O₂ enters the blood and CO₂ leaves. The two systems work together to deliver oxygen for cellular respiration."
+  ],
+  "pontos": [
+   "Four-chamber heart.",
+   "Pulmonary and systemic circulation.",
+   "Arteries away, veins back.",
+   "Alveoli exchange gases.",
+   "Hemoglobin carries oxygen."
+  ],
+  "prova": [
+   "HS-LS1-2: model how the circulatory and respiratory systems interact.",
+   "Trace a red blood cell from the right atrium back to the right atrium."
+  ],
+  "questoes": [
+   "How many chambers does the human heart have?",
+   "What is the difference between arteries and veins?",
+   "Where does gas exchange happen in the lungs?",
+   "What carries oxygen in red blood cells?"
+  ],
+  "respostas": [
+   "Four.",
+   "Arteries carry blood away from the heart; veins carry it back.",
+   "In the alveoli.",
+   "Hemoglobin."
+  ],
+  "video": "_vZ0lefPg_0",
+  "video_titulo": "Circulatory System and Pathway of Blood | Amoeba Sisters"
+ },
+ {
+  "tema": "Nervous and Endocrine Systems",
+  "codigo": "HS-LS1-2 · HS-LS1-3",
+  "resumo": [
+   "The **nervous system** sends fast electrical signals through **neurons**. Neurons communicate at **synapses** using **neurotransmitters**.",
+   "The **central nervous system** (brain, spinal cord) processes information; the **peripheral** system connects it to the body. **Reflexes** bypass the brain for speed.",
+   "The **endocrine system** uses **hormones** carried by blood: insulin and glucagon control blood glucose; adrenaline prepares for 'fight or flight'."
+  ],
+  "pontos": [
+   "Neurons send electrical signals.",
+   "Synapses use neurotransmitters.",
+   "Brain and spinal cord form the CNS.",
+   "Hormones travel in the blood.",
+   "Insulin lowers blood sugar."
+  ],
+  "prova": [
+   "Model the feedback loop of insulin and glucagon.",
+   "Compare nervous and hormonal signaling (speed and duration)."
+  ],
+  "questoes": [
+   "What is a synapse?",
+   "What does the central nervous system include?",
+   "What does insulin do?",
+   "How is hormonal signaling different from nervous signaling?"
+  ],
+  "respostas": [
+   "The junction where neurons pass signals with neurotransmitters.",
+   "The brain and spinal cord.",
+   "It lowers blood glucose by helping cells absorb sugar.",
+   "Hormones are slower and longer-lasting; nerve signals are fast and brief."
+  ],
+  "video": "emvHaBiRY8Q",
+  "video_titulo": "Endocrine System | Amoeba Sisters"
+ },
+ {
+  "tema": "The Immune System",
+  "codigo": "HS-LS1-2",
+  "resumo": [
+   "**Innate immunity** is the first defense: skin, mucus, stomach acid, inflammation, fever and phagocytes.",
+   "**Adaptive immunity** targets specific **antigens**: **B cells** make **antibodies**; **T cells** kill infected cells. **Memory cells** respond faster the next time.",
+   "**Vaccines** train the immune system safely, creating memory. High vaccination rates give **herd immunity** that protects people who can't be vaccinated."
+  ],
+  "pontos": [
+   "Innate defenses act first.",
+   "B cells make antibodies.",
+   "T cells kill infected cells.",
+   "Memory cells give lasting immunity.",
+   "Vaccines create herd immunity."
+  ],
+  "prova": [
+   "Graph items: compare primary and secondary antibody responses.",
+   "Explain how herd immunity protects babies."
+  ],
+  "questoes": [
+   "Name two innate defenses.",
+   "What do B cells produce?",
+   "How do vaccines work?",
+   "What is herd immunity?"
+  ],
+  "respostas": [
+   "Skin and stomach acid (also mucus, fever).",
+   "Antibodies.",
+   "They expose the immune system to a harmless antigen so it forms memory cells.",
+   "Protection of a community when most people are immune."
+  ],
+  "video": "fSEFXl2XQpc",
+  "video_titulo": "Immune System | Amoeba Sisters"
+ },
+ {
+  "tema": "Excretion and Water Balance",
+  "codigo": "HS-LS1-3",
+  "resumo": [
+   "The **kidneys** filter about 180 liters of blood plasma a day through millions of **nephrons**, producing about 1.5 liters of urine.",
+   "They remove **urea** (from protein breakdown) and regulate water, salts and pH.",
+   "**ADH** (antidiuretic hormone) increases water reabsorption when you are dehydrated: an example of negative feedback."
+  ],
+  "pontos": [
+   "Kidneys filter blood.",
+   "Nephrons are filtering units.",
+   "Urea is removed in urine.",
+   "Kidneys regulate water and salts.",
+   "ADH conserves water."
+  ],
+  "prova": [
+   "HS-LS1-3: explain how ADH maintains water balance.",
+   "Interpret urine test data (glucose in urine can indicate diabetes)."
+  ],
+  "questoes": [
+   "What is a nephron?",
+   "What waste do kidneys remove?",
+   "What does ADH do?",
+   "Why might glucose in urine be a warning sign?"
+  ],
+  "respostas": [
+   "The filtering unit of the kidney.",
+   "Urea (and excess salts and water).",
+   "It increases water reabsorption in the kidneys.",
+   "It can indicate diabetes."
+  ],
+  "video": "FN3MFhYPWWo",
+  "video_titulo": "How do your kidneys work? | TED-Ed"
+ },
+ {
+  "tema": "Reproductive Health",
+  "codigo": "HS-LS1-4 · Health",
+  "resumo": [
+   "The **reproductive system** produces gametes and hormones: **testosterone** in males, **estrogen** and **progesterone** in females.",
+   "The **menstrual cycle** (about 28 days) prepares the uterus for pregnancy; ovulation is around day 14.",
+   "Health: **STIs** (HPV, chlamydia, HIV) can be prevented with condoms and the **HPV vaccine**; regular check-ups help. Consent and respect are essential in relationships."
+  ],
+  "pontos": [
+   "Gonads make gametes and hormones.",
+   "Menstrual cycle ≈ 28 days.",
+   "Ovulation around day 14.",
+   "Condoms prevent STIs.",
+   "HPV vaccine prevents cancers."
+  ],
+  "prova": [
+   "Graph items: read hormone levels across the menstrual cycle.",
+   "Explain how the HPV vaccine prevents cervical cancer."
+  ],
+  "questoes": [
+   "What hormones do the ovaries produce?",
+   "What happens at ovulation?",
+   "How can STIs be prevented?",
+   "Why is the HPV vaccine recommended?"
+  ],
+  "respostas": [
+   "Estrogen and progesterone.",
+   "An egg is released from the ovary.",
+   "By using condoms and getting vaccinated and tested.",
+   "It prevents infections that can cause several cancers."
+  ],
+  "video": "h36poEtEbi4",
+  "video_titulo": "Menstrual Cycle Walkthrough | Amoeba Sisters"
+ },
+ {
+  "tema": "Lifestyle and Chronic Disease",
+  "codigo": "HS-LS1-3 · Health",
+  "resumo": [
+   "**Chronic diseases** such as heart disease, type 2 diabetes and many cancers are the leading causes of death in the US.",
+   "Risk factors: smoking and vaping, poor diet, physical inactivity, alcohol and obesity. Genes also play a role.",
+   "Prevention: at least **60 minutes of activity daily** for teens, a balanced diet, 8–10 hours of sleep, no tobacco, and regular check-ups."
+  ],
+  "pontos": [
+   "Chronic diseases are leading causes of death.",
+   "Smoking and inactivity are risk factors.",
+   "Genes add risk.",
+   "Teens need 60 minutes of activity daily.",
+   "Sleep 8–10 hours."
+  ],
+  "prova": [
+   "Analyze data linking physical activity and diabetes risk.",
+   "Design a health campaign for your school."
+  ],
+  "questoes": [
+   "What are chronic diseases?",
+   "Name three risk factors for heart disease.",
+   "How much physical activity do teens need?",
+   "How can type 2 diabetes be prevented?"
+  ],
+  "respostas": [
+   "Long-lasting diseases like heart disease, diabetes and cancer.",
+   "Smoking, poor diet and physical inactivity.",
+   "At least 60 minutes a day.",
+   "With a healthy diet, regular exercise and a healthy weight."
+  ],
+  "video": "dmfXGyXqKcM",
+  "video_titulo": "Changing Lifestyles to Prevent Type 2 Diabetes | CDC"
+ }
+]

@@ -385,7 +385,8 @@
      "arquivo": "biology-unit-5.html",
      "titulo": "Unit 5 · Matter & Energy in Organisms and Ecosystems",
      "codigos": "LS1.C · LS2.B · HS-LS1-5 · HS-LS1-7 · HS-LS2-3 · HS-LS2-4 · HS-LS2-5",
-     "descricao": "Food webs and energy flow, ecological succession, photosynthesis, cellular respiration and the carbon and nitrogen cycles."
+     "descricao": "Food webs and energy flow, ecological succession, photosynthesis, cellular respiration and the carbon and nitrogen cycles.",
+     "aulas": "biology-unit-5.json"
     },
     {
      "ordem": 6,
@@ -395,7 +396,8 @@
      "arquivo": "biology-unit-6.html",
      "titulo": "Unit 6 · Molecular Genetics & Advanced Inheritance",
      "codigos": "LS1.A · LS3.A · LS3.B · HS-LS1-1 · HS-LS3-1 · HS-LS3-2 · HS-LS3-3",
-     "descricao": "DNA and RNA, protein synthesis, gene editing and gene therapy, sex-linked traits, chromosomal changes, population genetics and epigenetics."
+     "descricao": "DNA and RNA, protein synthesis, gene editing and gene therapy, sex-linked traits, chromosomal changes, population genetics and epigenetics.",
+     "aulas": "biology-unit-6.json"
     },
     {
      "ordem": 7,
@@ -405,7 +407,8 @@
      "arquivo": "biology-unit-7.html",
      "titulo": "Unit 7 · Origin and Diversity of Life",
      "codigos": "LS4.A · LS4.B · HS-LS4-1 · HS-LS4-2",
-     "descricao": "Origin of life, classification, viruses, bacteria, fungi, plants, animals and human evolution."
+     "descricao": "Origin of life, classification, viruses, bacteria, fungi, plants, animals and human evolution.",
+     "aulas": "biology-unit-7.json"
     },
     {
      "ordem": 8,
@@ -415,7 +418,8 @@
      "arquivo": "biology-unit-8.html",
      "titulo": "Unit 8 · Body Systems, Homeostasis & Health",
      "codigos": "LS1.A · HS-LS1-2 · HS-LS1-3",
-     "descricao": "Tissues and organ systems, homeostasis, immunity and vaccines, infectious disease, adolescent health and the effects of pollution on the body."
+     "descricao": "Tissues and organ systems, homeostasis, immunity and vaccines, infectious disease, adolescent health and the effects of pollution on the body.",
+     "aulas": "biology-unit-8.json"
     },
     {
      "ordem": 9,
@@ -425,7 +429,8 @@
      "arquivo": "biology-unit-9.html",
      "titulo": "Unit 9 · Biology, Technology & Society",
      "codigos": "ETS1.B · HS-ETS1-3 · HS-LS3-1",
-     "descricao": "Biotechnology, stem cells, bioethics, bioinformatics and AI, and how to read a scientific study."
+     "descricao": "Biotechnology, stem cells, bioethics, bioinformatics and AI, and how to read a scientific study.",
+     "aulas": "biology-unit-9.json"
     }
    ],
    "equivalente": {
