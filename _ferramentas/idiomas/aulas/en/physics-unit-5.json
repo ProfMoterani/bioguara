@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Wave Properties",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "Waves transfer energy without transferring matter. **Transverse** waves (light, waves on a string) and **longitudinal** waves (sound).",
+   "**Wave speed**: v = fλ. Frequency in hertz; wavelength in meters.",
+   "**Amplitude** relates to energy. Waves **reflect**, **refract**, **diffract** and **interfere** (constructive and destructive)."
+  ],
+  "pontos": [
+   "Waves carry energy.",
+   "Transverse vs. longitudinal.",
+   "v = fλ.",
+   "Amplitude relates to energy.",
+   "Interference can add or cancel."
+  ],
+  "prova": [
+   "HS-PS4-1: use math to relate frequency, wavelength and speed.",
+   "A wave has f = 5 Hz and λ = 2 m. Speed? (10 m/s)"
+  ],
+  "questoes": [
+   "What do waves transfer?",
+   "What is the difference between transverse and longitudinal waves?",
+   "Write the wave speed equation.",
+   "What is destructive interference?"
+  ],
+  "respostas": [
+   "Energy.",
+   "Transverse vibrate perpendicular to motion; longitudinal vibrate parallel.",
+   "v = fλ.",
+   "When waves combine to reduce amplitude."
+  ],
+  "video": "TfYCnOvNnFU",
+  "video_titulo": "Traveling Waves: Crash Course Physics #17"
+ },
+ {
+  "tema": "Sound",
+  "codigo": "HS-PS4-1",
+  "resumo": [
+   "Sound is a **longitudinal mechanical wave** that needs a medium; it travels about **343 m/s** in air.",
+   "**Pitch** depends on frequency (humans hear ~20–20,000 Hz); **loudness** depends on amplitude (decibels).",
+   "The **Doppler effect**: a source moving toward you sounds higher; moving away, lower. **Resonance** and standing waves make musical notes."
+  ],
+  "pontos": [
+   "Sound needs a medium.",
+   "343 m/s in air.",
+   "Pitch = frequency.",
+   "Doppler effect.",
+   "Resonance in instruments."
+  ],
+  "prova": [
+   "Explain why an ambulance siren changes pitch as it passes.",
+   "Find wavelength of a 343 Hz sound in air (1 m)."
+  ],
+  "questoes": [
+   "Why can't sound travel in space?",
+   "What determines pitch?",
+   "What is the Doppler effect?",
+   "What range of frequencies can humans hear?"
+  ],
+  "respostas": [
+   "There is no medium for the vibrations.",
+   "Frequency.",
+   "The change in observed frequency due to relative motion.",
+   "About 20 to 20,000 Hz."
+  ],
+  "video": "qV4lR9EWGlY",
+  "video_titulo": "Sound: Crash Course Physics #18"
+ },
+ {
+  "tema": "The Electromagnetic Spectrum",
+  "codigo": "HS-PS4-3 · HS-PS4-4",
+  "resumo": [
+   "EM waves travel at **c = 3 × 10⁸ m/s** in vacuum: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays.",
+   "Higher frequency means **more energy** per photon. UV, X-rays and gamma rays are **ionizing** and can damage DNA.",
+   "Uses: radio and Wi-Fi communication, microwave cooking, medical imaging; HS-PS4-4 asks you to evaluate health claims about radiation."
+  ],
+  "pontos": [
+   "EM waves travel at c.",
+   "Seven regions of the spectrum.",
+   "Higher frequency, higher energy.",
+   "Ionizing radiation damages DNA.",
+   "Many technologies use EM waves."
+  ],
+  "prova": [
+   "HS-PS4-4: evaluate the validity of claims about health effects of different frequencies (cell phones vs. UV).",
+   "Order EM waves by frequency."
+  ],
+  "questoes": [
+   "How fast do EM waves travel in vacuum?",
+   "Which EM waves have the most energy?",
+   "Why is UV light harmful?",
+   "Give two uses of EM waves."
+  ],
+  "respostas": [
+   "About 3 × 10⁸ m/s.",
+   "Gamma rays.",
+   "It is ionizing and can damage DNA, causing sunburn and cancer.",
+   "Radio communication and X-ray imaging."
+  ],
+  "video": "jjy-eqWM38g",
+  "video_titulo": "Light: Crash Course Astronomy #24"
+ },
+ {
+  "tema": "Light: Reflection, Refraction and Lenses",
+  "codigo": "HS-PS4-3",
+  "resumo": [
+   "**Reflection**: angle of incidence = angle of reflection. **Refraction**: light bends when speed changes (Snell's law n₁ sin θ₁ = n₂ sin θ₂).",
+   "**Total internal reflection** keeps light inside **optical fibers**.",
+   "**Lenses** focus light: converging lenses (magnifiers, cameras, eyes) and diverging lenses (correct nearsightedness)."
+  ],
+  "pontos": [
+   "Angle in = angle out.",
+   "Refraction bends light.",
+   "Snell's law.",
+   "Fiber optics use total internal reflection.",
+   "Lenses correct vision."
+  ],
+  "prova": [
+   "Explain why a straw looks bent in water.",
+   "How do optical fibers carry internet signals?"
+  ],
+  "questoes": [
+   "State the law of reflection.",
+   "What causes refraction?",
+   "What is total internal reflection?",
+   "Which lens corrects nearsightedness?"
+  ],
+  "respostas": [
+   "The angle of incidence equals the angle of reflection.",
+   "A change in light's speed between materials.",
+   "Complete reflection of light inside a denser medium at large angles.",
+   "A diverging (concave) lens."
+  ],
+  "video": "Oh4m8Ees-3Q",
+  "video_titulo": "Geometric Optics: Crash Course Physics #38"
+ },
+ {
+  "tema": "Wave–Particle Duality and Digital Information",
+  "codigo": "HS-PS4-2 · HS-PS4-3 · HS-PS4-5",
+  "resumo": [
+   "Light behaves as a **wave** (interference, double-slit) and as **particles** called **photons** (photoelectric effect, Einstein 1905). E = hf.",
+   "**Digital** signals store and transmit information as 0s and 1s, which resist noise and can be copied perfectly (HS-PS4-2).",
+   "Technologies: solar cells, lasers, fiber optics, medical imaging and Wi-Fi all use wave and photon behavior (HS-PS4-5)."
+  ],
+  "pontos": [
+   "Light is wave and particle.",
+   "Photoelectric effect.",
+   "E = hf.",
+   "Digital signals resist noise.",
+   "Lasers and fiber optics."
+  ],
+  "prova": [
+   "HS-PS4-3: evaluate evidence for wave and particle models of light.",
+   "HS-PS4-2: argue advantages of digital transmission."
+  ],
+  "questoes": [
+   "What evidence shows light is a wave?",
+   "What is the photoelectric effect?",
+   "Why are digital signals reliable?",
+   "Name a technology using photons."
+  ],
+  "respostas": [
+   "Interference patterns in the double-slit experiment.",
+   "Light ejects electrons from a metal, showing photons.",
+   "They use 0s and 1s, which resist noise and copy perfectly.",
+   "Solar cells (or lasers)."
+  ],
+  "video": "7kb1VT0J3DE",
+  "video_titulo": "Quantum Mechanics, Part 1: Crash Course Physics #43"
+ },
+ {
+  "tema": "Modern Physics: Atoms, Relativity and the Universe",
+  "codigo": "HS-PS1-8 · HS-ESS1-2",
+  "resumo": [
+   "**Special relativity** (Einstein, 1905): the speed of light is constant; time dilates at high speeds; **E = mc²**.",
+   "**Nuclear physics**: fission and fusion release energy from mass differences; stars fuse hydrogen into helium.",
+   "The **Big Bang** theory: the universe began ~13.8 billion years ago and is expanding (redshift, cosmic microwave background)."
+  ],
+  "pontos": [
+   "Speed of light is constant.",
+   "Time dilation.",
+   "E = mc².",
+   "Stars run on fusion.",
+   "The universe is expanding."
+  ],
+  "prova": [
+   "HS-ESS1-2: construct an explanation of the Big Bang using redshift and CMB evidence.",
+   "Explain how E = mc² relates to nuclear energy."
+  ],
+  "questoes": [
+   "What does E = mc² mean?",
+   "What is time dilation?",
+   "What powers stars?",
+   "Name two pieces of evidence for the Big Bang."
+  ],
+  "respostas": [
+   "Mass and energy are equivalent; a little mass equals a lot of energy.",
+   "Time passing more slowly for objects moving near light speed.",
+   "Nuclear fusion.",
+   "Redshift of galaxies and the cosmic microwave background."
+  ],
+  "video": "VYxYuaDvdM0",
+  "video_titulo": "Astrophysics and Cosmology: Crash Course Physics #46"
+ }
+]

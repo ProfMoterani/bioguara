@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Electric Charge and Electric Fields",
+  "codigo": "HS-PS2-4 · HS-PS3-5",
+  "resumo": [
+   "Charge is measured in **coulombs (C)**; an electron has −1.6 × 10⁻¹⁹ C. Charge is **conserved** and quantized.",
+   "Objects charge by **friction**, **conduction** and **induction**.",
+   "An **electric field** E = F/q points away from positive and toward negative charges; field lines show direction and strength."
+  ],
+  "pontos": [
+   "Charge in coulombs.",
+   "Charge is conserved.",
+   "Friction, conduction, induction.",
+   "E = F/q.",
+   "Field lines leave positive charges."
+  ],
+  "prova": [
+   "Draw field lines between a positive and a negative charge.",
+   "Explain how a charged balloon attracts neutral paper (induction)."
+  ],
+  "questoes": [
+   "What is the unit of charge?",
+   "Name three ways to charge an object.",
+   "What is an electric field?",
+   "Which way do field lines point near a positive charge?"
+  ],
+  "respostas": [
+   "The coulomb.",
+   "Friction, conduction and induction.",
+   "A region where a charge feels a force.",
+   "Away from the charge."
+  ],
+  "video": "mdulzEfQXDE",
+  "video_titulo": "Electric Fields: Crash Course Physics #26"
+ },
+ {
+  "tema": "Voltage, Current and Resistance",
+  "codigo": "HS-PS3-1",
+  "resumo": [
+   "**Voltage** (V) is electric potential energy per charge; **current** (A) is charge flow per second; **resistance** (Ω) opposes current.",
+   "**Ohm's law**: V = IR.",
+   "Resistance depends on material, length, cross-section and temperature: R = ρL/A."
+  ],
+  "pontos": [
+   "Voltage pushes charge.",
+   "Current is charge flow.",
+   "Resistance opposes flow.",
+   "V = IR.",
+   "R = ρL/A."
+  ],
+  "prova": [
+   "A 12 V battery drives current through 4 Ω. Current? (3 A)",
+   "How does doubling wire length change resistance? (doubles)"
+  ],
+  "questoes": [
+   "What is voltage?",
+   "State Ohm's law.",
+   "What factors affect resistance?",
+   "Find the resistance if 6 V gives 2 A."
+  ],
+  "respostas": [
+   "Electric potential energy per unit charge.",
+   "V = IR.",
+   "Material, length, thickness and temperature.",
+   "3 Ω."
+  ],
+  "video": "HXOok3mfMLM",
+  "video_titulo": "Electric Current: Crash Course Physics #28"
+ },
+ {
+  "tema": "Circuits and Electric Power",
+  "codigo": "HS-PS3-3",
+  "resumo": [
+   "**Series**: R = R₁ + R₂; same current. **Parallel**: 1/R = 1/R₁ + 1/R₂; same voltage.",
+   "**Power** P = IV = I²R. Energy = Pt (kWh on electric bills).",
+   "Safety: fuses, circuit breakers and GFCIs protect against overloads and shocks."
+  ],
+  "pontos": [
+   "Series resistances add.",
+   "Parallel lowers total resistance.",
+   "P = IV.",
+   "Energy in kWh.",
+   "Breakers protect circuits."
+  ],
+  "prova": [
+   "HS-PS3-3: design a device that converts energy (simple circuit with motor or LED).",
+   "Find total resistance of 6 Ω and 3 Ω in parallel (2 Ω)."
+  ],
+  "questoes": [
+   "How do resistances combine in series?",
+   "What is the same in a parallel circuit?",
+   "Write the formula for electric power.",
+   "A 1,500 W heater runs 2 h. Energy used? (3 kWh)"
+  ],
+  "respostas": [
+   "They add.",
+   "Voltage.",
+   "P = IV.",
+   "3 kWh."
+  ],
+  "video": "Hd9FrO_dZPs",
+  "video_titulo": "Intro to DC Circuits"
+ },
+ {
+  "tema": "Magnetism and Electromagnets",
+  "codigo": "HS-PS2-5",
+  "resumo": [
+   "Magnets have north and south poles; like poles repel. Magnetic fields come from **moving charges**.",
+   "**Oersted** (1820): a current-carrying wire creates a magnetic field. Coils with iron cores make **electromagnets**.",
+   "A magnetic field exerts force on a current: the basis of **electric motors**."
+  ],
+  "pontos": [
+   "Moving charges make magnetic fields.",
+   "Oersted's discovery.",
+   "Electromagnets use coils and iron.",
+   "Force on a current in a field.",
+   "Motors use magnetic force."
+  ],
+  "prova": [
+   "HS-PS2-5: plan an investigation showing that current produces a magnetic field.",
+   "Explain how a motor turns."
+  ],
+  "questoes": [
+   "What creates magnetic fields?",
+   "What did Oersted discover?",
+   "How can you make an electromagnet stronger?",
+   "How does an electric motor work?"
+  ],
+  "respostas": [
+   "Moving electric charges.",
+   "That electric current creates a magnetic field.",
+   "Increase current, add turns or use an iron core.",
+   "Magnetic forces on current-carrying coils make them rotate."
+  ],
+  "video": "s94suB5uLWw",
+  "video_titulo": "Magnetism: Crash Course Physics #32"
+ },
+ {
+  "tema": "Electromagnetic Induction and Generators",
+  "codigo": "HS-PS2-5 · HS-PS3-3",
+  "resumo": [
+   "**Faraday** (1831): a **changing magnetic field** induces a current in a coil.",
+   "**Generators** turn mechanical energy into electrical energy; most power plants spin turbines this way.",
+   "**Transformers** change AC voltage; high voltage transmission reduces energy loss."
+  ],
+  "pontos": [
+   "Changing fields induce current.",
+   "Faraday's law.",
+   "Generators: motion → electricity.",
+   "Transformers change voltage.",
+   "High voltage reduces loss."
+  ],
+  "prova": [
+   "HS-PS2-5: show that a changing magnetic field produces current (magnet and coil).",
+   "Explain why transmission lines use high voltage."
+  ],
+  "questoes": [
+   "What did Faraday discover?",
+   "What does a generator do?",
+   "What does a transformer do?",
+   "Why is electricity transmitted at high voltage?"
+  ],
+  "respostas": [
+   "A changing magnetic field induces an electric current.",
+   "Converts mechanical energy into electrical energy.",
+   "Changes the voltage of alternating current.",
+   "It reduces energy lost as heat in wires."
+  ],
+  "video": "zRmfNvTzIhk",
+  "video_titulo": "What is Faraday's Law of Induction? | PhysicsHigh"
+ },
+ {
+  "tema": "Energy Resources and the Grid",
+  "codigo": "HS-ESS3-2 · HS-PS3-3",
+  "resumo": [
+   "Electricity comes from fossil fuels, nuclear, hydro, wind and solar. Most methods spin a **generator**; solar panels use the **photovoltaic effect**.",
+   "Each source has trade-offs in cost, emissions, reliability and land use.",
+   "Modern grids add **batteries** and smart controls to balance variable renewables."
+  ],
+  "pontos": [
+   "Most plants spin generators.",
+   "Solar uses photovoltaics.",
+   "Trade-offs among sources.",
+   "Batteries store energy.",
+   "Smart grids balance supply."
+  ],
+  "prova": [
+   "HS-ESS3-2: evaluate competing design solutions for energy resources by cost-benefit ratios.",
+   "Compare a coal plant and a wind farm."
+  ],
+  "questoes": [
+   "How do most power plants generate electricity?",
+   "How do solar panels differ?",
+   "Why are batteries important for renewables?",
+   "Name one trade-off of nuclear power."
+  ],
+  "respostas": [
+   "By spinning turbines connected to generators.",
+   "They convert light directly into electricity.",
+   "Wind and sun vary, so energy must be stored.",
+   "No CO₂ emissions, but radioactive waste and high cost."
+  ],
+  "video": "v1BMWczn7JM",
+  "video_titulo": "How Does the Power Grid Work? | Practical Engineering"
+ }
+]

@@ -547,7 +547,8 @@
      "arquivo": "physics-unit-1.html",
      "titulo": "Unit 1 · Kinematics",
      "codigos": "PS2.A · HS-PS2-1",
-     "descricao": "Vectors, displacement, velocity, acceleration, motion graphs, free fall and projectile motion."
+     "descricao": "Vectors, displacement, velocity, acceleration, motion graphs, free fall and projectile motion.",
+     "aulas": "physics-unit-1.json"
     },
     {
      "ordem": 2,
@@ -557,7 +558,8 @@
      "arquivo": "physics-unit-2.html",
      "titulo": "Unit 2 · Forces & Newton's Laws",
      "codigos": "PS2.A · PS2.B · HS-PS2-1 · HS-PS2-4",
-     "descricao": "Newton's laws, friction, inclined planes, circular motion and universal gravitation."
+     "descricao": "Newton's laws, friction, inclined planes, circular motion and universal gravitation.",
+     "aulas": "physics-unit-2.json"
     },
     {
      "ordem": 3,
@@ -567,7 +569,8 @@
      "arquivo": "physics-unit-3.html",
      "titulo": "Unit 3 · Energy & Momentum",
      "codigos": "PS3.A · PS3.B · PS2.A · HS-PS3-1 · HS-PS3-2 · HS-PS2-2 · HS-PS2-3",
-     "descricao": "Work, kinetic and potential energy, power, conservation of energy, momentum, impulse and collisions."
+     "descricao": "Work, kinetic and potential energy, power, conservation of energy, momentum, impulse and collisions.",
+     "aulas": "physics-unit-3.json"
     },
     {
      "ordem": 4,
@@ -577,7 +580,8 @@
      "arquivo": "physics-unit-4.html",
      "titulo": "Unit 4 · Electricity & Magnetism",
      "codigos": "PS2.B · PS3.A · HS-PS2-4 · HS-PS2-5 · HS-PS3-3 · HS-PS3-5",
-     "descricao": "Charge, Coulomb's law, electric fields, circuits and Ohm's law, magnetic fields, induction and generators."
+     "descricao": "Charge, Coulomb's law, electric fields, circuits and Ohm's law, magnetic fields, induction and generators.",
+     "aulas": "physics-unit-4.json"
     },
     {
      "ordem": 5,
@@ -587,7 +591,8 @@
      "arquivo": "physics-unit-5.html",
      "titulo": "Unit 5 · Waves, Light & Modern Physics",
      "codigos": "PS4.A · PS4.B · PS1.C · HS-PS4-1 · HS-PS4-3 · HS-PS4-5 · HS-PS1-8",
-     "descricao": "Wave behavior, sound, optics, the photoelectric effect, atomic spectra, relativity and nuclear energy."
+     "descricao": "Wave behavior, sound, optics, the photoelectric effect, atomic spectra, relativity and nuclear energy.",
+     "aulas": "physics-unit-5.json"
     }
    ],
    "equivalente": {

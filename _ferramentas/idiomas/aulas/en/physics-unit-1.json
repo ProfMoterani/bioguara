@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Measurement, Units and Scientific Notation",
+  "codigo": "HS-PS2-1 · Science practices",
+  "resumo": [
+   "Physics uses **SI units**: meter (m), kilogram (kg), second (s). Derived units combine them (m/s, N = kg·m/s²).",
+   "**Scientific notation** writes very large or small numbers: 299,792,458 m/s ≈ 3.00 × 10⁸ m/s.",
+   "**Significant figures** show precision; **dimensional analysis** checks equations and converts units (72 km/h = 20 m/s)."
+  ],
+  "pontos": [
+   "SI base units: m, kg, s.",
+   "Derived units combine base units.",
+   "Scientific notation.",
+   "Significant figures show precision.",
+   "Dimensional analysis checks equations."
+  ],
+  "prova": [
+   "Convert 90 km/h to m/s (25 m/s).",
+   "Write 0.00052 in scientific notation (5.2 × 10⁻⁴)."
+  ],
+  "questoes": [
+   "What are the SI units of length, mass and time?",
+   "Write 4,500,000 in scientific notation.",
+   "Convert 36 km/h to m/s.",
+   "Why are significant figures important?"
+  ],
+  "respostas": [
+   "Meter, kilogram and second.",
+   "4.5 × 10⁶.",
+   "10 m/s.",
+   "They show how precise a measurement is."
+  ],
+  "video": "BgxSvhQvK-g",
+  "video_titulo": "Significant Figures and Scientific Notation | Chad's Prep"
+ },
+ {
+  "tema": "Position, Displacement and Velocity",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Distance** is how far you travel (scalar); **displacement** is the change in position with direction (vector).",
+   "**Speed** = distance / time; **velocity** = displacement / time and includes direction.",
+   "On a **position–time graph**, the slope is velocity: steeper means faster; a flat line means at rest."
+  ],
+  "pontos": [
+   "Distance is scalar; displacement is vector.",
+   "Velocity has direction.",
+   "v = Δx / Δt.",
+   "Slope of x–t graph = velocity.",
+   "Flat line means at rest."
+  ],
+  "prova": [
+   "A runner goes 400 m around a track back to start: distance 400 m, displacement 0.",
+   "Find velocity from the slope of a position–time graph."
+  ],
+  "questoes": [
+   "What is the difference between distance and displacement?",
+   "How is velocity different from speed?",
+   "What does the slope of a position–time graph show?",
+   "What does a horizontal line on a position–time graph mean?"
+  ],
+  "respostas": [
+   "Distance is the path length; displacement is the change in position with direction.",
+   "Velocity includes direction.",
+   "Velocity.",
+   "The object is at rest."
+  ],
+  "video": "ZM8ECpBuQYE",
+  "video_titulo": "Motion in a Straight Line: Crash Course Physics #1"
+ },
+ {
+  "tema": "Acceleration",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Acceleration** is the rate of change of velocity: a = Δv / Δt (m/s²).",
+   "Speeding up, slowing down or changing direction are all accelerations.",
+   "On a **velocity–time graph**, the slope is acceleration and the **area under the curve** is displacement."
+  ],
+  "pontos": [
+   "a = Δv / Δt.",
+   "Units: m/s².",
+   "Changing direction is accelerating.",
+   "Slope of v–t = acceleration.",
+   "Area under v–t = displacement."
+  ],
+  "prova": [
+   "A car goes from 0 to 30 m/s in 6 s. Find a (5 m/s²).",
+   "Find displacement from the area under a v–t graph."
+  ],
+  "questoes": [
+   "What is acceleration?",
+   "What are the units of acceleration?",
+   "Can an object accelerate at constant speed?",
+   "What does the area under a velocity–time graph represent?"
+  ],
+  "respostas": [
+   "The rate of change of velocity.",
+   "m/s².",
+   "Yes, by changing direction.",
+   "Displacement."
+  ],
+  "video": "2usVJlpm73I",
+  "video_titulo": "How To Find the Acceleration From a Velocity-Time Graph"
+ },
+ {
+  "tema": "Kinematic Equations and Free Fall",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "For constant acceleration: **v = v₀ + at**, **Δx = v₀t + ½at²**, **v² = v₀² + 2aΔx**.",
+   "In **free fall**, objects accelerate downward at **g ≈ 9.8 m/s²**, regardless of mass (ignoring air resistance) — Galileo's insight.",
+   "Example: a stone dropped for 3 s falls ½(9.8)(3²) ≈ 44 m and reaches 29.4 m/s."
+  ],
+  "pontos": [
+   "Three kinematic equations.",
+   "g ≈ 9.8 m/s².",
+   "All objects fall at the same rate in vacuum.",
+   "Galileo studied free fall.",
+   "Choose the equation by known variables."
+  ],
+  "prova": [
+   "A ball is dropped from 20 m. How long to hit the ground? (≈ 2.0 s)",
+   "Why do a hammer and feather fall together on the Moon?"
+  ],
+  "questoes": [
+   "What is the acceleration due to gravity on Earth?",
+   "Write the equation for velocity with constant acceleration.",
+   "How far does an object fall from rest in 2 s?",
+   "Why do heavy and light objects fall at the same rate in a vacuum?"
+  ],
+  "respostas": [
+   "About 9.8 m/s².",
+   "v = v₀ + at.",
+   "About 19.6 m.",
+   "Gravity gives all objects the same acceleration without air resistance."
+  ],
+  "video": "E43-CfukEgs",
+  "video_titulo": "Brian Cox visits the world's biggest vacuum | BBC"
+ },
+ {
+  "tema": "Vectors",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Vectors** have magnitude and direction (velocity, force); **scalars** have only magnitude (mass, time).",
+   "Vectors add **tip to tail**. Perpendicular vectors combine with the Pythagorean theorem.",
+   "Any vector can be split into **components**: x = A cos θ, y = A sin θ."
+  ],
+  "pontos": [
+   "Vectors have direction.",
+   "Scalars don't.",
+   "Add tip to tail.",
+   "Pythagorean theorem for perpendicular vectors.",
+   "Resolve into components."
+  ],
+  "prova": [
+   "A boat moves 3 m/s east in a 4 m/s north current. Resultant? (5 m/s)",
+   "Find the components of a 10 m/s velocity at 30°."
+  ],
+  "questoes": [
+   "What is the difference between a vector and a scalar?",
+   "How do you add vectors graphically?",
+   "Find the resultant of 6 N east and 8 N north.",
+   "What are vector components?"
+  ],
+  "respostas": [
+   "A vector has magnitude and direction; a scalar has only magnitude.",
+   "Tip to tail.",
+   "10 N.",
+   "The perpendicular parts (x and y) of a vector."
+  ],
+  "video": "w3BhzYI6zXU",
+  "video_titulo": "Vectors and 2D Motion: Crash Course Physics #4"
+ },
+ {
+  "tema": "Projectile Motion",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "A **projectile** moves horizontally at **constant velocity** while falling vertically with **constant acceleration** g.",
+   "Horizontal and vertical motions are **independent**: a bullet fired horizontally and one dropped hit the ground at the same time.",
+   "Range is maximum at a **45°** launch angle (without air resistance)."
+  ],
+  "pontos": [
+   "Horizontal velocity is constant.",
+   "Vertical acceleration is g.",
+   "Motions are independent.",
+   "Dropped and fired objects land together.",
+   "45° gives maximum range."
+  ],
+  "prova": [
+   "A ball rolls off a 1.25 m table at 2 m/s. How far does it land? (time 0.5 s → 1 m)",
+   "Explain why launch angle affects range."
+  ],
+  "questoes": [
+   "What is constant in the horizontal direction?",
+   "Why do a dropped ball and a thrown ball land together?",
+   "What angle gives maximum range?",
+   "What shape is a projectile's path?"
+  ],
+  "respostas": [
+   "Horizontal velocity.",
+   "Vertical motion is independent of horizontal motion.",
+   "45°.",
+   "A parabola."
+  ],
+  "video": "gciFuZIUPh0",
+  "video_titulo": "Projectile Motion: A Conceptual Overview"
+ }
+]

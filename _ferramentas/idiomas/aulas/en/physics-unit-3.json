@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Work and Power",
+  "codigo": "HS-PS3-1",
+  "resumo": [
+   "**Work** W = Fd cos θ: a force does work when it moves an object along its direction. Unit: joule (J).",
+   "Carrying a box horizontally at constant speed does no work on it against gravity.",
+   "**Power** P = W/t (watts): how fast work is done. 1 horsepower ≈ 746 W."
+  ],
+  "pontos": [
+   "W = Fd cos θ.",
+   "Joule is the unit.",
+   "No displacement, no work.",
+   "P = W/t.",
+   "Watt is the unit of power."
+  ],
+  "prova": [
+   "A 50 N force pushes a box 4 m. Work? (200 J)",
+   "A motor does 6,000 J in 30 s. Power? (200 W)"
+  ],
+  "questoes": [
+   "When is work done?",
+   "Write the formula for work.",
+   "What is power?",
+   "Does holding a heavy box still do work?"
+  ],
+  "respostas": [
+   "When a force moves an object in the direction of the force.",
+   "W = Fd cos θ.",
+   "The rate of doing work: P = W/t.",
+   "No, there is no displacement."
+  ],
+  "video": "w4QFJb9a8vo",
+  "video_titulo": "Work, Energy, and Power: Crash Course Physics #9"
+ },
+ {
+  "tema": "Kinetic and Potential Energy",
+  "codigo": "HS-PS3-1 · HS-PS3-2",
+  "resumo": [
+   "**Kinetic energy** KE = ½mv². Doubling speed quadruples KE.",
+   "**Gravitational potential energy** PE = mgh; **elastic** PE = ½kx².",
+   "The **work–energy theorem**: net work equals the change in kinetic energy."
+  ],
+  "pontos": [
+   "KE = ½mv².",
+   "PE = mgh.",
+   "Elastic PE = ½kx².",
+   "Work–energy theorem.",
+   "Speed matters most for KE."
+  ],
+  "prova": [
+   "HS-PS3-2: model energy as motion of particles and relative positions.",
+   "Find KE of a 2 kg ball at 3 m/s (9 J)."
+  ],
+  "questoes": [
+   "Write the formula for kinetic energy.",
+   "What happens to KE if speed doubles?",
+   "Find PE of a 5 kg object 10 m high.",
+   "State the work–energy theorem."
+  ],
+  "respostas": [
+   "KE = ½mv².",
+   "It becomes four times larger.",
+   "490 J (≈ 500 J with g = 10).",
+   "Net work equals the change in kinetic energy."
+  ],
+  "video": "IidxzZ5bUSA",
+  "video_titulo": "Energy & Work Done | Cognito"
+ },
+ {
+  "tema": "Conservation of Energy",
+  "codigo": "HS-PS3-1",
+  "resumo": [
+   "In a closed system, total energy is **conserved**: it transforms but is not created or destroyed.",
+   "Without friction, mechanical energy is constant: mgh = ½mv² gives v = √(2gh).",
+   "Friction converts mechanical energy into **thermal energy**; efficiency = useful output / input."
+  ],
+  "pontos": [
+   "Energy is conserved.",
+   "PE turns into KE.",
+   "v = √(2gh).",
+   "Friction makes thermal energy.",
+   "Efficiency < 100%."
+  ],
+  "prova": [
+   "HS-PS3-1: create a computational model of energy changes in a roller coaster.",
+   "Find speed at the bottom of a 20 m drop (20 m/s)."
+  ],
+  "questoes": [
+   "State the law of conservation of energy.",
+   "What speed does an object reach after falling 5 m?",
+   "Where does 'lost' mechanical energy go?",
+   "What is efficiency?"
+  ],
+  "respostas": [
+   "Energy cannot be created or destroyed, only transformed.",
+   "About 10 m/s.",
+   "It becomes thermal energy (and sound).",
+   "The ratio of useful energy output to energy input."
+  ],
+  "video": "-dpBVtAbKJU",
+  "video_titulo": "Kinetic and potential energy in a roller coaster"
+ },
+ {
+  "tema": "Momentum and Impulse",
+  "codigo": "HS-PS2-2 · HS-PS2-3",
+  "resumo": [
+   "**Momentum** p = mv (kg·m/s) is a vector.",
+   "**Impulse** J = FΔt = Δp. Increasing collision time reduces force.",
+   "Airbags, helmets and crumple zones increase Δt to lower forces (HS-PS2-3 design)."
+  ],
+  "pontos": [
+   "p = mv.",
+   "J = FΔt = Δp.",
+   "Longer time, smaller force.",
+   "Airbags increase stopping time.",
+   "Momentum is a vector."
+  ],
+  "prova": [
+   "HS-PS2-3: design and evaluate a device that minimizes collision force (egg drop).",
+   "Find momentum of a 70 kg runner at 8 m/s (560 kg·m/s)."
+  ],
+  "questoes": [
+   "What is momentum?",
+   "What is impulse?",
+   "How do airbags reduce injuries?",
+   "Find the momentum of a 0.15 kg ball at 40 m/s."
+  ],
+  "respostas": [
+   "Mass times velocity.",
+   "Force times time, equal to the change in momentum.",
+   "They increase stopping time, reducing force.",
+   "6 kg·m/s."
+  ],
+  "video": "BCucOBH4ijE",
+  "video_titulo": "Crash Test Dummies: Impulse and Momentum Change"
+ },
+ {
+  "tema": "Conservation of Momentum and Collisions",
+  "codigo": "HS-PS2-2",
+  "resumo": [
+   "In an isolated system, total momentum before = total momentum after.",
+   "**Elastic** collisions conserve kinetic energy (billiard balls approximately); **inelastic** collisions don't; **perfectly inelastic** objects stick together.",
+   "Recoil: a gun recoils backward as the bullet moves forward; a rocket pushes exhaust backward."
+  ],
+  "pontos": [
+   "Momentum is conserved.",
+   "Elastic: KE conserved.",
+   "Inelastic: KE lost.",
+   "Perfectly inelastic: objects stick.",
+   "Recoil follows conservation."
+  ],
+  "prova": [
+   "HS-PS2-2: use math to show momentum is conserved.",
+   "A 2 kg cart at 3 m/s hits and sticks to a 1 kg cart at rest. Final speed? (2 m/s)"
+  ],
+  "questoes": [
+   "State the law of conservation of momentum.",
+   "What is an elastic collision?",
+   "What happens in a perfectly inelastic collision?",
+   "Why does a gun recoil?"
+  ],
+  "respostas": [
+   "Total momentum stays constant in an isolated system.",
+   "A collision where kinetic energy is conserved.",
+   "The objects stick together.",
+   "The bullet's forward momentum is balanced by the gun's backward momentum."
+  ],
+  "video": "Y-QOfc2XqOk",
+  "video_titulo": "Collisions: Crash Course Physics #10"
+ },
+ {
+  "tema": "Thermal Energy and Heat Transfer",
+  "codigo": "HS-PS3-4",
+  "resumo": [
+   "**Temperature** measures average kinetic energy of particles; **heat** is energy transferred because of temperature difference.",
+   "Transfer by **conduction**, **convection** and **radiation**. Heat flows from hot to cold until **thermal equilibrium**.",
+   "Q = mcΔT. The **second law of thermodynamics**: heat flows spontaneously from hot to cold and entropy increases."
+  ],
+  "pontos": [
+   "Temperature ≠ heat.",
+   "Conduction, convection, radiation.",
+   "Thermal equilibrium.",
+   "Q = mcΔT.",
+   "Second law: hot to cold."
+  ],
+  "prova": [
+   "HS-PS3-4: plan an investigation of thermal equilibrium when mixing water.",
+   "Explain why a metal spoon feels colder than a wooden one."
+  ],
+  "questoes": [
+   "What is the difference between heat and temperature?",
+   "Name three ways heat is transferred.",
+   "What is thermal equilibrium?",
+   "Why does metal feel colder than wood at the same temperature?"
+  ],
+  "respostas": [
+   "Temperature is average kinetic energy; heat is energy transferred.",
+   "Conduction, convection and radiation.",
+   "The state when objects reach the same temperature.",
+   "Metal conducts heat away from your hand faster."
+  ],
+  "video": "xoAvOVz3lp8",
+  "video_titulo": "Heat Transfer: Conduction, Convection & Radiation"
+ }
+]

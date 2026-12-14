@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Newton's First and Second Laws",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**First law (inertia)**: an object keeps its velocity unless a **net force** acts on it.",
+   "**Second law**: **F_net = ma**. Force in newtons (N = kg·m/s²).",
+   "**Free-body diagrams** show all forces on an object; add them as vectors to find the net force."
+  ],
+  "pontos": [
+   "Inertia resists changes in motion.",
+   "F_net = ma.",
+   "1 N = 1 kg·m/s².",
+   "Free-body diagrams.",
+   "Net force determines acceleration."
+  ],
+  "prova": [
+   "HS-PS2-1: analyze data to support F = ma (cart with different masses).",
+   "A 1,000 kg car accelerates at 3 m/s². Net force? (3,000 N)"
+  ],
+  "questoes": [
+   "State Newton's first law.",
+   "Write Newton's second law.",
+   "What is a free-body diagram?",
+   "Find the acceleration of a 2 kg object pushed by 10 N."
+  ],
+  "respostas": [
+   "Objects keep their velocity unless a net force acts.",
+   "F_net = ma.",
+   "A drawing of all forces acting on an object.",
+   "5 m/s²."
+  ],
+  "video": "kKKM8Y-u7ds",
+  "video_titulo": "Newton's Laws: Crash Course Physics #5"
+ },
+ {
+  "tema": "Newton's Third Law",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "For every action force there is an **equal and opposite** reaction force on the other object.",
+   "Action–reaction pairs act on **different objects**, so they don't cancel.",
+   "Examples: rockets push gas down and gas pushes them up; you push the ground back to walk forward."
+  ],
+  "pontos": [
+   "Forces come in pairs.",
+   "Equal magnitude, opposite direction.",
+   "They act on different objects.",
+   "Rockets use the third law.",
+   "Walking uses friction pairs."
+  ],
+  "prova": [
+   "Identify action–reaction pairs for a book on a table.",
+   "Explain why a horse can pull a cart despite equal forces."
+  ],
+  "questoes": [
+   "State Newton's third law.",
+   "Why don't action–reaction forces cancel?",
+   "How does a rocket move in space?",
+   "When you jump, what pushes you up?"
+  ],
+  "respostas": [
+   "Every force has an equal and opposite reaction force.",
+   "They act on different objects.",
+   "It pushes exhaust gases backward, and the gases push it forward.",
+   "The ground's reaction force."
+  ],
+  "video": "JGO_zDWmkvk",
+  "video_titulo": "Newton's 3 Laws, with a bicycle | TED-Ed"
+ },
+ {
+  "tema": "Weight, Normal Force and Friction",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "**Weight** W = mg is the gravitational force. The **normal force** is the push of a surface, perpendicular to it.",
+   "**Friction** opposes motion: **static** friction (μₛ) keeps objects at rest; **kinetic** friction (μₖ) acts on sliding objects. f = μN.",
+   "Static friction is usually larger than kinetic: it's harder to start pushing a box than to keep it moving."
+  ],
+  "pontos": [
+   "W = mg.",
+   "Normal force is perpendicular.",
+   "f = μN.",
+   "Static > kinetic friction.",
+   "Friction opposes motion."
+  ],
+  "prova": [
+   "A 10 kg box (μₖ = 0.3) slides on the floor. Friction force? (≈ 29 N)",
+   "Draw a free-body diagram of a box being pushed."
+  ],
+  "questoes": [
+   "What is weight?",
+   "What is the normal force?",
+   "How do you calculate friction?",
+   "Why is it harder to start moving a box than to keep it moving?"
+  ],
+  "respostas": [
+   "The gravitational force on an object: W = mg.",
+   "The perpendicular force a surface exerts on an object.",
+   "f = μN.",
+   "Static friction is greater than kinetic friction."
+  ],
+  "video": "fo_pmp5rtzo",
+  "video_titulo": "Friction: Crash Course Physics #6"
+ },
+ {
+  "tema": "Circular Motion",
+  "codigo": "HS-PS2-1",
+  "resumo": [
+   "An object moving in a circle at constant speed **accelerates toward the center**: a_c = v²/r.",
+   "The net force toward the center is the **centripetal force**: F_c = mv²/r. It can be tension, friction or gravity.",
+   "There is no outward 'centrifugal force' acting on you: you feel pushed out because of **inertia**."
+  ],
+  "pontos": [
+   "Circular motion is accelerated.",
+   "a_c = v²/r.",
+   "Centripetal force points inward.",
+   "Tension, friction or gravity provide it.",
+   "Centrifugal feeling is inertia."
+  ],
+  "prova": [
+   "A 1,000 kg car turns on a 50 m radius at 10 m/s. Needed force? (2,000 N)",
+   "Explain what happens if a car hits ice on a curve."
+  ],
+  "questoes": [
+   "Why is circular motion accelerated?",
+   "What provides the centripetal force for a car on a curve?",
+   "Write the formula for centripetal acceleration.",
+   "Why do you feel pushed outward in a turning car?"
+  ],
+  "respostas": [
+   "The direction of velocity keeps changing.",
+   "Friction between tires and road.",
+   "a_c = v²/r.",
+   "Your body tends to keep moving straight (inertia)."
+  ],
+  "video": "bpFK2VCRHUs",
+  "video_titulo": "Uniform Circular Motion: Crash Course Physics #7"
+ },
+ {
+  "tema": "Universal Gravitation",
+  "codigo": "HS-PS2-4",
+  "resumo": [
+   "**Newton's law of gravitation**: F = Gm₁m₂/r². G = 6.67 × 10⁻¹¹ N·m²/kg².",
+   "Gravity follows an **inverse-square law**: doubling the distance makes the force 4 times weaker.",
+   "Gravity keeps the Moon and satellites in **orbit**: they are always falling around Earth."
+  ],
+  "pontos": [
+   "F = Gm₁m₂/r².",
+   "Inverse-square law.",
+   "G is very small.",
+   "Orbits are continuous free fall.",
+   "Gravity acts on all masses."
+  ],
+  "prova": [
+   "HS-PS2-4: use math to describe how gravity depends on mass and distance.",
+   "If distance triples, how does gravity change? (1/9)"
+  ],
+  "questoes": [
+   "Write Newton's law of gravitation.",
+   "What happens to gravity if distance doubles?",
+   "Why does the Moon not fall to Earth?",
+   "Why is weight smaller on the Moon?"
+  ],
+  "respostas": [
+   "F = Gm₁m₂/r².",
+   "It becomes one quarter.",
+   "It is falling around Earth because of its sideways velocity.",
+   "The Moon has less mass, so g is smaller (about 1/6)."
+  ],
+  "video": "7gf6YpdvtE0",
+  "video_titulo": "Newtonian Gravity: Crash Course Physics #8"
+ },
+ {
+  "tema": "Coulomb's Law and Fields",
+  "codigo": "HS-PS2-4 · HS-PS3-5",
+  "resumo": [
+   "**Coulomb's law**: F = kq₁q₂/r², k = 9 × 10⁹ N·m²/C². Like charges repel; opposite charges attract.",
+   "Electric force is also **inverse-square**, but much stronger than gravity and can repel.",
+   "**Fields** describe forces at a distance: gravitational, electric and magnetic fields store energy."
+  ],
+  "pontos": [
+   "F = kq₁q₂/r².",
+   "Like charges repel.",
+   "Inverse-square, like gravity.",
+   "Electric force ≫ gravity.",
+   "Fields act at a distance."
+  ],
+  "prova": [
+   "HS-PS2-4: compare Newton's and Coulomb's laws.",
+   "HS-PS3-5: model how fields store energy between interacting objects."
+  ],
+  "questoes": [
+   "State Coulomb's law.",
+   "How is Coulomb's law similar to gravitation?",
+   "How is it different?",
+   "What is a field?"
+  ],
+  "respostas": [
+   "F = kq₁q₂/r².",
+   "Both are inverse-square laws.",
+   "Electric forces can repel and are far stronger.",
+   "A region where a force acts on objects without contact."
+  ],
+  "video": "TFlVWf8JX4A",
+  "video_titulo": "Electric Charge: Crash Course Physics #25"
+ }
+]
