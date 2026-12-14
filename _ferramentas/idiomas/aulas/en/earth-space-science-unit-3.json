@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Plate Tectonics",
+  "codigo": "HS-ESS1-5 · HS-ESS2-1",
+  "resumo": [
+   "Earth's lithosphere is broken into **plates** that move a few centimeters per year, driven by mantle convection and slab pull.",
+   "Boundaries: **divergent** (mid-ocean ridges), **convergent** (subduction zones, mountains like the Himalayas), **transform** (San Andreas Fault).",
+   "Evidence: matching fossils and rocks across continents, seafloor magnetic stripes, ages of ocean crust."
+  ],
+  "pontos": [
+   "Plates move cm per year.",
+   "Divergent, convergent, transform.",
+   "Mantle convection drives plates.",
+   "Seafloor stripes are evidence.",
+   "Continents fit together."
+  ],
+  "prova": [
+   "HS-ESS1-5: evaluate evidence from crust ages to explain plate motion.",
+   "Identify the boundary type for the Andes."
+  ],
+  "questoes": [
+   "What drives plate motion?",
+   "What happens at a divergent boundary?",
+   "What type of boundary is the San Andreas Fault?",
+   "Name one piece of evidence for plate tectonics."
+  ],
+  "respostas": [
+   "Mantle convection and slab pull.",
+   "Plates move apart and new crust forms.",
+   "Transform.",
+   "Seafloor magnetic stripes (or matching fossils)."
+  ],
+  "video": "krXXSCb_P9Y",
+  "video_titulo": "What is Plate Tectonics: Crash Course Geology #10"
+ },
+ {
+  "tema": "Earthquakes",
+  "codigo": "HS-ESS3-1",
+  "resumo": [
+   "Earthquakes occur when stress along faults is suddenly released. Energy travels as **P waves** (faster) and **S waves**.",
+   "**Magnitude** (moment magnitude scale) is logarithmic: each step is ~32 times more energy.",
+   "Risk reduction: building codes, early warning systems (ShakeAlert), and 'Drop, Cover and Hold On'."
+  ],
+  "pontos": [
+   "Faults release stress.",
+   "P waves are faster than S waves.",
+   "Magnitude is logarithmic.",
+   "Building codes save lives.",
+   "Drop, Cover, Hold On."
+  ],
+  "prova": [
+   "HS-ESS3-1: explain how natural hazards influence human activity.",
+   "Locate an epicenter using P–S wave time differences."
+  ],
+  "questoes": [
+   "What causes earthquakes?",
+   "Which seismic waves arrive first?",
+   "How much more energy is a magnitude 7 than a magnitude 6?",
+   "What should you do during an earthquake?"
+  ],
+  "respostas": [
+   "Sudden release of stress along faults.",
+   "P waves.",
+   "About 32 times more.",
+   "Drop, cover and hold on."
+  ],
+  "video": "WNvAic8KLb0",
+  "video_titulo": "Earthquakes Explained: Crash Course Geology #14"
+ },
+ {
+  "tema": "Volcanoes and Tsunamis",
+  "codigo": "HS-ESS3-1",
+  "resumo": [
+   "Volcanoes form at subduction zones, rifts and **hot spots** (Hawaii, Yellowstone). Explosive eruptions come from sticky, gas-rich magma (Mount St. Helens, 1980).",
+   "Large eruptions can cool global climate by releasing sulfur aerosols (Pinatubo, 1991).",
+   "**Tsunamis** are caused by underwater earthquakes or landslides; warning systems and evacuation routes save lives."
+  ],
+  "pontos": [
+   "Subduction, rifts, hot spots.",
+   "Sticky magma explodes.",
+   "Eruptions can cool climate.",
+   "Tsunamis from undersea quakes.",
+   "Warnings save lives."
+  ],
+  "prova": [
+   "Explain why Hawaiian eruptions are less explosive than Mount St. Helens.",
+   "Describe tsunami warning signs."
+  ],
+  "questoes": [
+   "Where do volcanoes form?",
+   "Why are some eruptions explosive?",
+   "How can volcanoes affect climate?",
+   "What causes tsunamis?"
+  ],
+  "respostas": [
+   "At subduction zones, rifts and hot spots.",
+   "Thick, gas-rich magma traps pressure.",
+   "Sulfur aerosols reflect sunlight and cool Earth.",
+   "Underwater earthquakes, landslides or eruptions."
+  ],
+  "video": "cnKoTlUaqAs",
+  "video_titulo": "What Are Volcanoes? Crash Course Geography #21"
+ },
+ {
+  "tema": "Floods, Wildfires and Hazard Risk",
+  "codigo": "HS-ESS3-1 · HS-ESS3-5",
+  "resumo": [
+   "**Floods** are the most common US natural disaster; building in floodplains increases risk.",
+   "**Wildfires** are growing in size in the western US due to heat, drought and longer fire seasons.",
+   "Risk = hazard × exposure × vulnerability. Planning, zoning and early warning reduce risk."
+  ],
+  "pontos": [
+   "Floods are most common.",
+   "Floodplain building adds risk.",
+   "Wildfires growing.",
+   "Risk = hazard × exposure × vulnerability.",
+   "Planning reduces risk."
+  ],
+  "prova": [
+   "HS-ESS3-1: analyze how hazards influence where people live.",
+   "Interpret data on wildfire area burned since 1985."
+  ],
+  "questoes": [
+   "What is the most common US natural disaster?",
+   "Why are wildfires getting larger?",
+   "What three factors determine risk?",
+   "How can communities reduce flood risk?"
+  ],
+  "respostas": [
+   "Floods.",
+   "Hotter, drier conditions and longer fire seasons.",
+   "Hazard, exposure and vulnerability.",
+   "Avoid building in floodplains, restore wetlands and use levees and warnings."
+  ],
+  "video": "eVUuwHGLIYo",
+  "video_titulo": "How Will Climate Change Continue to Affect Us?: Crash Course Climate & Energy #8"
+ },
+ {
+  "tema": "Human Impacts on Earth Systems",
+  "codigo": "HS-ESS3-4 · HS-ESS3-6",
+  "resumo": [
+   "Humans move more rock and sediment than rivers; we have changed land, water, air and life — the proposed **Anthropocene**.",
+   "Impacts: deforestation, air pollution, plastic in oceans, biodiversity loss, nitrogen runoff causing **dead zones** (Gulf of Mexico).",
+   "Earth systems are linked: changes in one sphere affect the others."
+  ],
+  "pontos": [
+   "Humans reshape Earth.",
+   "Anthropocene idea.",
+   "Dead zones from runoff.",
+   "Plastic pollution.",
+   "Spheres are connected."
+  ],
+  "prova": [
+   "HS-ESS3-6: model how human activity alters Earth systems.",
+   "Trace fertilizer from a farm to the Gulf of Mexico dead zone."
+  ],
+  "questoes": [
+   "What is the Anthropocene?",
+   "What causes the Gulf of Mexico dead zone?",
+   "Give an example of interacting Earth systems.",
+   "Name two major human impacts."
+  ],
+  "respostas": [
+   "A proposed epoch defined by human influence on Earth.",
+   "Nutrient runoff causing algae blooms that use up oxygen.",
+   "Deforestation (biosphere) increases CO₂ (atmosphere).",
+   "Deforestation and plastic pollution."
+  ],
+  "video": "mdJoTokR5G4",
+  "video_titulo": "How is the dead zone in the Gulf of Mexico formed?"
+ },
+ {
+  "tema": "Air Pollution and Public Health",
+  "codigo": "HS-ESS3-4",
+  "resumo": [
+   "Major pollutants: **particulate matter (PM2.5)**, ozone (smog), nitrogen oxides, sulfur dioxide.",
+   "Air pollution causes millions of deaths worldwide each year from heart and lung disease.",
+   "The US **Clean Air Act** (1970) cut major pollutants by about 78% while the economy grew."
+  ],
+  "pontos": [
+   "PM2.5 is very harmful.",
+   "Ground-level ozone is smog.",
+   "Millions of deaths yearly.",
+   "Clean Air Act success.",
+   "Policy can improve health."
+  ],
+  "prova": [
+   "HS-ESS3-4: evaluate a solution that reduces impacts on natural systems (Clean Air Act data).",
+   "Read an Air Quality Index forecast."
+  ],
+  "questoes": [
+   "What is PM2.5?",
+   "What is smog?",
+   "What did the Clean Air Act achieve?",
+   "How can you check daily air quality?"
+  ],
+  "respostas": [
+   "Tiny particles that penetrate deep into the lungs.",
+   "Ground-level ozone and other pollutants.",
+   "It greatly reduced major pollutants.",
+   "With the Air Quality Index (AQI)."
+  ],
+  "video": "g3vf0I_j9kk",
+  "video_titulo": "How the Environment Affects Your Health: Crash Course Public Health #3"
+ }
+]

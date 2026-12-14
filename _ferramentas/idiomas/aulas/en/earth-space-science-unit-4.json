@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Sustainability and Carrying Capacity",
+  "codigo": "HS-ESS3-3",
+  "resumo": [
+   "**Sustainability** means meeting today's needs without compromising future generations.",
+   "Human population passed **8 billion** in 2022; resource use per person matters as much as numbers.",
+   "The **ecological footprint** compares demand with Earth's capacity; humanity uses about 1.7 Earths' worth of resources each year."
+  ],
+  "pontos": [
+   "Sustainability defined.",
+   "8 billion people.",
+   "Consumption per person matters.",
+   "Ecological footprint.",
+   "Humanity overshoots Earth's capacity."
+  ],
+  "prova": [
+   "HS-ESS3-3: create a computational simulation relating resource use, population and biodiversity.",
+   "Calculate and compare ecological footprints."
+  ],
+  "questoes": [
+   "What is sustainability?",
+   "When did world population reach 8 billion?",
+   "What is an ecological footprint?",
+   "How many Earths does humanity use?"
+  ],
+  "respostas": [
+   "Meeting present needs without harming future generations' ability to meet theirs.",
+   "In 2022.",
+   "A measure of how much nature people use.",
+   "About 1.7."
+  ],
+  "video": "g_aguo7V0Q4",
+  "video_titulo": "Ecological footprint: How many planets do we need?"
+ },
+ {
+  "tema": "Reducing Greenhouse Gas Emissions",
+  "codigo": "HS-ESS3-4 · HS-ETS1-1",
+  "resumo": [
+   "**Mitigation** reduces emissions: clean electricity, electric vehicles, efficient buildings, less food waste, protecting forests.",
+   "The **Paris Agreement** (2015) aims to keep warming well below 2 °C, ideally 1.5 °C, requiring **net-zero** emissions around mid-century.",
+   "Carbon removal (reforestation, direct air capture) can help but cannot replace emission cuts."
+  ],
+  "pontos": [
+   "Mitigation cuts emissions.",
+   "Paris Agreement goals.",
+   "Net zero by mid-century.",
+   "Electrification is key.",
+   "Carbon removal supplements cuts."
+  ],
+  "prova": [
+   "HS-ETS1-1: analyze a major global challenge with criteria and constraints.",
+   "Rank solutions by emission reduction potential."
+  ],
+  "questoes": [
+   "What is mitigation?",
+   "What is the goal of the Paris Agreement?",
+   "What does net zero mean?",
+   "Name three ways to reduce emissions."
+  ],
+  "respostas": [
+   "Actions that reduce greenhouse gas emissions.",
+   "Limit warming well below 2 °C, aiming for 1.5 °C.",
+   "Emissions released are balanced by emissions removed.",
+   "Clean electricity, electric vehicles and efficient buildings."
+  ],
+  "video": "Z5YvjG4lTpQ",
+  "video_titulo": "International Climate Agreements: Crash Course Climate & Energy #10"
+ },
+ {
+  "tema": "Adapting to Climate Change",
+  "codigo": "HS-ESS3-1 · HS-ETS1-3",
+  "resumo": [
+   "**Adaptation** reduces harm from changes already happening: sea walls, cooling centers, drought-resistant crops, wildfire-safe building.",
+   "**Nature-based solutions** like restoring wetlands and mangroves buffer storms and floods.",
+   "Vulnerable communities often face the greatest risks with the fewest resources: **climate justice**."
+  ],
+  "pontos": [
+   "Adaptation reduces harm.",
+   "Sea walls and cooling centers.",
+   "Wetlands buffer floods.",
+   "Climate justice.",
+   "Plan for local risks."
+  ],
+  "prova": [
+   "HS-ETS1-3: evaluate adaptation options with trade-offs (seawall vs. wetland restoration).",
+   "Create an adaptation plan for your town."
+  ],
+  "questoes": [
+   "What is adaptation?",
+   "Give two examples of adaptation.",
+   "What is a nature-based solution?",
+   "What is climate justice?"
+  ],
+  "respostas": [
+   "Adjusting to reduce harm from climate change.",
+   "Building sea walls and planting drought-resistant crops.",
+   "Using ecosystems like wetlands to reduce hazards.",
+   "Fairly sharing climate burdens and protecting vulnerable communities."
+  ],
+  "video": "7ODrQW0vSmA",
+  "video_titulo": "Are Natural Disasters Actually Natural? Crash Course Climate & Energy #9"
+ },
+ {
+  "tema": "Biodiversity Conservation",
+  "codigo": "HS-LS2-7 · HS-ESS3-3",
+  "resumo": [
+   "Main threats to biodiversity: habitat loss, overexploitation, climate change, pollution and invasive species.",
+   "The **Endangered Species Act** (1973) helped recover the bald eagle, gray whale and American alligator.",
+   "The global **30×30** goal aims to protect 30% of land and oceans by 2030."
+  ],
+  "pontos": [
+   "Five main threats.",
+   "Habitat loss is biggest.",
+   "Endangered Species Act successes.",
+   "30×30 goal.",
+   "Protected areas help."
+  ],
+  "prova": [
+   "HS-LS2-7: design a solution to reduce human impact on biodiversity.",
+   "Analyze a species recovery case."
+  ],
+  "questoes": [
+   "What is the biggest threat to biodiversity?",
+   "Name a species saved by the Endangered Species Act.",
+   "What is the 30×30 goal?",
+   "What is an invasive species?"
+  ],
+  "respostas": [
+   "Habitat loss.",
+   "The bald eagle.",
+   "Protect 30% of land and oceans by 2030.",
+   "A non-native species that spreads and harms ecosystems."
+  ],
+  "video": "Kaeyr5-O2eU",
+  "video_titulo": "Conservation and Restoration Ecology: Crash Course Ecology #12"
+ },
+ {
+  "tema": "Circular Economy and Waste",
+  "codigo": "HS-ESS3-4",
+  "resumo": [
+   "The **linear** economy is take–make–waste. A **circular economy** keeps materials in use: reduce, reuse, repair, recycle, compost.",
+   "The average American produces about **2 kg of waste per day**; food waste makes methane in landfills.",
+   "Product design, extended producer responsibility and composting programs cut waste."
+  ],
+  "pontos": [
+   "Linear vs. circular economy.",
+   "Reduce, reuse, repair, recycle.",
+   "About 2 kg of waste per person daily.",
+   "Food waste makes methane.",
+   "Design for reuse."
+  ],
+  "prova": [
+   "HS-ESS3-4: evaluate a waste reduction solution for your school.",
+   "Audit and categorize a day of classroom waste."
+  ],
+  "questoes": [
+   "What is a circular economy?",
+   "How much waste does an average American produce?",
+   "Why is food waste in landfills a climate problem?",
+   "Name two circular economy strategies."
+  ],
+  "respostas": [
+   "An economy that keeps materials in use as long as possible.",
+   "About 2 kg per day.",
+   "It decomposes and produces methane.",
+   "Repair and composting (also reuse, recycling)."
+  ],
+  "video": "8tyOshDX4X0",
+  "video_titulo": "An Introduction to the Circular Economy | Ellen MacArthur Foundation"
+ },
+ {
+  "tema": "Global Solutions and Taking Action",
+  "codigo": "HS-ESS3-4 · HS-ETS1-2",
+  "resumo": [
+   "The UN **Sustainable Development Goals** (2015) connect climate, poverty, health, water and energy.",
+   "Big problems are broken into smaller, solvable parts (HS-ETS1-2): local actions add up.",
+   "Students can act: energy and waste audits at school, community science, contacting officials, sharing evidence-based information."
+  ],
+  "pontos": [
+   "17 SDGs.",
+   "Break big problems into parts.",
+   "Local action adds up.",
+   "Community science.",
+   "Evidence-based advocacy."
+  ],
+  "prova": [
+   "HS-ETS1-2: design a solution to a complex real-world problem by breaking it into smaller parts.",
+   "Write a proposal for a school sustainability project."
+  ],
+  "questoes": [
+   "What are the SDGs?",
+   "Why break problems into smaller parts?",
+   "Name two actions students can take.",
+   "What is community science?"
+  ],
+  "respostas": [
+   "17 UN goals for a sustainable future by 2030.",
+   "Smaller parts are easier to solve and test.",
+   "School energy audits and reducing waste.",
+   "Public participation in collecting scientific data."
+  ],
+  "video": "log4D42Q9p8",
+  "video_titulo": "The UN Sustainable Development Goals Explained"
+ }
+]

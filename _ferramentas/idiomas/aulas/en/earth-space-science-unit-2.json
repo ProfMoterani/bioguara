@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Natural Resources and Their Distribution",
+  "codigo": "HS-ESS3-1",
+  "resumo": [
+   "**Natural resources** include minerals, fossil fuels, soil, fresh water and forests. **Renewable** resources regenerate; **nonrenewable** ones do not on human timescales.",
+   "Resources are **unevenly distributed** because of geologic history: oil in ancient marine basins, metals near plate boundaries.",
+   "The availability of resources has shaped where people live and how civilizations developed (HS-ESS3-1)."
+  ],
+  "pontos": [
+   "Renewable vs. nonrenewable.",
+   "Uneven distribution.",
+   "Geology controls resources.",
+   "Resources shape human settlement.",
+   "Water and soil are vital."
+  ],
+  "prova": [
+   "HS-ESS3-1: explain how resource availability has influenced human activity.",
+   "Explain why copper deposits occur near subduction zones."
+  ],
+  "questoes": [
+   "What is a nonrenewable resource?",
+   "Why are resources unevenly distributed?",
+   "Give an example of how resources shaped settlement.",
+   "Why is soil considered a precious resource?"
+  ],
+  "respostas": [
+   "A resource that forms far more slowly than we use it.",
+   "Because of different geologic histories.",
+   "Cities grew along rivers for water and fertile soil.",
+   "It forms very slowly (centuries per few centimeters)."
+  ],
+  "video": "axCR3uIn3Vs",
+  "video_titulo": "Renewable and Non-renewable Resources"
+ },
+ {
+  "tema": "Fossil Fuels",
+  "codigo": "HS-ESS3-2",
+  "resumo": [
+   "**Coal** formed from ancient swamp plants; **oil and natural gas** from marine organisms buried and heated over millions of years.",
+   "Fossil fuels supply about **80% of world energy**. **Fracking** increased US natural gas production.",
+   "Burning them releases CO₂ and air pollutants; extraction can cause spills and habitat damage."
+  ],
+  "pontos": [
+   "Coal from swamp plants.",
+   "Oil and gas from marine life.",
+   "About 80% of world energy.",
+   "Fracking boosted gas output.",
+   "Emissions and spills are costs."
+  ],
+  "prova": [
+   "HS-ESS3-2: evaluate energy solutions by cost-benefit ratios.",
+   "Compare coal and natural gas emissions."
+  ],
+  "questoes": [
+   "How did coal form?",
+   "What share of world energy comes from fossil fuels?",
+   "What is fracking?",
+   "Name two environmental costs of fossil fuels."
+  ],
+  "respostas": [
+   "From ancient swamp plants buried and compressed.",
+   "About 80%.",
+   "Injecting fluid at high pressure to crack rock and release gas or oil.",
+   "CO₂ emissions and oil spills."
+  ],
+  "video": "Q26Z4JWVZvk",
+  "video_titulo": "Why Do We Release So Much Gas?: Crash Course Climate & Energy #2"
+ },
+ {
+  "tema": "Renewable Energy",
+  "codigo": "HS-ESS3-2 · HS-ETS1-3",
+  "resumo": [
+   "**Solar** and **wind** are now the cheapest new electricity in many places. **Hydro** and **geothermal** provide steady power.",
+   "Challenges: variability, land use, materials (lithium, rare earths) and grid storage.",
+   "The US gets about **20%+** of electricity from renewables and the share is rising quickly."
+  ],
+  "pontos": [
+   "Solar and wind are cheap.",
+   "Hydro and geothermal are steady.",
+   "Storage solves variability.",
+   "Materials and land matter.",
+   "Renewables are growing fast."
+  ],
+  "prova": [
+   "HS-ETS1-3: evaluate a renewable energy plan with criteria and trade-offs.",
+   "Compare costs of energy sources over time."
+  ],
+  "questoes": [
+   "Which electricity sources are now cheapest in many places?",
+   "Why is storage important?",
+   "Name one environmental trade-off of renewables.",
+   "What is geothermal energy?"
+  ],
+  "respostas": [
+   "Solar and wind.",
+   "Sun and wind vary, so energy must be stored for later.",
+   "Mining materials for batteries and panels (or land use).",
+   "Heat from inside Earth used for power or heating."
+  ],
+  "video": "pT7vRUGeEtA",
+  "video_titulo": "Can We Make Electricity Without Fossil Fuels?: Crash Course Climate & Energy #3"
+ },
+ {
+  "tema": "Water Resources",
+  "codigo": "HS-ESS3-1 · HS-ESS2-5",
+  "resumo": [
+   "Only about **2.5%** of Earth's water is fresh, and most is in ice. **Groundwater** in **aquifers** supplies much of US irrigation.",
+   "The **Ogallala Aquifer** under the Great Plains is being depleted faster than it recharges.",
+   "Droughts, pollution and growing demand stress supplies; conservation, efficient irrigation and recycling help."
+  ],
+  "pontos": [
+   "Only 2.5% is fresh water.",
+   "Most fresh water is ice.",
+   "Aquifers store groundwater.",
+   "Ogallala is being depleted.",
+   "Conservation helps."
+  ],
+  "prova": [
+   "Interpret data on aquifer water levels over time.",
+   "Propose water conservation strategies for a city."
+  ],
+  "questoes": [
+   "What percent of Earth's water is fresh?",
+   "What is an aquifer?",
+   "Why is the Ogallala Aquifer a concern?",
+   "Name two ways to conserve water."
+  ],
+  "respostas": [
+   "About 2.5%.",
+   "An underground layer of rock or sediment that holds water.",
+   "It is being pumped faster than it refills.",
+   "Efficient irrigation and fixing leaks (or recycling water)."
+  ],
+  "video": "UgdtglTjQr4",
+  "video_titulo": "The Ogallala Aquifer"
+ },
+ {
+  "tema": "Minerals and Mining",
+  "codigo": "HS-ESS3-2 · HS-ESS3-4",
+  "resumo": [
+   "Modern technology needs many minerals: copper for wires, lithium and cobalt for batteries, rare earths for magnets.",
+   "Mining can cause **habitat loss**, **water pollution** (acid mine drainage) and social conflicts.",
+   "Solutions: **recycling** metals, designing products for reuse, and responsible mining standards."
+  ],
+  "pontos": [
+   "Tech depends on minerals.",
+   "Lithium for batteries.",
+   "Mining pollutes water.",
+   "Recycling reduces mining.",
+   "Responsible sourcing."
+  ],
+  "prova": [
+   "HS-ESS3-4: evaluate a solution to reduce the impacts of mining.",
+   "List the minerals in a smartphone."
+  ],
+  "questoes": [
+   "Why do we need lithium?",
+   "What is acid mine drainage?",
+   "How does recycling help?",
+   "Name a mineral used in electrical wires."
+  ],
+  "respostas": [
+   "For rechargeable batteries.",
+   "Acidic water polluted by exposed mine rocks.",
+   "It reduces the need for new mining.",
+   "Copper."
+  ],
+  "video": "ZubBhY4Xe20",
+  "video_titulo": "Mining critical minerals for the energy transition"
+ },
+ {
+  "tema": "Soil and Agriculture",
+  "codigo": "HS-ESS3-1 · HS-ESS3-3",
+  "resumo": [
+   "Soil forms from **weathered rock** and organic matter over centuries.",
+   "Erosion, compaction and salinization degrade soil. The 1930s **Dust Bowl** showed the danger of poor farming practices.",
+   "Sustainable practices: cover crops, no-till farming, crop rotation, contour plowing."
+  ],
+  "pontos": [
+   "Soil forms slowly.",
+   "Erosion degrades soil.",
+   "Dust Bowl lesson.",
+   "Cover crops protect soil.",
+   "No-till farming reduces erosion."
+  ],
+  "prova": [
+   "HS-ESS3-3: create a simulation of how land use affects resources and biodiversity.",
+   "Explain causes of the Dust Bowl."
+  ],
+  "questoes": [
+   "How does soil form?",
+   "What caused the Dust Bowl?",
+   "What is no-till farming?",
+   "Why use cover crops?"
+  ],
+  "respostas": [
+   "From weathered rock and decaying organic matter.",
+   "Drought plus plowing that removed grasses holding the soil.",
+   "Planting without plowing to keep soil intact.",
+   "To protect soil from erosion and add nutrients."
+  ],
+  "video": "UncSFxc1Luw",
+  "video_titulo": "Soil Erosion and the Dust Bowl"
+ }
+]

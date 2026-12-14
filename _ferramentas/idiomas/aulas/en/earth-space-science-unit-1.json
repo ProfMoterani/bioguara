@@ -1,0 +1,206 @@
+[
+ {
+  "tema": "Earth's Energy Budget",
+  "codigo": "HS-ESS2-4",
+  "resumo": [
+   "Earth receives energy from the Sun mainly as visible light and emits it back as **infrared** radiation. About 30% of sunlight is reflected (**albedo**).",
+   "**Greenhouse gases** (water vapor, CO₂, methane) absorb and re-emit infrared, keeping Earth about **33 °C warmer** than it would otherwise be.",
+   "When incoming energy exceeds outgoing energy, Earth warms; ice loss lowers albedo and creates a **positive feedback**."
+  ],
+  "pontos": [
+   "Sunlight in, infrared out.",
+   "Albedo reflects about 30%.",
+   "Greenhouse effect warms Earth.",
+   "Energy imbalance causes warming.",
+   "Melting ice amplifies warming."
+  ],
+  "prova": [
+   "HS-ESS2-4: model how variations in energy flow change climate.",
+   "Explain why snow-covered areas stay cooler."
+  ],
+  "questoes": [
+   "What is albedo?",
+   "How do greenhouse gases warm Earth?",
+   "What happens if Earth absorbs more energy than it emits?",
+   "Why does melting sea ice speed up warming?"
+  ],
+  "respostas": [
+   "The fraction of sunlight a surface reflects.",
+   "They absorb infrared radiation and re-emit it toward the surface.",
+   "Its temperature rises.",
+   "Dark ocean absorbs more sunlight than white ice (positive feedback)."
+  ],
+  "video": "aH98YVwvrl0",
+  "video_titulo": "NASA: Earth's Energy Budget Model"
+ },
+ {
+  "tema": "Atmospheric and Ocean Circulation",
+  "codigo": "HS-ESS2-6",
+  "resumo": [
+   "Uneven heating of the equator and poles drives **global winds** (trade winds, westerlies) and the **Coriolis effect** deflects them.",
+   "**Ocean currents** carry heat: the **Gulf Stream** warms Western Europe. The **thermohaline circulation** (global conveyor belt) is driven by temperature and salinity.",
+   "The ocean stores most of Earth's extra heat and absorbs about a quarter of human CO₂."
+  ],
+  "pontos": [
+   "Uneven heating drives winds.",
+   "Coriolis effect.",
+   "Ocean currents move heat.",
+   "Thermohaline conveyor belt.",
+   "Oceans store heat and CO₂."
+  ],
+  "prova": [
+   "HS-ESS2-6: model the cycling of carbon and heat among ocean, atmosphere and biosphere.",
+   "Explain why London is milder than cities at the same latitude in Canada."
+  ],
+  "questoes": [
+   "What drives global winds?",
+   "What is the Coriolis effect?",
+   "What is thermohaline circulation?",
+   "Why is Western Europe relatively warm?"
+  ],
+  "respostas": [
+   "Uneven heating of Earth's surface.",
+   "The deflection of moving air and water caused by Earth's rotation.",
+   "Ocean circulation driven by differences in temperature and salinity.",
+   "The Gulf Stream brings warm water from the tropics."
+  ],
+  "video": "UyCl6fAFZ_I",
+  "video_titulo": "Thermohaline Circulation (Global Conveyor Belt)"
+ },
+ {
+  "tema": "Climate Over Earth's History",
+  "codigo": "HS-ESS2-4",
+  "resumo": [
+   "Earth's climate has changed naturally: **ice ages** and warm periods driven by **Milankovitch cycles** (changes in Earth's orbit and tilt), volcanoes and ocean changes.",
+   "Scientists reconstruct past climate from **ice cores**, tree rings, coral and sediment layers.",
+   "Ice cores show CO₂ and temperature rose and fell together for 800,000 years; today's CO₂ (over 420 ppm) is far above the natural range (180–300 ppm)."
+  ],
+  "pontos": [
+   "Climate changed naturally before.",
+   "Milankovitch cycles drive ice ages.",
+   "Ice cores record past climate.",
+   "CO₂ and temperature move together.",
+   "Today's CO₂ is unprecedented."
+  ],
+  "prova": [
+   "HS-ESS2-4: interpret ice-core data on CO₂ and temperature.",
+   "Explain why current change is faster than natural cycles."
+  ],
+  "questoes": [
+   "What are Milankovitch cycles?",
+   "How do scientists study past climates?",
+   "What did ice cores reveal about CO₂?",
+   "How does today's CO₂ compare with the past 800,000 years?"
+  ],
+  "respostas": [
+   "Changes in Earth's orbit and tilt that affect sunlight distribution.",
+   "With ice cores, tree rings, corals and sediments.",
+   "CO₂ and temperature rose and fell together.",
+   "It is much higher than at any time in that period."
+  ],
+  "video": "ZyQX6hwo5NA",
+  "video_titulo": "How did we know the Ice Age cycle? (Milankovitch cycles)"
+ },
+ {
+  "tema": "Evidence of Human-Caused Climate Change",
+  "codigo": "HS-ESS3-5",
+  "resumo": [
+   "Global average temperature has risen about **1.2 °C** since the late 1800s; the last decade was the warmest on record.",
+   "Evidence: rising **sea level** (about 20 cm since 1900), shrinking glaciers and Arctic sea ice, earlier springs, more extreme heat.",
+   "The cause is mainly **burning fossil fuels**: the rise in CO₂ carries a chemical fingerprint of fossil carbon. The IPCC states human influence is unequivocal."
+  ],
+  "pontos": [
+   "About 1.2 °C warming.",
+   "Sea level rising.",
+   "Ice is melting.",
+   "Fossil fuels are the main cause.",
+   "IPCC: human influence unequivocal."
+  ],
+  "prova": [
+   "HS-ESS3-5: analyze climate model data to forecast future change.",
+   "Interpret a global temperature graph since 1880."
+  ],
+  "questoes": [
+   "How much has Earth warmed since the 1800s?",
+   "Give two pieces of evidence for climate change.",
+   "What is the main cause of current warming?",
+   "What is the IPCC?"
+  ],
+  "respostas": [
+   "About 1.2 °C.",
+   "Rising sea level and melting glaciers.",
+   "Burning fossil fuels that release CO₂.",
+   "The UN's Intergovernmental Panel on Climate Change, which assesses climate science."
+  ],
+  "video": "9PFhrpyWV-w",
+  "video_titulo": "What is Climate Change?: Crash Course Climate & Energy #1"
+ },
+ {
+  "tema": "Climate Models and Future Projections",
+  "codigo": "HS-ESS3-5 · HS-ESS3-6",
+  "resumo": [
+   "**Climate models** use physics equations on computers to simulate the atmosphere, oceans, ice and land.",
+   "Projections depend on future emissions: low-emission scenarios keep warming near 1.5–2 °C; high-emission scenarios could exceed 4 °C by 2100.",
+   "Impacts include heat waves, droughts, stronger storms, sea-level rise and ecosystem loss."
+  ],
+  "pontos": [
+   "Models simulate Earth systems.",
+   "Scenarios depend on emissions.",
+   "1.5–2 °C vs. 4 °C futures.",
+   "Impacts grow with warming.",
+   "Choices today shape the future."
+  ],
+  "prova": [
+   "HS-ESS3-6: use a computational representation to show relationships among Earth systems and human activity.",
+   "Compare two emission scenarios."
+  ],
+  "questoes": [
+   "What is a climate model?",
+   "Why do projections differ?",
+   "Name three impacts of warming.",
+   "What determines which future we get?"
+  ],
+  "respostas": [
+   "A computer simulation of Earth's climate system based on physics.",
+   "They depend on how much greenhouse gas is emitted.",
+   "Heat waves, sea-level rise and droughts.",
+   "How quickly emissions are reduced."
+  ],
+  "video": "soLjn_UfaaQ",
+  "video_titulo": "Why We Can Trust Climate Models (with NASA's Gavin Schmidt)"
+ },
+ {
+  "tema": "Weather Systems and Extreme Weather",
+  "codigo": "HS-ESS2-5 · HS-ESS3-1",
+  "resumo": [
+   "Weather results from **air masses**, **fronts** and pressure systems. Water's high heat capacity and phase changes power storms.",
+   "**Hurricanes** form over warm oceans (above 26 °C); **tornadoes** form in severe thunderstorms with wind shear.",
+   "Warmer air holds about **7% more water vapor per °C**, so heavy rain events become more intense."
+  ],
+  "pontos": [
+   "Fronts and pressure systems.",
+   "Water powers storms.",
+   "Hurricanes need warm water.",
+   "Tornadoes need wind shear.",
+   "Warmer air means heavier rain."
+  ],
+  "prova": [
+   "HS-ESS2-5: plan an investigation of water's properties and their effects on Earth.",
+   "Explain why hurricanes weaken over land."
+  ],
+  "questoes": [
+   "What conditions do hurricanes need?",
+   "How do tornadoes form?",
+   "Why does warming increase heavy rainfall?",
+   "Why do hurricanes weaken over land?"
+  ],
+  "respostas": [
+   "Warm ocean water above about 26 °C and moist air.",
+   "In severe thunderstorms with strong wind shear.",
+   "Warmer air holds more water vapor.",
+   "They lose their warm water energy source."
+  ],
+  "video": "5iN352idLks",
+  "video_titulo": "How hurricanes form"
+ }
+]
