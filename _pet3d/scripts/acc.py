@@ -13,7 +13,7 @@ for m in list(bpy.data.meshes):
 # ---------- materiais
 def mat(name, rgb, rough=0.5, metal=0.0, emit=None):
     m = bpy.data.materials.get('L_'+name) or bpy.data.materials.new('L_'+name)
-    m.use_nodes = True; b = m.node_tree.nodes.get('Principled BSDF')
+    m.use_nodes = True; b = next(n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED')
     b.inputs['Base Color'].default_value = (*rgb, 1); b.inputs['Roughness'].default_value = rough
     b.inputs['Metallic'].default_value = metal
     if emit: b.inputs['Emission Color'].default_value = (*emit, 1); b.inputs['Emission Strength'].default_value = 1.0
@@ -26,7 +26,7 @@ MT = {k: mat(k, *v) for k, v in {
     'turquesa': ((0.05, 0.6, 0.65), 0.55), 'roxo': ((0.4, 0.15, 0.7), 0.5), 'laranja': ((0.95, 0.45, 0.08), 0.5),
     'rubi': ((0.8, 0.02, 0.1), 0.15), 'esmeralda': ((0.02, 0.7, 0.3), 0.15), 'cinza': ((0.55, 0.57, 0.6), 0.4, 0.6),
     'creme': ((0.96, 0.92, 0.8), 0.6)}.items()}
-MT['vidro'].node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value = 0.35
+next(n for n in MT['vidro'].node_tree.nodes if n.type == 'BSDF_PRINCIPLED').inputs['Alpha'].default_value = 0.35
 MT['vidro'].surface_render_method = 'BLENDED' if hasattr(MT['vidro'], 'surface_render_method') else None
 # ---------- construtores (bmesh)
 def new_bm(): return bmesh.new()
