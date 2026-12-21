@@ -67,63 +67,124 @@ def finish(bm, name, mats, bone=None, smooth=True):
         o.matrix_parent_inverse = (arm.matrix_world @ b.matrix_local @ M.Translation((0, b.length, 0))).inverted()
     return o
 # ---------- referências da cabeça (pose de descanso)
-CROWN = V((0, -0.245, 0.37)); TILT = (-16, 0, 0); HS = 1.3   # topo da cabeça, inclinado p/ frente
-def hat_mtx(dz=0.0, extra=(0, 0, 0)):
-    return T(CROWN + V((0, 0, dz)), (TILT[0]+extra[0], extra[1], extra[2]), (HS, HS, HS))
-# ================= CHAPÉUS
+CF = V((0, -0.185, 0)); RX, RY = 0.098, 0.13
+def head_z(x, y):
+    h = BVH.ray_cast(V((x, y, 1.0)), V((0, 0, -1)), 3.0)
+    return h[0].z if h[0] is not None else 0.3
+def skull(off=0.006, puff=0.03, K=12, J=40, smax=1.0, lip=0.012):
+    """casca arredondada (domo) sobre o topo da cabeça entre as orelhas; nunca entra na cabeça"""
+    bm = new_bm(); rings = []
+    pts = {}
+    for k in range(0, K+1):
+        sk = smax*k/K
+        for j in range(J if k else 1):
+            a = 2*math.pi*j/J
+            x = CF.x + RX*sk*math.cos(a); y = CF.y + RY*sk*math.sin(a)
+            pts[(k, j)] = (x, y, head_z(x, y) + off)
+    ztop = max(p[2] for p in pts.values()) + puff
+    zr = [pts[(K, j)][2] for j in range(J)]
+    def zz(k, j):
+        sk = k/K; base = zr[j]; dome = base + (ztop - base)*math.sqrt(max(0, 1 - sk*sk))
+        return max(dome, pts[(k, j)][2])
+    c = bm.verts.new((pts[(0, 0)][0], pts[(0, 0)][1], ztop)); top = c.co.copy()
+    for k in range(1, K+1):
+        rings.append([bm.verts.new((pts[(k, j)][0], pts[(k, j)][1], zz(k, j))) for j in range(J)])
+    lipr = [bm.verts.new(v.co + V((0, 0, -lip))) for v in rings[-1]]
+    rings.append(lipr)
+    for j in range(J): bm.faces.new((c, rings[0][j], rings[0][(j+1) % J]))
+    for k in range(len(rings)-1):
+        for j in range(J):
+            bm.faces.new((rings[k][j], rings[k+1][j], rings[k+1][(j+1) % J], rings[k][(j+1) % J]))
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+    return bm, [v.co.copy() for v in rings[-2]], top
+def tube(bm, pts, r, mi, closed=True, ts=10):
+    n = len(pts); vs = []
+    for i, p in enumerate(pts):
+        t = (pts[(i+1) % n] - pts[i-1]) if closed else (pts[min(i+1, n-1)] - pts[max(i-1, 0)])
+        t.normalize(); u = t.cross(V((0, 0, 1)))
+        if u.length < 1e-6: u = V((1, 0, 0))
+        u.normalize(); w = t.cross(u)
+        vs.append([bm.verts.new(p + (u*math.cos(2*math.pi*k/ts) + w*math.sin(2*math.pi*k/ts))*r) for k in range(ts)])
+    for i in range(n if closed else n-1):
+        A, B = vs[i], vs[(i+1) % n]
+        for k in range(ts):
+            f = bm.faces.new((A[k], B[k], B[(k+1) % ts], A[(k+1) % ts])); f.material_index = mi
+def mat_all(bm, mi):
+    for f in bm.faces: f.material_index = mi
 def capelo():
-    bm = new_bm(); H = hat_mtx()
-    add(bm, 'cyl', H @ T((0, 0, 0.0), sc=(1, 1.05, 1)), 0, r1=0.085, r2=0.09, h=0.06)
-    add(bm, 'cube', H @ T((0, 0, 0.036), (0, 0, 45), (0.24, 0.24, 0.014)), 0)
-    add(bm, 'sph', H @ T((0, 0, 0.046), sc=(1, 1, 0.5)), 1, r=0.014)
-    add(bm, 'cyl', H @ T((0.06, -0.06, 0.044), (0, 90, -45)), 1, r1=0.004, h=0.17)          # cordão
-    add(bm, 'cyl', H @ T((0.122, -0.122, -0.0), (0, 0, 0)), 1, r1=0.012, r2=0.004, h=0.07)   # borla
+    bm, rim, top = skull(puff=0.02); mat_all(bm, 0)
+    tube(bm, rim, 0.007, 0)
+    Z = top.z + 0.012
+    add(bm, 'cube', T((top.x, top.y - 0.01, Z), (-6, 0, 45), (0.25, 0.25, 0.014)), 0)
+    add(bm, 'sph', T((top.x, top.y - 0.01, Z + 0.01), sc=(1, 1, 0.5)), 1, r=0.014)
+    p0 = V((top.x, top.y - 0.01, Z + 0.012)); p1 = V((0.115, -0.25, Z + 0.002))
+    d = p1 - p0; add(bm, 'cyl', M.Translation((p0+p1)/2) @ d.to_track_quat('Z', 'Y').to_matrix().to_4x4(), 1, r1=0.004, h=d.length)
+    add(bm, 'cyl', T(p1 + V((0, 0, -0.04))), 1, r1=0.012, r2=0.004, h=0.075)
     return finish(bm, 'Acc_cabeca_capelo', ['marinho', 'dourado'], 'head')
 def bone():
-    bm = new_bm(); H = hat_mtx(-0.01)
-    add(bm, 'sph', H @ T((0, 0, 0), sc=(1, 1.05, 0.72)), 0, r=0.095)
-    add(bm, 'cyl', H @ T((0, -0.1, -0.005), (8, 0, 0), (0.85, 1.25, 1)), 0, r1=0.075, h=0.012)
-    add(bm, 'sph', H @ T((0, 0, 0.068)), 1, r=0.012)
-    bm2 = bm
-    # corta metade de baixo da esfera
-    geom = [v for v in bm2.verts if (H.inverted() @ v.co).z < -0.004 and abs((H.inverted() @ v.co).y) < 0.096 and (H.inverted() @ v.co).y > -0.09 and (H.inverted() @ v.co).length < 0.1]
-    bmesh.ops.delete(bm2, geom=geom, context='VERTS')
-    return finish(bm2, 'Acc_cabeca_bone', ['vermelho', 'branco'], 'head')
+    bm, rim, top = skull(puff=0.04); mat_all(bm, 0)
+    tube(bm, rim, 0.006, 0)
+    # aba para a frente (lado y negativo)
+    J = len(rim); front = [rim[j] for j in range(J) if rim[j].y < CF.y - 0.06]
+    front.sort(key=lambda p: p.x)
+    outer = []
+    for p in front:
+        d = V((p.x - CF.x, (p.y - CF.y)*1.0, 0)).normalized()
+        outer.append(p + d*0.085 + V((0, 0, -0.012)))
+    vi = [bm.verts.new(p + V((0, 0, 0.002))) for p in front]; vo = [bm.verts.new(p) for p in outer]
+    for i in range(len(vi)-1):
+        f = bm.faces.new((vi[i], vi[i+1], vo[i+1], vo[i])); f.material_index = 0
+    add(bm, 'sph', T(top + V((0, 0, 0.004))), 1, r=0.011)
+    return finish(bm, 'Acc_cabeca_bone', ['vermelho', 'branco'], 'head')
 def coroa():
-    bm = new_bm(); H = hat_mtx(0.0)
-    r = 0.082
-    tor = add(bm, 'cyl', H @ T((0, 0, 0.012)), 0, r1=r, r2=r*1.08, h=0.04, seg=40)
-    for i in range(8):
-        a = 2*math.pi*i/8
-        p = V((math.cos(a)*r*1.05, math.sin(a)*r*1.05, 0.05))
-        add(bm, 'cyl', H @ T(p) , 0, r1=0.022, r2=0.001, h=0.05, seg=4)
-        add(bm, 'sph', H @ T(p + V((0, 0, 0.03))), 0, r=0.009, seg=12, vs=8)
-        gem = 1 if i % 2 == 0 else 2
-        add(bm, 'sph', H @ T(V((math.cos(a)*r*1.1, math.sin(a)*r*1.1, 0.012)), sc=(1, 1, 1.3)), gem, r=0.011, seg=12, vs=8)
+    bm = new_bm(); J = 32; s = 0.78
+    base = []
+    for j in range(J):
+        a = 2*math.pi*j/J; x = CF.x + RX*s*math.cos(a); y = CF.y + RY*s*math.sin(a)
+        base.append(V((x, y, head_z(x, y) + 0.004)))
+    H = 0.04
+    lo = [bm.verts.new(p) for p in base]; hi = [bm.verts.new(p + V((0, 0, H))) for p in base]
+    for j in range(J): bm.faces.new((lo[j], lo[(j+1) % J], hi[(j+1) % J], hi[j]))
+    tube(bm, base, 0.006, 0); tube(bm, [p + V((0, 0, H)) for p in base], 0.005, 0)
+    for j in range(0, J, 4):
+        p = base[j] + V((0, 0, H))
+        add(bm, 'cyl', T(p + V((0, 0, 0.022))), 0, r1=0.016, r2=0.001, h=0.044, seg=4)
+        add(bm, 'sph', T(p + V((0, 0, 0.047))), 0, r=0.007, seg=10, vs=6)
+        d = V((p.x - CF.x, p.y - CF.y, 0)).normalized()
+        add(bm, 'sph', T(base[j] + V((0, 0, H*0.5)) + d*0.006, sc=(1, 1, 1.3)), 1 if (j//4) % 2 == 0 else 2, r=0.009, seg=10, vs=6)
+    for f in bm.faces:
+        if f.material_index not in (1, 2): f.material_index = 0
     return finish(bm, 'Acc_cabeca_coroa', ['dourado', 'rubi', 'esmeralda'], 'head')
 def gorro():
-    bm = new_bm(); H = hat_mtx(-0.012)
-    s = add(bm, 'sph', H @ T(sc=(1, 1.05, 1.05)), 0, r=0.09)
-    geom = [v for v in s['verts'] if (H.inverted() @ v.co).z < -0.002]
-    bmesh.ops.delete(bm, geom=geom, context='VERTS')
-    add(bm, 'tor', H @ T(sc=(1, 1.05, 1)), 1, R=0.088, r=0.018)
-    add(bm, 'sph', H @ T((0, 0, 0.098)), 1, r=0.03)
+    bm, rim, top = skull(puff=0.065, off=0.008); mat_all(bm, 0)
+    tube(bm, rim, 0.017, 1)
+    add(bm, 'sph', T(top + V((0, 0, 0.022))), 1, r=0.032)
     return finish(bm, 'Acc_cabeca_gorro', ['azul', 'branco'], 'head')
 def festa():
-    bm = new_bm(); H = hat_mtx(0.0, (0, 0, 0)) @ T((0.02, 0, 0), (0, 14, 0))
-    add(bm, 'cyl', H @ T((0, 0, 0.085)), 0, r1=0.065, r2=0.002, h=0.17)
-    for k, zz in enumerate((0.03, 0.08, 0.13)):
-        rr = 0.065*(1 - (zz)/0.17)
-        add(bm, 'tor', H @ T((0, 0, zz)), 1, R=rr+0.002, r=0.006, ts=8)
-    add(bm, 'sph', H @ T((0, 0, 0.175)), 2, r=0.02)
+    bm = new_bm(); J = 28; s = 0.55; base = []
+    for j in range(J):
+        a = 2*math.pi*j/J; x = CF.x + RX*s*math.cos(a); y = CF.y + RY*s*0.85*math.sin(a)
+        base.append(V((x, y, head_z(x, y) + 0.004)))
+    apex = V((CF.x + 0.015, CF.y - 0.02, max(p.z for p in base) + 0.2))
+    vb = [bm.verts.new(p) for p in base]; va = bm.verts.new(apex)
+    for j in range(J):
+        f = bm.faces.new((vb[j], vb[(j+1) % J], va)); f.material_index = 0
+    for t in (0.25, 0.5, 0.75):
+        ring = [p.lerp(apex, t) for p in base]
+        tube(bm, ring, 0.006*(1 - t*0.6), 1, ts=8)
+    tube(bm, base, 0.007, 1, ts=8)
+    add(bm, 'sph', T(apex + V((0, 0, 0.012))), 2, r=0.022)
     return finish(bm, 'Acc_cabeca_festa', ['rosa', 'amarelo', 'turquesa'], 'head')
 def explorador():
-    bm = new_bm(); H = hat_mtx(-0.006)
-    s = add(bm, 'sph', H @ T(sc=(1, 1.1, 0.8)), 0, r=0.095)
-    geom = [v for v in s['verts'] if (H.inverted() @ v.co).z < -0.002]
-    bmesh.ops.delete(bm, geom=geom, context='VERTS')
-    add(bm, 'cyl', H @ T((0, 0, 0.0), sc=(1, 1.1, 1)), 0, r1=0.16, h=0.008, seg=48)
-    add(bm, 'cyl', H @ T((0, 0, 0.012), sc=(1, 1.1, 1)), 1, r1=0.097, h=0.016, seg=48)
+    bm, rim, top = skull(puff=0.075, off=0.01); mat_all(bm, 0)
+    tube(bm, rim, 0.012, 1)
+    J = len(rim); inner = []; outer = []
+    for p in rim:
+        d = V((p.x - CF.x, (p.y - CF.y), 0)).normalized()
+        w = 0.035 + 0.045*abs(d.y)          # aba mais curta dos lados (orelhas)
+        inner.append(bm.verts.new(p + V((0, 0, -0.004)))); outer.append(bm.verts.new(p + d*w + V((0, 0, -0.018 - 0.01*abs(d.y)))))
+    for j in range(J):
+        f = bm.faces.new((inner[j], inner[(j+1) % J], outer[(j+1) % J], outer[j])); f.material_index = 0
     return finish(bm, 'Acc_cabeca_explorador', ['bege', 'marrom'], 'head')
 # ================= ROSTO
 def oculos():
@@ -262,7 +323,12 @@ def tigela():
     return finish(bm, 'Toy_tigela', ['azul', 'creme', 'marrom'])
 # ---------- monta
 # BVH da raposa em repouso (para a capa e a mochila)
-_bm = bmesh.new(); _bm.from_mesh(fox.data); BVH = BVHTree.FromBMesh(_bm); _bm.free()
+_bm = bmesh.new(); _bm.from_mesh(fox.data)
+_sk = fox.data.shape_keys.key_blocks.get('SemTufo') if fox.data.shape_keys else None
+if _sk:
+    _bm.verts.ensure_lookup_table()
+    for v in _bm.verts: v.co = _sk.data[v.index].co
+BVH = BVHTree.FromBMesh(_bm); _bm.free()
 ITEMS = [capelo, bone, coroa, gorro, festa, explorador, oculos, cachecol, gravata, bandana, medalha, capa, mochila,
          bola, frisbee, osso, foguete, piao, tigela]
 made = []
