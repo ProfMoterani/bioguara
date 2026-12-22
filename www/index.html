@@ -993,7 +993,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('.modal')
 
 /* ---------- boot ---------- */
 function loadingScreen(t){$('#app').innerHTML=`<div class="loading"><div><img src="guara.webp" alt=""><p id="ld">${esc(t)}</p></div></div>`}
-const DIAG={'1em':[1,2,3,4],'2em':[1,2,3,4],'3em':[1,2,3,4]};
+const DIAG={'6':[1,2,3,4],'7':[1,2,3,4],'8':[1,2,3,4],'9':[1,2,3,4],'1em':[1,2,3,4],'2em':[1,2,3,4],'3em':[1,2,3,4]};
 async function loadGrade(g){if(D.grades[g])return;
  for(const b of DIAG[g]||[]){try{const r=await fetch('diag-'+g+'-'+b+'.json');if(r.ok){D.diag=D.diag||{};(D.diag[g]=D.diag[g]||{})[b]=await r.json()}}catch(e){}}
 const r=await fetch('dados-'+g+'.json');if(!r.ok)throw 0;const reader=r.body.getReader();let got=0,chunks=[];
