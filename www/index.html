@@ -608,7 +608,7 @@ const UNIT={
 
 /* state */
 const KEY='bioguara-app-v1';
-const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null};
+const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null,paused:null};
 let S=Object.assign({},DEF);
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)S=Object.assign({},DEF,s)}catch(e){}
 const hot=window.claude?.hot;
@@ -785,7 +785,7 @@ function concBox(train){const all=Object.entries(S.cs).filter(([c])=>concName(S.
  const show=train?list.filter(x=>x.e>0).slice(0,4):list;if(!show.length)return '';
  return `<div class="box"><b>${train?'Reforçar conceitos':'Meus conceitos'}</b><div style="color:var(--mute);font-size:14px;margin:2px 0 12px">${train?'Os conceitos em que você mais errou. Cada treino traz questões novas sobre eles.':'Seu acerto em cada conceito das questões diagnósticas.'}</div><div class="cl">${show.map(x=>`<div><div class="row"><div style="flex:1"><div class="ch">${esc(x.n)}<span>${Math.round(x.p*100)}%</span></div><div class="goal"><i class="${x.p<.5?'lo':x.p<.8?'md':'hi'}" style="width:${Math.max(4,x.p*100)}%"></i></div></div>${train?`<button class="btn ghost rf" data-conc="${esc(x.c)}">Reforçar</button>`:''}</div></div>`).join('')}</div></div>`}
 function trainView(){const n=S.mist.length;
- return `<div class="page pad"><h1 class="disp">Treinar</h1><p class="lead">Revise o que errou e mantenha a memória afiada. Cada treino devolve uma vida.</p>
+ return `<div class="page pad"><h1 class="disp">Treinar</h1><p class="lead">Revise o que errou e mantenha a memória afiada. Um treino com pelo menos 60% de acertos devolve uma vida.</p>
  <div class="box"><div class="row" style="margin-bottom:12px"><img src="guara.webp" alt="" style="width:64px"><div style="flex:1"><b>Revisar erros</b><div style="color:var(--mute);font-size:14px">${n?n+(n===1?' questão':' questões')+' para revisar':'Nenhum erro guardado. Mandou bem!'}</div></div></div>
  <button class="btn" id="tMist" ${n?'':'disabled'}>Revisar meus erros</button></div>
  ${concBox(true)}<div class="box"><b>Prática relâmpago</b><div style="color:var(--mute);font-size:14px;margin-bottom:12px">10 questões de prova misturadas das unidades que você já começou.</div><button class="btn ghost" id="tMix">Praticar agora</button></div>
@@ -813,7 +813,7 @@ function meView(){const g=gInfo(S.grade);const pct=Math.min(100,S.daily.xp/S.goa
  <div class="stat"><span style="color:#1e8f7a">${I.target}</span><div><b>${S.perfect}</b><span>lições perfeitas</span></div></div></div>
  ${concBox(false)}<div class="box">
  <button class="toggle" id="sw-sound" role="switch" aria-checked="${S.sound}"><span><b>Efeitos sonoros</b></span><span class="sw"></span></button>
- <button class="toggle" id="sw-teacher" role="switch" aria-checked="${S.teacher}"><span><b>Modo professor</b><small>Libera todas as lições e dá vidas infinitas, para revisar o conteúdo.</small></span><span class="sw"></span></button></div>
+ <button class="toggle" id="sw-teacher" role="switch" aria-checked="${S.teacher}"><span><b>Modo professor</b><small>Só para o professor: pede o código. Libera todas as lições e dá vidas infinitas, sem pontos para a loja.</small></span><span class="sw"></span></button></div>
  <button class="btn ghost" id="chg">${I.swap}Trocar de série</button><div style="height:14px"></div>
  <a class="btn ghost" href="${SITE}" target="_blank" rel="noopener">Ir para o site Bioguará</a><div style="height:14px"></div>
  <button class="btn ghost" id="reset" style="color:var(--bad)">Apagar meu progresso</button>
@@ -842,9 +842,11 @@ function render(){const app=$('#app');killG(app);
 /* ---------- lesson engine ---------- */
 let L=null;
 function startLesson(items,meta){openPop=null;if(!S.teacher&&S.hearts<=0&&meta.kind!=='train'){noHearts(false);return}
- if(!items.length)return;
- L={items:items.slice(),i:0,total:items.length,done:0,correct:0,wrong:0,meta,t0:Date.now(),sel:null,checked:false,combo:0,hints:0};
- killG($('#app'));const el=document.createElement('div');el.className='les';el.id='les';el.setAttribute('role','dialog');el.setAttribute('aria-label','Lição');document.body.appendChild(el);document.body.style.overflow='hidden';drawEx()}
+ const P=S.paused;let res=false;
+ if(meta.id&&P&&P.id===meta.id&&P.g===S.grade&&P.items&&P.i<P.items.length){L={items:P.items,i:P.i,total:P.total,done:P.done,correct:P.correct,wrong:P.wrong,meta,t0:Date.now()-(P.el||0),sel:null,checked:false,combo:0,hints:P.hints||0,weak:new Set(P.weak||[])};res=true}
+ else{if(!items.length)return;L={items:items.slice(),i:0,total:items.length,done:0,correct:0,wrong:0,meta,t0:Date.now(),sel:null,checked:false,combo:0,hints:0}}
+ if(meta.id&&P&&P.id===meta.id){S.paused=null;save()}
+ killG($('#app'));const el=document.createElement('div');el.className='les';el.id='les';el.setAttribute('role','dialog');el.setAttribute('aria-label','Lição');document.body.appendChild(el);document.body.style.overflow='hidden';drawEx();if(res){say('Continuando de onde você parou.');const tt=document.createElement('div');tt.textContent='Continuando de onde você parou';tt.style.cssText='position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translateX(-50%);background:var(--or,#f26a16);color:#fff;font-weight:800;padding:10px 18px;border-radius:999px;z-index:99;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .4s;pointer-events:none';document.body.appendChild(tt);setTimeout(()=>{tt.style.opacity='0'},2200);setTimeout(()=>tt.remove(),2700)}}
 function closeLesson(){killG($('#les'));$('#les')?.remove();document.body.style.overflow='';L=null;render()}
 function lessonShell(inner,foot){const pct=L.done/L.total*100;
  return `<div class="les-in"><div class="lbar pad"><button class="x" id="lx" aria-label="Sair da lição">${I.x}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="chip ${S.hearts||S.teacher?'c-heart':'c-off'}" id="lh">${I.heart}${S.teacher?'∞':S.hearts}</span>${L.combo>=3?`<span class="combo">${L.combo} seguidas!</span>`:''}</div>
@@ -925,9 +927,20 @@ function verdict(ok,msg,ex,noRequeue,dx){L.checked=true;if(ex.c&&!ok)(L.weak=L.w
  const cb=$('.combo');if(cb)cb.remove();if(L.combo>=3){$('.lbar').insertAdjacentHTML('beforeend',`<span class="combo">${L.combo} seguidas!</span>`)}
  c.focus()}
 function next(){if(!S.teacher&&S.hearts<=0&&L.meta.kind!=='train'){noHearts(true);return}L.i++;drawEx()}
-function quitAsk(){modal(`<img src="guara.webp" alt=""><h2>Quer mesmo sair?</h2><p>Você vai perder o progresso desta lição.</p><button class="btn" data-m="stay">Continuar estudando</button><button class="btn ghost" data-m="quit" style="color:var(--bad)">Sair da lição</button>`,{stay:()=>{},quit:closeLesson})}
+function quitAsk(){modal(`<img src="guara.webp" alt=""><h2>Quer mesmo sair?</h2><p>Seu progresso fica salvo. Quando voltar a esta lição, você continua de onde parou.</p><button class="btn" data-m="stay">Continuar estudando</button><button class="btn ghost" data-m="quit" style="color:var(--bad)">Sair da lição</button>`,{stay:()=>{},quit:()=>{pauseLesson();closeLesson()}})}
+const TH=4789151662012093;let tTry=0,tLock=0;
+function h53(t){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return 4294967296*(2097151&b)+(a>>>0)}
+function teacherAsk(){if(S.teacher){S.teacher=false;save();render();return}
+ modal(`<h2>Modo professor</h2><p>Digite o código do professor para liberar.</p><input id="tpin" type="password" inputmode="numeric" maxlength="12" autocomplete="off" aria-label="Código do professor" style="width:100%;font:inherit;font-size:20px;letter-spacing:.3em;text-align:center;padding:12px;border-radius:14px;border:2px solid var(--line,#ccc);background:transparent;color:inherit;margin:8px 0"><p id="tmsg" role="alert" style="color:var(--bad);min-height:1.4em;margin:0 0 8px"></p><button class="btn" id="tok">Liberar</button><button class="btn ghost" data-m="x">Cancelar</button>`,{x:()=>{}});
+ const go=()=>{const m=$('#tmsg');if(Date.now()<tLock){m.textContent='Muitas tentativas. Aguarde um minuto.';return}
+  if(h53($('#tpin').value.trim()+'|bioguara-prof')===TH){tTry=0;S.teacher=true;save();$('.modal')?.remove();render()}
+  else{tTry++;$('#tpin').value='';if(tTry>=5){tLock=Date.now()+60000;tTry=0;m.textContent='Muitas tentativas. Aguarde um minuto.'}else m.textContent='Código incorreto.'}};
+ $('#tok').onclick=go;$('#tpin').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();go()}};setTimeout(()=>$('#tpin')?.focus(),50)}
+function pauseLesson(){if(!L||!L.meta.id||L.meta.kind==='train')return;const i=L.checked?L.i+1:L.i;if(i>=L.items.length){return}
+ try{S.paused={id:L.meta.id,g:S.grade,items:JSON.parse(JSON.stringify(L.items)),i,total:L.total,done:L.done,correct:L.correct,wrong:L.wrong,hints:L.hints||0,weak:[...(L.weak||[])],el:Date.now()-L.t0};save()}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&L)pauseLesson()});
 function heartsRow(){return `<div class="hearts">${[1,2,3,4,5].map(k=>`<span class="${k<=S.hearts?'':'o'}">${I.heart}</span>`).join('')}</div>`}
-function noHearts(inLesson){modal(`${heartsRow()}<h2>Suas vidas acabaram</h2><p>Elas recarregam à meia-noite. Faça um treino de revisão para recuperar uma vida agora.</p><button class="btn" data-m="train">Treinar e recuperar</button><button class="btn ghost" data-m="out">${inLesson?'Sair da lição':'Fechar'}</button>`,{train:()=>{if(L)closeLesson();tab='train';render()},out:()=>{if(L)closeLesson()}})}
+function noHearts(inLesson){modal(`${heartsRow()}<h2>Suas vidas acabaram</h2><p>Elas recarregam à meia-noite. Faça um treino de revisão e acerte pelo menos 60% para recuperar uma vida agora.</p><button class="btn" data-m="train">Treinar e recuperar</button><button class="btn ghost" data-m="out">${inLesson?'Sair da lição':'Fechar'}</button>`,{train:()=>{if(L){pauseLesson();closeLesson()}tab='train';render()},out:()=>{if(L){pauseLesson();closeLesson()}}})}
 function modal(html,acts){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="sheet pad" role="dialog">${html}</div>`;document.body.appendChild(m);
  m.onclick=e=>{const k=e.target.closest('[data-m]')?.dataset.m;if(k){m.remove();acts[k]?.()}else if(e.target===m)m.remove()};m.querySelector('.btn,.choice')?.focus()}
 
@@ -938,8 +951,8 @@ function finish(){const M=L.meta;const acc=Math.round(L.correct/Math.max(1,L.cor
  const t=today();if(S.last!==t){S.streak=S.last===yesterday()?S.streak+1:1;S.last=t}S.best=Math.max(S.best,S.streak);
  if(!S.days.includes(t))S.days=S.days.concat(t).slice(-60);
  let after=before;if(M.id){after=Math.min(3,before+1);S.lv[M.id]=after}
- if(M.kind==='train')S.hearts=Math.min(5,S.hearts+1);
- petInit();const pg=perfect&&M.kind!=='train'?10:0;S.pts=(S.pts||0)+pg;
+ const hg=M.kind==='train'&&acc>=60&&S.hearts<5;if(hg)S.hearts=S.hearts+1;if(M.id&&S.paused&&S.paused.id===M.id)S.paused=null;
+ petInit();const pg=perfect&&M.kind!=='train'&&!S.teacher?10:0;S.pts=(S.pts||0)+pg;
  save();openPop=null;
  const secs=Math.round((Date.now()-L.t0)/1000);const tm=Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0');
  const head=perfect?'Lição perfeita!':M.kind==='boss'?'Desafio vencido!':M.kind==='train'?'Treino concluído!':'Lição concluída!';
@@ -948,7 +961,7 @@ function finish(){const M=L.meta;const acc=Math.round(L.correct/Math.max(1,L.cor
  $('#les').innerHTML=`<div class="les-in pad"><div class="res">${gw(perfect||acc>=70?'celebrate':acc>=40?'happy':'sad','','Guará')}<h1 class="disp">${head}</h1>${lvl}
  <div class="rstats"><div class="rs" style="--c:#e0a100"><small>XP ganho</small><b>${I.xp}${xp}</b></div><div class="rs" style="--c:var(--ok)"><small>Precisão</small><b>${I.target}${acc}%</b></div><div class="rs" style="--c:#2f7de1"><small>Tempo</small><b>${I.clock}${tm}</b></div></div>
  ${goalHit?`<p style="font-weight:800;color:var(--or);margin:18px 0 0">Meta diária batida! Sequência de ${S.streak} ${S.streak===1?'dia':'dias'}.</p>`:`<p style="color:var(--mute);margin:18px 0 0">Sequência: ${S.streak} ${S.streak===1?'dia':'dias'} · Meta de hoje: ${Math.min(S.daily.xp,S.goal)}/${S.goal} XP</p>`}
- <p style="margin:14px 0 0;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px"><span style="width:22px;height:22px;display:inline-block;color:#e0a100">${I.star}</span>${pg?'+10 pontos para a loja do pet':'Acerte 100% para ganhar 10 pontos'}</p>${L.hints?`<p style="margin:12px 0 0;color:var(--mute);font-size:14px">Dicas usadas: ${L.hints} (−${Math.max(0,hp)} XP)</p>`:''}${wk.length?`<p style="margin:16px 0 0;font-weight:700">Conceitos para reforçar</p><div class="weak">${wk.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:''}
+ <p style="margin:14px 0 0;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px"><span style="width:22px;height:22px;display:inline-block;color:#e0a100">${I.star}</span>${M.kind==='train'?(hg?'+1 vida recuperada':acc>=60?'Suas vidas já estão cheias':'Acerte pelo menos 60% no treino para recuperar uma vida'):S.teacher?'Modo professor: sem pontos para a loja':pg?'+10 pontos para a loja do pet':'Acerte 100% para ganhar 10 pontos'}</p>${L.hints?`<p style="margin:12px 0 0;color:var(--mute);font-size:14px">Dicas usadas: ${L.hints} (−${Math.max(0,hp)} XP)</p>`:''}${wk.length?`<p style="margin:16px 0 0;font-weight:700">Conceitos para reforçar</p><div class="weak">${wk.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:''}
  </div><div class="lfoot" style="border:0"><button class="btn" id="fin">Continuar</button></div></div>`;
  say(head+' Você ganhou '+xp+' XP.');
  mountG($('#les'));if(perfect||acc>=70){setTimeout(sHowl,300);confetti()}else if(acc>=40){sWin();confetti()}else sWhine();$('#fin').onclick=closeLesson;$('#fin').focus()}
@@ -977,12 +990,12 @@ document.addEventListener('click',e=>{const t=e.target;if(L&&t.closest('#les'))r
  const gl=t.closest('[data-goal]');if(gl){S.goal=+gl.dataset.goal;save();render();return}
  if(openPop&&!t.closest('.pop')){openPop=null;render();return}
  if(t.closest('#gbtn')||t.closest('#chg')){gradeSheet();return}
- if(t.closest('#cHearts')){modal(`${heartsRow()}<h2>${S.teacher?'Vidas infinitas':S.hearts+' de 5 vidas'}</h2><p>${S.teacher?'O modo professor está ligado.':'Você perde uma vida a cada erro nas lições. Elas recarregam à meia-noite, e cada treino devolve uma.'}</p><button class="btn" data-m="train">Ir para Treinar</button><button class="btn ghost" data-m="x">Fechar</button>`,{train:()=>{tab='train';render()}});return}
+ if(t.closest('#cHearts')){modal(`${heartsRow()}<h2>${S.teacher?'Vidas infinitas':S.hearts+' de 5 vidas'}</h2><p>${S.teacher?'O modo professor está ligado.':'Você perde uma vida a cada erro nas lições. Elas recarregam à meia-noite, e cada treino com pelo menos 60% de acertos devolve uma.'}</p><button class="btn" data-m="train">Ir para Treinar</button><button class="btn ghost" data-m="x">Fechar</button>`,{train:()=>{tab='train';render()}});return}
  if(t.closest('#cStreak')){modal(`<span class="big c-fire">${I.fire}</span><h2>${S.streak} ${S.streak===1?'dia':'dias'} seguidos</h2><p>${S.last===today()?'Você já estudou hoje. Volte amanhã para manter a chama acesa!':'Faça uma lição hoje para manter sua sequência.'}</p><div class="box" style="text-align:left">${weekHTML()}</div><button class="btn" data-m="x">Entendi</button>`,{});return}
  const cc=t.closest('[data-conc]');if(cc){const c=cc.dataset.conc;const its=[];for(const [ui,U] of units(S.grade).entries()){const dg=diagOf(S.grade,U.b);if(!dg)continue;const url=Object.fromEntries(U.aulas.map(a=>[a.n,a.u]));its.push(...dg.itens.filter(i=>i.c===c).map(i=>exDiag(i,url[i.aula])))}startLesson(shuffle(its).slice(0,6),{kind:'train'});return}
  if(t.closest('#tMist')){startLesson(shuffle(S.mist).slice(0,10),{kind:'train'});return}
  if(t.closest('#tMix')){const U=units(S.grade);const started=U.filter(u=>u.nodes.some(n=>lvOf(n.id)));const src=(started.length?started:[U[0]]).flatMap(u=>u.qs);startLesson(shuffle(src).slice(0,10).map(exBank),{kind:'train'});return}
- const sw=t.closest('[role=switch]');if(sw){const k=sw.id==='sw-sound'?'sound':'teacher';S[k]=!S[k];save();render();return}
+ const sw=t.closest('[role=switch]');if(sw){if(sw.id==='sw-teacher'){teacherAsk();return}S.sound=!S.sound;save();render();return}
  if(t.closest('#reset')){modal(`<h2>Apagar todo o progresso?</h2><p>XP, sequência, conquistas e lições concluídas serão zerados neste aparelho.</p><button class="btn bad" data-m="yes">Apagar tudo</button><button class="btn ghost" data-m="no">Cancelar</button>`,{yes:()=>{S=Object.assign({},DEF,{daily:{d:null,xp:0},lv:{},mist:[],days:[]});onb=0;onbGrade=null;dayRoll();save();tab='learn';render()}});return}
 });
 function gradeSheet(){modal(`<h2>Escolha a série</h2><p>O progresso de cada série fica guardado.</p><div class="grid-g">${GR.map((g,i)=>`<button class="choice" data-grade="${g.id}" aria-pressed="${S.grade===g.id}"><span>${esc(g.name)}<small>${g.lvl==='f'?'Ciências':'Biologia'}</small></span></button>`).join('')}</div><button class="btn ghost" data-m="x">Fechar</button>`,{})}
