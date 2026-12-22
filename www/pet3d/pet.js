@@ -2,6 +2,9 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {BG} from './cenarios.js';
+import {makeAura,LEVELS} from './aura.js';
+import {makeEnv,ENV_SWATCH} from './env.js';
+import {EXTRA_SHOP,EXTRA_CATS,buildExtras,inSeason,nextStart,seasonEnd,fmtDia,fmtMes,SEASON_NAME} from './items.js';
 const $=id=>document.getElementById(id);
 const STAR='<svg viewBox="0 0 24 24"><path fill="#f5b301" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>';
 // ================= catálogo da loja
@@ -36,8 +39,10 @@ const SHOP=[
  {id:'Toy_piao',cat:'brinquedo',slot:'brinquedo',n:'Pião',p:30,kind:'piao'},
  {id:'Toy_foguete',cat:'brinquedo',slot:'brinquedo',n:'Foguetinho',p:60,kind:'foguete'},
 ];
+SHOP.push(...EXTRA_SHOP);
 const IDS=new Set([...SHOP.map(i=>i.id),'Toy_tigela']);
-const CATS={chapeu:'Chapéus',roupa:'Roupas',acessorio:'Acessórios',brinquedo:'Brinquedos',fundo:'Fundos'};
+const CATS={festa:'Datas especiais',fantasia:'Fantasias',chapeu:'Chapéus',roupa:'Roupas',acessorio:'Acessórios',brinquedo:'Brinquedos',fundo:'Fundos'};
+let SIM=null;const today=()=>SIM?new Date(SIM):new Date();
 // ================= estado (protótipo: salvo neste navegador)
 const KEY='bioguara-pet3d-v2';
 // dentro do app: pontos e itens ficam no progresso do aluno (o app expõe BGAPP); sozinho: neste navegador
@@ -79,31 +84,35 @@ const SFX={
   foguete:()=>{noise(1.4,{vol:.12,f:700,q:.5});tone(200,900,1.2,{type:'sawtooth',vol:.04})},
   piao:()=>tone(600,620,1.6,{type:'triangle',vol:.05,vib:14}),
   pop:()=>tone(400,900,.08,{vol:.12}),
+  carga:()=>{tone(90,520,1.1,{type:'sawtooth',vol:.05,attack:.3});noise(1.2,{vol:.08,f:500,q:.6});tone(180,1040,1.1,{type:'triangle',vol:.05,attack:.3})},
+  poder:()=>{noise(1.6,{vol:.16,f:300,q:.4});tone(60,45,1.5,{type:'sawtooth',vol:.08});[523,659,784].forEach((f,i)=>tone(f,f*1.01,1.4,{type:'triangle',vol:.05,at:i*.05,vib:7}))},
 };
 const SND={feliz:'feliz',comemorar:'latido',acenar:'latido',abanar:'feliz',cocegas:'riso',carinho:'ronrom',triste:'triste',uivar:'uivo',comer:'mastiga',cochilar:'boceja',brincar:'latido',curioso:'pop'};
 function sfx(n){try{SFX[n]&&SFX[n]()}catch(e){}}
 function somBtn(){$('som').textContent=st.som?'Som ligado':'Som desligado';$('som').setAttribute('aria-pressed',st.som)}
 $('som').onclick=()=>{st.som=!st.som;save();somBtn();if(st.som)sfx('pop')};somBtn();
 // ================= loja
-let tab='chapeu',thumbs={};
+let tab='festa',thumbs={};
 function tabs(){$('tabs').innerHTML=Object.entries(CATS).map(([k,v])=>`<button data-t="${k}" aria-pressed="${k===tab}">${v}</button>`).join('');
   $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;tabs();items()})}
-const eqOf=it=>it.cat==='fundo'?st.eq.fundo:st.eq[it.slot];
+const eqOf=it=>it.bg?st.eq.fundo:st.eq[it.slot];
 function items(){
   const list=SHOP.filter(i=>i.cat===tab);
   $('items').innerHTML=list.map(i=>{
     const own=st.own.includes(i.id),on=eqOf(i)===i.id;
-    const img=i.bg?`<div class="sw">${BG[i.bg]}</div>`:(thumbs[i.id]?`<img alt="" src="${thumbs[i.id]}">`:`<div class="sw"></div>`);
-    const btn=!own?`<button class="buy" data-b="${i.id}" ${st.pts<i.p?'disabled':''}>Comprar</button>`:(on&&i.cat!=='fundo'?`<button data-u="${i.id}">Tirar</button>`:on?`<button disabled>Usando</button>`:`<button data-e="${i.id}">Usar</button>`);
-    return `<div class="it${on?' on':''}">${img}<div class="n">${i.n}</div><div class="p">${i.p?STAR+i.p:'Grátis'}</div>${btn}</div>`}).join('');
+    const img=i.bg?`<div class="sw" style="background:${ENV_SWATCH[i.bg]||'#ccc'}"></div>`:(thumbs[i.id]?`<img alt="" src="${thumbs[i.id]}">`:`<div class="sw"></div>`);
+    const now=today(),open=!i.season||inSeason(i.season,now);
+    const tag=i.season?(open?`<div class="tag on">Só até ${fmtDia(seasonEnd(i.season,now))}</div>`:`<div class="tag">${SEASON_NAME[i.season]}</div>`):i.pack?`<div class="tag pk">${i.pack}</div>`:'';
+    const btn=!own&&!open?`<button disabled>Volta em ${fmtMes(nextStart(i.season,now))}</button>`:!own?`<button class="buy" data-b="${i.id}" ${st.pts<i.p?'disabled':''}>Comprar</button>`:(on&&!i.bg?`<button data-u="${i.id}">Tirar</button>`:on?`<button disabled>Usando</button>`:`<button data-e="${i.id}">Usar</button>`);
+    return `<div class="it${on?' on':''}${!own&&!open?' lock':''}">${img}${tag}<div class="n">${i.n}</div><div class="p">${i.p?STAR+i.p:'Grátis'}</div>${btn}</div>`}).join('');
   $('items').querySelectorAll('.sw svg').forEach(s=>{s.style.width='100%';s.style.height='100%';s.style.borderRadius='12px'});
   $('items').querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>buy(b.dataset.b));
   $('items').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>equip(b.dataset.e));
   $('items').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>unequip(b.dataset.u));
 }
-function buy(id){const i=SHOP.find(x=>x.id===id);if(st.pts<i.p){toast('Faltam '+(i.p-st.pts)+' pontos');return}
+function buy(id){const i=SHOP.find(x=>x.id===id);if(i.season&&!inSeason(i.season,today())){toast('Fora de época');return}if(st.pts<i.p){toast('Faltam '+(i.p-st.pts)+' pontos');return}
   setPts(-i.p);st.own.push(id);save();equip(id);toast(i.n+' é seu!');sfx('compra');act('abanar',{brief:2.2})}
-function equip(id){const i=SHOP.find(x=>x.id===id);if(i.cat==='fundo')st.eq.fundo=id;else st.eq[i.slot]=id;save();apply();items()}
+function equip(id){const i=SHOP.find(x=>x.id===id);if(i.bg)st.eq.fundo=id;else st.eq[i.slot]=id;save();apply();items()}
 function unequip(id){const i=SHOP.find(x=>x.id===id);delete st.eq[i.slot];save();apply();items()}
 if($('licao'))$('licao').onclick=()=>{setPts(10);sfx('moeda');toast('Lição concluída com 100%: +10 pontos');act('comemorar');items()};
 if($('demo'))$('demo').onclick=()=>{setPts(100);items();toast('+100 pontos de teste')};
@@ -116,15 +125,17 @@ renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=T
 stage.insertBefore(renderer.domElement,$('fx'));
 const scene=new THREE.Scene();
 const cam=new THREE.PerspectiveCamera(34,1,0.05,50);cam.position.set(1.5,1.55,3.1);
-const ctl=new OrbitControls(cam,renderer.domElement);ctl.target.set(0,0.62,0);ctl.enablePan=false;ctl.minDistance=2.2;ctl.maxDistance=4.8;ctl.maxPolarAngle=Math.PI*0.49;ctl.enableDamping=true;
-scene.add(new THREE.HemisphereLight(0xffffff,0x9db38f,1.4));
+const ctl=new OrbitControls(cam,renderer.domElement);ctl.target.set(0,0.62,0);ctl.enablePan=false;ctl.minDistance=2.2;ctl.maxDistance=4.8;ctl.maxPolarAngle=Math.PI*0.46;ctl.minPolarAngle=Math.PI*0.2;ctl.enableDamping=true;
+const hemiL=new THREE.HemisphereLight(0xffffff,0x9db38f,1.4);scene.add(hemiL);
+const env=makeEnv(scene);
 const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(1.2,3.2,1.6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.radius=5;
-Object.assign(sun.shadow.camera,{left:-1.6,right:1.6,top:1.6,bottom:-1.6});scene.add(sun);
-const ground=new THREE.Mesh(new THREE.CircleGeometry(2.2,48),new THREE.ShadowMaterial({opacity:.25}));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+Object.assign(sun.shadow.camera,{left:-2.2,right:2.2,top:2.2,bottom:-2.2});sun.shadow.bias=-.0005;scene.add(sun);
+
 const ROUGH={Pelo:.85,Olho:.12,Palpebra:.8,Sobrancelha:.8};
 const FOOT=0.499;                          // pés da raposa no Blender (z=-0.499) -> chão em y=0
 const pet=new THREE.Group();scene.add(pet); // posição/rumo da raposa no chão
 const world=new THREE.Group();scene.add(world); // brinquedos soltos no chão
+const aura=makeAura(scene,pet,cam);
 let mixer,actions={},cur,model,objs={},fox,headBone,jawBone,bowl,foodBits=[];
 const fail=e=>{console.error(e);$('load').textContent='Não foi possível carregar o modelo.'};
 const loadTex=f=>new Promise((ok,no)=>new THREE.TextureLoader().load(f,t=>{t.flipY=false;t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;ok(t)},undefined,no));
@@ -160,7 +171,7 @@ function start(g,texs){
   mixer=new THREE.AnimationMixer(model);
   for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
   mixer.addEventListener('finished',onFinish);
-  measureEat();makeThumbs();apply();buttons();
+  measureEat();Object.assign(objs,buildExtras({objs,model,fox,bones:{head:headBone}}));makeThumbs();apply();buttons();aura.measure(fox);
   $('load').remove();act('parado');brain.next=2;
 }
 // focinho (ponto no espaço da malha) -> mundo, usando o osso da cabeça
@@ -173,7 +184,7 @@ function measureEat(){ // amostra a animação "comer" no ponto mais baixo para 
   const a=actions.comer;if(!a||!headBone)return;a.reset().play();mixer.setTime(1.2);model.updateMatrixWorld(true);
   const p=pet.worldToLocal(bonePoint(headBone,NOSE));EAT={d:p.z,h:p.y,x:p.x};a.stop();mixer.setTime(0)}
 function apply(){
-  $('bg').innerHTML=BG[(SHOP.find(i=>i.id===st.eq.fundo)||{}).bg||'ceu'];
+  $('bg').innerHTML='';env.set((SHOP.find(i=>i.id===st.eq.fundo)||{}).bg||'ceu',hemiL);
   if(!model)return;
   const on=new Set(Object.values(st.eq));
   for(const [k,o] of Object.entries(objs)){if(k==='Toy_tigela')continue;
@@ -225,11 +236,12 @@ function userDid(){brain.user=8}
 function randPt(){const a=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*R;return new THREE.Vector3(Math.cos(a)*r,0,Math.sin(a)*r*0.7)}
 const step={
   walk:(s,dt)=>{ // anda até o alvo
-    if(!s.init){s.init=1;act('andar',{speed:s.fast?1.6:1});s.sp=s.fast?0.3:0.18;s.stepT=0}
+    if(!s.init){s.init=1;act('andar',{speed:s.spd||(s.fast?1.6:1)});s.sp=s.v||(s.fast?0.3:0.18);s.stepT=0;if(s.dash)sfx('vupt')}
     const to=s.to.clone().sub(pet.position);to.y=0;const d=to.length();
     if(d<(s.stop||0.05)){act(s.end||'parado');return true}
     const want=Math.atan2(to.x,to.z);let dh=want-heading();dh=Math.atan2(Math.sin(dh),Math.cos(dh));
-    pet.rotation.y+=THREE.MathUtils.clamp(dh,-dt*4,dt*4);
+    pet.rotation.y+=THREE.MathUtils.clamp(dh,-dt*(s.tr||4),dt*(s.tr||4));
+    if(s.dash)puff(dt);
     const k=Math.max(0,Math.cos(dh));pet.position.addScaledVector(fwd(),s.sp*dt*k);
     s.stepT+=dt;if(s.stepT>(s.fast?.18:.3)){s.stepT=0;sfx('passo')}
     return false},
@@ -297,6 +309,33 @@ function updToys(dt){
   }
   if(bowl&&bowl.visible&&feeding&&cur===actions.comer){const tt=cur.time;bowl.children[0].traverse(x=>{if(x.isMesh&&x.material.name==='L_marrom')x.visible=tt<cur.getClip().duration*0.85})}
 }
+// ================= aura de poder
+let auraLvl=(()=>{try{return HOST&&HOST.level?HOST.level():0}catch(e){return 0}})(),powering=false;
+const DUST=[];
+function puff(dt){if(Math.random()>dt*18)return;const m=new THREE.Mesh(new THREE.SphereGeometry(.05,8,6),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.5,depthWrite:false}));
+  m.position.copy(pet.position).addScaledVector(fwd(),-.25).add(new THREE.Vector3((Math.random()-.5)*.15,.04,(Math.random()-.5)*.15));m.userData.t=0;scene.add(m);DUST.push(m)}
+function updDust(dt){for(let i=DUST.length-1;i>=0;i--){const m=DUST[i];m.userData.t+=dt;const k=m.userData.t/.6;m.scale.setScalar(1+k*3);m.position.y+=dt*.15;m.material.opacity=.45*(1-k);if(k>=1){scene.remove(m);m.geometry.dispose();m.material.dispose();DUST.splice(i,1)}}}
+function shake(dur,mag){const st0=performance.now();const f=()=>{const e=(performance.now()-st0)/1000;if(e>dur){stage.style.transform='';return}const k=mag*(1-e/dur);stage.style.transform=`translate(${(Math.random()-.5)*k}px,${(Math.random()-.5)*k}px)`;requestAnimationFrame(f)};f()}
+function flash(col){const d=document.createElement('div');d.className='flash';d.style.background=col;$('fx').appendChild(d);setTimeout(()=>d.remove(),700)}
+function powerUp(){if(!model||powering)return;powering=true;clear();brain.user=30;const L=LEVELS[auraLvl];
+  const pts=[0,1,2,3].map(()=>{const p=randPt();return p});
+  push({k:'fn',f:()=>{aura.on(.3)}});
+  for(const p of pts)push({k:'walk',to:p,fast:1,dash:1,v:1.35,spd:2.8,tr:14,stop:.12});
+  push({k:'walk',to:new THREE.Vector3(0,0,.05),fast:1,dash:1,v:1.1,spd:2.6,tr:14,stop:.08},
+    {k:'turn',to:cam.position.clone().setY(0)},
+    {k:'fn',f:()=>{sfx('carga');aura.on(.55)}},{k:'wait',dur:.45},
+    {k:'fn',f:()=>{act('uivar');aura.on(1);sfx('poder');shake(.9,6+auraLvl);flash(L.rim);toast('Aura '+L.n+'!')}},
+    {k:'wait',dur:(actions.uivar?actions.uivar.getClip().duration:2)+1.6},
+    {k:'fn',f:()=>{aura.off();act('parado')}},{k:'wait',dur:1},
+    {k:'fn',f:()=>{powering=false;brain.user=3}});
+}
+function auraUI(){const el=$('lvls');if(!el)return;
+  el.innerHTML=LEVELS.map((l,i)=>`<button data-l="${i}" aria-pressed="${i===auraLvl}" style="--c:${l.rim}"><i></i>${i+1}. ${l.n}</button>`).join('');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{auraLvl=+b.dataset.l;aura.setLevel(auraLvl);auraUI();if(!powering){aura.on(.8);clearTimeout(auraUI.t);auraUI.t=setTimeout(()=>{if(!powering)aura.off()},1600)}})}
+if($('simdate'))$('simdate').onchange=e=>{SIM=e.target.value||null;items()};
+if($('aurabtn'))$('aurabtn').onclick=()=>{ac();powerUp()};
+aura.setLevel(auraLvl);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[auraLvl].n+' · nível '+(auraLvl+1)+' de '+LEVELS.length;
+auraUI();
 // ================= botões
 const MAIN=[['carinho','Carinho'],['alimentar','Alimentar'],['brinquedo','Brincar'],['passear','Passear'],['sentar','Sentar'],['deitar','Deitar'],['acenar','Acenar'],['cocegas','Cócegas']];
 const MORE=[['abanar','Abanar a cauda'],['curioso','Curioso'],['feliz','Pular'],['comemorar','Comemorar'],['uivar','Uivar'],['triste','Triste'],['cochilar','Cochilar'],['parado','Ficar parado']];
@@ -333,9 +372,9 @@ renderer.setAnimationLoop(()=>{const dt=Math.min(clock.getDelta(),.05);
       if(s.k==='walk'&&!s.to){}else if(step[s.k](s,dt))brain.q.shift()}
     else if(brain.user<=0){brain.next-=dt;if(brain.next<=0){think();brain.next=0.5+Math.random()*1.5}}
     // cauda do sentar fica dentro do círculo do chão
-    updToys(dt);
+    updToys(dt);aura.update(dt);env.update(dt);
     sun.target.position.copy(pet.position);sun.position.copy(pet.position).add(new THREE.Vector3(1.2,3.2,1.6));sun.target.updateMatrixWorld();
   }
-  ctl.update();renderer.render(scene,cam)});
+  updDust(dt);ctl.update();renderer.render(scene,cam)});
 apply();
-window.__pet={anim:()=>[curName,cur&&cur.time.toFixed(2),cur&&cur.isRunning()],act,feed,playToy,brain,pet,objs,EAT:()=>EAT,st};
+window.__pet={wear:id=>{if(!st.own.includes(id))st.own.push(id);equip(id)},strip:()=>{st.eq={fundo:st.eq.fundo};apply()},hold:()=>{clear();brain.user=9999;pet.position.set(0,0,0);pet.rotation.y=0.5;act("parado")},cam,ctl,powerUp,aura,setBg:id=>{st.eq.fundo=id;apply()},anim:()=>[curName,cur&&cur.time.toFixed(2),cur&&cur.isRunning()],act,feed,playToy,brain,pet,objs,EAT:()=>EAT,st};

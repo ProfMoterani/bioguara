@@ -352,7 +352,7 @@ nav.bot button .dot{position:absolute;margin:-26px 0 0 22px;width:10px;height:10
 .pet3dpage{padding-bottom:0}.ptschip{margin-left:auto;display:inline-flex;align-items:center;gap:4px;background:var(--card,#fff);border-radius:999px;padding:6px 12px;font-size:15px;box-shadow:0 2px 0 rgba(0,0,0,.08)}.ptschip svg{width:18px;height:18px;color:#e0a100}
 #p3d{display:block;width:100%;height:calc(100dvh - 190px);min-height:520px;border:0;background:transparent}
 .ttl{border-color:var(--or,#f26a16)}.ttl.zz{opacity:.8;filter:saturate(.5)}
-.tlist{list-style:none;padding:0;margin:8px 0 14px;text-align:left;max-height:50vh;overflow:auto}.tlist li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:12px;margin:4px 0;opacity:.55}.tlist li.ok{opacity:.85}.tlist li.cur{opacity:1;background:var(--or,#f26a16);color:#fff}.tlist small{font-weight:700}
+.tlist{list-style:none;padding:0;margin:8px 0 14px;text-align:left;max-height:50vh;overflow:auto}.tlist li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:12px;margin:4px 0;opacity:.55}.tlist li.ok{opacity:.85}.tlist li.cur{opacity:1;background:var(--or,#f26a16);color:#fff}.tlist small{font-weight:700;margin-left:auto}.tlist .ad{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none;font-size:9px;display:grid;place-items:center}.tlist li:not(.ok):not(.cur) .ad{filter:grayscale(1);opacity:.5;box-shadow:none}.tlist li{align-items:center}.tlist li b{flex:1}
 .newt{margin:14px auto 0;max-width:340px;padding:12px 14px;border-radius:16px;background:var(--or,#f26a16);color:#fff;display:grid;gap:2px}.newt small{font-weight:700;opacity:.9}.newt b{font-size:22px}.newt span{font-size:14px}.newt em{font-style:normal;font-weight:800;margin-top:4px}
 </style>
 
@@ -780,7 +780,7 @@ function petView(){petInit();const P=S.pet;
 function petMount(){}
 function petSay(t){const el=$('#psay');if(el)el.textContent=t}
 function petAct(a){}
-window.BGAPP={S:()=>S,save:()=>{save();const e=document.getElementById('ptsn');if(e)e.textContent=S.pts||0}};
+window.BGAPP={S:()=>S,level:()=>titleIdx(S.xp||0),save:()=>{save();const e=document.getElementById('ptsn');if(e)e.textContent=S.pts||0}};
 window.BGAPP.t={L:()=>L,finish:()=>finish()};
 function concBox(train){const all=Object.entries(S.cs).filter(([c])=>concName(S.grade,c)!==c);
  if(!all.length)return train?'':'';
@@ -944,13 +944,14 @@ function pauseLesson(){if(!L||!L.meta.id||L.meta.kind==='train')return;const i=L
  try{S.paused={id:L.meta.id,g:S.grade,items:JSON.parse(JSON.stringify(L.items)),i,total:L.total,done:L.done,correct:L.correct,wrong:L.wrong,hints:L.hints||0,weak:[...(L.weak||[])],el:Date.now()-L.t0};save()}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&L)pauseLesson()});
 const TITLES=[[0,'Curioso','Todo cientista começa fazendo perguntas.'],[60,'Observador','Observar com atenção é o primeiro passo do método científico.'],[150,'Explorador','Você já investiga o mundo por conta própria.'],[300,'Naturalista','Como os naturalistas que estudavam e catalogavam plantas e animais.'],[500,'Carlos Chagas','Médico brasileiro que, em 1909, descreveu a doença de Chagas, o parasita que a causa e o barbeiro que a transmite.'],[800,'Bertha Lutz','Bióloga brasileira que estudou anfíbios e lutou pelo direito das mulheres ao voto.'],[1200,'Darwin','Propôs a evolução das espécies por seleção natural.'],[1700,'Marie Curie','Pioneira no estudo da radioatividade e primeira pessoa a ganhar dois prêmios Nobel.'],[2400,'Johanna Döbereiner','Pesquisadora da Embrapa que estudou bactérias que fixam nitrogênio nas plantas e reduzem o uso de adubo.'],[3200,'Einstein','Criou a teoria da relatividade e explicou o efeito fotoelétrico.']];
+const AURA=['#dfe7ea','#3fe07a','#25d8ff','#3b6dff','#9b45ff','#ff3fa6','#ff2a2a','#ff7a12','#ffc400','#ffd84a'];
 function titleIdx(x){let k=0;TITLES.forEach((t,i)=>{if(x>=t[0])k=i});return k}
 function asleep(){return !!S.last&&S.last!==today()&&S.last!==yesterday()}
 function titleBox(){const k=titleIdx(S.xp),t=TITLES[k],n=TITLES[k+1];const pct=n?Math.round((S.xp-t[0])/(n[0]-t[0])*100):100;const z=asleep();
  return `<div class="box ttl${z?' zz':''}"><div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px"><div style="min-width:0"><small style="color:var(--mute);font-weight:700">Nível ${k+1} de ${TITLES.length}${z?' · adormecido':''}</small><h2 class="disp" style="margin:2px 0 4px">${esc(t[1])}</h2></div></div>
  <p style="margin:0 0 10px;color:var(--mute)">${esc(t[2])}</p>${n?`<div class="goal"><i style="width:${pct}%"></i></div><small style="display:block;margin-top:6px;font-weight:700">Faltam ${n[0]-S.xp} XP para o nível ${esc(n[1])}</small>`:'<small style="font-weight:800;color:var(--or)">Nível máximo! Você chegou ao topo.</small>'}
  ${z?'<p style="margin:10px 0 0;font-weight:700">A raposa está cochilando. Faça uma lição hoje para acordar seu título!</p>':''}</div>`}
-function titleModal(){const k=titleIdx(S.xp);modal(`<h2>Níveis de cientista</h2><p>Seu título sobe com o XP e nunca cai. Se você ficar dias sem estudar, ele só fica adormecido.</p><ol class="tlist">${TITLES.map((t,i)=>`<li class="${i<k?'ok':i===k?'cur':''}"><b>${esc(t[1])}</b><small>${t[0]} XP</small></li>`).join('')}</ol><button class="btn" data-m="x">Fechar</button>`,{x:()=>{}})}
+function titleModal(){const k=titleIdx(S.xp);modal(`<h2>Níveis de cientista</h2><p>Seu título sobe com o XP e nunca cai. Cada nível libera uma aura nova para a sua raposa: toque em Ativar aura na aba Pet.</p><ol class="tlist">${TITLES.map((t,i)=>`<li class="${i<k?'ok':i===k?'cur':''}"><span class="ad" style="--c:${AURA[i]}">${i>k?'🔒':''}</span><b>${esc(t[1])}</b><small>${t[0]} XP</small></li>`).join('')}</ol><button class="btn" data-m="x">Fechar</button>`,{x:()=>{}})}
 function heartsRow(){return `<div class="hearts">${[1,2,3,4,5].map(k=>`<span class="${k<=S.hearts?'':'o'}">${I.heart}</span>`).join('')}</div>`}
 function noHearts(inLesson){modal(`${heartsRow()}<h2>Suas vidas acabaram</h2><p>Elas recarregam à meia-noite. Faça um treino de revisão e acerte pelo menos 60% para recuperar uma vida agora.</p><button class="btn" data-m="train">Treinar e recuperar</button><button class="btn ghost" data-m="out">${inLesson?'Sair da lição':'Fechar'}</button>`,{train:()=>{if(L){pauseLesson();closeLesson()}tab='train';render()},out:()=>{if(L){pauseLesson();closeLesson()}}})}
 function modal(html,acts){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="sheet pad" role="dialog">${html}</div>`;document.body.appendChild(m);

@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pet 3D</title>
-<meta name="x-search" content="Bichinho virtual 3D de uma raposinha laranja que passeia sozinha pelo cenário, com loja de chapéus, roupas, acessórios, brinquedos e fundos comprados com pontos. Os pontos vêm das lições do app concluídas com 100% de acerto; dá para fazer carinho, alimentar e brincar de bola, buscar e pião, com sons. Parece um pet virtual estilo Tamagotchi dentro de um app educativo.">
-
+<meta name="x-search" content="Bichinho virtual 3D: raposinha com aura, cenários, loja e datas especiais.">
 <style>
 :root{--bg:#f4f1ea;--card:#fff;--ink:#23312a;--muted:#5d6b63;--acc:#2e7d5a;--acc2:#e8792b;--line:#e4ded2;--soft:#eef5ef}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121815;--card:#1b231f;--ink:#e8efe9;--muted:#9fb0a6;--acc:#5ccf95;--acc2:#f29a52;--line:#2b3631;--soft:#1f2a25}}
@@ -68,20 +67,33 @@ button:disabled{opacity:.45;cursor:default}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .row button{padding:10px 14px}
 .primary{background:var(--acc);color:#fff}
+.aurab{width:100%;margin:12px 0 4px;min-height:56px;font-size:18px;letter-spacing:.02em;color:#fff;background:linear-gradient(90deg,#ff7a12,#ffc400);box-shadow:0 4px 0 #b45309}
+.lvls{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.lvls button{display:flex;align-items:center;gap:8px;text-align:left;padding:8px 10px;font-size:13px}
+.lvls i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none}
+.flash{position:absolute;inset:0;mix-blend-mode:screen;opacity:.55;animation:fl .7s ease-out forwards;pointer-events:none}
+@keyframes fl{to{opacity:0}}
+#stage{transition:none}
+.tag{font-size:11px;font-weight:800;color:var(--muted);margin:2px 0}.tag.on{color:#c62828}.tag.pk{color:var(--acc)}
+.it.lock img,.it.lock .sw{filter:grayscale(.8);opacity:.6}
+.sim{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 8px}.sim select{font:inherit;padding:6px 8px;border-radius:10px;min-height:36px}
 html.emb body{background:transparent}
 html.emb header,html.emb #licao,html.emb .small{display:none}
 html.emb main{padding:0 12px 24px}
 html.emb .grid{grid-template-columns:minmax(0,1fr)}
+.auranv{text-align:center;font-size:13px;font-weight:700;color:var(--muted);margin:0 0 6px}
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
 </head><body><main>
   <header>
-    <div><h1>Pet 3D</h1><p class="sub">A raposinha passeia sozinha; toque nela ou escolha uma ação</p></div>
+    <div><h1>Aura da raposinha</h1><p class="sub">Protótipo: aura e cenários em 3D. Gire a câmera com o dedo e troque o fundo na loja.</p></div>
     <div class="pts" id="pts" aria-live="polite"><svg viewBox="0 0 24 24"><path fill="#f5b301" d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg><span id="ptsn">0</span></div>
   </header>
   <div class="grid">
     <section>
       <div id="stage"><div id="bg"></div><div id="fx"></div><div id="load">Carregando a raposinha…</div><div class="toast" id="toast"></div><div class="hint">Toque nela: carinho · dois toques: cócegas</div></div>
+      <button class="aurab" id="aurabtn">Ativar aura</button>
+      <p class="auranv" id="auranv"></p>
       <h2>Interagir</h2>
       <div class="acts" id="acts"></div>
       <details style="margin-top:8px"><summary style="cursor:pointer;font-weight:800;color:var(--muted);padding:8px 0">Mais ações</summary><div class="acts" id="more"></div></details>
