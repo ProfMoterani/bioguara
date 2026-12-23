@@ -397,7 +397,7 @@ const SEQ={
  curious:{kf:[[0,{}],[.3,{shx:-.018,tilt:.035,earF:-.12,earB:-.05,lx:-.004,hsc:.015}],[1.2,{shx:-.02,tilt:.045,earF:-.1,earB:-.06,lx:-.004,hsc:.018}]],end:'hold'},
  think:{kf:[[0,{}],[.45,{tilt:.12,earF:-.06,blink:.28,lx:-.005,ly:-.004}],[1.1,{tilt:.14,earF:-.14,earB:.02,blink:.3,lx:-.005,ly:-.005}],[1.8,{tilt:.11,earF:-.04,earB:-.09,blink:.26,lx:-.004,ly:-.003}],[2.5,{tilt:.13,earF:-.1,blink:.3,lx:-.005,ly:-.004}]],end:'loop',from:.45},
  happy:{kf:[[0,{}],[.15,{tilt:.1,lift:.022,earF:-.16,earB:-.1,blink:.38,hsc:.03}],[.35,{tilt:.02,lift:.012}],[.55,{tilt:.12,lift:.024}],[.75,{tilt:.03,lift:.012}],[.95,{tilt:.11,lift:.022}],[1.2,{tilt:.04,lift:.012,earF:-.14,earB:-.08,blink:.36,hsc:.02}],[1.7,{tilt:.06,lift:.014,earF:-.04,earB:-.1}],[2.2,{tilt:.05,lift:.012,earF:-.15,earB:-.04,blink:.34}],[3.2,{tilt:.04,lift:.008,earF:-.1,blink:.3,hsc:.01}]],end:'hold'},
- sad:{kf:[[0,{}],[.9,{tilt:-.14,lift:-.016,earF:.18,earB:.16,blink:.48,ly:.005,shx:.006}],[1.35,{tilt:-.12,lift:-.008}],[1.7,{tilt:-.15,lift:-.018}],[2.1,{shx:.016,tilt:-.14}],[2.5,{shx:-.004,tilt:-.15}],[2.9,{shx:.012,tilt:-.14}],[3.4,{shx:.006,tilt:-.14,lift:-.016,earF:.17,earB:.15,blink:.5,ly:.005}]],end:'hold'},
+ sad:{kf:[[0,{}],[1,{tilt:-.05,lift:-.010,earF:.06,earB:.05,blink:.38,ly:.006}],[1.8,{tilt:-.045,lift:-.008,earF:.055,earB:.045,blink:.36,ly:.006}],[2.6,{tilt:-.055,lift:-.011,earF:.065,earB:.05,blink:.4,ly:.007}],[3.4,{tilt:-.05,lift:-.010,earF:.06,earB:.05,blink:.38,ly:.006}]],end:'hold'},
  howl:{kf:[[0,{}],[.3,{tilt:-.06,lift:-.008,blink:.35,earF:-.08}],[.75,{tilt:.19,lift:.02,earB:.12,earF:.1,blink:.97,hsc:.02}],[2.2,{tilt:.21,lift:.022,earB:.14,earF:.12,blink:.97,hsc:.025}],[2.7,{tilt:.06,lift:.004,blink:.2,earF:-.1}],[3.2,{}]],end:'back',tremble:[.75,2.2]},
  celebrate:{kf:[[0,{}],[.2,{tilt:-.05,lift:-.01,earF:-.12}],[.5,{tilt:.18,lift:.02,earB:.1,earF:.08,blink:.95,hsc:.03}],[1.9,{tilt:.2,lift:.022,earB:.12,earF:.1,blink:.95,hsc:.03}],[2.3,{tilt:.08,lift:.016,earF:-.16,earB:-.08,blink:.36}],[2.6,{tilt:.02}],[2.85,{tilt:.1}],[3.1,{tilt:.04}],[3.8,{tilt:.05,earF:-.12,blink:.32,lift:.01}]],end:'hold',tremble:[.5,1.9]},
 };
@@ -612,14 +612,31 @@ const UNIT={
 /* state */
 const KEY='bioguara-app-v1';
 const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null,paused:null};
+const BAK=KEY+'-reserva';let LOADMSG=null;
+function fixState(o){ // valida e conserta campo a campo; lança erro se não for um objeto de progresso
+  if(!o||typeof o!=='object'||Array.isArray(o))throw new Error('formato');
+  const x=Object.assign({},DEF,o),num=(v,d,mx)=>{v=Number(v);return Number.isFinite(v)&&v>=0?Math.min(v,mx??1e9):d},obj=v=>v&&typeof v==='object'&&!Array.isArray(v),dat=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:null;
+  x.xp=num(x.xp,0);x.streak=num(x.streak,0);x.best=num(x.best,0);x.hearts=num(x.hearts,5,5);x.goal=num(x.goal,20,500)||20;x.pts=num(x.pts,0);x.perfect=num(x.perfect,0);x.lessons=num(x.lessons,0);x.maxT=num(x.maxT,0,8.64e15);
+  for(const k of ['lv','cs','eqs'])if(!obj(x[k]))x[k]={};for(const k of ['mist','days'])if(!Array.isArray(x[k]))x[k]=[];
+  if(!obj(x.daily)||typeof x.daily.xp!=='number')x.daily={d:null,xp:0};x.daily.d=dat(x.daily.d);
+  x.last=dat(x.last);x.hd=dat(x.hd);if(x.grade!==null&&typeof x.grade!=='string')x.grade=null;
+  if(x.pet3d!==null&&!obj(x.pet3d))x.pet3d=null;if(x.paused!==null&&!obj(x.paused))x.paused=null;
+  x.sound=x.sound!==false;x.teacher=x.teacher===true;return x}
+function readSaved(k){const raw=localStorage.getItem(k);if(raw==null)return {none:true};try{return {s:fixState(JSON.parse(raw))}}catch(e){return {bad:true,raw}}}
 let S=Object.assign({},DEF);
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)S=Object.assign({},DEF,s)}catch(e){}
+try{const m=readSaved(KEY);
+  if(m.s){S=m.s;try{localStorage.setItem(BAK,JSON.stringify(S))}catch(e){}}
+  else if(m.bad){const b=readSaved(BAK);try{localStorage.setItem(KEY+'-danificado',m.raw)}catch(e){}
+    if(b.s){S=b.s;LOADMSG={t:'Progresso recuperado',p:'Seu progresso tinha um problema e foi recuperado da cópia de segurança. Pode ser que as últimas atividades não apareçam.'}}
+    else LOADMSG={t:'Não conseguimos ler seu progresso',p:'Os dados salvos neste aparelho estão danificados. Guardamos uma cópia deles para tentar recuperar depois e você pode continuar estudando normalmente. Se precisar, mostre esta mensagem ao professor.'}}
+}catch(e){}
 const hot=window.claude?.hot;
 if(hot?.data&&hot.data.lv)S=Object.assign({},DEF,hot.data);
 if(S.done){for(const k in S.done)if(S.done[k]&&!S.lv[k])S.lv[k]=1;delete S.done}
 hot?.snapshot?.(()=>S);
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-function dayRoll(){const t=today();if(S.hd!==t){S.hd=t;S.hearts=5}if(S.daily.d!==t)S.daily={d:t,xp:0};if(S.last&&S.last!==t&&S.last!==yesterday())S.streak=0;save()}
+let bakT=0;const save=()=>{try{const j=JSON.stringify(S);localStorage.setItem(KEY,j);const n=Date.now();if(n-bakT>60000){bakT=n;localStorage.setItem(BAK,j)}}catch(e){}};
+function dayRoll(){const t=today(),now=Date.now(),back=S.maxT&&now<S.maxT-600000;if(!back)S.maxT=Math.max(S.maxT||0,now);
+ if(S.hd!==t){if(!back&&(!S.hd||t>S.hd)){S.hd=t;S.hearts=5}}if(S.daily.d!==t)S.daily={d:t,xp:0};if(S.last&&S.last!==t&&S.last!==yesterday())S.streak=0;save()}
 dayRoll();
 setInterval(()=>{if(S.pet){petDecay()}},60000);
 const lvOf=id=>S.lv[id]||0;
@@ -820,6 +837,7 @@ function meView(){const g=gInfo(S.grade);const pct=Math.min(100,S.daily.xp/S.goa
  <button class="toggle" id="sw-teacher" role="switch" aria-checked="${S.teacher}"><span><b>Modo professor</b><small>Só para o professor: pede o código. Libera todas as lições e dá vidas infinitas, sem pontos para a loja.</small></span><span class="sw"></span></button></div>
  <button class="btn ghost" id="chg">${I.swap}Trocar de série</button><div style="height:14px"></div>
  <a class="btn ghost" href="${SITE}" target="_blank" rel="noopener">Ir para o site Bioguará</a><div style="height:14px"></div>
+ <a class="btn ghost" id="privac" href="https://www.profbioguara.com.br/politica-de-privacidade-app.html" target="_blank" rel="noopener">Política de privacidade</a><div style="height:14px"></div>
  <button class="btn ghost" id="reset" style="color:var(--bad)">Apagar meu progresso</button>
  <p class="note">Versão de teste · o progresso fica salvo neste aparelho</p></div>`}
 
@@ -932,10 +950,10 @@ function verdict(ok,msg,ex,noRequeue,dx){L.checked=true;if(ex.c&&!ok)(L.weak=L.w
  c.focus()}
 function next(){if(!S.teacher&&S.hearts<=0&&L.meta.kind!=='train'){noHearts(true);return}L.i++;drawEx()}
 function quitAsk(){modal(`<img src="guara.webp" alt=""><h2>Quer mesmo sair?</h2><p>Seu progresso fica salvo. Quando voltar a esta lição, você continua de onde parou.</p><button class="btn" data-m="stay">Continuar estudando</button><button class="btn ghost" data-m="quit" style="color:var(--bad)">Sair da lição</button>`,{stay:()=>{},quit:()=>{pauseLesson();closeLesson()}})}
-const TH=4789151662012093;let tTry=0,tLock=0;
+const TH=3395167341347117;let tTry=0,tLock=0;
 function h53(t){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return 4294967296*(2097151&b)+(a>>>0)}
 function teacherAsk(){if(S.teacher){S.teacher=false;save();render();return}
- modal(`<h2>Modo professor</h2><p>Digite o código do professor para liberar.</p><input id="tpin" type="password" inputmode="numeric" maxlength="12" autocomplete="off" aria-label="Código do professor" style="width:100%;font:inherit;font-size:20px;letter-spacing:.3em;text-align:center;padding:12px;border-radius:14px;border:2px solid var(--line,#ccc);background:transparent;color:inherit;margin:8px 0"><p id="tmsg" role="alert" style="color:var(--bad);min-height:1.4em;margin:0 0 8px"></p><button class="btn" id="tok">Liberar</button><button class="btn ghost" data-m="x">Cancelar</button>`,{x:()=>{}});
+ modal(`<h2>Modo professor</h2><p>Digite o código do professor para liberar.</p><input id="tpin" type="password" maxlength="40" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Código do professor" style="width:100%;font:inherit;font-size:20px;letter-spacing:.08em;text-align:center;padding:12px;border-radius:14px;border:2px solid var(--line,#ccc);background:transparent;color:inherit;margin:8px 0"><p id="tmsg" role="alert" style="color:var(--bad);min-height:1.4em;margin:0 0 8px"></p><button class="btn" id="tok">Liberar</button><button class="btn ghost" data-m="x">Cancelar</button>`,{x:()=>{}});
  const go=()=>{const m=$('#tmsg');if(Date.now()<tLock){m.textContent='Muitas tentativas. Aguarde um minuto.';return}
   if(h53($('#tpin').value.trim()+'|bioguara-prof')===TH){tTry=0;S.teacher=true;save();$('.modal')?.remove();render()}
   else{tTry++;$('#tpin').value='';if(tTry>=5){tLock=Date.now()+60000;tTry=0;m.textContent='Muitas tentativas. Aguarde um minuto.'}else m.textContent='Código incorreto.'}};
@@ -1028,7 +1046,8 @@ const r=await fetch('dados-'+g+'.json');if(!r.ok)throw 0;const reader=r.body.get
  D.grades[g]=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()))}
 async function useGrade(g){try{if(!D.grades[g])loadingScreen('Carregando lições…');await loadGrade(g);S.grade=g;S.subj='bio';save();$('.modal')?.remove();tab='learn';openPop=null;render();scrollTo(0,0)}
  catch(e){loadingScreen('Não foi possível carregar as lições. Verifique a internet e recarregue a página.')}}
-async function boot(){if(S.grade){try{loadingScreen('Carregando lições…');await loadGrade(S.grade)}catch(e){loadingScreen('Não foi possível carregar as lições. Verifique a internet e recarregue a página.');return}}render()}
+async function boot(){if(S.grade){try{loadingScreen('Carregando lições…');await loadGrade(S.grade)}catch(e){loadingScreen('Não foi possível carregar as lições. Verifique a internet e recarregue a página.');return}}render();
+ if(LOADMSG)setTimeout(()=>modal(`<h2>${esc(LOADMSG.t)}</h2><p>${esc(LOADMSG.p)}</p><button class="btn" data-m="ok">Entendi</button>`,{ok:()=>{}}),400)}
 const start=()=>boot();
 window.claude?.hot?.ready?window.claude.hot.ready(start):start();
 }
