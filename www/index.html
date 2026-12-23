@@ -350,7 +350,8 @@ canvas.cf{position:fixed;inset:0;pointer-events:none;z-index:30;width:100%;heigh
 nav.bot button .dot{position:absolute;margin:-26px 0 0 22px;width:10px;height:10px;border-radius:50%;background:var(--bad);border:2px solid var(--bg)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .pet3dpage{padding-bottom:0}.ptschip{margin-left:auto;display:inline-flex;align-items:center;gap:4px;background:var(--card,#fff);border-radius:999px;padding:6px 12px;font-size:15px;box-shadow:0 2px 0 rgba(0,0,0,.08)}.ptschip svg{width:18px;height:18px;color:#e0a100}
-#p3d{display:block;width:100%;height:calc(100dvh - 190px);min-height:520px;border:0;background:transparent}
+#p3dslot{display:block;width:100%;height:calc(100dvh - 190px);min-height:520px}
+#p3d{position:absolute;left:0;top:0;width:100%;height:520px;border:0;background:transparent;z-index:5;display:none}
 .ttl{border-color:var(--or,#f26a16)}.ttl.zz{opacity:.8;filter:saturate(.5)}
 .tlist{list-style:none;padding:0;margin:8px 0 14px;text-align:left;max-height:50vh;overflow:auto}.tlist li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:12px;margin:4px 0;opacity:.55}.tlist li.ok{opacity:.85}.tlist li.cur{opacity:1;background:var(--or,#f26a16);color:#fff}.tlist small{font-weight:700;margin-left:auto}.tlist .ad{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none;font-size:9px;display:grid;place-items:center}.tlist li:not(.ok):not(.cur) .ad{filter:grayscale(1);opacity:.5;box-shadow:none}.tlist li{align-items:center}.tlist li b{flex:1}
 .newt{margin:14px auto 0;max-width:340px;padding:12px 14px;border-radius:16px;background:var(--or,#f26a16);color:#fff;display:grid;gap:2px}.newt small{font-weight:700;opacity:.9}.newt b{font-size:22px}.newt span{font-size:14px}.newt em{font-style:normal;font-weight:800;margin-top:4px}
@@ -635,8 +636,11 @@ if(hot?.data&&hot.data.lv)S=Object.assign({},DEF,hot.data);
 if(S.done){for(const k in S.done)if(S.done[k]&&!S.lv[k])S.lv[k]=1;delete S.done}
 hot?.snapshot?.(()=>S);
 let bakT=0;const save=()=>{try{const j=JSON.stringify(S);localStorage.setItem(KEY,j);const n=Date.now();if(n-bakT>60000){bakT=n;localStorage.setItem(BAK,j)}}catch(e){}};
-function dayRoll(){const t=today(),now=Date.now(),back=S.maxT&&now<S.maxT-600000;if(!back)S.maxT=Math.max(S.maxT||0,now);
- if(S.hd!==t){if(!back&&(!S.hd||t>S.hd)){S.hd=t;S.hearts=5}}if(S.daily.d!==t)S.daily={d:t,xp:0};if(S.last&&S.last!==t&&S.last!==yesterday())S.streak=0;save()}
+function dayRoll(){const t=today(),now=Date.now(),back=S.maxT&&now<S.maxT-600000;if(!back)S.maxT=Math.max(S.maxT||0,now);let ch=false;
+ if(S.hd!==t){if(!back&&(!S.hd||t>S.hd)){S.hd=t;if(S.hearts<5)ch=true;S.hearts=5}}if(!S.daily.d||t>S.daily.d){if(S.daily.d)ch=true;S.daily={d:t,xp:0}}
+ if(S.last&&S.last<t&&S.last!==yesterday()&&S.streak){S.streak=0;ch=true}save();return ch}
+function dayCheck(){if(dayRoll()&&!L&&S.grade&&!$('.modal'))render()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)dayCheck()});setInterval(()=>{if(!document.hidden)dayCheck()},60000);
 dayRoll();
 setInterval(()=>{if(S.pet){petDecay()}},60000);
 const lvOf=id=>S.lv[id]||0;
@@ -793,8 +797,13 @@ let PETI=null;
 function petView(){petInit();const P=S.pet;
  return `<div class="page pet3dpage"><div class="pethead pad" style="padding-bottom:0"><h1 class="disp" id="pnm">${esc(P.name)}</h1><button class="chip" id="pren" aria-label="Mudar o nome">${I.swap}</button><span class="ptschip">${I.star} <b id="ptsn">${S.pts||0}</b> pontos</span></div>
  <div class="pname pad" id="pnb" hidden><input id="pnin" maxlength="16" value="${esc(P.name)}" aria-label="Nome do seu pet"><button class="btn" id="pnok" style="width:auto">Salvar</button></div>
- <iframe id="p3d" title="Pet 3D" src="pet3d/index.html" allow="autoplay"></iframe></div>`}
+ <div id="p3dslot"></div></div>`}
 function petMount(){}
+let PF=null; // o pet 3D é carregado uma única vez e fica guardado; só é mostrado/escondido
+function placePet(){const sl=$('#p3dslot');if(!PF||!sl)return;const r=sl.getBoundingClientRect();Object.assign(PF.style,{left:(r.left+scrollX)+'px',top:(r.top+scrollY)+'px',width:r.width+'px',height:r.height+'px'})}
+function petFrame(show){if(show&&!PF){PF=document.createElement('iframe');PF.id='p3d';PF.title='Pet 3D';PF.allow='autoplay';PF.src='pet3d/index.html';document.body.appendChild(PF)}
+ if(!PF)return;if(show){placePet();PF.style.display='block'}else PF.style.display='none';try{PF.contentWindow.__petActive&&PF.contentWindow.__petActive(show)}catch(e){}}
+addEventListener('resize',()=>placePet());new ResizeObserver(()=>placePet()).observe(document.body);
 function petSay(t){const el=$('#psay');if(el)el.textContent=t}
 function petAct(a){}
 window.BGAPP={S:()=>S,level:()=>titleIdx(S.xp||0),save:()=>{save();const e=document.getElementById('ptsn');if(e)e.textContent=S.pts||0}};
@@ -855,19 +864,19 @@ function onboarding(){
   <div class="foot"><button class="btn" id="onbGo">Começar a aprender</button></div></div>`}
 
 function render(){const app=$('#app');killG(app);
- if(!S.grade){app.innerHTML=onboarding();mountG(app);return}
+ if(!S.grade){app.innerHTML=onboarding();mountG(app);petFrame(false);return}
  if(tab!=='pet'){PETI?.destroy();PETI=null}
  const body=tab==='learn'?learnView():tab==='pet'?petView():tab==='train'?trainView():tab==='badges'?badgesView():meView();
- app.innerHTML=topbar()+`<main>${body}</main>`+navbar();mountG(app);if(tab==='pet')petMount();
+ app.innerHTML=topbar()+`<main>${body}</main>`+navbar();mountG(app);if(tab==='pet')petMount();petFrame(tab==='pet');
  if(tab==='learn'&&openPop){const el=document.querySelector('.pop');el?.scrollIntoView({block:'nearest',behavior:'smooth'})}}
 
 /* ---------- lesson engine ---------- */
 let L=null;
-function startLesson(items,meta){openPop=null;if(!S.teacher&&S.hearts<=0&&meta.kind!=='train'){noHearts(false);return}
+function startLesson(items,meta){openPop=null;dayRoll();petFrame(false);if(!S.teacher&&S.hearts<=0&&meta.kind!=='train'){noHearts(false);return}
  const P=S.paused;let res=false;
- if(meta.id&&P&&P.id===meta.id&&P.g===S.grade&&P.items&&P.i<P.items.length){L={items:P.items,i:P.i,total:P.total,done:P.done,correct:P.correct,wrong:P.wrong,meta,t0:Date.now()-(P.el||0),sel:null,checked:false,combo:0,hints:P.hints||0,weak:new Set(P.weak||[])};res=true}
+ if(meta.id&&P&&P.id===meta.id&&P.g===S.grade&&P.items&&(P.i<P.items.length||P.fin)){L={items:P.items,i:P.i,total:P.total,done:P.done,correct:P.correct,wrong:P.wrong,meta,t0:Date.now()-(P.el||0),sel:null,checked:false,combo:0,hints:P.hints||0,weak:new Set(P.weak||[])};res=true}
  else{if(!items.length)return;L={items:items.slice(),i:0,total:items.length,done:0,correct:0,wrong:0,meta,t0:Date.now(),sel:null,checked:false,combo:0,hints:0}}
- if(meta.id&&P&&P.id===meta.id){S.paused=null;save()}
+ if(meta.id&&P&&P.id===meta.id&&!res){S.paused=null;save()}
  killG($('#app'));const el=document.createElement('div');el.className='les';el.id='les';el.setAttribute('role','dialog');el.setAttribute('aria-label','Lição');document.body.appendChild(el);document.body.style.overflow='hidden';drawEx();if(res){say('Continuando de onde você parou.');const tt=document.createElement('div');tt.textContent='Continuando de onde você parou';tt.style.cssText='position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translateX(-50%);background:var(--or,#f26a16);color:#fff;font-weight:800;padding:10px 18px;border-radius:999px;z-index:99;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .4s;pointer-events:none';document.body.appendChild(tt);setTimeout(()=>{tt.style.opacity='0'},2200);setTimeout(()=>tt.remove(),2700)}}
 function closeLesson(){killG($('#les'));$('#les')?.remove();document.body.style.overflow='';L=null;render()}
 function lessonShell(inner,foot){const pct=L.done/L.total*100;
@@ -927,11 +936,11 @@ function drawEx(){const ex=L.items[L.i];const el=$('#les');L.sel=null;L.checked=
   el.innerHTML=lessonShell(`<div class="kind">${I.target}Combine os pares</div><p class="ask">Ligue cada tema à ideia certa</p><div class="pairs"><div class="col">${left.map(p=>`<button class="pair t" data-s="t" data-i="${p.i}">${esc(p.t)}</button>`).join('')}</div><div class="col">${right.map(p=>`<button class="pair" data-s="p" data-i="${p.i}">${esc(p.p)}</button>`).join('')}</div></div>`,footHTML('Continuar',true));
   el.querySelectorAll('.pair').forEach(x=>x.onclick=()=>{if(x.classList.contains('gone')||L.checked)return;sTap();const side=x.dataset.s;
    el.querySelectorAll(`.pair[data-s="${side}"]`).forEach(y=>y.setAttribute('aria-pressed','false'));x.setAttribute('aria-pressed','true');if(side==='t')a=x;else b=x;
-   if(a&&b){const A=a,B=b;a=b=null;if(A.dataset.i===B.dataset.i){hits++;[A,B].forEach(z=>{z.classList.add('hit');z.setAttribute('aria-pressed','false')});tone([[700,.08]]);setTimeout(()=>{[A,B].forEach(z=>{z.classList.remove('hit');z.classList.add('gone')});if(hits===P.length){const ok=miss<2;verdict(ok,ok?'Todos os pares combinados!':'Você errou '+miss+' combinações. Vale revisar esses temas.',ex,true)}},350)}
+   if(a&&b){const A=a,B=b;a=b=null;if(A.dataset.i===B.dataset.i){hits++;[A,B].forEach(z=>{z.classList.add('hit');z.setAttribute('aria-pressed','false')});tone([[700,.08]]);setTimeout(()=>{[A,B].forEach(z=>{z.classList.remove('hit');z.classList.add('gone')});if(hits===P.length&&!L.checked){const ok=miss<2;verdict(ok,ok?'Todos os pares combinados!':'Você errou '+miss+' combinações. Vale revisar esses temas.',ex,true)}},350)}
     else{miss++;[A,B].forEach(z=>{z.classList.add('miss');z.setAttribute('aria-pressed','false')});sBad();buzz(60);setTimeout(()=>[A,B].forEach(z=>z.classList.remove('miss')),450)}}});
   $('#chk').onclick=()=>{if(L.checked)next()};}
  $('#lx').onclick=()=>quitAsk()}
-function verdict(ok,msg,ex,noRequeue,dx){L.checked=true;if(ex.c&&!ok)(L.weak=L.weak||new Set()).add(ex.c);const f=$('#lf');f.classList.add(ok?'ok':'bad');
+function verdict(ok,msg,ex,noRequeue,dx){if(!L||L.checked)return;L.checked=true;if(ex.c&&!ok)(L.weak=L.weak||new Set()).add(ex.c);const f=$('#lf');f.classList.add(ok?'ok':'bad');
  L.combo=ok?L.combo+1:0;
  const praise=L.combo>=5?'Imparável!':L.combo>=3?'Em sequência!':pick(['Mandou bem!','Isso aí!','Perfeito!','Excelente!','Muito bom!']);
  const body=dx?`${dx.why?`<p><b>Por que não:</b> ${esc(dx.why)}</p>`:''}<p><b>Certa:</b> ${esc(dx.right)}</p><p class="why">${esc(dx.exp)}</p>`:(msg?`<p>${esc(msg)}</p>`:'');
@@ -943,7 +952,7 @@ function verdict(ok,msg,ex,noRequeue,dx){L.checked=true;if(ex.c&&!ok)(L.weak=L.w
   if((ex.k==='mc'||ex.k==='tf'||ex.k==='dq')&&!S.mist.some(m=>m.q===ex.q&&m.ctx===ex.ctx)){const {rq,...clean}=ex;S.mist.push(clean);S.mist=S.mist.slice(-40)}
   if(!noRequeue&&ex.k!=='match'&&!ex.rq){L.items.push(Object.assign({},ex,{rq:1}));L.total++}}
  if(ok&&L.meta.kind==='train')S.mist=S.mist.filter(m=>!(m.q===ex.q&&m.ctx===ex.ctx));
- save();
+ save();pauseLesson();
  $('.prog i').style.width=(L.done/L.total*100)+'%';
  $('#lh').innerHTML=I.heart+(S.teacher?'∞':S.hearts);
  const cb=$('.combo');if(cb)cb.remove();if(L.combo>=3){$('.lbar').insertAdjacentHTML('beforeend',`<span class="combo">${L.combo} seguidas!</span>`)}
@@ -958,8 +967,8 @@ function teacherAsk(){if(S.teacher){S.teacher=false;save();render();return}
   if(h53($('#tpin').value.trim()+'|bioguara-prof')===TH){tTry=0;S.teacher=true;save();$('.modal')?.remove();render()}
   else{tTry++;$('#tpin').value='';if(tTry>=5){tLock=Date.now()+60000;tTry=0;m.textContent='Muitas tentativas. Aguarde um minuto.'}else m.textContent='Código incorreto.'}};
  $('#tok').onclick=go;$('#tpin').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();go()}};setTimeout(()=>$('#tpin')?.focus(),50)}
-function pauseLesson(){if(!L||!L.meta.id||L.meta.kind==='train')return;const i=L.checked?L.i+1:L.i;if(i>=L.items.length){return}
- try{S.paused={id:L.meta.id,g:S.grade,items:JSON.parse(JSON.stringify(L.items)),i,total:L.total,done:L.done,correct:L.correct,wrong:L.wrong,hints:L.hints||0,weak:[...(L.weak||[])],el:Date.now()-L.t0};save()}catch(e){}}
+function pauseLesson(){if(!L||!L.meta.id||L.meta.kind==='train'||L.fin)return;const i=Math.min(L.checked?L.i+1:L.i,L.items.length);
+ try{S.paused={id:L.meta.id,g:S.grade,items:JSON.parse(JSON.stringify(L.items)),i,fin:i>=L.items.length?1:0,total:L.total,done:L.done,correct:L.correct,wrong:L.wrong,hints:L.hints||0,weak:[...(L.weak||[])],el:Date.now()-L.t0};save()}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&L)pauseLesson()});
 const TITLES=[[0,'Curioso','Todo cientista começa fazendo perguntas.'],[60,'Observador','Observar com atenção é o primeiro passo do método científico.'],[150,'Explorador','Você já investiga o mundo por conta própria.'],[300,'Naturalista','Como os naturalistas que estudavam e catalogavam plantas e animais.'],[500,'Carlos Chagas','Médico brasileiro que, em 1909, descreveu a doença de Chagas, o parasita que a causa e o barbeiro que a transmite.'],[800,'Bertha Lutz','Bióloga brasileira que estudou anfíbios e lutou pelo direito das mulheres ao voto.'],[1200,'Darwin','Propôs a evolução das espécies por seleção natural.'],[1700,'Marie Curie','Pioneira no estudo da radioatividade e primeira pessoa a ganhar dois prêmios Nobel.'],[2400,'Johanna Döbereiner','Pesquisadora da Embrapa que estudou bactérias que fixam nitrogênio nas plantas e reduzem o uso de adubo.'],[3200,'Einstein','Criou a teoria da relatividade e explicou o efeito fotoelétrico.']];
 const AURA=['#dfe7ea','#3fe07a','#25d8ff','#3b6dff','#9b45ff','#ff3fa6','#ff2a2a','#ff7a12','#ffc400','#ffd84a'];
@@ -975,11 +984,11 @@ function noHearts(inLesson){modal(`${heartsRow()}<h2>Suas vidas acabaram</h2><p>
 function modal(html,acts){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="sheet pad" role="dialog">${html}</div>`;document.body.appendChild(m);
  m.onclick=e=>{const k=e.target.closest('[data-m]')?.dataset.m;if(k){m.remove();acts[k]?.()}else if(e.target===m)m.remove()};m.querySelector('.btn,.choice')?.focus()}
 
-function finish(){const M=L.meta;const acc=Math.round(L.correct/Math.max(1,L.correct+L.wrong)*100);const perfect=L.wrong===0;
+function finish(){dayRoll();L.fin=1;const M=L.meta;const acc=Math.round(L.correct/Math.max(1,L.correct+L.wrong)*100);const perfect=L.wrong===0;
  const before=M.id?lvOf(M.id):0;
- let xp=M.kind==='train'?10:before>=3?5:before>=1?10:M.kind==='boss'?20:15;xp+=perfect&&M.kind!=='train'?5:0;const hp=Math.min(xp-5,2*(L.hints||0));xp-=Math.max(0,hp);
+ const base=M.kind==='boss'?20:15,rep=M.kind==='train'||before>=1;let xp=rep?Math.round(base/2):base;xp+=perfect&&M.kind!=='train'?(rep?2:5):0;const hp=Math.min(xp-5,2*(L.hints||0));xp-=Math.max(0,hp);
  const tk0=titleIdx(S.xp);S.xp+=xp;S.daily.xp+=xp;const tk1=titleIdx(S.xp);const tup=tk1>tk0;S.lessons++;if(perfect)S.perfect++;
- const t=today();if(S.last!==t){S.streak=S.last===yesterday()?S.streak+1:1;S.last=t}S.best=Math.max(S.best,S.streak);
+ const t=today();if(S.last!==t&&!(S.last&&S.last>t)){S.streak=S.last===yesterday()?S.streak+1:1;S.last=t}S.best=Math.max(S.best,S.streak);
  if(!S.days.includes(t))S.days=S.days.concat(t).slice(-60);
  let after=before;if(M.id){after=Math.min(3,before+1);S.lv[M.id]=after}
  const hg=M.kind==='train'&&acc>=60&&S.hearts<5;if(hg)S.hearts=S.hearts+1;if(M.id&&S.paused&&S.paused.id===M.id)S.paused=null;
@@ -1006,8 +1015,8 @@ document.addEventListener('click',e=>{const t=e.target;if(L&&t.closest('#les'))r
  const pa=t.closest('[data-pa]');if(pa){petAct(pa.dataset.pa);return}
  const ac=t.closest('[data-acc]');if(ac&&!ac.disabled){const P=S.pet,k=ac.dataset.acc;if(k==='ball')P.ball=!P.ball;else if(k==='ipe')P.ipe=!P.ipe;else P.scene=P.scene===k?'dia':k;save();render();setTimeout(()=>{PETI?.set(k==='ball'&&P.ball?'play':'happy');PETI?.fx('star')},300);return}
  if(t.closest('#pnext')){S.pet.fact=(S.pet.fact+1)%PET_FACTS.length;save();$('#pfact').textContent=PET_FACTS[S.pet.fact];return}
- if(t.closest('#pren')){$('#pnb').hidden=false;$('#pnin').focus();return}
- if(t.closest('#pnok')){const v=$('#pnin').value.trim().slice(0,16);if(v){S.pet.name=v;save()}$('#pnb').hidden=true;$('#pnm').textContent=S.pet.name;PETI?.set('happy');return}
+ if(t.closest('#pren')){$('#pnb').hidden=false;$('#pnin').focus();placePet();return}
+ if(t.closest('#pnok')){const v=$('#pnin').value.trim().slice(0,16);if(v){S.pet.name=v;save()}$('#pnb').hidden=true;placePet();$('#pnm').textContent=S.pet.name;PETI?.set('happy');return}
  const gt=t.closest('.gw');if(gt&&gt._g&&!t.closest('#les .coach')){gt._g.set('howl');sHowl();return}
  const ob=t.closest('[data-onb]');if(ob){sTap();onb=+ob.dataset.onb;render();scrollTo(0,0);return}
  const pk=t.closest('[data-pick]');if(pk){sTap();onbGrade=pk.dataset.pick;render();return}

@@ -120,15 +120,17 @@ if($('reset'))$('reset').onclick=()=>{st={pts:0,own:['ceu'],eq:{fundo:'ceu'},som
 tabs();items();
 // ================= cena 3D
 const stage=$('stage');
-const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
-renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+// celulares mais fracos (até 3 GB de RAM, ou sem informação de RAM e até 4 núcleos): menos resolução, sombras simples, 30 quadros/s
+const LOW=navigator.deviceMemory?navigator.deviceMemory<=3:(navigator.hardwareConcurrency||8)<=4;
+const renderer=new THREE.WebGLRenderer({antialias:!LOW,alpha:true,powerPreference:LOW?'low-power':'default'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,LOW?1:1.75));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=LOW?THREE.BasicShadowMap:THREE.PCFSoftShadowMap;
 stage.insertBefore(renderer.domElement,$('fx'));
 const scene=new THREE.Scene();
 const cam=new THREE.PerspectiveCamera(34,1,0.05,50);cam.position.set(1.5,1.55,3.1);
 const ctl=new OrbitControls(cam,renderer.domElement);ctl.target.set(0,0.62,0);ctl.enablePan=false;ctl.minDistance=2.2;ctl.maxDistance=4.8;ctl.maxPolarAngle=Math.PI*0.46;ctl.minPolarAngle=Math.PI*0.2;ctl.enableDamping=true;
 const hemiL=new THREE.HemisphereLight(0xffffff,0x9db38f,1.4);scene.add(hemiL);
 const env=makeEnv(scene);
-const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(1.2,3.2,1.6);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);sun.shadow.radius=5;
+const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(1.2,3.2,1.6);sun.castShadow=true;sun.shadow.mapSize.set(LOW?512:1024,LOW?512:1024);sun.shadow.radius=5;
 Object.assign(sun.shadow.camera,{left:-2.2,right:2.2,top:2.2,bottom:-2.2});sun.shadow.bias=-.0005;scene.add(sun);
 
 const ROUGH={Pelo:.85,Olho:.12,Palpebra:.8,Sobrancelha:.8};
@@ -444,7 +446,15 @@ function hearts(n,x,y){const fx=$('fx');const W=fx.clientWidth,H=fx.clientHeight
 const clock=new THREE.Clock();
 function size(){const w=stage.clientWidth;renderer.setSize(w,w,false);cam.aspect=1;cam.updateProjectionMatrix()}
 new ResizeObserver(size).observe(stage);size();
-renderer.setAnimationLoop(()=>{const dt=Math.min(clock.getDelta(),.05);
+let ACTIVE=true,acc30=0;
+// o app avisa quando a aba Pet aparece ou some: escondido, não desenha nada
+window.__petActive=on=>{ACTIVE=!!on;clock.getDelta();if(on)syncHost()};
+try{if(window.frameElement&&window.frameElement.style.display==='none')ACTIVE=false}catch(e){}
+function syncHost(){if(!HOST)return;try{const S=HOST.S(),p=S.pet3d||{};const before=JSON.stringify(st.eq);st.pts=S.pts||0;if(p.own)st.own=p.own;if(p.eq)st.eq=p.eq;$('ptsn').textContent=st.pts;items();
+  if(JSON.stringify(st.eq)!==before)apply();const lv=HOST.level?HOST.level():0;if(lv!==auraLvl){auraLvl=lv;aura.setLevel(lv);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[lv].n+' · nível '+(lv+1)+' de '+LEVELS.length}}catch(e){}}
+renderer.setAnimationLoop(()=>{if(!ACTIVE||document.hidden){clock.getDelta();return}
+  if(LOW){acc30+=clock.getDelta();if(acc30<1/31)return;var dtLow=acc30;acc30=0}
+  const dt=Math.min(LOW?dtLow:clock.getDelta(),.05);
   if(mixer){mixer.update(dt);
     brain.user=Math.max(0,brain.user-dt);
     const s=brain.q[0];
