@@ -52,17 +52,17 @@ export function makeEnv(scene){
   sky.renderOrder=-10;scene.add(sky);
   const gmat=new THREE.MeshStandardMaterial({roughness:.95,metalness:0});
   const ground=new THREE.Mesh(new THREE.CircleGeometry(16,64),gmat);ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
-  let props=new THREE.Group();root.add(props);const anim=[];let hemi=null;
+  let props=new THREE.Group();root.add(props);const anim=[];let hemi=null;const cols=[];const col=(x,z,r,h=3)=>{if(Math.hypot(x,z)<7)cols.push({x,z,r,h})};
   const M=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.9,flatShading:true},o));
   const ring=(n,r0,r1,f)=>{const r=rng(n*13+1);for(let i=0;i<n;i++){const a=r()*Math.PI*2,d=r0+r()*(r1-r0);f(Math.cos(a)*d,Math.sin(a)*d,r)}};
   function tree(x,z,s,leaf='#3f8a3a',trunk='#7a5232'){const t=new THREE.Group();
     const tr=new THREE.Mesh(new THREE.CylinderGeometry(.06*s,.09*s,.7*s,6),M(trunk));tr.position.y=.35*s;t.add(tr);
     const l=new THREE.Mesh(new THREE.IcosahedronGeometry(.45*s,0),M(leaf));l.position.y=.95*s;t.add(l);
     const l2=new THREE.Mesh(new THREE.IcosahedronGeometry(.32*s,0),M(leaf));l2.position.set(.2*s,1.25*s,.05*s);t.add(l2);
-    t.position.set(x,0,z);t.traverse(o=>{if(o.isMesh)o.castShadow=true});props.add(t)}
+    t.position.set(x,0,z);t.traverse(o=>{if(o.isMesh)o.castShadow=true});props.add(t);col(x,z,.1*s)}
   function pine(x,z,s){const t=new THREE.Group();const tr=new THREE.Mesh(new THREE.CylinderGeometry(.05*s,.07*s,.5*s,6),M('#6b4528'));tr.position.y=.25*s;t.add(tr);
-    for(let k=0;k<3;k++){const c=new THREE.Mesh(new THREE.ConeGeometry((.5-k*.12)*s,.7*s,7),M('#2f6e3a'));c.position.y=(.6+k*.38)*s;t.add(c)}t.position.set(x,0,z);props.add(t)}
-  function rock(x,z,s,c='#8a8f94'){const m=new THREE.Mesh(new THREE.DodecahedronGeometry(.25*s,0),M(c));m.position.set(x,.1*s,z);m.scale.y=.6;m.rotation.y=x;props.add(m)}
+    for(let k=0;k<3;k++){const c=new THREE.Mesh(new THREE.ConeGeometry((.5-k*.12)*s,.7*s,7),M('#2f6e3a'));c.position.y=(.6+k*.38)*s;t.add(c)}t.position.set(x,0,z);props.add(t);col(x,z,.4*s)}
+  function rock(x,z,s,c='#8a8f94'){const m=new THREE.Mesh(new THREE.DodecahedronGeometry(.25*s,0),M(c));m.position.set(x,.1*s,z);m.scale.y=.6;m.rotation.y=x;props.add(m);col(x,z,.22*s,.25*s)}
   function hill(x,z,s,c){const m=new THREE.Mesh(new THREE.SphereGeometry(s,16,8,0,Math.PI*2,0,Math.PI/2),M(c,{flatShading:false}));m.position.set(x,-.1,z);m.scale.y=.35;props.add(m)}
   const builders={
     campo(){ring(10,9,14,(x,z,r)=>hill(x,z,2+r()*2.5,'#78b555'));ring(14,5.6,10,(x,z,r)=>tree(x,z,.9+r()*.8));ring(8,2.6,5,(x,z,r)=>rock(x,z,.5+r()*.6))},
@@ -70,7 +70,7 @@ export function makeEnv(scene){
     cerrado(){ring(9,9,14,(x,z,r)=>hill(x,z,2+r()*2,'#c9a76a'));
       ring(16,5.4,12,(x,z,r)=>{const t=new THREE.Group();const s=.8+r()*.7;
         const tr=new THREE.Mesh(new THREE.CylinderGeometry(.05*s,.08*s,.8*s,5),M('#5a3a22'));tr.position.y=.4*s;tr.rotation.z=(r()-.5)*.5;t.add(tr);
-        const l=new THREE.Mesh(new THREE.SphereGeometry(.4*s,7,5),M('#7f9a3c'));l.scale.y=.45;l.position.y=.85*s;t.add(l);t.position.set(x,0,z);props.add(t)});
+        const l=new THREE.Mesh(new THREE.SphereGeometry(.4*s,7,5),M('#7f9a3c'));l.scale.y=.45;l.position.y=.85*s;t.add(l);t.position.set(x,0,z);props.add(t);col(x,z,.08*s)});
       ring(24,2.4,8,(x,z,r)=>{const m=new THREE.Mesh(new THREE.ConeGeometry(.12,.35+r()*.25,5),M('#b9b04c'));m.position.set(x,.17,z);props.add(m)})},
     mar(){ring(26,2.6,10,(x,z,r)=>{const h=.6+r()*1.4;const g=new THREE.Mesh(new THREE.CylinderGeometry(.03,.05,h,5,6),M(r()<.5?'#2e8b57':'#3fa36b'));g.position.set(x,h/2,z);g.userData.ph=r()*6;anim.push(o=>{g.rotation.z=Math.sin(o+g.userData.ph)*.15;g.rotation.x=Math.cos(o*.8+g.userData.ph)*.1});props.add(g)});
       ring(10,2.6,7,(x,z,r)=>rock(x,z,.6+r(),'#c07a8a'));
@@ -80,7 +80,7 @@ export function makeEnv(scene){
     aula(){room('#f1e6cf','#d9c7a2');const lousa=new THREE.Mesh(new THREE.PlaneGeometry(3.2,1.4),M('#24523a',{flatShading:false}));lousa.position.set(0,1.5,-5.9);props.add(lousa);
       const moldura=new THREE.Mesh(new THREE.PlaneGeometry(3.4,1.6),M('#8a5a2b'));moldura.position.set(0,1.5,-5.92);props.add(moldura);
       for(const x of [-3.3,3.3])for(const z of [-3.9,3.9]){const d=new THREE.Group();const top=new THREE.Mesh(new THREE.BoxGeometry(.9,.05,.6),M('#c08a52'));top.position.y=.7;d.add(top);
-        for(const [a,b] of [[-.4,-.25],[.4,-.25],[-.4,.25],[.4,.25]]){const l=new THREE.Mesh(new THREE.BoxGeometry(.04,.7,.04),M('#555'));l.position.set(a,.35,b);d.add(l)}d.position.set(x,0,z);props.add(d)}},
+        for(const [a,b] of [[-.4,-.25],[.4,-.25],[-.4,.25],[.4,.25]]){const l=new THREE.Mesh(new THREE.BoxGeometry(.04,.7,.04),M('#555'));l.position.set(a,.35,b);d.add(l)}d.position.set(x,0,z);props.add(d);col(x,z,.5,.75)}},
     lab(){room('#e9f1f3','#c9d8dd');const banc=new THREE.Mesh(new THREE.BoxGeometry(4,.9,.7),M('#f7fbfc'));banc.position.set(0,.45,-5.4);props.add(banc);
       const tampo=new THREE.Mesh(new THREE.BoxGeometry(4.1,.06,.8),M('#2b3a40'));tampo.position.set(0,.92,-5.4);props.add(tampo);
       const cores=['#46c0e0','#9bd35a','#f2a03d','#e05a8a'];cores.forEach((c,i)=>{const f=new THREE.Mesh(new THREE.ConeGeometry(.14,.32,12),M(c,{transparent:true,opacity:.8,flatShading:false}));f.position.set(-1.4+i*.9,1.12,-5.4);props.add(f)})},
@@ -89,13 +89,13 @@ export function makeEnv(scene){
       for(let k=0;k<4;k++){const c=new THREE.Mesh(new THREE.ConeGeometry(.75-k*.15,.6,9),M('#2f7a3a'));c.position.y=.45+k*.33;tree.add(c)}
       const star=new THREE.Mesh(new THREE.OctahedronGeometry(.1),new THREE.MeshStandardMaterial({color:'#ffd23f',emissive:'#ffb300',emissiveIntensity:1.2}));star.position.y=1.65;tree.add(star);
       const bulbs=[];for(let k=0;k<26;k++){const h=.35+Math.random()*1.15,rad=(.72-(h-.3)*.42);const a=Math.random()*6.28;const b=new THREE.Mesh(new THREE.SphereGeometry(.035,8,6),new THREE.MeshStandardMaterial({color:cores[k%4],emissive:cores[k%4],emissiveIntensity:1}));b.position.set(Math.cos(a)*rad,h,Math.sin(a)*rad);tree.add(b);bulbs.push(b)}
-      tree.position.set(-2.4,0,-2.6);props.add(tree);anim.push(o=>bulbs.forEach((b,k)=>{b.material.emissiveIntensity=.4+.8*(Math.sin(o*3+k)>0?1:0)}));
-      for(let k=0;k<4;k++){const pz=new THREE.Mesh(new THREE.BoxGeometry(.22,.18,.22),M(['#d62828','#1f8a3b','#2f6fd6','#ffcc1f'][k]));pz.position.set(-2.4+Math.cos(k*1.6)*.9,.09,-2.6+Math.sin(k*1.6)*.9+.6);props.add(pz)}
+      tree.position.set(-2.4,0,-2.6);props.add(tree);col(-2.4,-2.6,.75,2);anim.push(o=>bulbs.forEach((b,k)=>{b.material.emissiveIntensity=.4+.8*(Math.sin(o*3+k)>0?1:0)}));
+      for(let k=0;k<4;k++){const pz=new THREE.Mesh(new THREE.BoxGeometry(.22,.18,.22),M(['#d62828','#1f8a3b','#2f6fd6','#ffcc1f'][k]));pz.position.set(-2.4+Math.cos(k*1.6)*.9,.09,-2.6+Math.sin(k*1.6)*.9+.6);props.add(pz);col(pz.position.x,pz.position.z,.15,.18)}
       snow(160)},
     pascoa(){ring(12,5.6,12,(x,z,r)=>tree(x,z,1+r()*.6,'#7cc45a'));
       const fc=['#ff6fa8','#ffd23f','#b07cff','#ff8a3d','#ffffff'];ring(90,1.8,9,(x,z,r)=>{const f=new THREE.Group();const st2=new THREE.Mesh(new THREE.CylinderGeometry(.008,.008,.16,4),M('#3f8a3a'));st2.position.y=.08;f.add(st2);
         const fl=new THREE.Mesh(new THREE.SphereGeometry(.045,7,5),M(fc[Math.floor(r()*5)]));fl.scale.y=.5;fl.position.y=.17;f.add(fl);f.position.set(x,0,z);props.add(f)});
-      const ec=['#ff9ec7','#9be3ff','#fff07a','#c7a4ff','#a7f2b0'];ring(12,1.8,4,(x,z,r)=>{const e=new THREE.Mesh(new THREE.SphereGeometry(.07,14,10),M(ec[Math.floor(r()*5)],{flatShading:false}));e.scale.y=1.3;e.position.set(x,.09,z);e.rotation.z=(r()-.5)*.6;props.add(e)})},
+      const ec=['#ff9ec7','#9be3ff','#fff07a','#c7a4ff','#a7f2b0'];ring(12,1.8,4,(x,z,r)=>{const e=new THREE.Mesh(new THREE.SphereGeometry(.07,14,10),M(ec[Math.floor(r()*5)],{flatShading:false}));e.scale.y=1.3;e.position.set(x,.09,z);e.rotation.z=(r()-.5)*.6;props.add(e);col(x,z,.06,.18)})},
     bruxas(){ring(14,5.6,13,(x,z,r)=>{const t=new THREE.Group();const tr=new THREE.Mesh(new THREE.CylinderGeometry(.04,.1,1.6*(1+r()),5),M('#241a2e'));tr.position.y=.8*(1+r());t.add(tr);
         for(let k=0;k<3;k++){const br=new THREE.Mesh(new THREE.CylinderGeometry(.015,.03,.6,4),M('#241a2e'));br.position.y=1+k*.3;br.rotation.z=(k%2?1:-1)*.9;br.position.x=(k%2?-.2:.2);t.add(br)}t.position.set(x,0,z);props.add(t)});
       const moon=new THREE.Mesh(new THREE.SphereGeometry(1.4,24,16),new THREE.MeshBasicMaterial({color:'#fff3c4',fog:false}));moon.position.set(8,9,-18);props.add(moon);
@@ -103,7 +103,7 @@ export function makeEnv(scene){
         const st2=new THREE.Mesh(new THREE.CylinderGeometry(.015*s,.02*s,.07*s,5),M('#4a6b2a'));st2.position.y=.25*s;g.add(st2);
         const face=new THREE.Mesh(new THREE.CircleGeometry(.07*s,3),new THREE.MeshBasicMaterial({color:'#ffd23f'}));face.position.set(0,.13*s,.155*s);g.add(face);
         const eyes=[-1,1].map(k=>{const e=new THREE.Mesh(new THREE.CircleGeometry(.03*s,3),new THREE.MeshBasicMaterial({color:'#ffd23f'}));e.position.set(k*.06*s,.19*s,.14*s);e.rotation.z=Math.PI;g.add(e);return e});
-        g.position.set(x,0,z);g.lookAt(0,0,0);props.add(g);lights.push(face,...eyes)});
+        g.position.set(x,0,z);g.lookAt(0,0,0);props.add(g);lights.push(face,...eyes);col(x,z,.16*s,.25*s)});
       anim.push(o=>lights.forEach((l,k)=>{l.material.color.setHSL(.13,1,.45+.15*Math.sin(o*6+k))}))},
     junina(){ring(10,6,13,(x,z,r)=>hill(x,z,2+r()*2,'#5a4a34'));
       const cores=['#ff3b3b','#ffd23f','#3fa9ff','#5cd65c','#ff7ad1','#ff8a1f'];
@@ -113,7 +113,7 @@ export function makeEnv(scene){
           f.position.copy(p);f.lookAt(new THREE.Vector3(0,p.y,0));props.add(f)}}
       const fog=new THREE.Group();for(let k=0;k<6;k++){const l=new THREE.Mesh(new THREE.CylinderGeometry(.04,.05,.6,5),M('#6b4528'));l.rotation.z=1.2;l.rotation.y=k;l.position.y=.12;fog.add(l)}
       const fl=[];for(let k=0;k<3;k++){const f=new THREE.Mesh(new THREE.ConeGeometry(.18-k*.04,.5-k*.08,8),new THREE.MeshBasicMaterial({color:['#ff5a1f','#ff9a1f','#ffd23f'][k],transparent:true,opacity:.9}));f.position.y=.35;fog.add(f);fl.push(f)}
-      const pl=new THREE.PointLight('#ff9a3d',3,5,1.5);pl.position.y=.6;fog.add(pl);fog.position.set(2.6,0,-2.4);props.add(fog);
+      const pl=new THREE.PointLight('#ff9a3d',3,5,1.5);pl.position.y=.6;fog.add(pl);fog.position.set(2.6,0,-2.4);props.add(fog);col(2.6,-2.4,.35,.8);
       anim.push(o=>{fl.forEach((f,k)=>{f.scale.set(1,1+.15*Math.sin(o*9+k*2),1);f.rotation.y=o*(1+k)});pl.intensity=2.5+.8*Math.sin(o*13)})},
     espaco(){ring(14,3,12,(x,z,r)=>rock(x,z,.5+r()*1.5,'#6f7178'));
       const sg=new THREE.BufferGeometry(),N=900,p=new Float32Array(N*3);const r=rng(2);for(let i=0;i<N;i++){const u=r()*Math.PI*2,v=r()*.95;p[i*3]=Math.cos(u)*Math.cos(v*1.5)*28;p[i*3+1]=Math.sin(v*1.5)*28+.5;p[i*3+2]=Math.sin(u)*Math.cos(v*1.5)*28}
@@ -128,7 +128,7 @@ export function makeEnv(scene){
   function room(wall,base){const w=new THREE.Mesh(new THREE.CylinderGeometry(6,6,4,40,1,true),M(wall,{side:THREE.BackSide,flatShading:false}));w.position.y=2;props.add(w);
     const r=new THREE.Mesh(new THREE.CylinderGeometry(6.02,6.02,.5,40,1,true),M(base,{side:THREE.BackSide,flatShading:false}));r.position.y=.25;props.add(r)}
   function set(id,hemiLight){const e=ENV[id]||ENV.ceu;hemi=hemiLight;
-    root.remove(props);props.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose()});props=new THREE.Group();root.add(props);anim.length=0;
+    root.remove(props);props.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose()});props=new THREE.Group();root.add(props);anim.length=0;cols.length=0;
     skyU.top.value.set(e.sky[0]);skyU.hor.value.set(e.sky[1]);
     scene.fog=new THREE.Fog(e.fog,e.fogNear||(e.room?6:5),e.fogFar||(e.room?18:15));
     if(gmat.map)gmat.map.dispose();gmat.map=canvasTex(512,e.ground,e.rep);gmat.needsUpdate=true;
@@ -136,7 +136,7 @@ export function makeEnv(scene){
     builders[e.props]&&builders[e.props]();
     props.traverse(o=>{if(o.isMesh&&!o.material.transparent){o.castShadow=true;o.receiveShadow=true}})}
   let tt=0;function update(dt){tt+=dt;for(const f of anim)f(tt,dt)}
-  return {set,update,ground};
+  return {set,update,ground,get colliders(){return cols}};
 }
 
 export const ENV_SWATCH={ceu:'linear-gradient(#4a9be8,#bfe3ff 60%,#6fae4b 60%)',floresta:'linear-gradient(#5d9bd1,#d6ecd9 55%,#2f7a34 55%)',cerrado:'linear-gradient(#69a6e0,#fbe3b2 60%,#b8955a 60%)',
