@@ -207,6 +207,10 @@ nav.bot button[aria-current=page] span{background:var(--soft);border-color:var(-
 .lbody{flex:1;overflow-y:auto;padding-top:18px;padding-bottom:24px}
 .ex{animation:slide .28s ease-out}
 @keyframes slide{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
+.revtag{margin-left:6px;background:#1e8f7a;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px;letter-spacing:.03em}
+.relbtn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:2px solid var(--line,#e5d8c8);color:var(--or);font:inherit;font-weight:800;font-size:13px;border-radius:999px;padding:6px 12px;margin:0 0 10px;min-height:36px;cursor:pointer}.relbtn svg{width:16px;height:16px}
+.trecho{margin:8px 0;padding:8px 10px;border-left:4px solid var(--or);background:rgba(242,106,22,.08);border-radius:8px;font-size:14px}.lnk{background:none;border:0;color:var(--or);font:inherit;font-weight:800;text-decoration:underline;padding:0;cursor:pointer}
+.relem{text-align:left;max-height:62vh;overflow:auto;margin-bottom:12px}.relem small{color:var(--mute);font-weight:700}.relem h2{margin:2px 0 10px}.relb{margin-top:10px}
 .kind{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--or);display:flex;align-items:center;gap:6px;margin-bottom:6px}
 .kind svg{width:18px;height:18px}
 .ask{font-size:21px;font-weight:700;line-height:1.3;margin:0 0 16px}
@@ -470,71 +474,6 @@ window.Guara=Guara;
 
 </script>
 <script>
-/* Bichinho virtual: filhote de guará feito com poses ilustradas (sprites).
-   Troca de pose conforme a ação, com respiração, passos, pulos e transições suaves. */
-(function(){
-const POSES={stand:{f:1,h:1},look:{f:1,h:1},sit:{f:1,h:.92},walk:{f:1,h:.9},run:{f:1,h:.78},ball:{f:1,h:.86},bow:{f:-1,h:.86},jump:{f:1,h:1.04},pet:{f:-1,h:1},sleep:{f:-1,h:.62},ask:{f:-1,h:.95}};
-const SRC=k=>'pet/'+k+'.webp';
-for(const k in POSES){const i=new Image();i.src=SRC(k)}
-const sm=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
-class Pet{
- constructor(host,opt={}){this.host=host;this.scale=opt.scale||1;this.x=opt.x||0;this.dir=1;this.range=90;this.state='idle';this.t0=performance.now();this.next=1.5+Math.random()*2;this.pose='stand';
-  host.innerHTML=`<div class="pshadow"></div><div class="pbody"><img alt="Seu guará" draggable="false" src="${SRC('stand')}"></div><div class="pfxl"></div><div class="pfruit" hidden></div>`;
-  this.el=host.querySelector('.pbody');this.img=this.el.querySelector('img');this.sh=host.querySelector('.pshadow');this.fxl=host.querySelector('.pfxl');this.fruit=host.querySelector('.pfruit');
-  this.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  this.io=new IntersectionObserver(es=>{this.vis=es[0].isIntersecting;if(this.vis)this.run()});this.io.observe(host);this.run()}
- setPose(k){if(this.pose===k)return;this.pose=k;this.img.src=SRC(k);this.pop=performance.now()}
- set(state,dur){this.state=state;this.t0=performance.now();this.walkTo=null;this.dur=dur||{happy:1.6,eat:3,howl:2.8,pet:2.4,play:3.4,sad:0}[state]||0;
-  if(state==='eat'){this.fruit.hidden=false;this.fruit.classList.remove('bite');void this.fruit.offsetWidth;this.fruit.classList.add('bite')}else this.fruit.hidden=true;this.run()}
- wander(fast){const W=this.range;let to=(Math.random()*2-1)*W;if(Math.abs(to-this.x)<30)to=this.x>0?-W*.6:W*.6;this.walkTo=to;this.dir=to>this.x?1:-1;this.state=fast?'run':'walk';this.t0=performance.now()}
- run(){if(this.raf)return;let last=performance.now();const step=now=>{this.raf=null;if(this.vis===false)return;const dt=Math.min(.05,(now-last)/1000);last=now;this.tick(now/1000,dt,(now-this.t0)/1000);if(!this.reduced)this.raf=requestAnimationFrame(step)};this.raf=requestAnimationFrame(step)}
- tick(t,dt,e){let pose='stand',bob=0,jump=0,rot=0,sx=1,sy=1;const s=this.state;
-  const breath=Math.sin(t*2.2)*.012;sy+=breath;sx-=breath*.5;
-  if(s==='idle'){this.next-=dt;pose=this.idlePose||'stand';
-   if(this.next<0){this.next=2.5+Math.random()*3.5;const r=Math.random();
-    if(this.hungry){this.idlePose=r<.6?'ask':'sit'}
-    else if(r<.36)this.wander(false);else if(r<.46&&this.happyMood)this.wander(true);
-    else if(r<.62)this.idlePose='sit';else if(r<.76)this.idlePose='look';else if(r<.86&&this.ball&&this.happyMood){this.set('play')}else this.idlePose='stand'}
-   rot=Math.sin(t*.9)*1}
-  if(s==='walk'||s==='run'){const fast=s==='run';const sp=fast?150:70;const d=this.walkTo-this.x;this.x+=Math.sign(d)*Math.min(Math.abs(d),sp*dt);pose=fast?'run':'walk';
-   const f=fast?11:8;bob=Math.abs(Math.sin(t*f))*(fast?10:5);rot=Math.sin(t*f)*(fast?4:2.5);if(Math.abs(d)<1){this.state='idle';this.idlePose=Math.random()<.5?'sit':'stand';this.next=1.5+Math.random()*2}}
-  if(s==='happy'){pose='jump';jump=Math.max(0,Math.sin(e*Math.PI/.8))*34;rot=Math.sin(e*12)*3;if(e>this.dur)this.set('idle')}
-  if(s==='play'){if(e<1.1){pose='run';this.x+=this.dir*120*dt;if(Math.abs(this.x)>this.range){this.dir*=-1}bob=Math.abs(Math.sin(t*11))*9;rot=Math.sin(t*11)*4}
-   else if(e<2.2){pose=this.ball?'ball':'bow';sy+=Math.sin(e*14)*.02}else{pose='jump';jump=Math.max(0,Math.sin((e-2.2)*Math.PI/.7))*40}if(e>this.dur)this.set('idle')}
-  if(s==='eat'){pose='bow';sy+=Math.max(0,Math.sin(e*10))*.025;if(e>this.dur){this.fruit.hidden=true;this.set('happy')}}
-  if(s==='pet'){pose='pet';rot=Math.sin(e*5)*2;if(e>this.dur)this.set('idle')}
-  if(s==='howl'){pose='jump';rot=Math.sin(e*30)*1.2-2;sy+=.02;if(e>this.dur)this.set('idle')}
-  if(s==='sleep'){pose='sleep';sy=1+Math.sin(t*1.3)*.02;sx=1;if(!this.zz||t-this.zz>1.5){this.zz=t;this.fx('z')}}
-  if(s==='sad'){pose='ask';rot=Math.sin(t*.8)*1.5}
-  this.setPose(pose);
-  const P=POSES[pose],flip=this.dir*P.f;
-  const pop=this.pop?sm((performance.now()-this.pop)/180):1;const pk=.9+.1*pop;
-  this.el.style.height=(P.h*100*this.scale)+'%';
-  this.el.style.transform=`translateX(calc(-50% + ${this.x.toFixed(1)}px)) translateY(${(-bob-jump).toFixed(1)}px) rotate(${rot.toFixed(2)}deg) scale(${(sx*pk*flip).toFixed(3)},${(sy*pk).toFixed(3)})`;
-  this.sh.style.transform=`translateX(calc(-50% + ${this.x.toFixed(1)}px)) scale(${(this.scale*(1-jump/140)*(pose==='sleep'?1.25:pose==='run'?1.15:1)).toFixed(3)})`;
-  this.fruit.style.transform=`translateX(calc(-50% + ${(this.x+this.dir*78*this.scale).toFixed(1)}px))`}
- fx(kind){const s=document.createElement('span');s.className='pfx2 '+kind;s.textContent=kind==='z'?'z':kind==='heart'?'♥':kind==='note'?'♪':'★';
-  s.style.left=`calc(50% + ${(this.x+(Math.random()*40-20)).toFixed(0)}px)`;this.fxl.appendChild(s);setTimeout(()=>s.remove(),1800)}
- wear(){} destroy(){this.io.disconnect();cancelAnimationFrame(this.raf)}
-}
-window.Pet=Pet;
-window.petScene=(o={})=>{const sc=o.scene||'dia';
- const sky={dia:['#ffe2b8','#fff6e6','#ffd27a'],por:['#ff9f6b','#ffd9a0','#ff7a3d'],noite:['#1f2347','#46365e','#f4ecd0']}[sc];
- const stars=sc==='noite'?Array.from({length:22},(_,i)=>`<circle cx="${(i*73)%420}" cy="${(i*37)%140+8}" r="${i%3?1.2:1.8}" fill="#fff" opacity=".85"/>`).join(''):'';
- const ipe=o.ipe?`<g transform="translate(70 168)"><path d="M0,90 C-2,60 6,40 -4,20 M-2,40 C-14,30 -20,20 -20,10" stroke="#6b4a2e" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#ffd21f" stroke="#c99a00" stroke-width="1.5">${[[-16,8,20],[10,0,22],[-2,-14,20],[20,16,16],[-26,22,14]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g></g>`:'';
- return `<svg class="scene" viewBox="0 0 420 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="sky${sc}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient></defs>
-<rect width="420" height="300" fill="url(#sky${sc})"/>${stars}<circle cx="330" cy="${sc==='por'?120:64}" r="${sc==='noite'?22:30}" fill="${sky[2]}"/>
-<path d="M0,210 C60,182 120,196 180,186 C250,174 320,190 420,178 L420,300 L0,300Z" fill="${sc==='noite'?'#3e3550':sc==='por'?'#d9905a':'#e9d29a'}"/>
-<path d="M0,250 C80,238 160,246 240,240 C310,235 370,242 420,236 L420,300 L0,300Z" fill="${sc==='noite'?'#2e2a3a':sc==='por'?'#c27a48':'#d9b673'}"/>
-<g fill="none" stroke="${sc==='noite'?'#5d7a3a':'#8aa84a'}" stroke-width="3" stroke-linecap="round"><path d="M30,262 l-4,-16 M34,262 l2,-18 M38,262 l7,-14 M380,266 l-5,-15 M384,266 l1,-18 M388,266 l6,-13 M120,276 l-3,-12 M124,276 l3,-14"/></g>
-${ipe}<g transform="translate(360 150)"><path d="M0,100 C-4,70 6,52 -6,30 M-4,48 C8,40 16,30 18,18" stroke="#6b4a2e" stroke-width="8" fill="none" stroke-linecap="round"/>
-<g fill="${sc==='noite'?'#4f7d34':'#7bb24a'}" stroke="#14202e" stroke-width="2.4"><ellipse cx="-14" cy="20" rx="24" ry="16"/><ellipse cx="16" cy="12" rx="22" ry="15"/><ellipse cx="2" cy="-2" rx="24" ry="16"/></g>
-<g fill="#9cc84a" stroke="#14202e" stroke-width="2.2"><circle cx="-18" cy="34" r="7"/><circle cx="22" cy="28" r="6.5"/></g></g></svg>`};
-})();
-
-</script>
-<script>
 {
 const SITE='https://www.profbioguara.com.br/';
 const $=s=>document.querySelector(s);
@@ -612,19 +551,20 @@ const UNIT={
 
 /* state */
 const KEY='bioguara-app-v1';
-const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null,paused:null};
+const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null,paused:null,seen:{}};
+const fresh=()=>JSON.parse(JSON.stringify(DEF));
 const BAK=KEY+'-reserva';let LOADMSG=null;
 function fixState(o){ // valida e conserta campo a campo; lança erro se não for um objeto de progresso
   if(!o||typeof o!=='object'||Array.isArray(o))throw new Error('formato');
-  const x=Object.assign({},DEF,o),num=(v,d,mx)=>{v=Number(v);return Number.isFinite(v)&&v>=0?Math.min(v,mx??1e9):d},obj=v=>v&&typeof v==='object'&&!Array.isArray(v),dat=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:null;
+  const x=Object.assign(fresh(),o),num=(v,d,mx)=>{v=Number(v);return Number.isFinite(v)&&v>=0?Math.min(v,mx??1e9):d},obj=v=>v&&typeof v==='object'&&!Array.isArray(v),dat=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:null;
   x.xp=num(x.xp,0);x.streak=num(x.streak,0);x.best=num(x.best,0);x.hearts=num(x.hearts,5,5);x.goal=num(x.goal,20,500)||20;x.pts=num(x.pts,0);x.perfect=num(x.perfect,0);x.lessons=num(x.lessons,0);x.maxT=num(x.maxT,0,8.64e15);
-  for(const k of ['lv','cs','eqs'])if(!obj(x[k]))x[k]={};for(const k of ['mist','days'])if(!Array.isArray(x[k]))x[k]=[];
+  for(const k of ['lv','cs','eqs','seen'])if(!obj(x[k]))x[k]={};for(const k in x.seen)if(!dat(x.seen[k]))delete x.seen[k];for(const k of ['mist','days'])if(!Array.isArray(x[k]))x[k]=[];
   if(!obj(x.daily)||typeof x.daily.xp!=='number')x.daily={d:null,xp:0};x.daily.d=dat(x.daily.d);
   x.last=dat(x.last);x.hd=dat(x.hd);if(x.grade!==null&&typeof x.grade!=='string')x.grade=null;
   if(x.pet3d!==null&&!obj(x.pet3d))x.pet3d=null;if(x.paused!==null&&!obj(x.paused))x.paused=null;
   x.sound=x.sound!==false;x.teacher=x.teacher===true;return x}
 function readSaved(k){const raw=localStorage.getItem(k);if(raw==null)return {none:true};try{return {s:fixState(JSON.parse(raw))}}catch(e){return {bad:true,raw}}}
-let S=Object.assign({},DEF);
+let S=fresh();
 try{const m=readSaved(KEY);
   if(m.s){S=m.s;try{localStorage.setItem(BAK,JSON.stringify(S))}catch(e){}}
   else if(m.bad){const b=readSaved(BAK);try{localStorage.setItem(KEY+'-danificado',m.raw)}catch(e){}
@@ -632,7 +572,7 @@ try{const m=readSaved(KEY);
     else LOADMSG={t:'Não conseguimos ler seu progresso',p:'Os dados salvos neste aparelho estão danificados. Guardamos uma cópia deles para tentar recuperar depois e você pode continuar estudando normalmente. Se precisar, mostre esta mensagem ao professor.'}}
 }catch(e){}
 const hot=window.claude?.hot;
-if(hot?.data&&hot.data.lv)S=Object.assign({},DEF,hot.data);
+if(hot?.data&&hot.data.lv)try{S=fixState(hot.data)}catch(e){}
 if(S.done){for(const k in S.done)if(S.done[k]&&!S.lv[k])S.lv[k]=1;delete S.done}
 hot?.snapshot?.(()=>S);
 let bakT=0;const save=()=>{try{const j=JSON.stringify(S);localStorage.setItem(KEY,j);const n=Date.now();if(n-bakT>60000){bakT=n;localStorage.setItem(BAK,j)}}catch(e){}};
@@ -703,24 +643,28 @@ function exFill(g,b,a,pool){const cand=a.p.filter(p=>p.length<180&&wordsOf(p).le
 function exMatch(list){const ps=[];for(const a of list){if(!a.p.length)continue;if(ps.some(b=>overlap(a.t,b.t)||overlap(a.p.join(' '),b.t)||overlap(b.p.join(' '),a.t)))continue;ps.push(a);if(ps.length===4)break}if(ps.length<3)return null;const pairs=ps.map(a=>{const s=a.p.slice().sort((x,y)=>x.length-y.length)[0];return {t:a.t,p:s.length>110?s.slice(0,108).replace(/\s\S*$/,'')+'…':s}});return {k:'match',pairs}}
 const exBank=q=>({k:'mc',tag:'Questão de prova',ctx:q.c,q:q.q,o:q.o,a:q.a,e:q.e,u:q.u});
 
-const NV={lembrar:'Lembrar',compreender:'Compreender',aplicar:'Aplicar'};
+const NV={lembrar:'Lembrar',compreender:'Compreender',aplicar:'Aplicar',analisar:'Analisar'};
 const diagOf=(g,b)=>D.diag?.[g]?.[b]||null;
 const concName=(g,c)=>{for(const b in D.diag?.[g]||{}){const n=D.diag[g][b].conceitos[c];if(n)return n}return c};
 const acc=c=>{const x=S.cs[c];return x?x.a/Math.max(1,x.a+x.e):1};
+const NVO={lembrar:0,compreender:1,aplicar:2,analisar:3};
+const byNv=list=>shuffle(list).sort((x,y)=>(NVO[x.nv]??1)-(NVO[y.nv]??1));
+const fresher=list=>shuffle(list).sort((x,y)=>(S.seen[x.id]||'').localeCompare(S.seen[y.id]||'')); // inéditas primeiro, depois as acertadas há mais tempo
 function exDiag(it,aulaUrl){const opts=shuffle([{t:it.ok,ok:1},...it.err.map(e=>({t:e.t,eq:e.eq,fb:e.fb}))]);
  return {k:'dq',id:it.id,c:it.c,nv:it.nv,ctx:it.ctx,q:it.q,opts,exp:it.exp,dica:it.dica,u:aulaUrl}}
-function diagItems(g,U,aulas,n){const dg=diagOf(g,U.b);if(!dg)return null;const nums=new Set(aulas.map(a=>a.n));const url=Object.fromEntries(U.aulas.map(a=>[a.n,a.u]));
- let its=dg.itens.filter(i=>nums.has(i.aula));if(n)its=its.slice(0,n);return its.map(i=>exDiag(i,url[i.aula]))}
-function weakItems(g,U,k,exclude){const dg=diagOf(g,U.b);if(!dg)return [];const url=Object.fromEntries(U.aulas.map(a=>[a.n,a.u]));
- const its=dg.itens.filter(i=>!exclude.has(i.id)&&S.cs[i.c]&&S.cs[i.c].e>0).sort((x,y)=>acc(x.c)-acc(y.c));return its.slice(0,k).map(i=>exDiag(i,url[i.aula]))}
+function diagItems(g,U,aulas,n){const dg=diagOf(g,U.b);if(!dg)return null;const nums=new Set(aulas.map(a=>a.n));const url=Object.fromEntries(U.all.map(a=>[a.n,a.u]));
+ let its=fresher(dg.itens.filter(i=>nums.has(i.aula)));if(n)its=its.slice(0,n);return its.map(i=>exDiag(i,url[i.aula]))}
+function weakItems(g,U,k,exclude){const dg=diagOf(g,U.b);if(!dg)return [];const url=Object.fromEntries(U.all.map(a=>[a.n,a.u]));
+ const its=dg.itens.filter(i=>!exclude.has(i.id)&&S.cs[i.c]&&S.cs[i.c].e>0&&S.seen[i.id]!==today()).sort((x,y)=>acc(x.c)-acc(y.c)||(S.seen[x.id]||'').localeCompare(S.seen[y.id]||''));return its.slice(0,k).map(i=>Object.assign(exDiag(i,url[i.aula]),{rev:1}))}
 function buildLesson(g,ui,ni){const U=units(g)[ui];const n=U.nodes[ni];const L=[];const pool=U.aulas.flatMap(a=>a.p);const lv=lvOf(n.id);
  const dg=diagOf(g,U.b);
- if(dg){const url=Object.fromEntries(U.aulas.map(a=>[a.n,a.u]));
-  if(n.kind==='boss'){const weak=weakItems(g,U,4,new Set());const ids=new Set(weak.map(x=>x.id));const rest=shuffle(dg.itens.filter(i=>!ids.has(i.id))).slice(0,10-weak.length).map(i=>exDiag(i,url[i.aula]));
-   return shuffle([...weak,...rest,...shuffle(U.qs).slice(0,3).map(exBank)])}
+ if(dg){const url=Object.fromEntries(U.all.map(a=>[a.n,a.u]));
+  if(n.kind==='boss'){const weak=weakItems(g,U,4,new Set());const ids=new Set(weak.map(x=>x.id));const rest=fresher(dg.itens.filter(i=>!ids.has(i.id))).slice(0,10-weak.length).map(i=>exDiag(i,url[i.aula]));
+   return [...byNv([...weak,...rest]),...shuffle(U.qs).slice(0,3).map(exBank)]}
   const its=diagItems(g,U,n.aulas);
-  if(lv===0){for(const a of n.aulas){L.push({k:'learn',a,art:U.art,b:U.b});L.push(...its.filter(x=>x.id&&dg.itens.find(i=>i.id===x.id).aula===a.n))}return L}
-  const ids=new Set(its.map(x=>x.id));return shuffle([...its,...weakItems(g,U,3,ids)])}
+  if(lv===0){for(const a of n.aulas){L.push({k:'learn',a,art:U.art,b:U.b});L.push(...byNv(its.filter(x=>x.id&&dg.itens.find(i=>i.id===x.id).aula===a.n)))}return L}
+  const by={};for(const x of its){const a=(dg.itens.find(i=>i.id===x.id)||{}).aula;(by[a]=by[a]||[]).push(x)}const rr=[];const gs=Object.values(by);for(let k=0;gs.some(q=>q[k]);k++)for(const q of gs)if(q[k])rr.push(q[k]);
+  const pickd=rr.slice(0,Math.max(6,n.aulas.length*2));const ids=new Set(pickd.map(x=>x.id));return byNv([...pickd,...weakItems(g,U,3,ids)])}
  if(n.kind==='boss'){
   const qs=shuffle(U.qs).slice(0,8).map(exBank);
   L.push(...qs.slice(0,3),exMatch(shuffle(U.aulas)),...qs.slice(3,6),exTF(g,U.b,pick(U.aulas)),...qs.slice(6),exMatch(shuffle(U.aulas)));
@@ -793,7 +737,6 @@ function petLine(){const P=S.pet,n=P.name;
  if(P.joy<30)return 'Estou entediado… vamos brincar?';
  if(S.daily.xp>=S.goal)return pick(['Meta do dia batida! Que orgulho!','Hoje você mandou bem nos estudos!']);
  return pick(['Bora estudar? Cada lição me dá uma lobeira!','Sabia que eu ajudo a plantar o Cerrado?','Oi! Toque em mim!','Que tal uma lição rapidinha hoje?'])}
-let PETI=null;
 function petView(){petInit();const P=S.pet;
  return `<div class="page pet3dpage"><div class="pethead pad" style="padding-bottom:0"><h1 class="disp" id="pnm">${esc(P.name)}</h1><button class="chip" id="pren" aria-label="Mudar o nome">${I.swap}</button><span class="ptschip">${I.star} <b id="ptsn">${S.pts||0}</b> pontos</span></div>
  <div class="pname pad" id="pnb" hidden><input id="pnin" maxlength="16" value="${esc(P.name)}" aria-label="Nome do seu pet"><button class="btn" id="pnok" style="width:auto">Salvar</button></div>
@@ -807,7 +750,6 @@ addEventListener('resize',()=>placePet());new ResizeObserver(()=>placePet()).obs
 function petSay(t){const el=$('#psay');if(el)el.textContent=t}
 function petAct(a){}
 window.BGAPP={S:()=>S,level:()=>titleIdx(S.xp||0),save:()=>{save();const e=document.getElementById('ptsn');if(e)e.textContent=S.pts||0}};
-window.BGAPP.t={L:()=>L,finish:()=>finish()};
 function concBox(train){const all=Object.entries(S.cs).filter(([c])=>concName(S.grade,c)!==c);
  if(!all.length)return train?'':'';
  const list=all.map(([c,x])=>({c,n:concName(S.grade,c),p:x.a/Math.max(1,x.a+x.e),t:x.a+x.e,e:x.e})).sort((a,b)=>a.p-b.p);
@@ -865,7 +807,6 @@ function onboarding(){
 
 function render(){const app=$('#app');killG(app);
  if(!S.grade){app.innerHTML=onboarding();mountG(app);petFrame(false);return}
- if(tab!=='pet'){PETI?.destroy();PETI=null}
  const body=tab==='learn'?learnView():tab==='pet'?petView():tab==='train'?trainView():tab==='badges'?badgesView():meView();
  app.innerHTML=topbar()+`<main>${body}</main>`+navbar();mountG(app);if(tab==='pet')petMount();petFrame(tab==='pet');
  if(tab==='learn'&&openPop){const el=document.querySelector('.pop');el?.scrollIntoView({block:'nearest',behavior:'smooth'})}}
@@ -879,7 +820,16 @@ function startLesson(items,meta){openPop=null;dayRoll();petFrame(false);if(!S.te
  if(meta.id&&P&&P.id===meta.id&&!res){S.paused=null;save()}
  killG($('#app'));const el=document.createElement('div');el.className='les';el.id='les';el.setAttribute('role','dialog');el.setAttribute('aria-label','Lição');document.body.appendChild(el);document.body.style.overflow='hidden';drawEx();if(res){say('Continuando de onde você parou.');const tt=document.createElement('div');tt.textContent='Continuando de onde você parou';tt.style.cssText='position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translateX(-50%);background:var(--or,#f26a16);color:#fff;font-weight:800;padding:10px 18px;border-radius:999px;z-index:99;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:opacity .4s;pointer-events:none';document.body.appendChild(tt);setTimeout(()=>{tt.style.opacity='0'},2200);setTimeout(()=>tt.remove(),2700)}}
 function closeLesson(){killG($('#les'));$('#les')?.remove();document.body.style.overflow='';L=null;render()}
-function lessonShell(inner,foot){const pct=L.done/L.total*100;
+function aulaByUrl(u){if(!u||!S.grade)return null;for(const U of units(S.grade))for(const a of U.all)if(a.u===u)return a;return null}
+const toks=t=>new Set((t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').match(/[a-z0-9]{4,}/g)||[]);
+function trecho(ex){const a=aulaByUrl(ex.u);if(!a||!a.rf)return null;const right=ex.opts?(ex.opts.find(o=>o.ok)||{}).t:(ex.o&&ex.o[ex.a]);
+ const want=toks([ex.q,right,ex.exp,ex.e,ex.full].filter(Boolean).join(' '));let best=null,bs=0;
+ for(const b of a.rf){if(b.startsWith('##')||b.length<40)continue;const T=toks(b);let n=0;for(const w of want)if(T.has(w))n++;const sc=n/Math.sqrt(T.size+4);if(sc>bs){bs=sc;best=b}}
+ if(!best||bs<.35)return null;best=best.replace(/^[-•]\s*/,'');return best.length>200?best.slice(0,198).replace(/\s\S*$/,'')+'…':best}
+function relembrar(){const ex=L&&L.items[L.i];const a=ex&&aulaByUrl(ex.u);if(!a)return;
+ modal(`<div class="relem"><small>Aula ${a.n}</small><h2>${esc(a.t)}</h2><div class="pts"><h4>Pontos principais</h4><ul>${a.p.slice(0,5).map((p,i)=>`<li><b>${i+1}</b><span>${esc(p)}</span></li>`).join('')}</ul></div><div class="lb relb">${blocksHTML(a.rf||[])}</div></div><button class="btn" data-m="x">Voltar à pergunta</button>`,{x:()=>{}})}
+function lessonShell(inner,foot){const pct=L.done/L.total*100;const cx=L.items[L.i];const canRel=cx&&cx.k!=='learn'&&cx.k!=='match'&&aulaByUrl(cx.u);
+ if(canRel)inner=`<button class="relbtn" id="rel" type="button">${I.bulb}Relembrar a aula</button>`+inner;
  return `<div class="les-in"><div class="lbar pad"><button class="x" id="lx" aria-label="Sair da lição">${I.x}</button><div class="prog"><i style="width:${pct}%"></i></div><span class="chip ${S.hearts||S.teacher?'c-heart':'c-off'}" id="lh">${I.heart}${S.teacher?'∞':S.hearts}</span>${L.combo>=3?`<span class="combo">${L.combo} seguidas!</span>`:''}</div>
  <div class="lbody pad"><div class="ex">${inner}</div></div><div class="lfoot pad" id="lf">${foot}</div></div>`}
 function footHTML(label,dis,skip){return `<div class="fb" id="fb"></div><div class="btns">${skip?'<button class="btn ghost skip" id="skip">Pular</button>':''}<button class="btn" id="chk" ${dis?'disabled':''}>${label}</button></div>`}
@@ -902,7 +852,7 @@ function drawEx(){const ex=L.items[L.i];const el=$('#les');L.sel=null;L.checked=
  else if(ex.k==='dq'){
   ex.opts=shuffle(ex.opts);
   const coach=`<div class="coach">${gw('idle')}<div class="bubble" id="cb">${ex.dica?`Ficou em dúvida? <button class="hintb" id="hint">${I.bulb}Dica do Guará <small style="font-weight:600;color:var(--mute)">−2 XP</small></button>`:'Leia com calma e pense no conceito.'}</div></div>`;
-  el.innerHTML=lessonShell(`${coach}<div class="kind">${I.target}Questão · ${esc(NV[ex.nv]||'')}</div>${ex.ctx?`<div class="ctx">${esc(ex.ctx)}</div>`:''}<p class="ask">${esc(ex.q)}</p><div class="opts">${ex.opts.map((o,i)=>`<button class="opt" data-o="${i}"><kbd>${i+1}</kbd><span>${esc(o.t)}</span></button>`).join('')}</div>`,footHTML('Verificar',true,true));
+  el.innerHTML=lessonShell(`${coach}<div class="kind">${I.target}Questão · ${esc(NV[ex.nv]||'')}${ex.rev?'<span class="revtag">Revisão</span>':''}</div>${ex.ctx?`<div class="ctx">${esc(ex.ctx)}</div>`:''}<p class="ask">${esc(ex.q)}</p><div class="opts">${ex.opts.map((o,i)=>`<button class="opt" data-o="${i}"><kbd>${i+1}</kbd><span>${esc(o.t)}</span></button>`).join('')}</div>`,footHTML('Verificar',true,true));
   mountG(el);const G=()=>el.querySelector('.coach .gw')?._g;
   bindChoice(el,'.opt',b=>{L.sel=+b.dataset.o;const g=G();if(g&&g.mood!=='curious')g.set('curious')});
   const hb=$('#hint');if(hb)hb.onclick=()=>{if(L.checked)return;if(!ex.hinted){ex.hinted=1;L.hints++}$('#cb').innerHTML=`<b>Dica:</b> ${esc(ex.dica)}`;G()?.set('think');sHmm()};
@@ -910,7 +860,7 @@ function drawEx(){const ex=L.items[L.i];const el=$('#les');L.sel=null;L.checked=
   const reveal=()=>el.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;if(i===right)b.classList.add('right');else if(i===L.sel)b.classList.add('wrong')});
   const judge=()=>{const ok=L.sel===right;reveal();const o=ex.opts[L.sel];
    if(o&&!o.ok){S.eqs[ex.id+'|'+o.eq]=(S.eqs[ex.id+'|'+o.eq]||0)+1}
-   const c=S.cs[ex.c]||(S.cs[ex.c]={a:0,e:0});ok?c.a++:c.e++;
+   const c=S.cs[ex.c]||(S.cs[ex.c]={a:0,e:0});ok?c.a++:c.e++;if(ok&&ex.id)S.seen[ex.id]=today();
    G()?.set(ok?'happy':'sad');const cb=$('#cb');if(cb)cb.textContent=ok?pick(['Isso! Você entendeu o conceito.','Mandou bem! Raciocínio certeiro.','Perfeito, continue assim!']):pick(['Errar faz parte. Veja a explicação abaixo.','Quase! Leia o porquê e tente lembrar.','Esse é um erro comum. Vamos entender?']);
    verdict(ok,ok?ex.exp:'',ex,false,ok?null:{why:o?o.fb:null,right:ex.opts[right].t,exp:ex.exp,c:concName(S.grade,ex.c)})};
   $('#chk').onclick=()=>{if(!L.checked){if(L.sel==null)return;judge()}else next()};
@@ -939,12 +889,13 @@ function drawEx(){const ex=L.items[L.i];const el=$('#les');L.sel=null;L.checked=
    if(a&&b){const A=a,B=b;a=b=null;if(A.dataset.i===B.dataset.i){hits++;[A,B].forEach(z=>{z.classList.add('hit');z.setAttribute('aria-pressed','false')});tone([[700,.08]]);setTimeout(()=>{[A,B].forEach(z=>{z.classList.remove('hit');z.classList.add('gone')});if(hits===P.length&&!L.checked){const ok=miss<2;verdict(ok,ok?'Todos os pares combinados!':'Você errou '+miss+' combinações. Vale revisar esses temas.',ex,true)}},350)}
     else{miss++;[A,B].forEach(z=>{z.classList.add('miss');z.setAttribute('aria-pressed','false')});sBad();buzz(60);setTimeout(()=>[A,B].forEach(z=>z.classList.remove('miss')),450)}}});
   $('#chk').onclick=()=>{if(L.checked)next()};}
- $('#lx').onclick=()=>quitAsk()}
+ $('#lx').onclick=()=>quitAsk();const rb=$('#rel');if(rb)rb.onclick=()=>relembrar()}
 function verdict(ok,msg,ex,noRequeue,dx){if(!L||L.checked)return;L.checked=true;if(ex.c&&!ok)(L.weak=L.weak||new Set()).add(ex.c);const f=$('#lf');f.classList.add(ok?'ok':'bad');
  L.combo=ok?L.combo+1:0;
  const praise=L.combo>=5?'Imparável!':L.combo>=3?'Em sequência!':pick(['Mandou bem!','Isso aí!','Perfeito!','Excelente!','Muito bom!']);
  const body=dx?`${dx.why?`<p><b>Por que não:</b> ${esc(dx.why)}</p>`:''}<p><b>Certa:</b> ${esc(dx.right)}</p><p class="why">${esc(dx.exp)}</p>`:(msg?`<p>${esc(msg)}</p>`:'');
- $('#fb').innerHTML=`<span class="ic" style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?I.check:I.x}</span><div><h3>${ok?praise:'Quase lá'}</h3>${body}${!ok&&ex.u?`<a href="${esc(SITE+ex.u)}" target="_blank" rel="noopener">Rever a aula no site</a>`:''}</div>`;
+ $('#fb').innerHTML=`<span class="ic" style="color:${ok?'var(--ok)':'var(--bad)'}">${ok?I.check:I.x}</span><div><h3>${ok?praise:'Quase lá'}</h3>${body}${!ok&&trecho(ex)?`<div class="trecho"><b>Na aula:</b> ${esc(trecho(ex))} <button class="lnk" id="rel2" type="button">Relembrar a aula</button></div>`:''}${!ok&&ex.u?`<a href="${esc(SITE+ex.u)}" target="_blank" rel="noopener">Rever a aula no site</a>`:''}</div>`;
+ {const r2=$('#rel2');if(r2)r2.onclick=()=>relembrar()}
  say((ok?praise:'Resposta errada. ')+' '+(dx?((dx.why||'')+' Certa: '+dx.right):(msg||'')));
  const c=$('#chk');c.disabled=false;c.textContent='Continuar';c.className='btn '+(ok?'ok':'bad');$('#skip')?.remove();
  L.done++;
@@ -958,7 +909,7 @@ function verdict(ok,msg,ex,noRequeue,dx){if(!L||L.checked)return;L.checked=true;
  const cb=$('.combo');if(cb)cb.remove();if(L.combo>=3){$('.lbar').insertAdjacentHTML('beforeend',`<span class="combo">${L.combo} seguidas!</span>`)}
  c.focus()}
 function next(){if(!S.teacher&&S.hearts<=0&&L.meta.kind!=='train'){noHearts(true);return}L.i++;drawEx()}
-function quitAsk(){modal(`<img src="guara.webp" alt=""><h2>Quer mesmo sair?</h2><p>Seu progresso fica salvo. Quando voltar a esta lição, você continua de onde parou.</p><button class="btn" data-m="stay">Continuar estudando</button><button class="btn ghost" data-m="quit" style="color:var(--bad)">Sair da lição</button>`,{stay:()=>{},quit:()=>{pauseLesson();closeLesson()}})}
+function quitAsk(){const tr=L&&L.meta.kind==='train';modal(`<img src="guara.webp" alt=""><h2>Quer mesmo sair?</h2><p>${tr?'O treino não fica salvo: se sair agora, as respostas deste treino não contam e você não ganha o XP dele.':'Seu progresso fica salvo. Quando voltar a esta lição, você continua de onde parou.'}</p><button class="btn" data-m="stay">Continuar estudando</button><button class="btn ghost" data-m="quit" style="color:var(--bad)">Sair da lição</button>`,{stay:()=>{},quit:()=>{pauseLesson();closeLesson()}})}
 const TH=3395167341347117;let tTry=0,tLock=0;
 function h53(t){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return 4294967296*(2097151&b)+(a>>>0)}
 function teacherAsk(){if(S.teacher){S.teacher=false;save();render();return}
@@ -1013,10 +964,10 @@ function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)re
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target;if(L&&t.closest('#les'))return;
  const pa=t.closest('[data-pa]');if(pa){petAct(pa.dataset.pa);return}
- const ac=t.closest('[data-acc]');if(ac&&!ac.disabled){const P=S.pet,k=ac.dataset.acc;if(k==='ball')P.ball=!P.ball;else if(k==='ipe')P.ipe=!P.ipe;else P.scene=P.scene===k?'dia':k;save();render();setTimeout(()=>{PETI?.set(k==='ball'&&P.ball?'play':'happy');PETI?.fx('star')},300);return}
+ const ac=t.closest('[data-acc]');if(ac&&!ac.disabled){const P=S.pet,k=ac.dataset.acc;if(k==='ball')P.ball=!P.ball;else if(k==='ipe')P.ipe=!P.ipe;else P.scene=P.scene===k?'dia':k;save();render();return}
  if(t.closest('#pnext')){S.pet.fact=(S.pet.fact+1)%PET_FACTS.length;save();$('#pfact').textContent=PET_FACTS[S.pet.fact];return}
  if(t.closest('#pren')){$('#pnb').hidden=false;$('#pnin').focus();placePet();return}
- if(t.closest('#pnok')){const v=$('#pnin').value.trim().slice(0,16);if(v){S.pet.name=v;save()}$('#pnb').hidden=true;placePet();$('#pnm').textContent=S.pet.name;PETI?.set('happy');return}
+ if(t.closest('#pnok')){const v=$('#pnin').value.trim().slice(0,16);if(v){S.pet.name=v;save()}$('#pnb').hidden=true;placePet();$('#pnm').textContent=S.pet.name;return}
  const gt=t.closest('.gw');if(gt&&gt._g&&!t.closest('#les .coach')){gt._g.set('howl');sHowl();return}
  const ob=t.closest('[data-onb]');if(ob){sTap();onb=+ob.dataset.onb;render();scrollTo(0,0);return}
  const pk=t.closest('[data-pick]');if(pk){sTap();onbGrade=pk.dataset.pick;render();return}
@@ -1033,11 +984,11 @@ document.addEventListener('click',e=>{const t=e.target;if(L&&t.closest('#les'))r
  if(t.closest('#cTitle')||t.closest('#tAll')){titleModal();return}
  if(t.closest('#cHearts')){modal(`${heartsRow()}<h2>${S.teacher?'Vidas infinitas':S.hearts+' de 5 vidas'}</h2><p>${S.teacher?'O modo professor está ligado.':'Você perde uma vida a cada erro nas lições. Elas recarregam à meia-noite, e cada treino com pelo menos 60% de acertos devolve uma.'}</p><button class="btn" data-m="train">Ir para Treinar</button><button class="btn ghost" data-m="x">Fechar</button>`,{train:()=>{tab='train';render()}});return}
  if(t.closest('#cStreak')){modal(`<span class="big c-fire">${I.fire}</span><h2>${S.streak} ${S.streak===1?'dia':'dias'} seguidos</h2><p>${S.last===today()?'Você já estudou hoje. Volte amanhã para manter a chama acesa!':'Faça uma lição hoje para manter sua sequência.'}</p><div class="box" style="text-align:left">${weekHTML()}</div><button class="btn" data-m="x">Entendi</button>`,{});return}
- const cc=t.closest('[data-conc]');if(cc){const c=cc.dataset.conc;const its=[];for(const [ui,U] of units(S.grade).entries()){const dg=diagOf(S.grade,U.b);if(!dg)continue;const url=Object.fromEntries(U.aulas.map(a=>[a.n,a.u]));its.push(...dg.itens.filter(i=>i.c===c).map(i=>exDiag(i,url[i.aula])))}startLesson(shuffle(its).slice(0,6),{kind:'train'});return}
+ const cc=t.closest('[data-conc]');if(cc){const c=cc.dataset.conc;const its=[];for(const [ui,U] of units(S.grade).entries()){const dg=diagOf(S.grade,U.b);if(!dg)continue;const url=Object.fromEntries(U.all.map(a=>[a.n,a.u]));its.push(...dg.itens.filter(i=>i.c===c).map(i=>exDiag(i,url[i.aula])))}startLesson(shuffle(its).slice(0,6),{kind:'train'});return}
  if(t.closest('#tMist')){startLesson(shuffle(S.mist).slice(0,10),{kind:'train'});return}
  if(t.closest('#tMix')){const U=units(S.grade);const started=U.filter(u=>u.nodes.some(n=>lvOf(n.id)));const src=(started.length?started:[U[0]]).flatMap(u=>u.qs);startLesson(shuffle(src).slice(0,10).map(exBank),{kind:'train'});return}
  const sw=t.closest('[role=switch]');if(sw){if(sw.id==='sw-teacher'){teacherAsk();return}S.sound=!S.sound;save();render();return}
- if(t.closest('#reset')){modal(`<h2>Apagar todo o progresso?</h2><p>XP, sequência, conquistas e lições concluídas serão zerados neste aparelho.</p><button class="btn bad" data-m="yes">Apagar tudo</button><button class="btn ghost" data-m="no">Cancelar</button>`,{yes:()=>{S=Object.assign({},DEF,{daily:{d:null,xp:0},lv:{},mist:[],days:[]});onb=0;onbGrade=null;dayRoll();save();tab='learn';render()}});return}
+ if(t.closest('#reset')){modal(`<h2>Apagar todo o progresso?</h2><p>XP, sequência, conquistas e lições concluídas serão zerados neste aparelho.</p><button class="btn bad" data-m="yes">Apagar tudo</button><button class="btn ghost" data-m="no">Cancelar</button>`,{yes:()=>{S=fresh();onb=0;onbGrade=null;dayRoll();save();tab='learn';render()}});return}
 });
 function gradeSheet(){modal(`<h2>Escolha a série</h2><p>O progresso de cada série fica guardado.</p><div class="grid-g">${GR.map((g,i)=>`<button class="choice" data-grade="${g.id}" aria-pressed="${S.grade===g.id}"><span>${esc(g.name)}<small>${g.lvl==='f'?'Ciências':'Biologia'}</small></span></button>`).join('')}</div><button class="btn ghost" data-m="x">Fechar</button>`,{})}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('.modal');if(m){m.remove();return}if(openPop){openPop=null;render();return}}
@@ -1047,6 +998,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('.modal')
 
 /* ---------- boot ---------- */
 function loadingScreen(t){$('#app').innerHTML=`<div class="loading"><div><img src="guara.webp" alt=""><p id="ld">${esc(t)}</p></div></div>`}
+function loadError(g){$('.modal')?.remove();$('#app').innerHTML=`<div class="loading"><div><img src="guara.webp" alt=""><p id="ld">Não foi possível abrir as lições desta série.</p><button class="btn" id="lerTry">Tentar de novo</button><div style="height:10px"></div><button class="btn ghost" id="lerChg">Trocar de série</button></div></div>`;
+ $('#lerTry').onclick=()=>{delete D.grades[g];g===S.grade?boot():useGrade(g)};$('#lerChg').onclick=()=>{S.grade=null;save();render()}}
 const DIAG={'6':[1,2,3,4],'7':[1,2,3,4],'8':[1,2,3,4],'9':[1,2,3,4],'1em':[1,2,3,4],'2em':[1,2,3,4],'3em':[1,2,3,4]};
 async function loadGrade(g){if(D.grades[g])return;
  for(const b of DIAG[g]||[]){try{const r=await fetch('diag-'+g+'-'+b+'.json');if(r.ok){D.diag=D.diag||{};(D.diag[g]=D.diag[g]||{})[b]=await r.json()}}catch(e){}}
@@ -1054,8 +1007,8 @@ const r=await fetch('dados-'+g+'.json');if(!r.ok)throw 0;const reader=r.body.get
  for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;const el=$('#ld');if(el)el.textContent='Carregando lições… '+Math.round(got/1024)+' KB'}
  D.grades[g]=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()))}
 async function useGrade(g){try{if(!D.grades[g])loadingScreen('Carregando lições…');await loadGrade(g);S.grade=g;S.subj='bio';save();$('.modal')?.remove();tab='learn';openPop=null;render();scrollTo(0,0)}
- catch(e){loadingScreen('Não foi possível carregar as lições. Verifique a internet e recarregue a página.')}}
-async function boot(){if(S.grade){try{loadingScreen('Carregando lições…');await loadGrade(S.grade)}catch(e){loadingScreen('Não foi possível carregar as lições. Verifique a internet e recarregue a página.');return}}render();
+ catch(e){loadError(g)}}
+async function boot(){if(S.grade){try{loadingScreen('Carregando lições…');await loadGrade(S.grade)}catch(e){loadError(S.grade);return}}render();
  if(LOADMSG)setTimeout(()=>modal(`<h2>${esc(LOADMSG.t)}</h2><p>${esc(LOADMSG.p)}</p><button class="btn" data-m="ok">Entendi</button>`,{ok:()=>{}}),400)}
 const start=()=>boot();
 window.claude?.hot?.ready?window.claude.hot.ready(start):start();

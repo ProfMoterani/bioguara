@@ -467,4 +467,4 @@ renderer.setAnimationLoop(()=>{if(!ACTIVE||document.hidden){clock.getDelta();ret
   }
   updDust(dt);ctl.update();renderer.render(scene,cam)});
 apply();
-window.__pet={dbg:()=>({q:brain.q.map(s=>s.k).join(","),carry:carry&&carry.name,pet:pet.position.toArray().map(v=>+v.toFixed(2)),toys:SHOP.filter(i=>i.id.startsWith("Toy_")&&objs[i.id]&&objs[i.id].visible).map(i=>[i.id,objs[i.id].position.toArray().map(v=>+v.toFixed(2))])}),proj:id=>{const o=objs[id];const v=o.position.clone();v.y+=o.userData.h/2;v.project(cam);const r=renderer.domElement.getBoundingClientRect();return [r.left+(v.x+1)/2*r.width,r.top+(1-v.y)/2*r.height]},wear:id=>{if(!st.own.includes(id))st.own.push(id);equip(id)},strip:()=>{st.eq={fundo:st.eq.fundo};apply()},hold:()=>{clear();brain.user=9999;pet.position.set(0,0,0);pet.rotation.y=0.5;act("parado")},cam,ctl,powerUp,aura,setBg:id=>{st.eq.fundo=id;apply()},anim:()=>[curName,cur&&cur.time.toFixed(2),cur&&cur.isRunning()],act,feed,playToy,brain,pet,objs,EAT:()=>EAT,st};
+// (atalhos de teste removidos na versão da loja)
