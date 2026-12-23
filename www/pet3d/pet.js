@@ -168,7 +168,8 @@ function start(g,texs){
     const b=new THREE.Box3().setFromObject(o),c=b.getCenter(new THREE.Vector3());
     const holder=new THREE.Group();holder.name=k;world.add(holder);
     o.updateWorldMatrix(true,true);const m=o.matrixWorld.clone();holder.add(o);o.matrix.copy(new THREE.Matrix4().makeTranslation(-c.x,-b.min.y,-c.z).multiply(m));o.matrix.decompose(o.position,o.quaternion,o.scale);
-    holder.userData.r=Math.max(b.max.x-b.min.x,b.max.z-b.min.z)/2;holder.userData.h=b.max.y-b.min.y;objs[k]=holder}
+    holder.userData.r=Math.max(b.max.x-b.min.x,b.max.z-b.min.z)/2;holder.userData.h=b.max.y-b.min.y;
+    if(k==='Toy_bola'){const S=1.6;holder.scale.setScalar(S);holder.userData.r*=S;holder.userData.h*=S}objs[k]=holder}
   bowl=objs['Toy_tigela'];
   mixer=new THREE.AnimationMixer(model);
   for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
@@ -345,7 +346,7 @@ function physics(o,it,dt){const u=o.userData;if(u.held||!u.vel)return;const v=u.
   const L=Math.hypot(p.x,p.z);if(L>BOUND-r){const nx=-p.x/L,nz=-p.z/L;p.x=-nx*(BOUND-r);p.z=-nz*(BOUND-r);const vn=v.x*nx+v.z*nz;if(vn<0){v.x-=1.6*vn*nx;v.z-=1.6*vn*nz}}
   // giro
   const spd=Math.hypot(v.x,v.z);
-  if(it.kind==='rola'&&spd>0){const ax=new THREE.Vector3(v.z,0,-v.x).normalize();o.children[0].rotateOnWorldAxis(ax,spd*dt/Math.max(.03,r))}
+  if(it.kind==='rola'&&spd>0){const ax=new THREE.Vector3(v.z,0,-v.x).normalize();o.children[0].rotateOnWorldAxis(ax,Math.min(spd/Math.max(.03,r),9)*dt)}
   else if(air){o.rotation.y+=dt*(it.id==='Toy_frisbee'?16:7);if(it.id==='Toy_osso')o.rotation.x+=dt*9}
   else if(it.id==='Toy_osso'&&p.y===0){o.rotation.x=Math.round(o.rotation.x/Math.PI)*Math.PI}
 }
@@ -363,28 +364,28 @@ function updToys(dt){
 let grab=null;const gplane=new THREE.Plane(new THREE.Vector3(0,1,0),-.35),gpt=new THREE.Vector3();
 function toyAt(e){const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
   const list=SHOP.filter(i=>i.id.startsWith('Toy_')&&objs[i.id]&&objs[i.id].visible).map(i=>objs[i.id]);
-  let best=null,bd=1e9;for(const o of list){const c=o.position.clone();c.y+=o.userData.h/2;const d=ray.ray.distanceToPoint(c);const rr=Math.max(.13,o.userData.r*1.6);if(d<rr&&d<bd){bd=d;best=o}}return best}
+  let best=null,bd=1e9;for(const o of list){const c=o.position.clone();c.y+=o.userData.h/2;const d=ray.ray.distanceToPoint(c);const rr=o.name==='Toy_bola'?Math.max(.3,o.userData.r*2.6):Math.max(.13,o.userData.r*1.6);if(d<rr&&d<bd){bd=d;best=o}}return best}
 stage.addEventListener('pointerdown',e=>{if(!model||e.button>0)return;const o=toyAt(e);if(!o)return;
   e.stopPropagation();e.preventDefault();ac();ctl.enabled=false;const it=SHOP.find(i=>i.id===o.name);
   if(carry===o){carry=null}clear();userDid();
   grab={o,it,samples:[{x:e.clientX,y:e.clientY,t:performance.now()}],x0:e.clientX,y0:e.clientY,id:e.pointerId};
-  if(isThrow(o.name)){o.userData.held=true;o.userData.vel=new THREE.Vector3()}
+  if(isThrow(o.name)){o.userData.held=true;o.userData.vel=new THREE.Vector3();grab.hy=Math.max(.12,o.position.y+.1);gplane.constant=-grab.hy}
   try{stage.setPointerCapture(e.pointerId)}catch(_){}
 },{capture:true});
 stage.addEventListener('pointermove',e=>{if(!grab||e.pointerId!==grab.id)return;grab.samples.push({x:e.clientX,y:e.clientY,t:performance.now()});if(grab.samples.length>12)grab.samples.shift();
-  if(isThrow(grab.o.name)){const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
-    if(ray.ray.intersectPlane(gplane,gpt)){const L=Math.hypot(gpt.x,gpt.z);if(L>BOUND-.2)gpt.multiplyScalar((BOUND-.2)/L);grab.o.position.lerp(new THREE.Vector3(gpt.x,.3,gpt.z),.6)}}},{capture:true});
+  if(isThrow(grab.o.name)&&Math.hypot(e.clientX-grab.x0,e.clientY-grab.y0)>12){const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
+    if(ray.ray.intersectPlane(gplane,gpt)){const L=Math.hypot(gpt.x,gpt.z);if(L>BOUND-.2)gpt.multiplyScalar((BOUND-.2)/L);grab.o.position.lerp(new THREE.Vector3(gpt.x,grab.hy,gpt.z),.45)}}},{capture:true});
 function endGrab(e){if(!grab||e.pointerId!==grab.id)return;const g=grab;grab=null;ctl.enabled=true;try{stage.releasePointerCapture(e.pointerId)}catch(_){}
-  const now=performance.now();const s0=g.samples.find(s=>now-s.t<110)||g.samples[0];const dtS=Math.max(.016,(now-s0.t)/1000);
+  const now=performance.now();const s0=g.samples.find(s=>now-s.t<110)||g.samples[0];const dtS=Math.max(.05,(now-s0.t)/1000);const held=now-g.samples[0].t;
   const vx=(e.clientX-s0.x)/dtS,vy=(e.clientY-s0.y)/dtS,moved=Math.hypot(e.clientX-g.x0,e.clientY-g.y0),sp=Math.hypot(vx,vy);
   const o=g.o,u=o.userData;
   if(g.it.kind==='piao'){if(moved>10){u.spin=Math.min(6,1.5+sp/350);sfx('piao');push({k:'turn',to:o.position.clone()},{k:'do',a:'curioso'},{k:'do',a:'sentar',dur:2.5},{k:'do',a:'comemorar'})}else toast('Deslize o dedo no pião para girar');return}
   if(g.it.kind==='foguete'){if(vy<-250){u.fly=0;sfx('foguete');push({k:'turn',to:o.position.clone()},{k:'do',a:'uivar'},{k:'do',a:'comemorar'})}else toast('Arraste o foguete para cima');return}
   u.held=false;
-  if(moved<8||sp<120){u.vel=new THREE.Vector3(0,1.2,0);sfx('quica');setTimeout(()=>fetchToy(o),250);return} // toque: quica no lugar
+  if(moved<28||sp<220||held<70){u.vel=new THREE.Vector3(0,.9,0);sfx('quica');setTimeout(()=>fetchToy(o),250);return} // toque: quica no lugar
   const R=new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld,0).setY(0).normalize();const F=new THREE.Vector3();cam.getWorldDirection(F);F.setY(0).normalize();
-  const dir=R.multiplyScalar(vx).add(F.multiplyScalar(-vy)).normalize();const hs=THREE.MathUtils.clamp(sp/900*3.2,.9,4.4);
-  u.vel=new THREE.Vector3(dir.x*hs,1.1+hs*.38,dir.z*hs);sfx('vupt');setTimeout(()=>fetchToy(o),150)}
+  const dir=R.multiplyScalar(vx).add(F.multiplyScalar(-vy)).normalize();const hs=THREE.MathUtils.clamp(sp/1100*2.6,.8,3.2);
+  u.vel=new THREE.Vector3(dir.x*hs,1+hs*.32,dir.z*hs);sfx('vupt');setTimeout(()=>fetchToy(o),150)}
 stage.addEventListener('pointerup',endGrab,{capture:true});stage.addEventListener('pointercancel',endGrab,{capture:true});
 // ================= aura de poder
 let auraLvl=(()=>{try{return HOST&&HOST.level?HOST.level():0}catch(e){return 0}})(),powering=false;
