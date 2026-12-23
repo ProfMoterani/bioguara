@@ -169,7 +169,8 @@ function start(g,texs){
     const holder=new THREE.Group();holder.name=k;world.add(holder);
     o.updateWorldMatrix(true,true);const m=o.matrixWorld.clone();holder.add(o);o.matrix.copy(new THREE.Matrix4().makeTranslation(-c.x,-b.min.y,-c.z).multiply(m));o.matrix.decompose(o.position,o.quaternion,o.scale);
     holder.userData.r=Math.max(b.max.x-b.min.x,b.max.z-b.min.z)/2;holder.userData.h=b.max.y-b.min.y;
-    if(k==='Toy_bola'){const S=1.6;holder.scale.setScalar(S);holder.userData.r*=S;holder.userData.h*=S}objs[k]=holder}
+    if(k==='Toy_bola'){const h0=b.max.y-b.min.y,spin=new THREE.Group();spin.name='spin';spin.position.y=h0/2;o.position.y-=h0/2;spin.add(o);holder.add(spin); // gira em torno do centro da bola
+      const S=1.6;holder.scale.setScalar(S);holder.userData.r*=S;holder.userData.h*=S}objs[k]=holder}
   bowl=objs['Toy_tigela'];
   mixer=new THREE.AnimationMixer(model);
   for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
@@ -317,8 +318,8 @@ function playToy(auto){const id=st.eq.brinquedo;if(!id){toast('Compre um brinque
 const G=7,BOUND=3.0;let hopT=-1;
 function isThrow(id){const it=SHOP.find(i=>i.id===id);return it&&(it.kind==='rola'||it.kind==='busca')}
 function kickBall(o,vh,vy){const u=o.userData;u.vel=new THREE.Vector3(vh.x,vy,vh.z);u.held=false;sfx('rola')}
-function release(o){if(carry===o)carry=null;const u=o.userData;u.vel=new THREE.Vector3();u.held=false}
-function drop(o){carry=null;const f=fwd();const p=pet.position.clone().addScaledVector(f,EAT.d+0.08);o.position.set(p.x,.05,p.z);o.rotation.set(0,0,0);
+function release(o){if(carry===o)carry=null;const u=o.userData;u.vel=new THREE.Vector3();u.held=false;if(o.name==='Toy_bola')o.rotation.set(0,0,0)}
+function drop(o){if(carry!==o)return;carry=null;const f=fwd();const p=pet.position.clone().addScaledVector(f,EAT.d+0.08);o.position.set(p.x,.05,p.z);o.rotation.set(0,0,0);
   const toCam=cam.position.clone().setY(0).sub(p).setY(0).normalize();o.userData.vel=toCam.multiplyScalar(.35).setY(.4);sfx('quica')}
 function homePt(){const c=cam.position.clone().setY(0);const L=c.length();return c.normalize().multiplyScalar(Math.max(0,Math.min(L-1.5,1.6)))}
 function fetchSteps(o,big){const h=homePt();const st2=[{k:'chase',o},{k:'pick',o}];
@@ -331,7 +332,7 @@ function throwFromCam(o,target){release(o);userDid();
   const dir=new THREE.Vector3();cam.getWorldDirection(dir);const start=cam.position.clone().addScaledVector(dir,.7);start.y=Math.max(.35,Math.min(.8,start.y-.4));
   const d=new THREE.Vector2(target.x-start.x,target.z-start.z).length();const T=.55+d*.16;
   o.position.copy(start);o.visible=true;o.userData.vel=new THREE.Vector3((target.x-start.x)/T,(0-start.y+.5*G*T*T)/T,(target.z-start.z)/T);
-  sfx('vupt');setTimeout(()=>fetchToy(o),180)}
+  sfx('vupt');clearTimeout(fetchT);fetchT=setTimeout(()=>fetchToy(o),180)}
 function bodyRadius(o,it){return it.kind==='rola'?o.userData.r:Math.max(.04,o.userData.r*.6)}
 function physics(o,it,dt){const u=o.userData;if(u.held||!u.vel)return;const v=u.vel,p=o.position,r=bodyRadius(o,it);
   const hz=Math.hypot(v.x,v.z),air=p.y>0.001||v.y>0;
@@ -346,7 +347,7 @@ function physics(o,it,dt){const u=o.userData;if(u.held||!u.vel)return;const v=u.
   const L=Math.hypot(p.x,p.z);if(L>BOUND-r){const nx=-p.x/L,nz=-p.z/L;p.x=-nx*(BOUND-r);p.z=-nz*(BOUND-r);const vn=v.x*nx+v.z*nz;if(vn<0){v.x-=1.6*vn*nx;v.z-=1.6*vn*nz}}
   // giro
   const spd=Math.hypot(v.x,v.z);
-  if(it.kind==='rola'&&spd>0){const ax=new THREE.Vector3(v.z,0,-v.x).normalize();o.children[0].rotateOnWorldAxis(ax,Math.min(spd/Math.max(.03,r),9)*dt)}
+  if(it.kind==='rola'){o.rotation.set(0,0,0);if(spd>0){const ax=new THREE.Vector3(v.z,0,-v.x).normalize();o.children[0].rotateOnWorldAxis(ax,Math.min(spd/Math.max(.03,r),9)*dt)}}
   else if(air){o.rotation.y+=dt*(it.id==='Toy_frisbee'?16:7);if(it.id==='Toy_osso')o.rotation.x+=dt*9}
   else if(it.id==='Toy_osso'&&p.y===0){o.rotation.x=Math.round(o.rotation.x/Math.PI)*Math.PI}
 }
@@ -361,32 +362,37 @@ function updToys(dt){
   if(bowl&&bowl.visible&&feeding&&cur===actions.comer){const tt=cur.time;bowl.children[0].traverse(x=>{if(x.isMesh&&x.material.name==='L_marrom')x.visible=tt<cur.getClip().duration*0.85})}
 }
 // ---------- arremesso com o dedo
-let grab=null;const gplane=new THREE.Plane(new THREE.Vector3(0,1,0),-.35),gpt=new THREE.Vector3();
+let grab=null,fetchT=0;const gplane=new THREE.Plane(new THREE.Vector3(0,1,0),-.35),gpt=new THREE.Vector3();
 function toyAt(e){const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
   const list=SHOP.filter(i=>i.id.startsWith('Toy_')&&objs[i.id]&&objs[i.id].visible).map(i=>objs[i.id]);
-  let best=null,bd=1e9;for(const o of list){const c=o.position.clone();c.y+=o.userData.h/2;const d=ray.ray.distanceToPoint(c);const rr=o.name==='Toy_bola'?Math.max(.3,o.userData.r*2.6):Math.max(.13,o.userData.r*1.6);if(d<rr&&d<bd){bd=d;best=o}}return best}
-stage.addEventListener('pointerdown',e=>{if(!model||e.button>0)return;const o=toyAt(e);if(!o)return;
-  e.stopPropagation();e.preventDefault();ac();ctl.enabled=false;const it=SHOP.find(i=>i.id===o.name);
+  let best=null,bd=1e9;for(const o of list){const c=o.position.clone();c.y+=o.userData.h/2;const d=ray.ray.distanceToPoint(c);const rr=o.name==='Toy_bola'?(carry===o?.2:Math.max(.3,o.userData.r*2.6)):Math.max(.13,o.userData.r*1.6);if(d<rr&&d<bd){bd=d;best=o}}return best}
+stage.addEventListener('pointerdown',e=>{if(!model||e.button>0)return;if(grab){e.stopPropagation();e.preventDefault();return} // um dedo por vez
+  const o=toyAt(e);if(!o)return;
+  e.stopPropagation();e.preventDefault();ac();ctl.enabled=false;clearTimeout(fetchT);const it=SHOP.find(i=>i.id===o.name);
   if(carry===o){carry=null}clear();userDid();
-  grab={o,it,samples:[{x:e.clientX,y:e.clientY,t:performance.now()}],x0:e.clientX,y0:e.clientY,id:e.pointerId};
-  if(isThrow(o.name)){o.userData.held=true;o.userData.vel=new THREE.Vector3();grab.hy=Math.max(.12,o.position.y+.1);gplane.constant=-grab.hy}
+  const t0=performance.now();grab={o,it,samples:[{x:e.clientX,y:e.clientY,t:t0}],t0,x0:e.clientX,y0:e.clientY,id:e.pointerId};
+  if(isThrow(o.name)){o.userData.held=true;o.userData.vel=new THREE.Vector3();if(o.name==='Toy_bola')o.rotation.set(0,0,0);grab.hy=THREE.MathUtils.clamp(o.position.y+.1,.12,.6);gplane.constant=-grab.hy}
   try{stage.setPointerCapture(e.pointerId)}catch(_){}
 },{capture:true});
 stage.addEventListener('pointermove',e=>{if(!grab||e.pointerId!==grab.id)return;grab.samples.push({x:e.clientX,y:e.clientY,t:performance.now()});if(grab.samples.length>12)grab.samples.shift();
   if(isThrow(grab.o.name)&&Math.hypot(e.clientX-grab.x0,e.clientY-grab.y0)>12){const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
     if(ray.ray.intersectPlane(gplane,gpt)){const L=Math.hypot(gpt.x,gpt.z);if(L>BOUND-.2)gpt.multiplyScalar((BOUND-.2)/L);grab.o.position.lerp(new THREE.Vector3(gpt.x,grab.hy,gpt.z),.45)}}},{capture:true});
-function endGrab(e){if(!grab||e.pointerId!==grab.id)return;const g=grab;grab=null;ctl.enabled=true;try{stage.releasePointerCapture(e.pointerId)}catch(_){}
-  const now=performance.now();const s0=g.samples.find(s=>now-s.t<110)||g.samples[0];const dtS=Math.max(.05,(now-s0.t)/1000);const held=now-g.samples[0].t;
+function endGrab(e){if(!grab||e.pointerId!==grab.id)return;e.stopPropagation();downAt=null;const g=grab;grab=null;ctl.enabled=true;try{stage.releasePointerCapture(e.pointerId)}catch(_){}
+  const now=performance.now();const sm=g.samples,last=sm[sm.length-1],gap=sm.length>1?(last.t-sm[0].t)/(sm.length-1):16,win=Math.max(110,gap*2.5); // aparelho lento: janela maior
+  const rec=now-last.t<Math.max(150,gap*3)?(sm.find(s=>now-s.t<win)||sm[0]):null,s0=rec||sm[0];const dtS=Math.max(.05,(now-s0.t)/1000);const held=now-g.t0;
   const vx=(e.clientX-s0.x)/dtS,vy=(e.clientY-s0.y)/dtS,moved=Math.hypot(e.clientX-g.x0,e.clientY-g.y0),sp=Math.hypot(vx,vy);
   const o=g.o,u=o.userData;
   if(g.it.kind==='piao'){if(moved>10){u.spin=Math.min(6,1.5+sp/350);sfx('piao');push({k:'turn',to:o.position.clone()},{k:'do',a:'curioso'},{k:'do',a:'sentar',dur:2.5},{k:'do',a:'comemorar'})}else toast('Deslize o dedo no pião para girar');return}
   if(g.it.kind==='foguete'){if(vy<-250){u.fly=0;sfx('foguete');push({k:'turn',to:o.position.clone()},{k:'do',a:'uivar'},{k:'do',a:'comemorar'})}else toast('Arraste o foguete para cima');return}
   u.held=false;
-  if(moved<28||sp<220||held<70){u.vel=new THREE.Vector3(0,.9,0);sfx('quica');setTimeout(()=>fetchToy(o),250);return} // toque: quica no lugar
+  if(moved<28||held<60){u.vel=new THREE.Vector3(0,.9,0);sfx('quica');fetchT=setTimeout(()=>fetchToy(o),250);return} // toque: quica no lugar
+  if(!rec||sp<220){u.vel=new THREE.Vector3();fetchT=setTimeout(()=>fetchToy(o),250);return} // arrastou e parou: só solta ali
   const R=new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld,0).setY(0).normalize();const F=new THREE.Vector3();cam.getWorldDirection(F);F.setY(0).normalize();
   const dir=R.multiplyScalar(vx).add(F.multiplyScalar(-vy)).normalize();const hs=THREE.MathUtils.clamp(sp/1100*2.6,.8,3.2);
-  u.vel=new THREE.Vector3(dir.x*hs,1+hs*.32,dir.z*hs);sfx('vupt');setTimeout(()=>fetchToy(o),150)}
-stage.addEventListener('pointerup',endGrab,{capture:true});stage.addEventListener('pointercancel',endGrab,{capture:true});
+  u.vel=new THREE.Vector3(dir.x*hs,1+hs*.32,dir.z*hs);sfx('vupt');fetchT=setTimeout(()=>fetchToy(o),150)}
+// gesto cancelado (sistema, ligação, perda do dedo): solta o brinquedo onde está, sem arremessar
+function cancelGrab(e){if(!grab||(e&&e.pointerId!==undefined&&e.pointerId!==grab.id))return;const o=grab.o;grab=null;ctl.enabled=true;const u=o.userData;if(u.held){u.held=false;u.vel=new THREE.Vector3()}}
+stage.addEventListener('pointerup',endGrab,{capture:true});stage.addEventListener('pointercancel',cancelGrab,{capture:true});stage.addEventListener('lostpointercapture',cancelGrab);
 // ================= aura de poder
 let auraLvl=(()=>{try{return HOST&&HOST.level?HOST.level():0}catch(e){return 0}})(),powering=false;
 const DUST=[];
@@ -428,7 +434,7 @@ function buttons(){
 // toque na raposa: carinho; dois toques: cócegas
 const ray=new THREE.Raycaster(),pt=new THREE.Vector2();let lastTap=0,downAt=null;
 renderer.domElement.addEventListener('pointerdown',e=>{ac();downAt=[e.clientX,e.clientY]});
-renderer.domElement.addEventListener('pointerup',e=>{if(!model||!downAt)return;if(Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1])>6)return;
+renderer.domElement.addEventListener('pointerup',e=>{if(!model||!downAt||grab)return;if(Math.hypot(e.clientX-downAt[0],e.clientY-downAt[1])>6)return;
   const r=renderer.domElement.getBoundingClientRect();pt.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(pt,cam);
   const hit=ray.intersectObject(model,true).find(h=>h.object.visible);if(!hit){groundTap();return}
   const now=performance.now();clear();userDid();
@@ -449,7 +455,7 @@ function size(){const w=stage.clientWidth;renderer.setSize(w,w,false);cam.aspect
 new ResizeObserver(size).observe(stage);size();
 let ACTIVE=true,acc30=0;
 // o app avisa quando a aba Pet aparece ou some: escondido, não desenha nada
-window.__petActive=on=>{ACTIVE=!!on;clock.getDelta();if(on)syncHost()};
+window.__petActive=on=>{ACTIVE=!!on;clock.getDelta();if(on)syncHost();else cancelGrab()};
 try{if(window.frameElement&&window.frameElement.style.display==='none')ACTIVE=false}catch(e){}
 function syncHost(){if(!HOST)return;try{const S=HOST.S(),p=S.pet3d||{};const before=JSON.stringify(st.eq);st.pts=S.pts||0;if(p.own)st.own=p.own;if(p.eq)st.eq=p.eq;$('ptsn').textContent=st.pts;items();
   if(JSON.stringify(st.eq)!==before)apply();const lv=HOST.level?HOST.level():0;if(lv!==auraLvl){auraLvl=lv;aura.setLevel(lv);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[lv].n+' · nível '+(lv+1)+' de '+LEVELS.length}}catch(e){}}
