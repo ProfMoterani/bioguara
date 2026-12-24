@@ -102,7 +102,7 @@ function items(){
     const own=st.own.includes(i.id),on=eqOf(i)===i.id;
     const img=i.bg?`<div class="sw" style="background:${ENV_SWATCH[i.bg]||'#ccc'}"></div>`:(thumbs[i.id]?`<img alt="" src="${thumbs[i.id]}">`:`<div class="sw"></div>`);
     const now=today(),open=!i.season||inSeason(i.season,now);
-    const tag=i.season?(open?`<div class="tag on">Só até ${fmtDia(seasonEnd(i.season,now))}</div>`:`<div class="tag">${SEASON_NAME[i.season]}</div>`):i.pack?`<div class="tag pk">${i.pack}</div>`:'';
+    const tag=i.season?(open?`<div class="tag on">${(()=>{const e=seasonEnd(i.season,now);return e?'Só até '+fmtDia(e):'Por tempo limitado'})()}</div>`:`<div class="tag">${SEASON_NAME[i.season]}</div>`):i.pack?`<div class="tag pk">${i.pack}</div>`:'';
     const btn=!own&&!open?`<button disabled>Volta em ${fmtMes(nextStart(i.season,now))}</button>`:!own?`<button class="buy" data-b="${i.id}" ${st.pts<i.p?'disabled':''}>Comprar</button>`:(on&&!i.bg?`<button data-u="${i.id}">Tirar</button>`:on?`<button disabled>Usando</button>`:`<button data-e="${i.id}">Usar</button>`);
     return `<div class="it${on?' on':''}${!own&&!open?' lock':''}">${img}${tag}<div class="n">${i.n}</div><div class="p">${i.p?STAR+i.p:'Grátis'}</div>${btn}</div>`}).join('');
   $('items').querySelectorAll('.sw svg').forEach(s=>{s.style.width='100%';s.style.height='100%';s.style.borderRadius='12px'});
@@ -110,9 +110,9 @@ function items(){
   $('items').querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>equip(b.dataset.e));
   $('items').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>unequip(b.dataset.u));
 }
-function buy(id){const i=SHOP.find(x=>x.id===id);if(i.season&&!inSeason(i.season,today())){toast('Fora de época');return}if(st.pts<i.p){toast('Faltam '+(i.p-st.pts)+' pontos');return}
+function buy(id){const i=SHOP.find(x=>x.id===id);if(!i)return;if(!model||(!i.bg&&!objs[id])){toast('Item indisponível agora');return}if(i.season&&!inSeason(i.season,today())){toast('Fora de época');return}if(st.pts<i.p){toast('Faltam '+(i.p-st.pts)+' pontos');return}
   setPts(-i.p);st.own.push(id);save();equip(id);toast(i.n+' é seu!');sfx('compra');act('abanar',{brief:2.2})}
-function equip(id){const i=SHOP.find(x=>x.id===id);if(i.bg)st.eq.fundo=id;else st.eq[i.slot]=id;save();apply();items()}
+function equip(id){const i=SHOP.find(x=>x.id===id);if(!i||(!i.bg&&!objs[id]))return;if(i.bg)st.eq.fundo=id;else st.eq[i.slot]=id;save();apply();items()}
 function unequip(id){const i=SHOP.find(x=>x.id===id);delete st.eq[i.slot];save();apply();items()}
 if($('licao'))$('licao').onclick=()=>{setPts(10);sfx('moeda');toast('Lição concluída com 100%: +10 pontos');act('comemorar');items()};
 if($('demo'))$('demo').onclick=()=>{setPts(100);items();toast('+100 pontos de teste')};
@@ -175,7 +175,9 @@ function start(g,texs){
   mixer=new THREE.AnimationMixer(model);
   for(const c of g.animations)actions[c.name]=mixer.clipAction(c);
   mixer.addEventListener('finished',onFinish);
-  measureEat();Object.assign(objs,buildExtras({objs,model,fox,bones:{head:headBone}}));makeThumbs();apply();buttons();aura.measure(fox);
+  measureEat();Object.assign(objs,buildExtras({objs,model,fox,bones:{head:headBone}}));
+  {const gone=new Set();for(let k=SHOP.length-1;k>=0;k--){const i=SHOP[k];if(!i.bg&&!objs[i.id]){console.error('item sem modelo, fora da loja:',i.id);gone.add(i.id);SHOP.splice(k,1)}} // nunca vender o que não aparece
+   for(const k in st.eq)if(gone.has(st.eq[k]))delete st.eq[k]}makeThumbs();apply();buttons();aura.measure(fox);
   $('load').remove();act('parado');brain.next=2;
 }
 // focinho (ponto no espaço da malha) -> mundo, usando o osso da cabeça
@@ -207,7 +209,7 @@ function makeThumbs(){
   scene.updateMatrixWorld(true);
   for(const it of SHOP){const o=objs[it.id];if(!o)continue;
     const w=new THREE.Group();
-    o.traverse(x=>{if(x.isMesh){const g=x.geometry.clone();const m=new THREE.Mesh(g,x.material);
+    o.traverse(x=>{if(x.isMesh&&(x===o||x.visible)){const g=x.geometry.clone();const m=new THREE.Mesh(g,x.material);
       if(x.isSkinnedMesh){m.matrixAutoUpdate=false;m.matrix.copy(x.matrixWorld)}else{m.matrixAutoUpdate=false;m.matrix.copy(x.matrixWorld)}w.add(m)}});
     sc.add(w);w.updateMatrixWorld(true);
     const b=new THREE.Box3().setFromObject(w),ctr=b.getCenter(new THREE.Vector3()),sz=b.getSize(new THREE.Vector3()).length()||0.2;

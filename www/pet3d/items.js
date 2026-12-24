@@ -19,6 +19,11 @@ export const EXTRA_SHOP=[
  {id:'X_natal_gorro',cat:'festa',slot:'cabeca',n:'Gorro de Papai Noel',p:30,season:'natal'},
  {id:'X_natal_cachecol',cat:'festa',slot:'pescoco',n:'Cachecol natalino',p:25,season:'natal'},
  {id:'natal',cat:'festa',n:'Fundo: Natal na neve',p:40,bg:'natal',season:'natal'},
+ // Fantasia de rena natalina (genérica)
+ {id:'X_rena_chifres',cat:'festa',slot:'cabeca',n:'Chifres de rena',p:30,season:'natal'},
+ {id:'X_rena_nariz',cat:'festa',slot:'rosto',n:'Nariz vermelho brilhante',p:20,season:'natal'},
+ {id:'X_rena_traje',cat:'festa',slot:'corpo',n:'Roupa de rena natalina',p:50,season:'natal'},
+ {id:'X_rena_sinos',cat:'festa',slot:'pescoco',n:'Coleira de sininhos',p:25,season:'natal'},
  {id:'X_pascoa_orelhas',cat:'festa',slot:'cabeca',n:'Orelhas de coelho',p:30,season:'pascoa'},
  {id:'pascoa',cat:'festa',n:'Fundo: Jardim de Páscoa',p:40,bg:'pascoa',season:'pascoa'},
  {id:'X_bruxa_chapeu',cat:'festa',slot:'cabeca',n:'Chapéu de bruxa',p:35,season:'bruxas'},
@@ -43,7 +48,7 @@ export const SEASON_NAME={natal:'Natal',pascoa:'Páscoa',bruxas:'Dia das Bruxas'
 export function inSeason(s,now){for(const y of [now.getFullYear()-1,now.getFullYear()]){const [a,b]=windows(s,y);const end=new Date(b);end.setHours(23,59,59);if(now>=a&&now<=end)return true}return false}
 export function nextStart(s,now){for(const y of [now.getFullYear(),now.getFullYear()+1]){const [a]=windows(s,y);if(a>now)return a}}
 const MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
-export function seasonEnd(s,now){for(const y of [now.getFullYear()-1,now.getFullYear()]){const [a,b]=windows(s,y);if(now>=a&&now<=b)return b}}
+export function seasonEnd(s,now){for(const y of [now.getFullYear()-1,now.getFullYear()]){const [a,b]=windows(s,y);const end=new Date(b);end.setHours(23,59,59);if(now>=a&&now<=end)return b}} // o último dia vale inteiro, como em inSeason
 export const fmtDia=d=>d.getDate()+' de '+MESES[d.getMonth()];
 export const fmtMes=d=>MESES[d.getMonth()];
 
@@ -69,6 +74,8 @@ const PAT={
     float disc=sdc(q,vec2(0.),.068);
     col=mix(col,${C('#ffcc1f')},front*(1.-smoothstep(0.,.004,disc)));col=mix(col,${C('#d62828')},front*(1.-smoothstep(0.,.003,paw)));`,
   xadrez:`float a=step(.5,fract(P.x*22.)),b=step(.5,fract((P.y+P.z*.3)*22.));col=mix(${C('#fbeeee')},${C('#c62828')},.45*a+.45*b);col=mix(col,${C('#8e1414')},a*b*.6);`,
+  rena:`col=${C('#8a5631')};float fr=smoothstep(.25,.31,P.z);col=mix(col,${C('#ecd3a8')},fr*(1.-smoothstep(.06,.075,abs(P.x))));
+    col=mix(col,${C('#c8102e')},bnd(P.z,.02,.06,.004));col=mix(col,${C('#ffffff')},bnd(P.z,.06,.075,.004));`,
   cachecol:`float s=fract((P.x*1.+P.y*.7)*14.);col=s<.33?${C('#d62828')}:s<.66?${C('#f6f6f6')}:${C('#1f8a3b')};`,
 };
 function addRP(mesh){ // posição de repouso em coordenadas de mundo para cada vértice
@@ -161,6 +168,32 @@ export function buildExtras({objs,model,fox,bones}){
    const u=S.clone().sub(C);const rad=u.length()*1.03;u.normalize();let w=new THREE.Vector3(.35,1,-.55).normalize();w.sub(u.clone().multiplyScalar(u.dot(w))).normalize();
    const nrm=new THREE.Vector3().crossVectors(u,w);const strap=new THREE.Mesh(new THREE.TorusGeometry(rad*.97,.0065,6,40,2.3),std('#121212'));
    strap.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(u,w,nrm));put(h,strap,C)}
+  // ---- fantasia de rena (cada peça isolada: se uma falhar, ela é retirada inteira e o pet continua funcionando)
+  const safe=(id,fn)=>{try{fn()}catch(e){console.error('item',id,e);out[id]?.removeFromParent();delete out[id]}};
+  safe('X_rena_traje',()=>shell('X_rena_traje','Acc_corpo_moletom','rena'));
+  safe('X_rena_chifres',()=>{const h=holder('X_rena_chifres');const brown=std('#7a4a26',{roughness:.9});
+   const arc=new THREE.Mesh(new THREE.TorusGeometry(.125,.01,8,32,Math.PI),std('#c8102e'));put(h,arc,new THREE.Vector3(HC.x,HC.y+.03,HC.z+.03));
+   const tube=(pts,r)=>new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),16,r,8,false),brown);
+   for(const s of [-1,1]){const g=new THREE.Group();const V=(x,y,z)=>new THREE.Vector3(s*x,y,z);
+     g.add(tube([V(0,0,0),V(.03,.07,-.01),V(.07,.13,-.03),V(.1,.19,-.02)],.013));
+     g.add(tube([V(.03,.07,-.01),V(.015,.12,.02),V(.02,.16,.04)],.009));
+     g.add(tube([V(.065,.125,-.03),V(.06,.17,-.005),V(.07,.2,.01)],.008));
+     g.add(tube([V(.08,.15,-.03),V(.13,.17,-.05),V(.15,.2,-.05)],.008));
+     for(const m of [...g.children]){const tip=new THREE.Mesh(new THREE.SphereGeometry(m.geometry.parameters.radius,8,6),brown);const pt=m.geometry.parameters.path.getPoint(1);tip.position.copy(pt);g.add(tip)}
+     g.scale.setScalar(.85);put(h,g,new THREE.Vector3(HC.x+s*.072,HC.y+.135,HC.z+.03),[0,0,0])}});
+  safe('X_rena_nariz',()=>{fox.skeleton.pose();model.updateMatrixWorld(true);fox.skeleton.update();const pa=fox.geometry.attributes.position,v=new THREE.Vector3(),tip=new THREE.Vector3(0,0,-9);
+   for(let i=0;i<pa.count;i++){fox.getVertexPosition(i,v);fox.localToWorld(v);if(v.y>.45&&v.y<.8&&Math.abs(v.x+.01)<.06&&v.z>tip.z)tip.copy(v)}
+   if(tip.z<-8)throw new Error('focinho não encontrado');const h=holder('X_rena_nariz');
+   const n=new THREE.Mesh(new THREE.SphereGeometry(.034,24,16),std('#e3121b',{roughness:.35,emissive:new THREE.Color('#ff2a2a'),emissiveIntensity:.55}));
+   put(h,n,tip.clone().add(new THREE.Vector3(0,.004,.012)));
+   const hl=new THREE.Mesh(new THREE.SphereGeometry(.009,10,8),new THREE.MeshBasicMaterial({color:0xffffff}));put(h,hl,tip.clone().add(new THREE.Vector3(.012,.022,.03)))});
+  safe('X_rena_sinos',()=>{const src=objs.Acc_pescoco_medalha;const c=src.clone(true);c.name='X_rena_sinos';src.parent.add(c);out[c.name]=c;
+   const ms=[];c.traverse(x=>{if(x.isMesh)ms.push(x)});ms.forEach((x,i)=>{x.material=x.material.clone();x.material.map=null;x.material.color.set(i===0?'#c8102e':'#e8b923');x.material.metalness=i===0?0:.6;x.material.roughness=i===0?.7:.35;x.material.needsUpdate=true;if(i>0)x.visible=false});
+   c.updateMatrixWorld(true);const mb=new THREE.Box3().setFromObject(ms[1]||ms[0],true),mc=mb.getCenter(new THREE.Vector3());
+   const gold=std('#e8b923',{metalness:.7,roughness:.3});
+   for(const [dx,dy,dz] of [[0,.01,0],[-.06,.035,-.025],[.06,.035,-.025]]){const bell=new THREE.Group();const b=new THREE.Mesh(new THREE.SphereGeometry(.024,16,12),gold);bell.add(b);
+     const slot=new THREE.Mesh(new THREE.BoxGeometry(.03,.004,.004),std('#3a2a10'));slot.position.set(0,-.006,.022);bell.add(slot);
+     bell.position.copy(mc).add(new THREE.Vector3(dx,dy,dz));bell.updateMatrixWorld(true);c.attach(bell)}});
   for(const [k,o] of Object.entries(out)){o.visible=false;o.traverse(x=>{if(x.isMesh){x.castShadow=true;x.frustumCulled=false}})}
   return out;
 }
