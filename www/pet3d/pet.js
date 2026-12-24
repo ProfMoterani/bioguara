@@ -177,7 +177,7 @@ function start(g,texs){
   mixer.addEventListener('finished',onFinish);
   measureEat();Object.assign(objs,buildExtras({objs,model,fox,bones:{head:headBone}}));
   {const gone=new Set();for(let k=SHOP.length-1;k>=0;k--){const i=SHOP[k];if(!i.bg&&!objs[i.id]){console.error('item sem modelo, fora da loja:',i.id);gone.add(i.id);SHOP.splice(k,1)}} // nunca vender o que não aparece
-   for(const k in st.eq)if(gone.has(st.eq[k]))delete st.eq[k]}makeThumbs();apply();buttons();aura.measure(fox);
+   for(const k in st.eq)if(gone.has(st.eq[k]))delete st.eq[k]}makeThumbs();apply();buttons();aura.measure(fox);if($('aurabtn'))$('aurabtn').disabled=false;
   $('load').remove();act('parado');brain.next=2;
 }
 // focinho (ponto no espaço da malha) -> mundo, usando o osso da cabeça
@@ -237,17 +237,17 @@ const R=0.8; // raio do passeio
 function heading(){return pet.rotation.y}
 function fwd(){return new THREE.Vector3(Math.sin(pet.rotation.y),0,Math.cos(pet.rotation.y))}
 function push(...s){brain.q.push(...s)}
-function clear(){brain.q.length=0;feeding=false;if(bowl)bowl.visible=false;carry=null}
+function clear(){brain.q.length=0;feeding=false;if(bowl)bowl.visible=false;carry=null;if(powering){powering=false;brain.user=Math.min(brain.user,1);aura.on(auraOn?AURA_KEEP:0)}if(model&&cur===actions.andar)act('parado')} // interromper a animação de ligar não deixa a aura presa
 function userDid(){brain.user=8}
 function randPt(){const a=Math.random()*Math.PI*2,r=Math.sqrt(Math.random())*R;return new THREE.Vector3(Math.cos(a)*r,0,Math.sin(a)*r*0.7)}
 const step={
   walk:(s,dt)=>{ // anda até o alvo
-    if(!s.init){s.init=1;act('andar',{speed:s.spd||(s.fast?1.6:1)});s.sp=s.v||(s.fast?0.3:0.18);s.stepT=0;if(s.dash)sfx('vupt')}
+    if(!s.init){s.init=1;const boost=auraOn&&!powering?1.3:1;act('andar',{speed:(s.spd||(s.fast?1.6:1))*boost});s.sp=(s.v||(s.fast?0.3:0.18))*boost;s.stepT=0;if(s.dash)sfx('vupt')}
     const to=s.to.clone().sub(pet.position);to.y=0;const d=to.length();
     if(d<(s.stop||0.05)){act(s.end||'parado');return true}
     const want=Math.atan2(to.x,to.z);let dh=want-heading();dh=Math.atan2(Math.sin(dh),Math.cos(dh));
     pet.rotation.y+=THREE.MathUtils.clamp(dh,-dt*(s.tr||4),dt*(s.tr||4));
-    if(s.dash)puff(dt);
+    if(s.dash||auraOn)puff(dt);
     const k=Math.max(0,Math.cos(dh));pet.position.addScaledVector(fwd(),s.sp*dt*k);
     s.stepT+=dt;if(s.stepT>(s.fast?.18:.3)){s.stepT=0;sfx('passo')}
     return false},
@@ -277,6 +277,14 @@ const step={
 };
 function think(){ // escolhe um comportamento padrão
   const r=Math.random(),toy=st.eq.brinquedo&&objs[st.eq.brinquedo];
+  if(auraOn){ // com aura: corre mais, não deita nem cochila
+    if(r<0.55)push({k:'walk',to:randPt(),v:.18,spd:1.2,tr:6},{k:'do',a:'parado',dur:.4+Math.random()*.8});
+    else if(r<0.7)push({k:'do',a:'abanar',dur:1.4});
+    else if(r<0.8)push({k:'do',a:'curioso',o:{speed:1.4}});
+    else if(r<0.88)push({k:'turn',to:cam.position.clone().setY(0)},{k:'do',a:'uivar'});
+    else if(toy)playToy(true);
+    else push({k:'walk',to:randPt(),fast:1,dash:1,v:.3,spd:1.6,tr:8});
+    return}
   if(r<0.42){const p=randPt();push({k:'walk',to:p},{k:'do',a:'parado',dur:1.5+Math.random()*2})}
   else if(r<0.55){push({k:'do',a:'curioso'},{k:'do',a:'parado',dur:1})}
   else if(r<0.68){push({k:'turn',to:cam.position.clone().setY(0)},{k:'do',a:'sentar',dur:4+Math.random()*3})}
@@ -396,14 +404,14 @@ function endGrab(e){if(!grab||e.pointerId!==grab.id)return;e.stopPropagation();d
 function cancelGrab(e){if(!grab||(e&&e.pointerId!==undefined&&e.pointerId!==grab.id))return;const o=grab.o;grab=null;ctl.enabled=true;const u=o.userData;if(u.held){u.held=false;u.vel=new THREE.Vector3()}}
 stage.addEventListener('pointerup',endGrab,{capture:true});stage.addEventListener('pointercancel',cancelGrab,{capture:true});stage.addEventListener('lostpointercapture',cancelGrab);
 // ================= aura de poder
-let auraLvl=(()=>{try{return HOST&&HOST.level?HOST.level():0}catch(e){return 0}})(),powering=false;
+let auraLvl=(()=>{try{return HOST&&HOST.level?HOST.level():0}catch(e){return 0}})(),powering=false,auraOn=false;const AURA_KEEP=.75;
 const DUST=[];
 function puff(dt){if(Math.random()>dt*18)return;const m=new THREE.Mesh(new THREE.SphereGeometry(.05,8,6),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.5,depthWrite:false}));
   m.position.copy(pet.position).addScaledVector(fwd(),-.25).add(new THREE.Vector3((Math.random()-.5)*.15,.04,(Math.random()-.5)*.15));m.userData.t=0;scene.add(m);DUST.push(m)}
 function updDust(dt){for(let i=DUST.length-1;i>=0;i--){const m=DUST[i];m.userData.t+=dt;const k=m.userData.t/.6;m.scale.setScalar(1+k*3);m.position.y+=dt*.15;m.material.opacity=.45*(1-k);if(k>=1){scene.remove(m);m.geometry.dispose();m.material.dispose();DUST.splice(i,1)}}}
 function shake(dur,mag){const st0=performance.now();const f=()=>{const e=(performance.now()-st0)/1000;if(e>dur){stage.style.transform='';return}const k=mag*(1-e/dur);stage.style.transform=`translate(${(Math.random()-.5)*k}px,${(Math.random()-.5)*k}px)`;requestAnimationFrame(f)};f()}
 function flash(col){const d=document.createElement('div');d.className='flash';d.style.background=col;$('fx').appendChild(d);setTimeout(()=>d.remove(),700)}
-function powerUp(){if(!model||powering)return;powering=true;clear();brain.user=30;const L=LEVELS[auraLvl];
+function powerUp(){if(!model||powering)return;clear();clearTimeout(fetchT);powering=true;brain.user=30;const L=LEVELS[auraLvl];
   const pts=[0,1,2,3].map(()=>{const p=randPt();return p});
   push({k:'fn',f:()=>{aura.on(.3)}});
   for(const p of pts)push({k:'walk',to:p,fast:1,dash:1,v:1.35,spd:2.8,tr:14,stop:.12});
@@ -412,14 +420,16 @@ function powerUp(){if(!model||powering)return;powering=true;clear();brain.user=3
     {k:'fn',f:()=>{sfx('carga');aura.on(.55)}},{k:'wait',dur:.45},
     {k:'fn',f:()=>{act('uivar');aura.on(1);sfx('poder');shake(.9,6+auraLvl);flash(L.rim);toast('Aura '+L.n+'!')}},
     {k:'wait',dur:(actions.uivar?actions.uivar.getClip().duration:2)+1.6},
-    {k:'fn',f:()=>{aura.off();act('parado')}},{k:'wait',dur:1},
-    {k:'fn',f:()=>{powering=false;brain.user=3}});
+    {k:'fn',f:()=>{powering=false;aura.on(auraOn?AURA_KEEP:0);act('parado');brain.user=1}});
 }
+// um botão só: liga (raposa fica mais rápida e agitada) e desliga (volta ao normal)
+function setAura(on){auraOn=!!on;const b=$('aurabtn');if(b){b.textContent=auraOn?'Desligar aura':'Ativar aura';b.classList.toggle('on',auraOn)}
+  if(auraOn){aura.on(AURA_KEEP);powerUp()}else{clear();aura.off();if(model)act('parado');brain.user=1;brain.next=.5}}
 function auraUI(){const el=$('lvls');if(!el)return;
   el.innerHTML=LEVELS.map((l,i)=>`<button data-l="${i}" aria-pressed="${i===auraLvl}" style="--c:${l.rim}"><i></i>${i+1}. ${l.n}</button>`).join('');
-  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{auraLvl=+b.dataset.l;aura.setLevel(auraLvl);auraUI();if(!powering){aura.on(.8);clearTimeout(auraUI.t);auraUI.t=setTimeout(()=>{if(!powering)aura.off()},1600)}})}
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{auraLvl=+b.dataset.l;aura.setLevel(auraLvl);auraUI();if(!powering){aura.on(.8);clearTimeout(auraUI.t);auraUI.t=setTimeout(()=>{if(!powering)aura.on(auraOn?AURA_KEEP:0)},1600)}})}
 if($('simdate'))$('simdate').onchange=e=>{SIM=e.target.value||null;items()};
-if($('aurabtn'))$('aurabtn').onclick=()=>{ac();powerUp()};
+if($('aurabtn'))$('aurabtn').onclick=()=>{ac();setAura(!auraOn)};
 aura.setLevel(auraLvl);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[auraLvl].n+' · nível '+(auraLvl+1)+' de '+LEVELS.length;
 auraUI();
 // ================= botões
@@ -460,7 +470,7 @@ let ACTIVE=true,acc30=0;
 window.__petActive=on=>{ACTIVE=!!on;clock.getDelta();if(on)syncHost();else cancelGrab()};
 try{if(window.frameElement&&window.frameElement.style.display==='none')ACTIVE=false}catch(e){}
 function syncHost(){if(!HOST)return;try{const S=HOST.S(),p=S.pet3d||{};const before=JSON.stringify(st.eq);st.pts=S.pts||0;if(p.own)st.own=p.own;if(p.eq)st.eq=p.eq;$('ptsn').textContent=st.pts;items();
-  if(JSON.stringify(st.eq)!==before)apply();const lv=HOST.level?HOST.level():0;if(lv!==auraLvl){auraLvl=lv;aura.setLevel(lv);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[lv].n+' · nível '+(lv+1)+' de '+LEVELS.length}}catch(e){}}
+  if(JSON.stringify(st.eq)!==before)apply();const lv=HOST.level?HOST.level():0;if(lv!==auraLvl){auraLvl=lv;aura.setLevel(lv);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[lv].n+' · nível '+(lv+1)+' de '+LEVELS.length}}catch(e){console.error('syncHost',e)}}
 renderer.setAnimationLoop(()=>{if(!ACTIVE||document.hidden){clock.getDelta();return}
   if(LOW){acc30+=clock.getDelta();if(acc30<1/31)return;var dtLow=acc30;acc30=0}
   const dt=Math.min(LOW?dtLow:clock.getDelta(),.05);
@@ -468,8 +478,8 @@ renderer.setAnimationLoop(()=>{if(!ACTIVE||document.hidden){clock.getDelta();ret
     brain.user=Math.max(0,brain.user-dt);
     const s=brain.q[0];
     if(s){if(s.k==='walk'&&s.follow)s.to=s.follow.position.clone();
-      if(s.k==='walk'&&!s.to){}else if(step[s.k](s,dt))brain.q.shift()}
-    else if(brain.user<=0){brain.next-=dt;if(brain.next<=0){think();brain.next=0.5+Math.random()*1.5}}
+      if(s.k==='walk'&&!s.to){}else{let done=true;try{done=step[s.k](s,dt)}catch(e){console.error('passo do pet falhou',s.k,e);clear();done=false}if(done)brain.q.shift()}} // um passo com erro não congela a tela
+    else if(brain.user<=0){brain.next-=dt;if(brain.next<=0){think();brain.next=auraOn?0.3+Math.random()*0.7:0.5+Math.random()*1.5}}
     // cauda do sentar fica dentro do círculo do chão
     updToys(dt);aura.update(dt);env.update(dt);
     sun.target.position.copy(pet.position);sun.position.copy(pet.position).add(new THREE.Vector3(1.2,3.2,1.6));sun.target.updateMatrixWorld();

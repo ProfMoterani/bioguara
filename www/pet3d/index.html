@@ -68,6 +68,7 @@ button:disabled{opacity:.45;cursor:default}
 .row button{padding:10px 14px}
 .primary{background:var(--acc);color:#fff}
 .aurab{width:100%;margin:12px 0 4px;min-height:56px;font-size:18px;letter-spacing:.02em;color:#fff;background:linear-gradient(90deg,#ff7a12,#ffc400);box-shadow:0 4px 0 #b45309}
+.aurab.on{color:#fff;border-color:transparent;background:linear-gradient(90deg,#5b21b6,#9333ea);box-shadow:0 4px 0 #3b0764}
 .lvls{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .lvls button{display:flex;align-items:center;gap:8px;text-align:left;padding:8px 10px;font-size:13px}
 .lvls i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none}
@@ -92,7 +93,7 @@ html.emb .grid{grid-template-columns:minmax(0,1fr)}
   <div class="grid">
     <section>
       <div id="stage"><div id="bg"></div><div id="fx"></div><div id="load">Carregando a raposinha…</div><div class="toast" id="toast"></div><div class="hint">Toque nela: carinho · dois toques: cócegas</div></div>
-      <button class="aurab" id="aurabtn">Ativar aura</button>
+      <button class="aurab" id="aurabtn" disabled>Ativar aura</button>
       <p class="auranv" id="auranv"></p>
       <h2>Interagir</h2>
       <div class="acts" id="acts"></div>
