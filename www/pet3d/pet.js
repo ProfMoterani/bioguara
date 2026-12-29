@@ -469,7 +469,7 @@ let ACTIVE=true,acc30=0;
 // o app avisa quando a aba Pet aparece ou some: escondido, não desenha nada
 window.__petActive=on=>{ACTIVE=!!on;clock.getDelta();if(on)syncHost();else cancelGrab()};
 try{if(window.frameElement&&window.frameElement.style.display==='none')ACTIVE=false}catch(e){}
-function syncHost(){if(!HOST)return;try{const S=HOST.S(),p=S.pet3d||{};const before=JSON.stringify(st.eq);st.pts=S.pts||0;if(p.own)st.own=p.own;if(p.eq)st.eq=p.eq;$('ptsn').textContent=st.pts;items();
+function syncHost(){if(!HOST)return;try{const S=HOST.S(),p=S.pet3d||{};const before=JSON.stringify(st.eq);st.pts=S.pts||0;st.own=p.own||['ceu'];st.eq=p.eq||{fundo:'ceu'};$('ptsn').textContent=st.pts;items();
   if(JSON.stringify(st.eq)!==before)apply();const lv=HOST.level?HOST.level():0;if(lv!==auraLvl){auraLvl=lv;aura.setLevel(lv);if($('auranv'))$('auranv').textContent='Aura '+LEVELS[lv].n+' · nível '+(lv+1)+' de '+LEVELS.length}}catch(e){console.error('syncHost',e)}}
 renderer.setAnimationLoop(()=>{if(!ACTIVE||document.hidden){clock.getDelta();return}
   if(LOW){acc30+=clock.getDelta();if(acc30<1/31)return;var dtLow=acc30;acc30=0}

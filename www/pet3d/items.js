@@ -24,6 +24,7 @@ export const EXTRA_SHOP=[
  {id:'X_rena_nariz',cat:'festa',slot:'rosto',n:'Nariz vermelho brilhante',p:20,season:'natal'},
  {id:'X_rena_traje',cat:'festa',slot:'corpo',n:'Roupa de rena natalina',p:50,season:'natal'},
  {id:'X_rena_sinos',cat:'festa',slot:'pescoco',n:'Coleira de sininhos',p:25,season:'natal'},
+ {id:'X_festa_chapeu',cat:'festa',slot:'cabeca',n:'Chapéu de festa de Ano Novo',p:25,season:'ano'},
  {id:'X_pascoa_orelhas',cat:'festa',slot:'cabeca',n:'Orelhas de coelho',p:30,season:'pascoa'},
  {id:'pascoa',cat:'festa',n:'Fundo: Jardim de Páscoa',p:40,bg:'pascoa',season:'pascoa'},
  {id:'X_bruxa_chapeu',cat:'festa',slot:'cabeca',n:'Chapéu de bruxa',p:35,season:'bruxas'},
@@ -39,12 +40,13 @@ export const EXTRA_CATS={fantasia:'Fantasias',festa:'Datas especiais'};
 function pascoa(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return new Date(y,mo-1,da)}
 const D=(y,m,d)=>new Date(y,m-1,d);
 function windows(s,y){ // [início, fim] da época no ano y
-  if(s==='natal')return [D(y,12,1),D(y+1,1,6,23)];
+  if(s==='natal')return [D(y,12,1),D(y,12,25)];
+  if(s==='ano')return [D(y,12,26),D(y+1,1,6)];
   if(s==='pascoa'){const p=pascoa(y);return [new Date(p.getTime()-14*864e5),new Date(p.getTime()+7*864e5)]}
   if(s==='bruxas')return [D(y,10,15),D(y,11,2)];
   if(s==='junina')return [D(y,6,1),D(y,7,31)];
 }
-export const SEASON_NAME={natal:'Natal',pascoa:'Páscoa',bruxas:'Dia das Bruxas',junina:'Festa Junina'};
+export const SEASON_NAME={natal:'Natal',ano:'Ano Novo',pascoa:'Páscoa',bruxas:'Dia das Bruxas',junina:'Festa Junina'};
 export function inSeason(s,now){for(const y of [now.getFullYear()-1,now.getFullYear()]){const [a,b]=windows(s,y);const end=new Date(b);end.setHours(23,59,59);if(now>=a&&now<=end)return true}return false}
 export function nextStart(s,now){for(const y of [now.getFullYear(),now.getFullYear()+1]){const [a]=windows(s,y);if(a>now)return a}}
 const MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
@@ -194,6 +196,11 @@ export function buildExtras({objs,model,fox,bones}){
    for(const [dx,dy,dz] of [[0,.01,0],[-.06,.035,-.025],[.06,.035,-.025]]){const bell=new THREE.Group();const b=new THREE.Mesh(new THREE.SphereGeometry(.024,16,12),gold);bell.add(b);
      const slot=new THREE.Mesh(new THREE.BoxGeometry(.03,.004,.004),std('#3a2a10'));slot.position.set(0,-.006,.022);bell.add(slot);
      bell.position.copy(mc).add(new THREE.Vector3(dx,dy,dz));bell.updateMatrixWorld(true);c.attach(bell)}});
+  safe('X_festa_chapeu',()=>{const h=holder('X_festa_chapeu');const g=new THREE.Group(); // chapéu de festa com listras douradas e pompom
+   g.add(new THREE.Mesh(new THREE.ConeGeometry(.075,.2,28,1,true),std('#2f4fd1',{roughness:.6,side:THREE.DoubleSide})));
+   for(const [y,r] of [[-.055,.056],[.0,.038],[.05,.019]]){const t=new THREE.Mesh(new THREE.TorusGeometry(r,.006,6,28),std('#ffd35a',{metalness:.5,roughness:.35}));t.rotation.x=Math.PI/2;t.position.y=y;g.add(t)}
+   const pom=new THREE.Mesh(new THREE.SphereGeometry(.024,14,10),std('#ff5cc8',{roughness:.9}));pom.position.y=.105;g.add(pom);
+   g.position.set(0,.1,0);const w=new THREE.Group();w.add(g);put(h,w,new THREE.Vector3(HC.x+.01,HC.y+.05,HC.z+.02),[-.12,0,-.18])});
   for(const [k,o] of Object.entries(out)){o.visible=false;o.traverse(x=>{if(x.isMesh){x.castShadow=true;x.frustumCulled=false}})}
   return out;
 }

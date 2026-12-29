@@ -360,7 +360,7 @@ nav.bot button .dot{position:absolute;margin:-26px 0 0 22px;width:10px;height:10
 .tlist{list-style:none;padding:0;margin:8px 0 14px;text-align:left;max-height:50vh;overflow:auto}.tlist li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:12px;margin:4px 0;opacity:.55}.tlist li.ok{opacity:.85}.tlist li.cur{opacity:1;background:var(--or,#f26a16);color:#fff}.tlist small{font-weight:700;margin-left:auto}.tlist .ad{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none;font-size:9px;display:grid;place-items:center}.tlist li:not(.ok):not(.cur) .ad{filter:grayscale(1);opacity:.5;box-shadow:none}.tlist li{align-items:center}.tlist li b{flex:1}
 .newt{margin:14px auto 0;max-width:340px;padding:12px 14px;border-radius:16px;background:var(--or,#f26a16);color:#fff;display:grid;gap:2px}.newt small{font-weight:700;opacity:.9}.newt b{font-size:22px}.newt span{font-size:14px}.newt em{font-style:normal;font-weight:800;margin-top:4px}
 
-/* ---------- temáticas temporárias (Natal até 25/12, Ano Novo de 30/12 a 1/1) ---------- */
+/* ---------- temáticas temporárias (Natal de 15 a 25/12, Ano Novo de 26/12 a 1/1) ---------- */
 .garl{display:block;width:100%;height:26px;margin:-4px 0 -8px;pointer-events:none}
 .garl .bl{animation:blink 1.6s ease-in-out infinite}.garl .bl:nth-of-type(3n){animation-delay:.5s}.garl .bl:nth-of-type(3n+1){animation-delay:1s}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
@@ -584,6 +584,11 @@ const UNIT={
 '3em':[['Genética','dna'],['Classificação e evolução','leaf'],['Corpo humano e saúde pública','heart'],['Biotecnologia e futuro','planet']]};
 
 /* state */
+// duelo: usados por fixState já na abertura do app, por isso ficam antes do estado
+const GCODES=['6','7','8','9','1em','2em','3em'],DUEL_N=10,DUEL_LEN=29;
+const b36=(n,w)=>Math.max(0,Math.floor(n)).toString(36).toUpperCase().padStart(w,'0');
+function dsum(str){let h=7;for(const ch of str)h=(h*31+ch.charCodeAt(0))%1296;return b36(h,2)}
+const duelKey=picks=>picks.map(([b,ix])=>b36((b-1)*200+ix,2)).join('');
 const KEY='bioguara-app-v1';
 const DEF={grade:null,goal:20,subj:'bio',xp:0,streak:0,last:null,daily:{d:null,xp:0},hearts:5,hd:null,lv:{},perfect:0,lessons:0,mist:[],sound:true,teacher:false,best:0,days:[],cs:{},eqs:{},pet:null,pts:0,pet3d:null,paused:null,seen:{},cr:{},ev:{},evb:[],nome:'',lastDuel:null,duels:[]};
 const fresh=()=>JSON.parse(JSON.stringify(DEF));
@@ -592,7 +597,7 @@ function fixState(o){ // valida e conserta campo a campo; lança erro se não fo
   if(!o||typeof o!=='object'||Array.isArray(o))throw new Error('formato');
   const x=Object.assign(fresh(),o),num=(v,d,mx)=>{v=Number(v);return Number.isFinite(v)&&v>=0?Math.min(v,mx??1e9):d},obj=v=>v&&typeof v==='object'&&!Array.isArray(v),dat=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:null;
   x.xp=num(x.xp,0);x.streak=num(x.streak,0);x.best=num(x.best,0);x.hearts=num(x.hearts,5,5);x.goal=num(x.goal,20,500)||20;x.pts=num(x.pts,0);x.perfect=num(x.perfect,0);x.lessons=num(x.lessons,0);x.maxT=num(x.maxT,0,8.64e15);
-  for(const k of ['lv','cs','eqs','seen','cr','ev'])if(!obj(x[k]))x[k]={};for(const k of Object.keys(x.ev))if(!/^(natal|ano)-\d{4}$/.test(k))delete x.ev[k];else x.ev[k]=num(x.ev[k],0,99);x.nome=typeof x.nome==='string'?x.nome.replace(/[<>]/g,'').slice(0,40):'';x.lastDuel=obj(x.lastDuel)&&duelRead(x.lastDuel.code)?{code:String(x.lastDuel.code),score:num(x.lastDuel.score,0,10),secs:num(x.lastDuel.secs,0,9999),d:dat(x.lastDuel.d)?x.lastDuel.d:null}:null;x.duels=Array.isArray(x.duels)?x.duels.filter(v=>typeof v==='string'&&/^[0-9A-Z]{2}$/.test(v)).slice(-60):[];x.evb=Array.isArray(x.evb)?[...new Set(x.evb.filter(v=>typeof v==='string'&&/^(natal|ano)-\d{4}$/.test(v)))]:[];const KR=/^[\w-]{1,40}(:[\w-]{1,40})?$/,BADK=new Set(['__proto__','constructor','prototype']),okK=k=>KR.test(k)&&!BADK.has(k);
+  for(const k of ['lv','cs','eqs','seen','cr','ev'])if(!obj(x[k]))x[k]={};for(const k of Object.keys(x.ev))if(!/^(natal|ano)-\d{4}$/.test(k))delete x.ev[k];else x.ev[k]=num(x.ev[k],0,99);x.nome=typeof x.nome==='string'?x.nome.replace(/[<>]/g,'').slice(0,40):'';x.lastDuel=obj(x.lastDuel)&&duelRead(x.lastDuel.code)?{code:duelRead(x.lastDuel.code).code,score:num(x.lastDuel.score,0,10),secs:num(x.lastDuel.secs,0,9999),d:dat(x.lastDuel.d)?x.lastDuel.d:null}:null;x.duels=Array.isArray(x.duels)?x.duels.filter(v=>typeof v==='string'&&/^[0-9A-Z]{20}$/.test(v)).slice(-60):[];x.evb=Array.isArray(x.evb)?[...new Set(x.evb.filter(v=>typeof v==='string'&&/^(natal|ano)-\d{4}$/.test(v)))]:[];const KR=/^[\w-]{1,40}(:[\w-]{1,40})?$/,BADK=new Set(['__proto__','constructor','prototype']),okK=k=>KR.test(k)&&!BADK.has(k);
   for(const k of Object.keys(x.cs)){const v=x.cs[k];if(!okK(k)||!obj(v)){delete x.cs[k];continue}x.cs[k]={a:num(v.a,0),e:num(v.e,0)}}
   for(const k of Object.keys(x.cr)){const v=x.cr[k];if(!okK(k)||typeof v!=='string'||!/^[01]*$/.test(v)){delete x.cr[k];continue}x.cr[k]=v.slice(-10)}
   if(typeof x.grade==='string'&&/^[\w-]{1,10}$/.test(x.grade)){ // até a 1.0.5 o desempenho por conceito não separava as séries: fica na série atual
@@ -611,7 +616,8 @@ try{const m=readSaved(KEY);
   else if(m.bad){const b=readSaved(BAK);try{localStorage.setItem(KEY+'-danificado',m.raw)}catch(e){}
     if(b.s){S=b.s;LOADMSG={t:'Progresso recuperado',p:'Seu progresso tinha um problema e foi recuperado da cópia de segurança. Pode ser que as últimas atividades não apareçam.'}}
     else LOADMSG={t:'Não conseguimos ler seu progresso',p:'Os dados salvos neste aparelho estão danificados. Guardamos uma cópia deles para tentar recuperar depois e você pode continuar estudando normalmente. Se precisar, mostre esta mensagem ao professor.'}}
-}catch(e){}
+  if(!m.bad){const d=readSaved(KEY+'-danificado');if(d.s&&(d.s.xp||0)>(S.xp||0)){S=d.s;try{localStorage.setItem(KEY,JSON.stringify(S));localStorage.setItem(BAK,JSON.stringify(S));localStorage.removeItem(KEY+'-danificado')}catch(e){}LOADMSG={t:'Progresso recuperado',p:'Encontramos seu progresso antigo guardado neste aparelho e ele foi restaurado.'}}}
+}catch(e){console.error('carregar progresso',e)}
 const hot=window.claude?.hot;
 if(hot?.data&&hot.data.lv)try{S=fixState(hot.data)}catch(e){}
 if(S.done){for(const k in S.done)if(S.done[k]&&!S.lv[k])S.lv[k]=1;delete S.done}
@@ -734,7 +740,7 @@ function buildLesson(g,ui,ni){const U=units(g)[ui];const n=U.nodes[ni];const L=[
 /* ---------- views ---------- */
 
 /* ---------- temáticas temporárias: dependem só da data do aparelho ---------- */
-function seasonByDate(){const d=new Date(),m=d.getMonth()+1,dd=d.getDate();if(m===12&&dd>=15&&dd<=25)return 'natal';if((m===12&&dd>=30)||(m===1&&dd===1))return 'ano';return null}
+function seasonByDate(){const d=new Date(),m=d.getMonth()+1,dd=d.getDate();if(m===12&&dd>=15&&dd<=25)return 'natal';if((m===12&&dd>=26)||(m===1&&dd===1))return 'ano';return null}
 function season(){try{const q=new URLSearchParams(location.search).get('tema');if(q==='natal'||q==='ano')return q}catch(e){}return seasonByDate()} // ?tema= é só prévia visual
 const newYear=()=>{const d=new Date();return d.getMonth()===11?d.getFullYear()+1:d.getFullYear()};
 function garland(){const z=season();if(!z)return '';const W=400,n=13;let out='';
@@ -768,9 +774,6 @@ function seasonFx(){const z=season();let fx=document.getElementById('ssnfx');
  document.body.appendChild(fx)}
 
 /* ---------- Duelo com amigos (código) e relatório para o professor: nada sai do celular sem o aluno enviar ---------- */
-const GCODES=['6','7','8','9','1em','2em','3em'],DUEL_N=10,DUEL_LEN=29;
-const b36=(n,w)=>Math.max(0,Math.floor(n)).toString(36).toUpperCase().padStart(w,'0');
-function dsum(str){let h=7;for(const ch of str)h=(h*31+ch.charCodeAt(0))%1296;return b36(h,2)}
 const r5=t=>Math.round(t/5)*5; // os dois tempos são comparados na mesma precisão do código
 function duelBank(g,picks){let t='';for(const [b,ix] of picks){const it=diagOf(g,b)?.itens?.[ix];if(!it)return null;t+=it.q+'|'+it.ok+'#'}return dsum(t)} // confere se as perguntas são as mesmas nos dois celulares
 function duelMake(g,picks,score,secs){const body='2'+b36(GCODES.indexOf(g),1)+picks.map(([b,ix])=>b36((b-1)*200+ix,2)).join('')+b36(Math.min(DUEL_N,score),1)+b36(Math.min(1295,Math.round(secs/5)),2)+(duelBank(g,picks)||'00');
@@ -788,12 +791,13 @@ function duelNew(){const U=units(S.grade);const started=U.filter(u=>u.nodes.some
  const sh=shuffle(pool),seenA=new Set(),pick=[];for(const x of sh){if(pick.length<DUEL_N&&!seenA.has(x.b+':'+x.aula)){seenA.add(x.b+':'+x.aula);pick.push(x)}}
  for(const x of sh){if(pick.length>=DUEL_N)break;if(!pick.includes(x))pick.push(x)}
  if(pick.length<DUEL_N){modal(`<h2>Ainda não dá</h2><p>Faltam questões para montar um desafio nesta série.</p><button class="btn" data-m="x">Fechar</button>`,{});return}
- const picks=pick.map(x=>[x.b,x.ix]);startLesson(duelItems(S.grade,picks),{kind:'duel',picks})}
+ const picks=pick.map(x=>[x.b,x.ix]);startLesson(duelItems(S.grade,picks),{kind:'duel',picks,rep:duelMark(picks)})}
+function duelMark(picks){const k=duelKey(picks),rep=S.duels.includes(k);if(!rep){S.duels=S.duels.concat(k).slice(-60);save()}return rep} // registra ao começar: sair e refazer não dá XP de novo
 function duelAsk(){modal(`<h2>Responder um desafio</h2><p>Cole aqui o código ou a mensagem inteira que seu amigo mandou.</p><textarea id="dIn" class="inp" rows="3" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="BG-XXXX-XXXX-..." aria-label="Código do desafio"></textarea><p id="dErr" class="derr" role="alert"></p><button class="btn" id="dGo">Começar o desafio</button><button class="btn ghost" data-m="x">Cancelar</button>`,{});
  const go=()=>{const d=duelRead($('#dIn').value),er=$('#dErr');if(!d){er.textContent='Não encontrei um código válido. Confira se copiou o código inteiro.';return}
   if(d.g!==S.grade){er.textContent='Este desafio é do '+(gInfo(d.g)?.name||d.g)+'. Para responder, troque de série no Perfil.';return}
   const items=duelItems(d.g,d.picks);if(!items||duelBank(d.g,d.picks)!==d.bank){er.textContent='Vocês estão com versões diferentes do app. Os dois precisam atualizar o Bioguará.';return}
-  $('.modal')?.remove();startLesson(items,{kind:'duel',picks:d.picks,them:{score:d.score,secs:d.secs},code:d.code})};
+  $('.modal')?.remove();startLesson(items,{kind:'duel',picks:d.picks,them:{score:d.score,secs:d.secs},code:d.code,rep:duelMark(d.picks)})};
  $('#dGo').onclick=go;$('#dIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();go()}};$('#dIn').oninput=()=>{$('#dErr').textContent=''};$('#dIn').focus()}
 function shareBtns(text,copyLabel,copyVal){return `<a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="btn ghost" type="button" data-copy="${esc(copyVal)}">${copyLabel}</button><small class="hint2">Não abriu o WhatsApp? Use o botão de copiar e cole na conversa.</small>`}
 function duelPanel(M,score,secs){const g=gInfo(S.grade)?.name||'';
@@ -1083,8 +1087,8 @@ function titleBox(){const k=titleIdx(S.xp),t=TITLES[k],n=TITLES[k+1];const pct=n
 function titleModal(){const k=titleIdx(S.xp);modal(`<h2>Níveis de cientista</h2><p>Seu título sobe com o XP e nunca cai. Cada nível libera uma aura nova para a sua raposa: toque em Ativar aura na aba Pet.</p><ol class="tlist">${TITLES.map((t,i)=>`<li class="${i<k?'ok':i===k?'cur':''}"><span class="ad" style="--c:${AURA[i]}">${i>k?'🔒':''}</span><b>${esc(t[1])}</b><small>${t[0]} XP</small></li>`).join('')}</ol><button class="btn" data-m="x">Fechar</button>`,{x:()=>{}})}
 function heartsRow(){return `<div class="hearts">${[1,2,3,4,5].map(k=>`<span class="${k<=S.hearts?'':'o'}">${I.heart}</span>`).join('')}</div>`}
 function noHearts(inLesson){modal(`${heartsRow()}<h2>Suas vidas acabaram</h2><p>Elas recarregam à meia-noite. Os treinos continuam liberados: acerte pelo menos 60% em um treino para recuperar uma vida agora.</p><button class="btn" data-m="train">Treinar e recuperar</button><button class="btn ghost" data-m="out">${inLesson?'Sair da lição':'Fechar'}</button>`,{train:()=>{if(L){pauseLesson();closeLesson()}tab='train';render()},out:()=>{if(L){pauseLesson();closeLesson()}}})}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const v=b.dataset.copy;b.dataset.label??=b.textContent;const lbl=b.dataset.label;
- const done=ok=>{b.textContent=ok?'Copiado!':'Não consegui copiar';if(!ok){const n=b.parentNode.querySelector('code,pre');if(n){const r=document.createRange();r.selectNodeContents(n);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}}clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=lbl},1800)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const v=b.dataset.copy;if(!b.dataset.label)b.dataset.label=b.textContent;const lbl=b.dataset.label;
+ const done=ok=>{b.textContent=ok?'Copiado!':'Não consegui copiar';if(!ok){const n=b.closest('.sheet,.duel,.lastd')?.querySelector('code,pre');if(n){const r=document.createRange();r.selectNodeContents(n);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)}}clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=lbl},1800)};
  try{navigator.clipboard.writeText(v).then(()=>done(true),()=>done(fallbackCopy(v)))}catch(_){done(fallbackCopy(v))}});
 function fallbackCopy(v){const t=document.createElement('textarea');t.value=v;t.readOnly=true;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){console.error('copiar',e)}t.remove();return ok}
 function modal(html,acts){const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="sheet pad" role="dialog">${html}</div>`;document.body.appendChild(m);
@@ -1092,7 +1096,6 @@ function modal(html,acts){const m=document.createElement('div');m.className='mod
 
 function finish(){dayRoll();L.fin=1;const M=L.meta;const acc=Math.round(L.correct/Math.max(1,L.correct+L.wrong)*100);const perfect=L.wrong===0;
  const before=M.id?lvOf(M.id):0;
- if(M.kind==='duel'){const k=dsum(M.picks.join(','));M.rep=S.duels.includes(k);if(!M.rep)S.duels=S.duels.concat(k).slice(-60)}
  const tr=M.kind==='train'||M.kind==='duel',base=M.kind==='boss'?20:15,rep=tr||before>=1;let xp=M.rep?0:rep?Math.round(base/2):base;xp+=perfect&&!tr?(rep?2:5):0;const hp=Math.min(xp-5,2*(L.hints||0));xp-=Math.max(0,hp);
  const tk0=titleIdx(S.xp);S.xp+=xp;S.daily.xp+=xp;const tk1=titleIdx(S.xp);const tup=tk1>tk0;S.lessons++;if(perfect)S.perfect++;
  const t=today();if(S.last!==t&&!(S.last&&S.last>t)){S.streak=S.last===yesterday()?S.streak+1:1;S.last=t}S.best=Math.max(S.best,S.streak);
@@ -1153,7 +1156,7 @@ document.addEventListener('click',e=>{const t=e.target;if(L&&t.closest('#les'))r
 function gradeSheet(){modal(`<h2>Escolha a série</h2><p>O progresso de cada série fica guardado.</p><div class="grid-g">${GR.map((g,i)=>`<button class="choice" data-grade="${g.id}" aria-pressed="${S.grade===g.id}"><span>${esc(g.name)}<small>${g.lvl==='f'?'Ciências':'Biologia'}</small></span></button>`).join('')}</div><button class="btn ghost" data-m="x">Fechar</button>`,{})}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=$('.modal');if(m){m.remove();return}if(openPop){openPop=null;render();return}}
  if(!L||document.querySelector('.modal'))return;const ex=L.items[L.i];
- if(e.key==='Enter'){const c=$('#chk')||$('#fin'),ae=document.activeElement;if(ae&&ae!==c&&ae.matches?.('a,button,textarea,input'))return;if(c&&!c.disabled&&ae!==c){e.preventDefault();c.click()}}
+ if(e.key==='Enter'){const c=$('#chk')||$('#fin'),ae=document.activeElement;if(ae&&ae!==c&&ae.matches?.('a,button,textarea,input')&&!ae.matches('.opt,.word,[data-o]'))return;if(c&&!c.disabled&&ae!==c){e.preventDefault();c.click()}}
  else if(ex&&!L.checked&&/^[1-5]$/.test(e.key)){const b=document.querySelectorAll('.opt,.word')[+e.key-1];b?.click()}});
 
 /* ---------- boot ---------- */
